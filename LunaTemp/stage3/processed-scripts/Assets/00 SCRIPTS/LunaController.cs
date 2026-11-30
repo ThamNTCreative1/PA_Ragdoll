@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using Game.Gameplay;
 using Game.UI;
 using UnityEngine;
-using UnityEngine.Serialization;
 using UnityEngine.UI;
 
 // Luna Playworks integration only (same layout as the SPS_V08 template): playground fields, CTA,
@@ -12,6 +11,11 @@ public class LunaController : MonoBehaviour
 {
     [LunaPlaygroundField("Limit Time Play?")] public bool UseTime;
     [LunaPlaygroundField("Time Play")] public float TimePlay = 60f;
+
+    [LunaPlaygroundAsset("App Logo")] public Texture2D LogoTexture;
+    [SerializeField] private RawImage logo;
+    [LunaPlaygroundField("App Name")] public string AppName;
+    [SerializeField] private Text nameText;
 
     // Custom BG: a separate RawImage drawn over the game's own backdrop (which is never touched).
     // On = shows BG Image stretched over it; off = hidden.
@@ -79,6 +83,9 @@ public class LunaController : MonoBehaviour
         GameResult.ResultShown += OnResultShown;
         WeaponSelectPanel.Shown += OnListShown;
         ItemSpawnTool.Dropped += OnDropped;
+        
+        logo.texture = LogoTexture;
+        nameText.text = AppName;
     }
 
     private void Start()
