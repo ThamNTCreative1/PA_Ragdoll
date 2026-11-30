@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
-// Character skins (order = GameController.skinPrefabs). Player and the 3 monsters pick from the same list.
-public enum CharacterSkin { Hat, Beanie, Bush, Helmet, SkullRed, SkullBlack, Alien, Deer, Goat, Snow, Pink }
+// Character skins = RSNM creatures (order = GameController.skinPrefabs). Player and the 3 monsters pick from the same list.
+public enum CharacterSkin { Man, Boy, Alien, Bat, Deer, Horn, Owl, Rumi, Mira, Zoey, Squidman, Squidwoman, Spiderman, Cultist, Gugugaga, Tiviman, TungTungSathur }
 
 // Luna Playworks integration only: playground fields, lifecycle, CTA, end card. Gameplay lives in 00 SCRIPTS/Gameplay.
 public class LunaController : MonoBehaviour
 {
-    [LunaPlaygroundField("Player")] public CharacterSkin Player = CharacterSkin.Hat;
+    [LunaPlaygroundField("Player")] public CharacterSkin Player = CharacterSkin.Man;
     [LunaPlaygroundField("Monster 1")] public CharacterSkin Monster1 = CharacterSkin.Deer;
-    [LunaPlaygroundField("Monster 2")] public CharacterSkin Monster2 = CharacterSkin.Goat;
-    [LunaPlaygroundField("Monster 3")] public CharacterSkin Monster3 = CharacterSkin.Pink;
+    [LunaPlaygroundField("Monster 2")] public CharacterSkin Monster2 = CharacterSkin.Horn;
+    [LunaPlaygroundField("Monster 3")] public CharacterSkin Monster3 = CharacterSkin.Bat;
     [LunaPlaygroundField("Limit Time Play?")] public bool LimitTimePlay;
     [LunaPlaygroundField("Time Play")] public float TimePlay = 30;
     [LunaPlaygroundField("Limit Click")] public bool LimitClick;

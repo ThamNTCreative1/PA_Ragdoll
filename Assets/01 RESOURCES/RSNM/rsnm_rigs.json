@@ -1,0 +1,4266 @@
+{
+ "creatures": [
+  {
+   "key": "alien",
+   "name": "The Alien",
+   "zombieName": "",
+   "parts": [
+    {
+     "name": "Head",
+     "pos": [
+      0.0028280653,
+      0.4512667
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_95",
+     "zombie": "",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.08,
+      0.24499999,
+      -0.13,
+      0.24499999,
+      -0.22,
+      0.205,
+      -0.22,
+      -0.13499999,
+      -0.12,
+      -0.205,
+      -0.06,
+      -0.24499999,
+      0.099999994,
+      -0.24499999,
+      0.22,
+      -0.065,
+      0.22,
+      0.13499999,
+      0.17,
+      0.21499999
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.245
+     ],
+     "connectedAnchor": [
+      0.0028280653,
+      0.2062667
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.16536148,
+      -0.055224285
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_94",
+     "zombie": "",
+     "colType": "box",
+     "size": [
+      0.14,
+      0.55
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.014140338,
+      0.22907354
+     ],
+     "connectedAnchor": [
+      0.15122114,
+      0.17384925
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.17101762,
+      -0.046740077
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_90",
+     "zombie": "",
+     "colType": "box",
+     "size": [
+      0.14,
+      0.55
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.02828069,
+      0.206449
+     ],
+     "connectedAnchor": [
+      -0.14273693,
+      0.15970892
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.06975091,
+      -0.48136842
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_91",
+     "zombie": "",
+     "colType": "box",
+     "size": [
+      0.16,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.29
+     ],
+     "connectedAnchor": [
+      0.06975091,
+      -0.19136843
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.057024606,
+      -0.4771263
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "bodypart_92",
+     "zombie": "",
+     "colType": "box",
+     "size": [
+      0.15,
+      0.57
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.285
+     ],
+     "connectedAnchor": [
+      -0.057024606,
+      -0.1921263
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_93",
+     "zombie": "",
+     "colType": "box",
+     "size": [
+      0.4,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bat",
+   "name": "The Bat",
+   "zombieName": "Zombie The Bat",
+   "parts": [
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_39",
+     "zombie": "bodypart_45",
+     "colType": "box",
+     "size": [
+      0.46,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.092158884,
+      -0.44345933
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_38",
+     "zombie": "bodypart_44",
+     "colType": "box",
+     "size": [
+      0.21,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.025442027,
+      0.21723567
+     ],
+     "connectedAnchor": [
+      0.06671686,
+      -0.22622366
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.002534479,
+      0.49060404
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_40",
+     "zombie": "bodypart_46",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.095,
+      -0.25,
+      0.155,
+      -0.17,
+      0.225,
+      -0.08,
+      0.145,
+      0.35999998,
+      -0.005,
+      0.11,
+      -0.125,
+      0.35999998,
+      -0.225,
+      0.21,
+      -0.225,
+      -0.12,
+      -0.114999995,
+      -0.21,
+      -0.095,
+      -0.32,
+      -0.074999996,
+      -0.35999998,
+      0.105,
+      -0.35999998
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.37
+     ],
+     "connectedAnchor": [
+      -0.002534479,
+      0.12060404
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.16313848,
+      -0.081144854
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_36",
+     "zombie": "bodypart_42",
+     "colType": "box",
+     "size": [
+      0.15,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.010137886,
+      0.23570597
+     ],
+     "connectedAnchor": [
+      0.1530006,
+      0.15456112
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.17491126,
+      -0.0694024
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_41",
+     "zombie": "bodypart_47",
+     "colType": "box",
+     "size": [
+      0.14,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.027879208,
+      0.2331715
+     ],
+     "connectedAnchor": [
+      -0.14703205,
+      0.1637691
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.041274853,
+      -0.44150227
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "bodypart_37",
+     "zombie": "bodypart_43",
+     "colType": "box",
+     "size": [
+      0.21,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.007828314,
+      0.21723567
+     ],
+     "connectedAnchor": [
+      -0.049103167,
+      -0.2242666
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "boy",
+   "name": "The Boy",
+   "zombieName": "Zombie The Boy",
+   "parts": [
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.106560625,
+      -0.4991948
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_80",
+     "zombie": "bodypart_73",
+     "colType": "box",
+     "size": [
+      0.23,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0040268525,
+      0.2648564
+     ],
+     "connectedAnchor": [
+      0.11058748,
+      -0.2343384
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.10656062,
+      -0.50114113
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_79",
+     "zombie": "bodypart_74",
+     "colType": "box",
+     "size": [
+      0.23,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.009161048,
+      0.2641432
+     ],
+     "connectedAnchor": [
+      -0.09739957,
+      -0.23699793
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.0050000027,
+      0.47125
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_83",
+     "zombie": "bodypart_77",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.065,
+      0.255,
+      -0.055,
+      0.255,
+      -0.125,
+      0.21499999,
+      -0.21499999,
+      0.114999995,
+      -0.255,
+      0.005,
+      -0.255,
+      -0.255,
+      0.255,
+      -0.255,
+      0.255,
+      0.095,
+      0.145,
+      0.225
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0062499996,
+      -0.24
+     ],
+     "connectedAnchor": [
+      0.011250002,
+      0.23125
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.21380915,
+      -0.034197286
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_78",
+     "zombie": "bodypart_72",
+     "colType": "box",
+     "size": [
+      0.16,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.023658097,
+      0.23241834
+     ],
+     "connectedAnchor": [
+      -0.19015105,
+      0.19822106
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_81",
+     "zombie": "bodypart_75",
+     "colType": "box",
+     "size": [
+      0.44,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.22644332,
+      -0.033184096
+     ],
+     "rot": 0.0,
+     "order": -3,
+     "flipX": 0,
+     "normal": "bodypart_82",
+     "zombie": "bodypart_76",
+     "colType": "box",
+     "size": [
+      0.17,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.027483106,
+      0.23055272
+     ],
+     "connectedAnchor": [
+      0.19896021,
+      0.19736862
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "deer",
+   "name": "The Deer",
+   "zombieName": "Zombie The Deer",
+   "parts": [
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.050777618,
+      -0.46110666
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_10",
+     "zombie": "bodypart_49",
+     "colType": "box",
+     "size": [
+      0.2,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.25
+     ],
+     "connectedAnchor": [
+      -0.053277615,
+      -0.21235666
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0024999976,
+      0.0012499988
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_12",
+     "zombie": "bodypart_51",
+     "colType": "box",
+     "size": [
+      0.46,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.16101922,
+      -0.07264112
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_14",
+     "zombie": "bodypart_53",
+     "colType": "box",
+     "size": [
+      0.15,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.03057602,
+      0.22859216
+     ],
+     "connectedAnchor": [
+      -0.1329432,
+      0.15470104
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.001790084,
+      0.57048094
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_13",
+     "zombie": "bodypart_52",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.28,
+      -0.11,
+      0.26999998,
+      0.03,
+      0.42999998,
+      0.19999999,
+      0.42999998,
+      0.26,
+      0.32999998,
+      0.16,
+      0.42999998,
+      0.28,
+      0.42999998,
+      0.42999998,
+      0.13,
+      0.39999998,
+      0.099999994,
+      0.02,
+      -0.089999996,
+      0.02,
+      -0.14,
+      0.41,
+      -0.35,
+      0.39999998,
+      -0.37,
+      0.31,
+      -0.39999998,
+      0.25,
+      -0.31,
+      0.16,
+      -0.41,
+      0.24,
+      -0.42999998,
+      0.25,
+      -0.42999998,
+      0.24,
+      -0.39999998,
+      0.16,
+      -0.32999998,
+      0.11,
+      -0.31,
+      0.089999996,
+      -0.32,
+      0.02,
+      -0.17,
+      -0.29999998,
+      -0.07,
+      -0.42999998,
+      0.07,
+      -0.42999998
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0014527859,
+      -0.37863135
+     ],
+     "connectedAnchor": [
+      0.00074287225,
+      0.19059959
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.08857506,
+      -0.45308995
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_11",
+     "zombie": "bodypart_50",
+     "colType": "box",
+     "size": [
+      0.19,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.25
+     ],
+     "connectedAnchor": [
+      0.08607506,
+      -0.20433995
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.16540031,
+      -0.088082075
+     ],
+     "rot": 0.0,
+     "order": -5,
+     "flipX": 0,
+     "normal": "bodypart_9",
+     "zombie": "bodypart_48",
+     "colType": "box",
+     "size": [
+      0.14,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.03931202,
+      0.22713615
+     ],
+     "connectedAnchor": [
+      0.123588294,
+      0.13780408
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "horn",
+   "name": "The Horn",
+   "zombieName": "Zombie The Horn",
+   "parts": [
+    {
+     "name": "RightArm",
+     "pos": [
+      0.16223031,
+      -0.0855771
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "bodypart_15",
+     "zombie": "bodypart_21",
+     "colType": "box",
+     "size": [
+      0.15,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.002222091,
+      0.22443129
+     ],
+     "connectedAnchor": [
+      0.16000822,
+      0.13885419
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.0,
+      0.34668267
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_19",
+     "zombie": "bodypart_23",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.095,
+      -0.22,
+      0.185,
+      -0.07,
+      0.265,
+      0.02,
+      0.285,
+      0.049999997,
+      0.285,
+      0.089999996,
+      0.295,
+      0.04,
+      0.185,
+      -0.07,
+      0.175,
+      -0.13,
+      0.315,
+      -0.22999999,
+      0.405,
+      0.0,
+      0.405,
+      0.26999998,
+      0.33499998,
+      0.34,
+      -0.405,
+      0.34,
+      -0.405,
+      -0.089999996,
+      -0.295,
+      -0.17999999,
+      -0.16499999,
+      -0.13,
+      -0.21499999,
+      -0.049999997,
+      -0.255,
+      -0.089999996,
+      -0.305,
+      0.089999996,
+      -0.235,
+      0.22,
+      -0.295,
+      0.099999994,
+      -0.285,
+      0.049999997,
+      -0.275,
+      0.01,
+      -0.195,
+      -0.04,
+      -0.105,
+      -0.22999999,
+      -0.015,
+      -0.34,
+      -0.005,
+      -0.34
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0022220921,
+      -0.1644348
+     ],
+     "connectedAnchor": [
+      -0.0022220921,
+      0.18224786
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.1801468,
+      -0.11761343
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_20",
+     "zombie": "bodypart_26",
+     "colType": "box",
+     "size": [
+      0.14,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.013332546,
+      0.23109756
+     ],
+     "connectedAnchor": [
+      -0.16681425,
+      0.11348414
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.08525739,
+      -0.38492593
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_17",
+     "zombie": "bodypart_25",
+     "colType": "box",
+     "size": [
+      0.21,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.017776743,
+      0.193322
+     ],
+     "connectedAnchor": [
+      0.067480646,
+      -0.19160393
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_18",
+     "zombie": "bodypart_22",
+     "colType": "box",
+     "size": [
+      0.46,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.053894214,
+      -0.3833408
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_16",
+     "zombie": "bodypart_24",
+     "colType": "box",
+     "size": [
+      0.21,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.022220917,
+      0.18887784
+     ],
+     "connectedAnchor": [
+      -0.07611513,
+      -0.19446297
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "man",
+   "name": "The Man",
+   "zombieName": "Zombie The Man",
+   "parts": [
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.19145967,
+      -0.05234091
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_66",
+     "zombie": "bodypart_60",
+     "colType": "box",
+     "size": [
+      0.18,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.29
+     ],
+     "connectedAnchor": [
+      -0.19145967,
+      0.23765908
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.20124999,
+      -0.058911994
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_70",
+     "zombie": "bodypart_64",
+     "colType": "box",
+     "size": [
+      0.17,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.29
+     ],
+     "connectedAnchor": [
+      0.20124999,
+      0.231088
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.13499999,
+      -0.50125
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_67",
+     "zombie": "bodypart_97",
+     "colType": "box",
+     "size": [
+      0.29,
+      0.57
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.285
+     ],
+     "connectedAnchor": [
+      -0.13499999,
+      -0.21625003
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.13418758,
+      -0.49995396
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "bodypart_68",
+     "zombie": "bodypart_98",
+     "colType": "box",
+     "size": [
+      0.29,
+      0.57
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.285
+     ],
+     "connectedAnchor": [
+      0.13418758,
+      -0.21495396
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.00018283725,
+      0.48316044
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_71",
+     "zombie": "bodypart_65",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.255,
+      0.155,
+      0.175,
+      0.205,
+      0.085,
+      0.255,
+      -0.074999996,
+      0.255,
+      -0.255,
+      0.16499999,
+      -0.255,
+      -0.015,
+      -0.225,
+      -0.055,
+      -0.255,
+      -0.195,
+      -0.255,
+      -0.255,
+      0.255,
+      -0.255
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.255
+     ],
+     "connectedAnchor": [
+      -0.00018283725,
+      0.22816044
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_69",
+     "zombie": "bodypart_63",
+     "colType": "box",
+     "size": [
+      0.5,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "owl",
+   "name": "TheOwl",
+   "zombieName": "Zombie The Owl",
+   "parts": [
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.16475895,
+      -0.06918667
+     ],
+     "rot": 0.0,
+     "order": 7,
+     "flipX": 0,
+     "normal": "bodypart_8",
+     "zombie": "bodypart_33",
+     "colType": "box",
+     "size": [
+      0.14,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.019271493,
+      0.2447479
+     ],
+     "connectedAnchor": [
+      -0.14548746,
+      0.17556123
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.043485414,
+      -0.45266336
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "bodypart_4",
+     "zombie": "bodypart_30",
+     "colType": "box",
+     "size": [
+      0.21,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.015155479,
+      0.24110776
+     ],
+     "connectedAnchor": [
+      -0.058640894,
+      -0.2115556
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.090831414,
+      -0.44964182
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_5",
+     "zombie": "bodypart_31",
+     "colType": "box",
+     "size": [
+      0.21,
+      0.5
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.02119863,
+      0.23834787
+     ],
+     "connectedAnchor": [
+      0.06963278,
+      -0.21129395
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.17233802,
+      -0.10323643
+     ],
+     "rot": 0.0,
+     "order": -2,
+     "flipX": 0,
+     "normal": "bodypart_3",
+     "zombie": "bodypart_29",
+     "colType": "box",
+     "size": [
+      0.15,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.02119863,
+      0.24282077
+     ],
+     "connectedAnchor": [
+      0.1511394,
+      0.13958433
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_6",
+     "zombie": "bodypart_32",
+     "colType": "box",
+     "size": [
+      0.46,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.009684622,
+      0.37253314
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_7",
+     "zombie": "bodypart_35",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.13284943,
+      0.0053985594,
+      -0.19284943,
+      -0.104601435,
+      -0.19284943,
+      -0.31460142,
+      -0.18284942,
+      -0.35460144,
+      0.17715056,
+      -0.35460144,
+      0.18715057,
+      -0.33460143,
+      0.18715057,
+      -0.07460144,
+      0.12715057,
+      0.0053985594
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0028494298,
+      -0.35460144
+     ],
+     "connectedAnchor": [
+      0.0068351924,
+      0.0179317
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "rumi",
+   "name": "Rumi",
+   "zombieName": "Zombie Rumi",
+   "parts": [
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi/4.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi-Z/12.png",
+     "colType": "box",
+     "size": [
+      0.43076923,
+      0.50769234
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.07696009,
+      -0.40073958
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi/2.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi-Z/7.png",
+     "colType": "box",
+     "size": [
+      0.18461539,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.008273564,
+      0.13989964
+     ],
+     "connectedAnchor": [
+      -0.08523365,
+      -0.26083994
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.18565446,
+      -0.035582185
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi/1.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi-Z/10.png",
+     "colType": "box",
+     "size": [
+      0.15384616,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.002627954,
+      0.18819103
+     ],
+     "connectedAnchor": [
+      -0.18302651,
+      0.15260884
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.088047445,
+      -0.39981288
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi/3.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi-Z/8.png",
+     "colType": "box",
+     "size": [
+      0.18461539,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.009362288,
+      0.14198315
+     ],
+     "connectedAnchor": [
+      0.07868516,
+      -0.25782973
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.18642227,
+      -0.03939104
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi/6.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi-Z/9.png",
+     "colType": "box",
+     "size": [
+      0.15384616,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0130278915,
+      0.18200311
+     ],
+     "connectedAnchor": [
+      0.19945017,
+      0.14261207
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.09444425,
+      0.2483111
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi/5.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Rumi-Z/11.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.17692308,
+      0.54615384,
+      -0.16153847,
+      0.54615384,
+      -0.33076924,
+      0.37692308,
+      -0.33076924,
+      -0.26923078,
+      -0.2846154,
+      -0.54615384,
+      -0.14615385,
+      -0.54615384,
+      -0.06923077,
+      -0.33076924,
+      0.33076924,
+      0.08461539,
+      0.33076924,
+      0.3923077
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.08380867,
+      0.0009520352
+     ],
+     "connectedAnchor": [
+      -0.010635585,
+      0.24926314
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "mira",
+   "name": "Mira",
+   "zombieName": "Zombie Mira",
+   "parts": [
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Mira/29.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Mira-Z/28.png",
+     "colType": "box",
+     "size": [
+      0.4,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.2068,
+      -0.0426
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Mira/31.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Mira-Z/27.png",
+     "colType": "box",
+     "size": [
+      0.13846155,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.032399997,
+      0.1776
+     ],
+     "connectedAnchor": [
+      0.1744,
+      0.13499999
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.0874,
+      -0.4086
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Mira/25.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Mira-Z/32.png",
+     "colType": "box",
+     "size": [
+      0.18461539,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.008521847,
+      0.16404548
+     ],
+     "connectedAnchor": [
+      -0.095921844,
+      -0.24455452
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.0022,
+      0.30519998
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Mira/30.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Mira-Z/26.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.34615386,
+      -0.37692308,
+      0.34615386,
+      0.08461539,
+      0.31538463,
+      0.36153847,
+      0.23846154,
+      0.42307693,
+      -0.25384617,
+      0.42307693,
+      -0.34615386,
+      0.31538463,
+      -0.34615386,
+      -0.37692308,
+      -0.3,
+      -0.42307693,
+      -0.16153847,
+      -0.42307693,
+      -0.16153847,
+      -0.33076924,
+      0.1,
+      -0.42307693,
+      0.3,
+      -0.42307693
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.06727435
+     ],
+     "connectedAnchor": [
+      -0.0022,
+      0.23792563
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.12242478,
+      -0.40819708
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Mira/25.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Mira-Z/32.png",
+     "colType": "box",
+     "size": [
+      0.18461539,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.017043695,
+      0.16191505
+     ],
+     "connectedAnchor": [
+      0.10538109,
+      -0.24628203
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.21319999,
+      -0.038
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Mira/31.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Mira-Z/27.png",
+     "colType": "box",
+     "size": [
+      0.13846155,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.03379999,
+      0.18259999
+     ],
+     "connectedAnchor": [
+      -0.1794,
+      0.14459999
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zoey",
+   "name": "Zoey",
+   "zombieName": "Zombie Zoey",
+   "parts": [
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.235,
+      -0.024999999
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey/15.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey-Z/22.png",
+     "colType": "box",
+     "size": [
+      0.15384616,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.034999996,
+      0.19
+     ],
+     "connectedAnchor": [
+      -0.2,
+      0.16499999
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.225,
+      -0.02
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey/15.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey-Z/21.png",
+     "colType": "box",
+     "size": [
+      0.15384616,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.034999996,
+      0.185
+     ],
+     "connectedAnchor": [
+      0.19,
+      0.165
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.0,
+      0.52307695
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey/23.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey-Z/20.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.3,
+      0.26153848,
+      -0.3,
+      -0.23076923,
+      -0.22307692,
+      -0.26153848,
+      0.22307692,
+      -0.26153848,
+      0.26923078,
+      -0.21538462,
+      0.3,
+      -0.12307692,
+      0.3,
+      0.26153848
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.26153848
+     ],
+     "connectedAnchor": [
+      0.0,
+      0.26153848
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.125,
+      -0.45499998
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey/13.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey-Z/17.png",
+     "colType": "box",
+     "size": [
+      0.2769231,
+      0.50769234
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.25384617
+     ],
+     "connectedAnchor": [
+      0.125,
+      -0.20115381
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.125,
+      -0.45499998
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey/14.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey-Z/18.png",
+     "colType": "box",
+     "size": [
+      0.2769231,
+      0.50769234
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.25384617
+     ],
+     "connectedAnchor": [
+      -0.125,
+      -0.20115381
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      -0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey/16.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Zoey-Z/19.png",
+     "colType": "box",
+     "size": [
+      0.4,
+      0.52307695
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "squidman",
+   "name": "Squidman",
+   "zombieName": "Zombie Squidman",
+   "parts": [
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.13167976,
+      -0.40268973
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman/40.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman-Z/34.png",
+     "colType": "box",
+     "size": [
+      0.2769231,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0042571574,
+      0.15183815
+     ],
+     "connectedAnchor": [
+      -0.1274226,
+      -0.25085157
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.0,
+      0.52307695
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman/44.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman-Z/38.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.2,
+      0.26153848,
+      -0.2769231,
+      0.21538462,
+      -0.2769231,
+      -0.26153848,
+      0.2769231,
+      -0.26153848,
+      0.2769231,
+      0.15384616,
+      0.2,
+      0.26153848
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.26153848
+     ],
+     "connectedAnchor": [
+      0.0,
+      0.26153848
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.26163265,
+      -0.020972129
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman/43.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman-Z/37.png",
+     "colType": "box",
+     "size": [
+      0.18461539,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.015593931,
+      0.2307902
+     ],
+     "connectedAnchor": [
+      -0.24603872,
+      0.20981807
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.24759808,
+      -0.033447273
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman/41.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman-Z/35.png",
+     "colType": "box",
+     "size": [
+      0.18461539,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.010915771,
+      0.21987441
+     ],
+     "connectedAnchor": [
+      0.23668231,
+      0.18642715
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.1457143,
+      -0.40113032
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman/39.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman-Z/33.png",
+     "colType": "box",
+     "size": [
+      0.2769231,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0042571425,
+      0.14758098
+     ],
+     "connectedAnchor": [
+      0.14145716,
+      -0.25354934
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman/42.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidman-Z/36.png",
+     "colType": "box",
+     "size": [
+      0.5538462,
+      0.52307695
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "squidwoman",
+   "name": "Squidwoman",
+   "zombieName": "Zombie Squidwoman",
+   "parts": [
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.1616881,
+      -0.04130517
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman/31_copy.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman-Z/Layer_73.png",
+     "colType": "box",
+     "size": [
+      0.13846155,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0013846606,
+      0.2021594
+     ],
+     "connectedAnchor": [
+      -0.16307276,
+      0.16085424
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.14569204,
+      -0.4630747
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman/Layer_72_copy.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman-Z/Layer_76.png",
+     "colType": "box",
+     "size": [
+      0.23076923,
+      0.5846154
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.034616336,
+      0.22015989
+     ],
+     "connectedAnchor": [
+      0.1110757,
+      -0.24291483
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.008461013,
+      0.47913545
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman/Layer_70.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman-Z/Layer_75.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.20769231,
+      0.25384617,
+      -0.2846154,
+      0.14615385,
+      -0.2846154,
+      -0.25384617,
+      0.2846154,
+      -0.25384617,
+      0.2846154,
+      0.25384617
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.23500001
+     ],
+     "connectedAnchor": [
+      0.008461013,
+      0.24413544
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.07964615,
+      -0.46125662
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman/Layer_72_copy.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman-Z/Layer_76.png",
+     "colType": "box",
+     "size": [
+      0.23076923,
+      0.5846154
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.03184703,
+      0.21600594
+     ],
+     "connectedAnchor": [
+      -0.11149318,
+      -0.24525069
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.16307275,
+      -0.048228435
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman/31_copy.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman-Z/Layer_73.png",
+     "colType": "box",
+     "size": [
+      0.13846155,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.24615386
+     ],
+     "connectedAnchor": [
+      0.16307275,
+      0.19792542
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman/Layer_71.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Squidwoman-Z/Layer_73_copy.png",
+     "colType": "box",
+     "size": [
+      0.4923077,
+      0.50769234
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "key": "spiderman",
+   "name": "Spiderman",
+   "zombieName": "Zombie Spiderman",
+   "parts": [
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.11551028,
+      -0.4787249
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman/81.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman-Z/87.png",
+     "colType": "box",
+     "size": [
+      0.21538462,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0037499964,
+      0.22125
+     ],
+     "connectedAnchor": [
+      -0.119260274,
+      -0.2574749
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.23855771,
+      -0.058409996
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman/80.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman-Z/90.png",
+     "colType": "box",
+     "size": [
+      0.15384616,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0024999976,
+      0.23749998
+     ],
+     "connectedAnchor": [
+      0.23605771,
+      0.17909
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.10686251,
+      -0.47467455
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman/81.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman-Z/86.png",
+     "colType": "box",
+     "size": [
+      0.21538462,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0037499964,
+      0.21625
+     ],
+     "connectedAnchor": [
+      0.110612504,
+      -0.25842455
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.2373077,
+      -0.047159992
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman/80.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman-Z/89.png",
+     "colType": "box",
+     "size": [
+      0.15384616,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0012499988,
+      0.23750001
+     ],
+     "connectedAnchor": [
+      -0.2385577,
+      0.19034001
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman/83.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman-Z/88.png",
+     "colType": "box",
+     "size": [
+      0.43076923,
+      0.52307695
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.0,
+      0.5
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman/84.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Spiderman-Z/91.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.20769231,
+      0.23846154,
+      -0.20769231,
+      -0.16153847,
+      -0.16153847,
+      -0.23846154,
+      0.13076924,
+      -0.23846154,
+      0.20769231,
+      -0.22307692,
+      0.20769231,
+      0.22307692,
+      0.1923077,
+      0.23846154
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.23846155
+     ],
+     "connectedAnchor": [
+      0.0,
+      0.26153845
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "cultist",
+   "name": "Cultist",
+   "zombieName": "Zombie Cultist",
+   "parts": [
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.2225,
+      -0.050162002
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_54",
+     "zombie": "bodypart_96",
+     "colType": "box",
+     "size": [
+      0.2,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -1.4901161e-08,
+      0.2275
+     ],
+     "connectedAnchor": [
+      -0.22250001,
+      0.177338
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.13536417,
+      -0.37409288
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_56",
+     "zombie": "bodypart_98",
+     "colType": "box",
+     "size": [
+      0.29,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.016249992,
+      0.118750006
+     ],
+     "connectedAnchor": [
+      0.11911418,
+      -0.25534287
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.13338694,
+      -0.374161
+     ],
+     "rot": 0.0,
+     "order": 0,
+     "flipX": 0,
+     "normal": "bodypart_55",
+     "zombie": "bodypart_97",
+     "colType": "box",
+     "size": [
+      0.29,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.036250003,
+      0.12375
+     ],
+     "connectedAnchor": [
+      -0.09713694,
+      -0.250411
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "bodypart_57",
+     "zombie": "bodypart_99",
+     "colType": "box",
+     "size": [
+      0.5,
+      0.52
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.19624999,
+      -0.07016199
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "bodypart_58",
+     "zombie": "bodypart_100",
+     "colType": "box",
+     "size": [
+      0.2,
+      0.58
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.004999995,
+      0.22625
+     ],
+     "connectedAnchor": [
+      0.20124999,
+      0.156088
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      0.0067515555,
+      0.61613107
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "bodypart_59",
+     "zombie": "bodypart_0",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      0.175,
+      -0.085,
+      0.39499998,
+      0.095,
+      0.435,
+      0.375,
+      0.145,
+      0.345,
+      0.114999995,
+      -0.024999999,
+      0.005,
+      -0.024999999,
+      -0.13499999,
+      -0.024999999,
+      -0.145,
+      0.36499998,
+      -0.445,
+      0.375,
+      -0.445,
+      0.13499999,
+      -0.42499998,
+      0.085,
+      -0.195,
+      -0.065,
+      -0.155,
+      -0.375,
+      0.155,
+      -0.375
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.385
+     ],
+     "connectedAnchor": [
+      0.0067515555,
+      0.23113108
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "gugugaga",
+   "name": "Gugugaga",
+   "zombieName": "Zombie Gugugaga",
+   "parts": [
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.13596153,
+      -0.4274039
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga/47.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga-Z/55_.png#55__0",
+     "colType": "box",
+     "size": [
+      0.2769231,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.011250004,
+      0.17375001
+     ],
+     "connectedAnchor": [
+      -0.12471153,
+      -0.25365388
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga/48.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga-Z/54.png",
+     "colType": "box",
+     "size": [
+      0.5538462,
+      0.52307695
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.015000001,
+      0.50557697
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga/50.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga-Z/51.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.30769232,
+      0.26153848,
+      -0.32307693,
+      0.24615385,
+      -0.32307693,
+      -0.21538462,
+      -0.2923077,
+      -0.26153848,
+      0.32307693,
+      -0.26153848,
+      0.32307693,
+      0.26153848
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.26153848
+     ],
+     "connectedAnchor": [
+      -0.015000001,
+      0.24403849
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.29961538,
+      -0.034852304
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga/45.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga-Z/52.png",
+     "colType": "box",
+     "size": [
+      0.21538462,
+      0.5846154
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.08999999,
+      0.22000003
+     ],
+     "connectedAnchor": [
+      0.2096154,
+      0.18514773
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.29988164,
+      -0.029913742
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga/49.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga-Z/53.png",
+     "colType": "box",
+     "size": [
+      0.21538462,
+      0.5846154
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.08625001,
+      0.22374998
+     ],
+     "connectedAnchor": [
+      -0.21363163,
+      0.19383624
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.13971156,
+      -0.4274039
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga/46.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Gugugaga-Z/55 1.png#55 1_0",
+     "colType": "box",
+     "size": [
+      0.2769231,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.007499993,
+      0.17125002
+     ],
+     "connectedAnchor": [
+      0.14721155,
+      -0.25615388
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tiviman",
+   "name": "Tiviman",
+   "zombieName": "Zombie Tiviman",
+   "parts": [
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman/71.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman-Z/77.png",
+     "colType": "box",
+     "size": [
+      0.52307695,
+      0.5846154
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.25865385,
+      -0.04413922
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman/70.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman-Z/76.png",
+     "colType": "box",
+     "size": [
+      0.16923077,
+      0.61538464
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.24374999
+     ],
+     "connectedAnchor": [
+      0.25865385,
+      0.19961077
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.13451925,
+      -0.43721157
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman/68.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman-Z/74.png",
+     "colType": "box",
+     "size": [
+      0.26153848,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.24615385
+     ],
+     "connectedAnchor": [
+      0.13451925,
+      -0.19105773
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.1262075,
+      -0.43760124
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman/69.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman-Z/75.png",
+     "colType": "box",
+     "size": [
+      0.26153848,
+      0.4923077
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.24615385
+     ],
+     "connectedAnchor": [
+      -0.1262075,
+      -0.19144739
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.00875,
+      0.4866346
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman/73.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman-Z/79.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.25384617,
+      0.22307692,
+      -0.25384617,
+      -0.22307692,
+      0.22307692,
+      -0.22307692,
+      0.25384617,
+      -0.20769231,
+      0.25384617,
+      0.22307692
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.22307694
+     ],
+     "connectedAnchor": [
+      -0.00875,
+      0.26355767
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.25990385,
+      -0.032889232
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman/72.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/Tiviman-Z/78.png",
+     "colType": "box",
+     "size": [
+      0.16923077,
+      0.61538464
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0012500286,
+      0.25624996
+     ],
+     "connectedAnchor": [
+      -0.26115388,
+      0.22336073
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tungtungsathur",
+   "name": "TungTungSathur",
+   "zombieName": "Zombie TungTungSathur",
+   "parts": [
+    {
+     "name": "LeftLeg",
+     "pos": [
+      -0.09798077,
+      -0.47211543
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur/56.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur-Z/66.png",
+     "colType": "box",
+     "size": [
+      0.13846155,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.002500005,
+      0.18
+     ],
+     "connectedAnchor": [
+      -0.09548076,
+      -0.29211542
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "Torso",
+     "pos": [
+      0.0,
+      0.0
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur/59.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur-Z/62.png",
+     "colType": "box",
+     "size": [
+      0.43076923,
+      0.6
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 0,
+     "anchor": [
+      0,
+      0
+     ],
+     "connectedAnchor": [
+      0,
+      0
+     ],
+     "useLimits": 0,
+     "limits": [
+      0,
+      0
+     ]
+    },
+    {
+     "name": "Head",
+     "pos": [
+      -0.002056986,
+      0.56210905
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur/61.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur-Z/63.png",
+     "colType": "poly",
+     "size": [
+      0,
+      0
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [
+      -0.21538462,
+      0.2769231,
+      -0.21538462,
+      -0.2769231,
+      0.21538462,
+      -0.2769231,
+      0.21538462,
+      0.2769231
+     ],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      -0.2769231
+     ],
+     "connectedAnchor": [
+      -0.002056986,
+      0.28518596
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightLeg",
+     "pos": [
+      0.11173077,
+      -0.46711537
+     ],
+     "rot": 0.0,
+     "order": -1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur/56.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur-Z/67.png",
+     "colType": "box",
+     "size": [
+      0.13846155,
+      0.5692308
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.0012499988,
+      0.17375001
+     ],
+     "connectedAnchor": [
+      0.11048077,
+      -0.29336536
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "RightArm",
+     "pos": [
+      0.2437664,
+      0.009466203
+     ],
+     "rot": 0.0,
+     "order": 1,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur/58.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur-Z/65.png",
+     "colType": "box",
+     "size": [
+      0.12307692,
+      0.53846157
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      -0.008749992,
+      0.21000001
+     ],
+     "connectedAnchor": [
+      0.2350164,
+      0.21946621
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    },
+    {
+     "name": "LeftArm",
+     "pos": [
+      -0.22417381,
+      0.010973326
+     ],
+     "rot": 0.0,
+     "order": 2,
+     "flipX": 0,
+     "normal": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur/58.png",
+     "zombie": "path:Assets/01 RESOURCES/SSV2/Characters/TungTungSathur-Z/64.png",
+     "colType": "box",
+     "size": [
+      0.12307692,
+      0.53846157
+     ],
+     "offset": [
+      0.0,
+      0.0
+     ],
+     "points": [],
+     "radius": 0,
+     "hasJoint": 1,
+     "anchor": [
+      0.0,
+      0.22125003
+     ],
+     "connectedAnchor": [
+      -0.22417381,
+      0.23222335
+     ],
+     "useLimits": 1,
+     "limits": [
+      -60,
+      60
+     ]
+    }
+   ]
+  }
+ ]
+}

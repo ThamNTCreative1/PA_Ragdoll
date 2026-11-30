@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "b40b1a120fb8e82458c4fb3d775da064",
-    "applicationID": 40364,
-    "creativeName": "C1_2611_TamNTM_SSP_V10_YenTTH",
+    "applicationID": 42071,
+    "creativeName": "C1_2611_TamNTM_RSNM_V07_YenTTH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -2492,10 +2492,6 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemRenderer",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.PolygonCollider2D",
                 "excluded": true
             },
             {
@@ -26721,6 +26717,56 @@
                         "excluded": true
                     }
                 ]
+            },
+            {
+                "className": "UnityEngine.PolygonCollider2D",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "m_Points#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "m_Points#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "points#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "points#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "pathCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "pathCount#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetPath",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetPath$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetPath",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetTotalPointCount",
+                        "excluded": true
+                    }
+                ]
             }
         ],
         "stubberDataList": [],
@@ -26768,6 +26814,26 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/01 RESOURCES/SRP/bg.png"
+                    },
+                    {
+                        "maxWidth": 1024,
+                        "maxHeight": 1024,
+                        "format": "png32",
+                        "compression": "none",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/RSNM/Sprites/bodypart.png"
+                    },
+                    {
+                        "maxWidth": 1024,
+                        "maxHeight": 1024,
+                        "format": "png32",
+                        "compression": "none",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/01 RESOURCES/RSNM/Sprites/other.png"
                     }
                 ]
             },

@@ -128,7 +128,8 @@ public static class SSPRoomBuilder
     }
     static Sprite Part(string n) { return Spr(PartsDir + "/" + n + ".png"); }
     static Sprite ZPart(string n) { return Spr(ZombieDir + "/z_" + n + ".png"); }
-    static Sprite Prop(string n) { return Spr(PropsDir + "/" + n + ".png"); }
+    // RSNM art when mapped (SSPRsnmArt.Map), else the old SSP crop.
+    static Sprite Prop(string n) { Sprite r = SSPRsnmArt.For(n); return r ? r : Spr(PropsDir + "/" + n + ".png"); }
 
     [MenuItem("Tools/SSP/Import + Build Prefabs")]
     public static void BuildPrefabs()
@@ -137,7 +138,7 @@ public static class SSPRoomBuilder
         AssetDatabase.Refresh();
         ImportAll();
         BuildFxPrefabs();
-        BuildMen(LoadDb());
+        SSPRsnmArt.BuildMen(); // RSNM creatures (old SSP BuildMen kept for reference)
         AssetDatabase.SaveAssets();
         Debug.Log("[SSPRoomBuilder] prefabs done");
     }
@@ -457,7 +458,7 @@ public static class SSPRoomBuilder
         Box(bed, new Vector2(bedS.bounds.size.x, bedColH), new Vector2(0, -bedS.bounds.size.y / 2 + bedColH / 2)); Body(bed, 4f, false);
 
         // ---------- potion (on the workbench, like the SRP potion on the table) ----------
-        Sprite potS = Spr("Assets/01 RESOURCES/SRP/potion.png");
+        Sprite potS = SSPRsnmArt.For("potion");
         GameObject potion = Sprite("Potion", props, potS, new Vector2(-0.9f, benchTop + potS.bounds.size.y / 2 + 0.01f), 1, 400);
         Box(potion, potS.bounds.size * 0.95f, Vector2.zero);
         Rigidbody2D potRb = Body(potion, 0.5f, false);
@@ -539,7 +540,7 @@ public static class SSPRoomBuilder
         SetRef(gc, "world", chars);
         SetRef(gc, "playerSpawn", spawn.transform);
         List<UnityEngine.Object> pl = new List<UnityEngine.Object>();
-        foreach (string n in PlayerOrder) pl.Add(Man(n));
+        foreach (string n in SSPRsnmArt.SkinOrder) pl.Add(SSPRsnmArt.Man(n));
         SetArray(gc, "skinPrefabs", pl.ToArray());
         SetArray(gc, "monsterSpawns", monsterSpawns);
         SetRef(gc, "potionBody", potRb);

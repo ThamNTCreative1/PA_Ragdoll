@@ -19,7 +19,7 @@ public class GameController : MonoBehaviour
     [Tooltip("One prefab per CharacterSkin (LunaController enum order).")]
     [SerializeField] private SspMan[] skinPrefabs;
     [Tooltip("Default monster skins (CharacterSkin index) when LunaController does not set them.")]
-    [SerializeField] private int[] monsterSkins = { 7, 8, 10 };
+    [SerializeField] private int[] monsterSkins = { 4, 5, 3 };
     [SerializeField] private Rigidbody2D potionBody;
     [Tooltip("Static bodies that come loose when the player turns zombie (SRP table).")]
     [SerializeField] private Rigidbody2D[] looseOnZombie;

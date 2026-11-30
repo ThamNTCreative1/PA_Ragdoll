@@ -11,15 +11,13 @@ public static class SSPWinterBuilder
 {
     const string Props = "Assets/01 RESOURCES/SSP/Props/";
 
-    // normal sprite name -> winter sprite name
-    static readonly Dictionary<string, string> Map = new Dictionary<string, string>
+    // normal sprite name -> winter sprite (RSNM art: sheet, sprite)
+    static readonly Dictionary<string, string[]> Map = new Dictionary<string, string[]>
     {
-        { "grass", "snow" },
-        { "brick", "stonebrick" },
-        { "bg_brick", "bg_stone" },
-        { "window", "glass" },
-        { "planks", "birch" },
-        { "pumpkin", "ice" },
+        { "TILE_31", new[] { "TILE", "TILE_39" } },   // grass -> snow
+        { "TILE_13", new[] { "TILE", "TILE_3" } },    // brick -> stone brick
+        { "BG_13", new[] { "bg", "BG_3" } },          // dark brick -> dark stone brick
+        { "TILE_47", new[] { "TILE", "TILE_53" } },   // window -> ice glass
     };
 
     static Sprite Spr(string path) { return AssetDatabase.LoadAssetAtPath<Sprite>(path); }
@@ -53,14 +51,14 @@ public static class SSPWinterBuilder
         Transform props = GameObject.Find("GAME/Props").transform;
         foreach (Transform p in props)
         {
-            if (p.name != "Pumpkin") continue;
+            if (p.name != "Pumpkin") continue; // RSNM pumpkin block TILE_46 -> ice TILE_0
             Transform old = p.Find("Winter");
             if (old) Object.DestroyImmediate(old.gameObject);
             SpriteRenderer sr = p.GetComponent<SpriteRenderer>();
             GameObject w = new GameObject("Winter");
             w.transform.SetParent(p, false);
             SpriteRenderer wsr = w.AddComponent<SpriteRenderer>();
-            wsr.sprite = Spr(Props + "ice.png");
+            wsr.sprite = SSPRsnmArt.For("ice");
             wsr.sortingOrder = sr.sortingOrder;
             w.SetActive(false);
             normalRenderers.Add(sr);
@@ -140,13 +138,14 @@ public static class SSPWinterBuilder
         foreach (SpriteRenderer sr in tiles)
         {
             sr.transform.SetParent(ng.transform, false);
-            GameObject c = new GameObject(Map[sr.sprite.name]);
+            string[] twin = Map[sr.sprite.name];
+            GameObject c = new GameObject(twin[1]);
             c.transform.SetParent(wg.transform, false);
             c.transform.localPosition = sr.transform.localPosition;
             c.transform.localRotation = sr.transform.localRotation;
             c.transform.localScale = sr.transform.localScale;
             SpriteRenderer csr = c.AddComponent<SpriteRenderer>();
-            csr.sprite = Spr(Props + Map[sr.sprite.name] + ".png");
+            csr.sprite = SSPRsnmArt.Get(twin[0], twin[1]);
             csr.sortingOrder = sr.sortingOrder;
         }
         wg.SetActive(false);

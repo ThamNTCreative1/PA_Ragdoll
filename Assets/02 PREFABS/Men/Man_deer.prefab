@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8122988350893401515}
   - component: {fileID: 765222099114336869}
   - component: {fileID: 8814920040389414798}
-  - component: {fileID: 4353142138577458260}
+  - component: {fileID: 605833997598772023}
   - component: {fileID: 6314234021998772582}
   - component: {fileID: 8236875543356275587}
   m_Layer: 8
@@ -30,7 +30,7 @@ Transform:
   m_GameObject: {fileID: 1100156235630800975}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.171875, z: 0}
+  m_LocalPosition: {x: 0.003580168, y: 1.1409619, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -80,12 +80,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 3d14e88072be0b64a85c35d28333726a, type: 3}
+  m_Sprite: {fileID: 2266871843673444758, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1.65625, y: 1.75}
+  m_Size: {x: 1.8, y: 1.8}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -118,8 +118,8 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 0
---- !u!61 &4353142138577458260
-BoxCollider2D:
+--- !u!60 &605833997598772023
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -152,18 +152,44 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: -0.390625}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.65625, y: 1.75}
-    newSize: {x: 1.65625, y: 1.75}
+    oldSize: {x: 1.8, y: 1.8}
+    newSize: {x: 1.8, y: 1.8}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.9375, y: 0.96875}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.56, y: -0.22}
+      - {x: 0.53999996, y: 0.06}
+      - {x: 0.85999995, y: 0.39999998}
+      - {x: 0.85999995, y: 0.52}
+      - {x: 0.65999997, y: 0.32}
+      - {x: 0.85999995, y: 0.56}
+      - {x: 0.85999995, y: 0.85999995}
+      - {x: 0.26, y: 0.79999995}
+      - {x: 0.19999999, y: 0.04}
+      - {x: -0.17999999, y: 0.04}
+      - {x: -0.28, y: 0.82}
+      - {x: -0.7, y: 0.79999995}
+      - {x: -0.74, y: 0.62}
+      - {x: -0.79999995, y: 0.5}
+      - {x: -0.62, y: 0.32}
+      - {x: -0.82, y: 0.48}
+      - {x: -0.85999995, y: 0.5}
+      - {x: -0.85999995, y: 0.48}
+      - {x: -0.79999995, y: 0.32}
+      - {x: -0.65999997, y: 0.22}
+      - {x: -0.62, y: 0.17999999}
+      - {x: -0.64, y: 0.04}
+      - {x: -0.34, y: -0.59999996}
+      - {x: -0.14, y: -0.85999995}
+      - {x: 0.14, y: -0.85999995}
+  m_UseDelaunayMesh: 0
 --- !u!114 &6314234021998772582
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -193,8 +219,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: -0.8125}
-  m_ConnectedAnchor: {x: 0, y: 0.359375}
+  m_Anchor: {x: 0.0029055718, y: -0.7572627}
+  m_ConnectedAnchor: {x: 0.0014857445, y: 0.38119918}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -202,8 +228,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -25
-    m_UpperAngle: 25
+    m_LowerAngle: -60
+    m_UpperAngle: 60
 --- !u!1 &1846322389929598462
 GameObject:
   m_ObjectHideFlags: 0
@@ -234,7 +260,7 @@ Transform:
   m_GameObject: {fileID: 1846322389929598462}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.109375, y: -0.796875, z: 0}
+  m_LocalPosition: {x: -0.101555236, y: -0.9222133, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -284,12 +310,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: cd07d6425e71b49499b1655585b69a8c, type: 3}
+  m_Sprite: {fileID: -4515460418074922248, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.375, y: 1.03125}
+  m_Size: {x: 0.4, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -360,13 +386,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.375, y: 1.03125}
-    newSize: {x: 0.375, y: 1.03125}
+    oldSize: {x: 0.4, y: 1}
+    newSize: {x: 0.4, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.375, y: 1.03125}
+  m_Size: {x: 0.39000002, y: 0.99}
   m_EdgeRadius: 0
 --- !u!114 &8360855491120991164
 MonoBehaviour:
@@ -397,8 +423,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0.46875}
-  m_ConnectedAnchor: {x: -0.109375, y: -0.328125}
+  m_Anchor: {x: 0, y: 0.5}
+  m_ConnectedAnchor: {x: -0.10655523, y: -0.4247133}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -438,7 +464,7 @@ Transform:
   m_GameObject: {fileID: 2526408399635848300}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.3125, y: -0.1875, z: 0}
+  m_LocalPosition: {x: 0.33080062, y: -0.17616415, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -488,12 +514,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 3aeff869e43deec459026a4d5453b72c, type: 3}
+  m_Sprite: {fileID: -4989685414166799837, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.3125, y: 1.15625}
+  m_Size: {x: 0.28, y: 1.16}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -564,13 +590,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.3125, y: 1.15625}
-    newSize: {x: 0.3125, y: 1.15625}
+    oldSize: {x: 0.28, y: 1.16}
+    newSize: {x: 0.28, y: 1.16}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3125, y: 1.15625}
+  m_Size: {x: 0.27, y: 1.15}
   m_EdgeRadius: 0
 --- !u!114 &1894098816183676453
 MonoBehaviour:
@@ -601,8 +627,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0.53125}
-  m_ConnectedAnchor: {x: 0.3125, y: 0.34375}
+  m_Anchor: {x: -0.07862404, y: 0.4542723}
+  m_ConnectedAnchor: {x: 0.24717659, y: 0.27560815}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -610,8 +636,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -110
-    m_UpperAngle: 110
+    m_LowerAngle: -60
+    m_UpperAngle: 60
 --- !u!1 &2539878565483606559
 GameObject:
   m_ObjectHideFlags: 0
@@ -667,51 +693,51 @@ MonoBehaviour:
     joint: {fileID: 0}
     col: {fileID: 5238584597617932817}
     sr: {fileID: 9176465731352070971}
-    normal: {fileID: 21300000, guid: 3f8318cd85810234a8da7440ebb90ec0, type: 3}
-    zombie: {fileID: 21300000, guid: 1ac6360b52186484198eadecdd65665c, type: 3}
+    normal: {fileID: -6025738846622947479, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    zombie: {fileID: 924579485874617482, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
     forcePoint: {x: 0, y: 0}
-    sortOffset: 3
+    sortOffset: 1
   - body: {fileID: 8814920040389414798}
     joint: {fileID: 8236875543356275587}
-    col: {fileID: 4353142138577458260}
+    col: {fileID: 605833997598772023}
     sr: {fileID: 765222099114336869}
-    normal: {fileID: 21300000, guid: 3d14e88072be0b64a85c35d28333726a, type: 3}
-    zombie: {fileID: 21300000, guid: 330e3358b9988f94fb5c8c1e1b02b4df, type: 3}
-    forcePoint: {x: 0, y: -0.03125}
-    sortOffset: 4
+    normal: {fileID: 2266871843673444758, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    zombie: {fileID: 7523684508083291332, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    forcePoint: {x: 0, y: 0.71999997}
+    sortOffset: 2
   - body: {fileID: 821515310989722351}
     joint: {fileID: 2383030904435817290}
     col: {fileID: 7011352502438105673}
     sr: {fileID: 1236842996838515005}
-    normal: {fileID: 21300000, guid: 3aeff869e43deec459026a4d5453b72c, type: 3}
-    zombie: {fileID: 21300000, guid: bfaa58533465d8b4e8b4445c756b055b, type: 3}
+    normal: {fileID: 209628817270897823, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    zombie: {fileID: -4213011671671698314, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
     forcePoint: {x: 0, y: 0}
-    sortOffset: 5
+    sortOffset: 7
   - body: {fileID: 5907586310934446061}
     joint: {fileID: 2756870643038499448}
     col: {fileID: 5736948228198171738}
     sr: {fileID: 611933033318826053}
-    normal: {fileID: 21300000, guid: 3aeff869e43deec459026a4d5453b72c, type: 3}
-    zombie: {fileID: 21300000, guid: bfaa58533465d8b4e8b4445c756b055b, type: 3}
+    normal: {fileID: -4989685414166799837, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    zombie: {fileID: 7442492743518046089, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
     forcePoint: {x: 0, y: 0}
-    sortOffset: 0
+    sortOffset: -5
   - body: {fileID: 4152058231797212540}
     joint: {fileID: 7029977083148091429}
     col: {fileID: 3028308252913698104}
     sr: {fileID: 8469256477035053510}
-    normal: {fileID: 21300000, guid: cd07d6425e71b49499b1655585b69a8c, type: 3}
-    zombie: {fileID: 21300000, guid: 27e2b50765bd6d9459bbc9684fc3da51, type: 3}
-    forcePoint: {x: 0, y: -0.515625}
-    sortOffset: 2
+    normal: {fileID: -4515460418074922248, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    zombie: {fileID: 4704938882521428925, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    forcePoint: {x: 0, y: -0.5}
+    sortOffset: -1
   - body: {fileID: 7704220360881076422}
     joint: {fileID: 4227917037444645625}
     col: {fileID: 3795072046077427279}
     sr: {fileID: 7081330838363725068}
-    normal: {fileID: 21300000, guid: cd07d6425e71b49499b1655585b69a8c, type: 3}
-    zombie: {fileID: 21300000, guid: 27e2b50765bd6d9459bbc9684fc3da51, type: 3}
-    forcePoint: {x: 0, y: -0.515625}
-    sortOffset: 1
-  footDepth: 1.3125
+    normal: {fileID: 5844958891991885281, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    zombie: {fileID: 7499755621341045166, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
+    forcePoint: {x: 0, y: -0.5}
+    sortOffset: -2
+  footDepth: 1.4222133
   standForce: 1
   xDamping: 0.99
   breakable: 1
@@ -749,7 +775,7 @@ Transform:
   m_GameObject: {fileID: 2772868036715849233}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.3125, y: -0.1875, z: 0}
+  m_LocalPosition: {x: -0.32203844, y: -0.14528224, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -799,12 +825,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 3aeff869e43deec459026a4d5453b72c, type: 3}
+  m_Sprite: {fileID: 209628817270897823, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.3125, y: 1.15625}
+  m_Size: {x: 0.3, y: 1.16}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -875,13 +901,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.3125, y: 1.15625}
-    newSize: {x: 0.3125, y: 1.15625}
+    oldSize: {x: 0.3, y: 1.16}
+    newSize: {x: 0.3, y: 1.16}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3125, y: 1.15625}
+  m_Size: {x: 0.29000002, y: 1.15}
   m_EdgeRadius: 0
 --- !u!114 &4132370739804970421
 MonoBehaviour:
@@ -912,8 +938,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0.53125}
-  m_ConnectedAnchor: {x: -0.3125, y: 0.34375}
+  m_Anchor: {x: 0.06115204, y: 0.4571843}
+  m_ConnectedAnchor: {x: -0.2658864, y: 0.30940208}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:
@@ -921,8 +947,8 @@ HingeJoint2D:
     m_MaximumMotorForce: 10000
   m_UseLimits: 1
   m_AngleLimits:
-    m_LowerAngle: -110
-    m_UpperAngle: 110
+    m_LowerAngle: -60
+    m_UpperAngle: 60
 --- !u!1 &6130936945821367221
 GameObject:
   m_ObjectHideFlags: 0
@@ -952,7 +978,7 @@ Transform:
   m_GameObject: {fileID: 6130936945821367221}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.004999995, y: 0.0024999976, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1002,12 +1028,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 3f8318cd85810234a8da7440ebb90ec0, type: 3}
+  m_Sprite: {fileID: -6025738846622947479, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.6875, y: 0.84375}
+  m_Size: {x: 0.92, y: 1.04}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1078,13 +1104,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.6875, y: 0.84375}
-    newSize: {x: 0.6875, y: 0.84375}
+    oldSize: {x: 0.92, y: 1.04}
+    newSize: {x: 0.92, y: 1.04}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.6875, y: 0.84375}
+  m_Size: {x: 0.91, y: 1.03}
   m_EdgeRadius: 0
 --- !u!114 &7011234390162402615
 MonoBehaviour:
@@ -1130,7 +1156,7 @@ Transform:
   m_GameObject: {fileID: 7867116698884281094}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.109375, y: -0.796875, z: 0}
+  m_LocalPosition: {x: 0.17715012, y: -0.9061799, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1180,12 +1206,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: cd07d6425e71b49499b1655585b69a8c, type: 3}
+  m_Sprite: {fileID: 5844958891991885281, guid: 61daba90f2e6b804b8cf20990913aac7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.375, y: 1.03125}
+  m_Size: {x: 0.38, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -1256,13 +1282,13 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.375, y: 1.03125}
-    newSize: {x: 0.375, y: 1.03125}
+    oldSize: {x: 0.38, y: 1}
+    newSize: {x: 0.38, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.375, y: 1.03125}
+  m_Size: {x: 0.37, y: 0.99}
   m_EdgeRadius: 0
 --- !u!114 &1062398245626171210
 MonoBehaviour:
@@ -1293,8 +1319,8 @@ HingeJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0.46875}
-  m_ConnectedAnchor: {x: 0.109375, y: -0.328125}
+  m_Anchor: {x: 0, y: 0.5}
+  m_ConnectedAnchor: {x: 0.17215012, y: -0.4086799}
   m_UseConnectedAnchor: 1
   m_UseMotor: 0
   m_Motor:

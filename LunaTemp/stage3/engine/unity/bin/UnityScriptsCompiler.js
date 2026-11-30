@@ -1,6 +1,6 @@
 if ( TRACE ) { TRACE( JSON.parse( '["DragZone#OnPointerDown","DragZone#OnDrag","DragZone#OnPointerUp","FollowHint#init","FollowHint#SetTarget","FollowHint#LateUpdate","Fx#init","Fx#init","Fx#Prefab","Fx#Get","Fx#Spawn","Fx#Blood","Fx#ZombiePuff","Fx#Update","Fx#Release","Fx.P#init","FxSprite#Sr#get","GameAudio#init","GameAudio#Play","GameAudio#PlayHit","GameAudio#PlayBreak","GameAudio#PlayDeath","GameAudio#PlayPotion","GameAudio#PlayClick","GameController#CurrentPhase#get","GameController#CameraTarget#get","GameController#init","GameController#SetPlayerSkin","GameController#SetMonsterSkins","GameController#Spawn","GameController#Start","GameController#PointerDown","GameController#PointerMove","GameController#PointerUp","GameController#FixedUpdate","GameController#OnPotionTouched","GameController#OnManHit","GameController#OnJointBroken","GameController#OnManDied","GameController#End","LayoutController#init","LayoutController#Start","LayoutController#LateUpdate","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#CountClick","LunaController#ShowEndCard","LunaController#ClickCTA","LunaController#EndAfterTime","MapTheme#init","MapTheme#SetWinter","Potion#OnTriggerEnter2D","Snowfall#init","Snowfall#Start","Snowfall#Update","SspMan#init","SspMan#PullFoot","SspMan#Dead#get","SspMan#HeadBody#get","SspMan#Center#get","SspMan#init","SspMan#Init","SspMan#SetLayer","SspMan#Owns","SspMan#Zombify","SspMan#SetHeld","SspMan#OnPartContact","SspMan#FixedUpdate","SspMan#OnPartHit","SspMan#Break","SspMan#Die","SspMan.Part#init","SspPartHit#OnCollisionEnter2D","SspPartHit#OnCollisionExit2D","UiTween#init","UiTween#Awake","UiTween#OnEnable","UiTween#Update"]' ) ); }
 /**
- * @version 1.0.9826.29722
+ * @version 1.0.9826.31943
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -12,17 +12,23 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
         $kind: 6,
         statics: {
             fields: {
-                Hat: 0,
-                Beanie: 1,
-                Bush: 2,
-                Helmet: 3,
-                SkullRed: 4,
-                SkullBlack: 5,
-                Alien: 6,
-                Deer: 7,
-                Goat: 8,
-                Snow: 9,
-                Pink: 10
+                Man: 0,
+                Boy: 1,
+                Alien: 2,
+                Bat: 3,
+                Deer: 4,
+                Horn: 5,
+                Owl: 6,
+                Rumi: 7,
+                Mira: 8,
+                Zoey: 9,
+                Squidman: 10,
+                Squidwoman: 11,
+                Spiderman: 12,
+                Cultist: 13,
+                Gugugaga: 14,
+                Tiviman: 15,
+                TungTungSathur: 16
             }
         }
     });
@@ -521,9 +527,9 @@ if ( TRACE ) { TRACE( "GameController#init", this ); }
                 this.dragBounds = new UnityEngine.Rect();
                 this.pointer = new UnityEngine.Vector2();
                 this.monsterSkins = System.Array.init([
-                    7, 
-                    8, 
-                    10
+                    4, 
+                    5, 
+                    3
                 ], System.Int32);
                 this.playerLayer = 9;
                 this.followMaxSpeed = 80.0;
@@ -895,10 +901,10 @@ if ( TRACE ) { TRACE( "LayoutController#LateUpdate", this ); }
             init: function () {
 if ( TRACE ) { TRACE( "LunaController#init", this ); }
 
-                this.Player = CharacterSkin.Hat;
+                this.Player = CharacterSkin.Man;
                 this.Monster1 = CharacterSkin.Deer;
-                this.Monster2 = CharacterSkin.Goat;
-                this.Monster3 = CharacterSkin.Pink;
+                this.Monster2 = CharacterSkin.Horn;
+                this.Monster3 = CharacterSkin.Bat;
                 this.TimePlay = 30;
                 this.MaxClick = 1;
                 this.AppName = "Survival Sandbox: Playground";
@@ -1692,7 +1698,7 @@ if ( TRACE ) { TRACE( "UiTween#Update", this ); }
     /*LayoutController end.*/
 
     /*CharacterSkin start.*/
-    $m("CharacterSkin", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Alien","is":true,"t":4,"rt":CharacterSkin,"sn":"Alien","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Beanie","is":true,"t":4,"rt":CharacterSkin,"sn":"Beanie","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Bush","is":true,"t":4,"rt":CharacterSkin,"sn":"Bush","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Deer","is":true,"t":4,"rt":CharacterSkin,"sn":"Deer","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Goat","is":true,"t":4,"rt":CharacterSkin,"sn":"Goat","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Hat","is":true,"t":4,"rt":CharacterSkin,"sn":"Hat","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Helmet","is":true,"t":4,"rt":CharacterSkin,"sn":"Helmet","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Pink","is":true,"t":4,"rt":CharacterSkin,"sn":"Pink","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"SkullBlack","is":true,"t":4,"rt":CharacterSkin,"sn":"SkullBlack","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"SkullRed","is":true,"t":4,"rt":CharacterSkin,"sn":"SkullRed","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Snow","is":true,"t":4,"rt":CharacterSkin,"sn":"Snow","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}}]}; }, $n);
+    $m("CharacterSkin", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Alien","is":true,"t":4,"rt":CharacterSkin,"sn":"Alien","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Bat","is":true,"t":4,"rt":CharacterSkin,"sn":"Bat","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Boy","is":true,"t":4,"rt":CharacterSkin,"sn":"Boy","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Cultist","is":true,"t":4,"rt":CharacterSkin,"sn":"Cultist","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Deer","is":true,"t":4,"rt":CharacterSkin,"sn":"Deer","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Gugugaga","is":true,"t":4,"rt":CharacterSkin,"sn":"Gugugaga","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Horn","is":true,"t":4,"rt":CharacterSkin,"sn":"Horn","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Man","is":true,"t":4,"rt":CharacterSkin,"sn":"Man","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Mira","is":true,"t":4,"rt":CharacterSkin,"sn":"Mira","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Owl","is":true,"t":4,"rt":CharacterSkin,"sn":"Owl","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Rumi","is":true,"t":4,"rt":CharacterSkin,"sn":"Rumi","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Spiderman","is":true,"t":4,"rt":CharacterSkin,"sn":"Spiderman","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Squidman","is":true,"t":4,"rt":CharacterSkin,"sn":"Squidman","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Squidwoman","is":true,"t":4,"rt":CharacterSkin,"sn":"Squidwoman","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Tiviman","is":true,"t":4,"rt":CharacterSkin,"sn":"Tiviman","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"TungTungSathur","is":true,"t":4,"rt":CharacterSkin,"sn":"TungTungSathur","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}},{"a":2,"n":"Zoey","is":true,"t":4,"rt":CharacterSkin,"sn":"Zoey","box":function ($v) { return Bridge.box($v, CharacterSkin, System.Enum.toStringFn(CharacterSkin));}}]}; }, $n);
     /*CharacterSkin end.*/
 
     /*LunaController start.*/
