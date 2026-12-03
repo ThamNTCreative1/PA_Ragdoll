@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: f67236b0cfa6be94e8cc11b1d54417ba
+guid: d60b13f0bff351a498b8bddf41fdb37e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3215134101102032504
-    second: Serum_Awaken_0
+      213: -6496785779058396181
+    second: Potion_Grow_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Serum_Awaken_0
+      name: Potion_Grow_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 92
-        height: 92
+        width: 34
+        height: 42
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8767e613e637e9c20800000000000000
-      internalID: 3215134101102032504
+      spriteID: be33a6161c7c6d5a0800000000000000
+      internalID: -6496785779058396181
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Serum_Awaken_0: 3215134101102032504
+      Potion_Grow_0: -6496785779058396181
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

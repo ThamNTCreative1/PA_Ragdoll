@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 90decba25b210304081c30c66143c496
+guid: b1c25a80b1d0e0b449bb348fe3ab563f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4252207737470138954
-    second: ui_coin_0
+      213: -986678983305521495
+    second: Potion_Health_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: ui_coin_0
+      name: Potion_Health_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 42
-        height: 42
+        width: 30
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a4a33177860e20b30800000000000000
-      internalID: 4252207737470138954
+      spriteID: 9a61bbc31bc9e42f0800000000000000
+      internalID: -986678983305521495
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      ui_coin_0: 4252207737470138954
+      Potion_Health_0: -986678983305521495
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

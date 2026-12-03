@@ -1809,15 +1809,15 @@ Deserializers.productName = "SRP_V05";
 
 Deserializers.lunaInitializationTime = "10/12/2026 09:00:17";
 
-Deserializers.lunaDaysRunning = "51.9";
+Deserializers.lunaDaysRunning = "52.0";
 
 Deserializers.lunaVersion = "7.2.0";
 
 Deserializers.lunaSHA = "ea08d29afe2968efcb8d91d5624f033c6485cc68";
 
-Deserializers.creativeName = "C1_2611_HuyNQ_PSF_V08_YenTTH";
+Deserializers.creativeName = "C1_2612_HuyNQ_RSNM_V09_YenTTH";
 
-Deserializers.lunaAppID = "43647";
+Deserializers.lunaAppID = "42071";
 
 Deserializers.projectId = "83336d6262c2dbe44ad1c159a3170903";
 
@@ -1863,7 +1863,7 @@ Deserializers.graphicsConstraint = 24;
 
 Deserializers.linearColorSpace = false;
 
-Deserializers.buildID = "3ac49a35-8b5f-47d2-abe6-28d7b55ee4d2";
+Deserializers.buildID = "8042fa7c-aa71-4577-983f-9f1114a475ff";
 
 Deserializers.runtimeInitializeOnLoadInfos = [[["UnityEngine","U2D","Animation","GpuDeformationSystem","CreateFallbackBuffer"],["UnityEngine","Experimental","Rendering","ScriptableRuntimeReflectionSystemSettings","ScriptingDirtyReflectionSystemInstance"]],[["Unity","VisualScripting","RuntimeVSUsageUtility","RuntimeInitializeOnLoadBeforeSceneLoad"],["UnityEngine","InputSystem","InputSystem","RunInitialUpdate"],["UnityEngine","AI","NavMesh","ClearPreUpdateListeners"]],[["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"]],[],[["UnityEngine","InputSystem","Plugins","InputForUI","InputSystemProvider","Bootstrap"],["UnityEngine","InputSystem","UI","InputSystemUIInputModule","ResetDefaultActions"],["UnityEngine","InputSystem","InputSystem","RunInitializeInPlayer"]]];
 

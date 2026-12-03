@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5a7b491e95395704aa8a8ef34c44581f
+guid: e615c47066f3d1b44a817929fad11919
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3781052307251697258
-    second: Seed_Volt_0
+      213: 3265784840789936736
+    second: Gear_ChemTank_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Seed_Volt_0
+      name: Gear_ChemTank_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 92
-        height: 92
+        width: 157
+        height: 302
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a6698e26a0ff87430800000000000000
-      internalID: 3781052307251697258
+      spriteID: 06ac3248206625d20800000000000000
+      internalID: 3265784840789936736
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Seed_Volt_0: 3781052307251697258
+      Gear_ChemTank_0: 3265784840789936736
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7879b4b525be9fc42a342a8b19e999f5
+guid: 5ed811a5b113ae8449dffce92820e9ff
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -4237195618071863971
-    second: Serum_Gold_0
+      213: 7275747983963445632
+    second: Gear_GasMask_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Serum_Gold_0
+      name: Gear_GasMask_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 92
-        height: 92
+        width: 74
+        height: 73
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d5d1cf4f8057235c0800000000000000
-      internalID: -4237195618071863971
+      spriteID: 089d76b2e36a8f460800000000000000
+      internalID: 7275747983963445632
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Serum_Gold_0: -4237195618071863971
+      Gear_GasMask_0: 7275747983963445632
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

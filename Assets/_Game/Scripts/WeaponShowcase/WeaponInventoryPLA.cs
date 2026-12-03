@@ -11,7 +11,7 @@ namespace MelonAd
     /// Portrait: inventory on top, text + CTA in the bottom quarter.
     /// Landscape: inventory on the left 3/4, text + CTA in the right column.
     /// Luna Playground: Background texture + BGM clip.
-    /// Two tabs share the scroll view: INVENTORY (weapons + bombs) and LABORATORY (DNA, serums, seeds).
+    /// Two tabs share the scroll view: INVENTORY (weapons + bombs) and MUTATION (potions + lab gear).
     /// Hierarchy is built by Game/Weapon Inventory/Build Scene (WeaponInventoryBuilder).
     /// </summary>
     public class WeaponInventoryPLA : MonoBehaviour
