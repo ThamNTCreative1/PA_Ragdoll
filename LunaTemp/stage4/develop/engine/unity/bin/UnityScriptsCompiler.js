@@ -1,6 +1,6 @@
 if ( TRACE ) { TRACE( JSON.parse( '["MelonSandbox.MelonAssets#ParseLayout","MelonSandbox.MelonAssets#Prepare","MelonSandbox.MelonAssets#Sprite","MelonSandbox.MelonAssets#Sound","MelonSandbox.MelonAssets#CharacterPrefab","MelonSandbox.MelonAssets#ToolPrefab","MelonSandbox.MelonAssets#Node","MelonSandbox.MelonAssets#Visual","MelonSandbox.MelonGame#FromPixels","MelonSandbox.MelonGame#IgnoreActiveCollision","MelonSandbox.MelonGame#Dispose","MelonSandbox.MelonGame#init","MelonSandbox.MelonGame#Awake","MelonSandbox.MelonGame#OnDestroy","MelonSandbox.MelonGame#Start","MelonSandbox.MelonGame#Initialize","MelonSandbox.MelonGame#LoadStage","MelonSandbox.MelonGame#BuildStagePreview","MelonSandbox.MelonGame#Spawn","MelonSandbox.MelonGame#Prop","MelonSandbox.MelonGame#CreateTool","MelonSandbox.MelonGame#CanSyringe","MelonSandbox.MelonGame#UseSyringe","MelonSandbox.MelonGame#SyringeRecovery","MelonSandbox.MelonGame#TargetDefeated","MelonSandbox.MelonGame#AdvanceAfter","MelonSandbox.MelonGame#NextTarget","MelonSandbox.MelonGame#GetTool","MelonSandbox.MelonGame#Fire","MelonSandbox.MelonGame#Particles","MelonSandbox.MelonGame#ReplacementMusic","MelonSandbox.MelonGame#Sound","MelonSandbox.MelonGame#Loop","MelonSandbox.MelonGame#TogglePause","MelonSandbox.MelonGame#ToggleAudio","MelonSandbox.MelonGame#Restart","MelonSandbox.MelonGame#UserInput","MelonSandbox.MelonGame#Update","MelonSandbox.MelonGame#OverUI","MelonSandbox.MelonGame#ReleasePointer","MelonSandbox.MelonGame#FitCamera","MelonSandbox.MelonGame#OnDisable","MelonSandbox.MelonHud#init","MelonSandbox.MelonHud#Build","MelonSandbox.MelonHud#LateUpdate","MelonSandbox.MelonHud#UpdateLayout","MelonSandbox.MelonHud#Label","MelonSandbox.MelonHud#Refresh","MelonSandbox.MelonHud#SetHint","MelonSandbox.MelonHud#HideHint","MelonSandbox.MelonHud#UpdateHint","MelonSandbox.MelonLimb#init","MelonSandbox.MelonLimb#init","MelonSandbox.MelonLimb#CaptureAppearance","MelonSandbox.MelonLimb#BeginDamage","MelonSandbox.MelonLimb#LateUpdate","MelonSandbox.MelonLimb#UpdateDamageCoordinates","MelonSandbox.MelonLimb#Cut","MelonSandbox.MelonLimb#Dissolve","MelonSandbox.MelonLimb#CompleteDissolve","MelonSandbox.MelonLimb#BurnSkin","MelonSandbox.MelonLimb#ShockAppearance","MelonSandbox.MelonLimb#Detach","MelonSandbox.MelonLimb#ResetDamage","MelonSandbox.MelonLimb#OnDestroy","MelonSandbox.MelonLimb#ReleaseDamageMaterial","MelonSandbox.MelonParticle#init","MelonSandbox.MelonParticle#Start","MelonSandbox.MelonParticle#Update","MelonSandbox.MelonPrivacyCover#init","MelonSandbox.MelonPrivacyCover#ConfigureSpriteUV","MelonSandbox.MelonPrivacyCover#SpriteWorldBounds","MelonSandbox.MelonPrivacyCover#Build","MelonSandbox.MelonPrivacyCover#SetHidden","MelonSandbox.MelonPrivacyCover#LateUpdate","MelonSandbox.MelonPrivacyCover#OnDisable","MelonSandbox.MelonPrivacyCover#OnDestroy","MelonSandbox.MelonProjectile#Trace","MelonSandbox.MelonProjectile#ClipAxis","MelonSandbox.MelonProjectile#init","MelonSandbox.MelonProjectile#Start","MelonSandbox.MelonProjectile#Update","MelonSandbox.MelonRagdoll#init","MelonSandbox.MelonRagdoll#Child","MelonSandbox.MelonRagdoll#IsRigSkin","MelonSandbox.MelonRagdoll#FitInnerInsideSkin","MelonSandbox.MelonRagdoll#SetLegJoint","MelonSandbox.MelonRagdoll#FitLegArtwork","MelonSandbox.MelonRagdoll#FitForestArmSegment","MelonSandbox.MelonRagdoll#StretchArmSegment","MelonSandbox.MelonRagdoll#ConnectArmJoint","MelonSandbox.MelonRagdoll#Head#get","MelonSandbox.MelonRagdoll#Torso#get","MelonSandbox.MelonRagdoll#init","MelonSandbox.MelonRagdoll#Awake","MelonSandbox.MelonRagdoll#GetLimb","MelonSandbox.MelonRagdoll#BuildSprunky","MelonSandbox.MelonRagdoll#ApplySpriteSorting","MelonSandbox.MelonRagdoll#GroundFoot","MelonSandbox.MelonRagdoll#ConfigureLeg","MelonSandbox.MelonRagdoll#PoseSuspendedArm","MelonSandbox.MelonRagdoll#ConfigureInstance","MelonSandbox.MelonRagdoll#Build","MelonSandbox.MelonRagdoll#Joint","MelonSandbox.MelonRagdoll#Support","MelonSandbox.MelonRagdoll#Release","MelonSandbox.MelonRagdoll#ChangeInner","MelonSandbox.MelonRagdoll#BeginParade","MelonSandbox.MelonRagdoll#FixedUpdate","MelonSandbox.MelonRagdoll#LowerArms","MelonSandbox.MelonRagdoll#ResetVariantEffects","MelonSandbox.MelonRagdoll#Apply","MelonSandbox.MelonRagdoll#Reveal","MelonSandbox.MelonRagdoll#Electrocute","MelonSandbox.MelonRagdoll#Kill","MelonSandbox.MelonStage#init","MelonSandbox.MelonStage#Capture","MelonSandbox.MelonStage#Restore","MelonSandbox.MelonTool#Syringe#get","MelonSandbox.MelonTool#init","MelonSandbox.MelonTool#Awake","MelonSandbox.MelonTool#ResetForStage","MelonSandbox.MelonTool#ConfigurePlacement","MelonSandbox.MelonTool#Grab","MelonSandbox.MelonTool#Drag","MelonSandbox.MelonTool#Drop","MelonSandbox.MelonTool#FixedUpdate","MelonSandbox.MelonTool#Update","MelonSandbox.MelonTool#OnCollisionEnter2D","MelonSandbox.MelonTool#OnCollisionStay2D","MelonSandbox.MelonTool#Contact","Playable.GameManager#BackgroundMusic#get","Playable.GameManager#init","Playable.GameManager#ReparentEndGameButton","Playable.GameManager#Awake","Playable.GameManager#Start","Playable.GameManager#EndGame","Playable.GameManager#OnPlayNow","Playable.GameManager#ShowCTA","Playable.GameManager#CountEvent","Playable.GameManager#CountdownEndGame","Playable.GameManager#IECountdownEndGame","Playable.GameManager#CreateSprite"]' ) ); }
 /**
- * @version 1.0.9826.27090
+ * @version 1.0.9833.31448
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -620,12 +620,12 @@ if ( TRACE ) { TRACE( "MelonSandbox.MelonGame#BuildStagePreview", this ); }
                         this.assets.Visual("msg_stolb", this.world, MelonSandbox.MelonGame.FromPixels(((-50 + Bridge.Int.mul(250, i2)) | 0), 679.5), new pc.Vec2( 1.12, 8.17 ), -20);
                     }
                     this.Spawn("Forest_WoodenFace", new pc.Vec2( -21, 0 ), true);
-                    this.Spawn("Forest_CircleGuard", new pc.Vec2( 229, 0 ), true);
+                    this.Spawn("Forest_PenguinHood", new pc.Vec2( 229, 0 ), true);
                     this.Spawn("Forest_RedHelmet", new pc.Vec2( 483, 0 ), true);
                 } else if (this.Stage === 1) {
                     var skins = System.Array.init([
                         "Forest_WoodenFace", 
-                        "Forest_CircleGuard", 
+                        "Forest_PenguinHood", 
                         "Forest_RedHelmet"
                     ], System.String);
                     for (var i3 = 0; i3 < skins.length; i3 = (i3 + 1) | 0) {
@@ -634,18 +634,18 @@ if ( TRACE ) { TRACE( "MelonSandbox.MelonGame#BuildStagePreview", this ); }
                     this.CreateTool(MelonSandbox.MelonToolKind.Saw, MelonSandbox.MelonGame.FromPixels(-400, 600));
                     this.CreateTool(MelonSandbox.MelonToolKind.Shock, MelonSandbox.MelonGame.FromPixels(900, 800));
                 } else if (this.Stage === 2) {
+                    // PenguinHood replaced CircleGuard upstairs; the ground floor keeps its other three characters.
                     var skins1 = System.Array.init([
                         "Forest_VioletBraid", 
-                        "Forest_PenguinHood", 
                         "Forest_UndeadStag", 
                         "Forest_VioletBuns", 
                         "Forest_WoodenFace", 
-                        "Forest_CircleGuard", 
+                        "Forest_PenguinHood", 
                         "Forest_RedHelmet"
                     ], System.String);
                     for (var i4 = 0; i4 < skins1.length; i4 = (i4 + 1) | 0) {
-                        var c = this.Spawn(skins1[i4], new pc.Vec2( i4 >= 4 ? ((-170 + Bridge.Int.mul((((i4 - 4) | 0)), 280)) | 0) : ((-120 + Bridge.Int.mul(i4, 280)) | 0), i4 >= 4 ? -1056 : -5 ), false);
-                        c.targetGroup = i4 >= 4 ? 1 : 0;
+                        var c = this.Spawn(skins1[i4], new pc.Vec2( i4 >= 3 ? ((-170 + Bridge.Int.mul((((i4 - 3) | 0)), 280)) | 0) : ((-120 + Bridge.Int.mul(i4, 280)) | 0), i4 >= 3 ? -1056 : -5 ), false);
+                        c.targetGroup = i4 >= 3 ? 1 : 0;
                     }
                     var names = function (_o1) {
                             _o1.add("cd", "cnd");
@@ -680,11 +680,10 @@ if ( TRACE ) { TRACE( "MelonSandbox.MelonGame#BuildStagePreview", this ); }
                 } else {
                     var parade = System.Array.init([
                         "Forest_WoodenFace", 
-                        "Forest_CircleGuard", 
+                        "Forest_PenguinHood", 
                         "Forest_RedHelmet", 
                         "Forest_VioletBraid", 
                         "Forest_VioletBuns", 
-                        "Forest_PenguinHood", 
                         "Forest_UndeadStag"
                     ], System.String);
                     for (var i5 = 0; i5 < parade.length; i5 = (i5 + 1) | 0) {
