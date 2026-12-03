@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "83336d6262c2dbe44ad1c159a3170903",
     "applicationID": 43647,
-    "creativeName": "C1_2611_HuyNQ_PSF_V04_YenTTH",
+    "creativeName": "C1_2611_HuyNQ_PSF_V08_YenTTH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -7563,10 +7563,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.Misc",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.RectangularVertexClipper",
                 "excluded": true
             },
@@ -11864,7 +11860,7 @@
                     },
                     {
                         "name": "remove",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetEnumerator",
@@ -18818,7 +18814,7 @@
                     },
                     {
                         "name": "OnTransformParentChanged",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PixelAdjustPoint",
@@ -18896,7 +18892,7 @@
                     },
                     {
                         "name": "OnTransformParentChanged",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ParentMaskStateChanged",
@@ -18966,7 +18962,7 @@
                     },
                     {
                         "name": "sprite#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "overrideSprite#get",
@@ -19702,7 +19698,7 @@
                     },
                     {
                         "name": "color#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alpha#get",
@@ -23290,7 +23286,7 @@
                     },
                     {
                         "name": "rect#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "border#get",
@@ -23574,7 +23570,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetTexture",
@@ -27708,7 +27704,7 @@
                     },
                     {
                         "name": "OnSlot",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PlaySfx",
@@ -27716,7 +27712,7 @@
                     },
                     {
                         "name": "Pop",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Start",
@@ -27780,6 +27776,30 @@
                     },
                     {
                         "name": "EndTimer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BindSlot",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowTab",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyTab",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StyleTab",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LayoutPage",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Select",
                         "excluded": false
                     }
                 ]
@@ -30036,7 +30056,7 @@
                 "instanceMethods": [
                     {
                         "name": "NormalStyle#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#get",
@@ -30072,7 +30092,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RefreshStyle",
@@ -30224,7 +30244,7 @@
                     },
                     {
                         "name": "UnRegisterTextObjectForUpdate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UnRegisterTextElementForRebuild",
@@ -30272,7 +30292,7 @@
                     },
                     {
                         "name": "InternalUnRegisterTextObjectForUpdate",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -30377,6 +30397,20 @@
                         "excluded": true
                     }
                 ]
+            },
+            {
+                "className": "UnityEngine.UI.Misc",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Destroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DestroyImmediate",
+                        "excluded": false
+                    }
+                ]
             }
         ],
         "stubberDataList": [],
@@ -30444,6 +30478,26 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "none",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Art/Lab/Serum_Gold.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "none",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/_Game/Art/Weapons/Icons/CanCau.png"
                     }
                 ]
             },

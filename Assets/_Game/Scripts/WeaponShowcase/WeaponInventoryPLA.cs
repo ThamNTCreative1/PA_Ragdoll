@@ -11,6 +11,7 @@ namespace MelonAd
     /// Portrait: inventory on top, text + CTA in the bottom quarter.
     /// Landscape: inventory on the left 3/4, text + CTA in the right column.
     /// Luna Playground: Background texture + BGM clip.
+    /// Two tabs share the scroll view: INVENTORY (weapons + bombs) and LABORATORY (DNA, serums, seeds).
     /// Hierarchy is built by Game/Weapon Inventory/Build Scene (WeaponInventoryBuilder).
     /// </summary>
     public class WeaponInventoryPLA : MonoBehaviour
@@ -25,12 +26,39 @@ namespace MelonAd
         public RawImage background;
         public RectTransform inventoryPanel;
         public RectTransform header;
-        public TMP_Text headerTitle;
-        public TMP_Text headerCount;
         public ScrollRect scroll;
         public RectTransform viewport;
+        [Tooltip("Active page content (inventory at start).")]
         public RectTransform content;
         public List<RectTransform> slots = new List<RectTransform>();
+
+        [Header("Tabs")]
+        public Button tabInventory;
+        public Button tabLab;
+        public Image tabInventoryBg;
+        public Image tabLabBg;
+        public TMP_Text tabInventoryLabel;
+        public TMP_Text tabLabLabel;
+        public Sprite tabOnSprite;
+        public Sprite tabOffSprite;
+        public Color tabOnText = new Color32(236, 238, 242, 255);
+        public Color tabOffText = new Color32(120, 126, 138, 255);
+
+        [Tooltip("Page shown when the playable starts.")]
+        public bool startOnLab = true;
+
+        [Header("Selection")]
+        [Tooltip("White frame moved onto the last tapped slot (pulses).")]
+        public Image selectFrame;
+        public float selectFrameOutset = 8f;
+
+        [Header("Laboratory page")]
+        public RectTransform labContent;
+        [Tooltip("Lab page children in order: section headers and item slots.")]
+        public List<RectTransform> labItems = new List<RectTransform>();
+        [Tooltip("Same order as labItems: true = full-width section header row.")]
+        public List<bool> labIsHeader = new List<bool>();
+        public float sectionHeaderHeight = 64f;
         public RectTransform ctaArea;
         public TMP_Text title;
         public RectTransform startButton;
@@ -84,7 +112,9 @@ namespace MelonAd
         float lastTouchTime;
         bool hintAborted;
         int nextSfx;
-        Coroutine[] pops;
+        readonly Dictionary<RectTransform, Coroutine> pops = new Dictionary<RectTransform, Coroutine>();
+        RectTransform inventoryContent;
+        bool labOpen;
 
         void Awake()
         {
@@ -93,22 +123,85 @@ namespace MelonAd
                 Button b = startButton.GetComponent<Button>();
                 if (b != null) b.onClick.AddListener(OnStart);
             }
-            pops = new Coroutine[slots.Count];
-            for (int i = 0; i < slots.Count; i++)
-            {
-                if (slots[i] == null) continue;
-                Button b = slots[i].GetComponent<Button>();
-                int idx = i;
-                if (b != null) b.onClick.AddListener(() => OnSlot(idx));
-            }
+            foreach (RectTransform r in slots) BindSlot(r);
+            for (int i = 0; i < labItems.Count; i++)
+                if (i >= labIsHeader.Count || !labIsHeader[i]) BindSlot(labItems[i]);
+
+            inventoryContent = content;
+            if (tabInventory != null) tabInventory.onClick.AddListener(() => ShowTab(false));
+            if (tabLab != null) tabLab.onClick.AddListener(() => ShowTab(true));
+            if (selectFrame != null) selectFrame.gameObject.SetActive(false);
+            ApplyTab(startOnLab);
         }
 
-        void OnSlot(int i)
+        void BindSlot(RectTransform r)
+        {
+            if (r == null) return;
+            Button b = r.GetComponent<Button>();
+            if (b != null) b.onClick.AddListener(() => OnSlot(r));
+        }
+
+        void OnSlot(RectTransform r)
         {
             PlaySfx(selectSfx != null ? selectSfx : clickSfx, 1f);
-            slots[i].SetAsLastSibling(); // draw the bouncing slot above its neighbours
-            if (pops[i] != null) StopCoroutine(pops[i]);
-            pops[i] = StartCoroutine(Pop(slots[i]));
+            r.SetAsLastSibling(); // draw the bouncing slot above its neighbours
+            Select(r);
+            Coroutine running;
+            if (pops.TryGetValue(r, out running) && running != null) StopCoroutine(running);
+            pops[r] = StartCoroutine(Pop(r));
+        }
+
+        /// <summary>Puts the white frame around the tapped slot's icon (the name label below stays outside).</summary>
+        void Select(RectTransform r)
+        {
+            if (selectFrame == null || r == null) return;
+            RectTransform f = selectFrame.rectTransform;
+            f.SetParent(r, false);
+            f.SetAsLastSibling();
+            f.anchorMin = Vector2.zero;
+            f.anchorMax = Vector2.one;
+            f.offsetMin = new Vector2(-selectFrameOutset, nameHeight - selectFrameOutset);
+            f.offsetMax = new Vector2(selectFrameOutset, selectFrameOutset);
+            f.localScale = Vector3.one;
+            selectFrame.gameObject.SetActive(true);
+        }
+
+        void ShowTab(bool lab)
+        {
+            PlaySfx(selectSfx != null ? selectSfx : clickSfx, 1f);
+            if (lab == labOpen) return;
+            ApplyTab(lab);
+            RefreshGridNow();
+        }
+
+        /// <summary>Swaps the page shown in the shared scroll view and restyles the two tabs.</summary>
+        void ApplyTab(bool lab)
+        {
+            labOpen = lab && labContent != null;
+            if (selectFrame != null) selectFrame.gameObject.SetActive(false); // selection belongs to the page left behind
+            if (inventoryContent != null) inventoryContent.gameObject.SetActive(!labOpen);
+            if (labContent != null) labContent.gameObject.SetActive(labOpen);
+            content = labOpen ? labContent : inventoryContent;
+            if (scroll != null)
+            {
+                scroll.StopMovement();
+                scroll.content = content;
+            }
+            if (content != null)
+            {
+                Vector2 p = content.anchoredPosition;
+                p.y = 0f;
+                content.anchoredPosition = p;
+            }
+            StyleTab(tabInventoryBg, tabInventoryLabel, !labOpen);
+            StyleTab(tabLabBg, tabLabLabel, labOpen);
+            lastViewport = Vector2.zero;
+        }
+
+        void StyleTab(Image bg, TMP_Text label, bool on)
+        {
+            if (bg != null && tabOnSprite != null && tabOffSprite != null) bg.sprite = on ? tabOnSprite : tabOffSprite;
+            if (label != null) label.color = on ? tabOnText : tabOffText;
         }
 
         public void PlaySfx(AudioClip clip, float pitch)
@@ -181,6 +274,13 @@ namespace MelonAd
 
             Vector2 s = new Vector2(Screen.width, Screen.height);
             if (s != lastScreen) ApplyLayout(false);
+
+            if (selectFrame != null && selectFrame.gameObject.activeSelf)
+            {
+                Color fc = selectFrame.color;
+                fc.a = 0.65f + 0.35f * Mathf.Sin(Time.time * 8f);
+                selectFrame.color = fc;
+            }
 
             if (startButton != null)
             {
@@ -310,30 +410,68 @@ namespace MelonAd
             Vector2 vp = viewport.rect.size;
             if (vp.x <= 1f || vp.y <= 1f) return;
             lastViewport = vp;
+            if (labOpen) LayoutPage(labContent, labItems, labIsHeader, vp.x);
+            else LayoutPage(inventoryContent, slots, null, vp.x);
+        }
 
-            float usable = vp.x - pad * 2f;
+        /// <summary>
+        /// Lays a page out top to bottom: header rows span the full width, the slots between two headers form a grid.
+        /// A section with just one more item than the column count (4 DNA in 3 columns) gets one row instead of two.
+        /// </summary>
+        void LayoutPage(RectTransform page, List<RectTransform> items, List<bool> isHeader, float width)
+        {
+            if (page == null) return;
+            float usable = width - pad * 2f;
             float target = landscape ? targetCellLandscape : targetCell;
             int cols = Mathf.Clamp(Mathf.FloorToInt((usable + gap) / (target + gap)), minColumns, maxColumns);
-            float cell = (usable - gap * (cols - 1)) / cols;
-            float slotH = cell + nameHeight;
-            int rows = (slots.Count + cols - 1) / cols;
 
-            float h = pad * 2f + rows * slotH + Mathf.Max(0, rows - 1) * gap;
-            content.anchorMin = new Vector2(0f, 1f);
-            content.anchorMax = new Vector2(1f, 1f);
-            content.pivot = new Vector2(0.5f, 1f);
-            content.sizeDelta = new Vector2(0f, h);
-
-            for (int i = 0; i < slots.Count; i++)
+            float y = pad;
+            int i = 0;
+            while (i < items.Count)
             {
-                RectTransform r = slots[i];
-                if (r == null) continue;
-                int c = i % cols, row = i / cols;
-                r.anchorMin = r.anchorMax = new Vector2(0f, 1f);
-                r.pivot = new Vector2(0.5f, 0.5f); // centered so the tap bounce scales in place
-                r.sizeDelta = new Vector2(cell, slotH);
-                r.anchoredPosition = new Vector2(pad + c * (cell + gap) + cell * 0.5f, -(pad + row * (slotH + gap) + slotH * 0.5f));
+                if (isHeader != null && i < isHeader.Count && isHeader[i])
+                {
+                    RectTransform hr = items[i];
+                    if (hr != null)
+                    {
+                        hr.anchorMin = new Vector2(0f, 1f);
+                        hr.anchorMax = new Vector2(1f, 1f);
+                        hr.pivot = new Vector2(0.5f, 1f);
+                        hr.offsetMin = new Vector2(pad, 0f);
+                        hr.offsetMax = new Vector2(-pad, 0f);
+                        hr.sizeDelta = new Vector2(-pad * 2f, sectionHeaderHeight);
+                        hr.anchoredPosition = new Vector2(0f, -y);
+                    }
+                    y += sectionHeaderHeight + gap * 0.5f;
+                    i++;
+                    continue;
+                }
+
+                int start = i;
+                while (i < items.Count && !(isHeader != null && i < isHeader.Count && isHeader[i])) i++;
+                int n = i - start;
+                int sc = n == cols + 1 ? n : cols;
+                float cell = (usable - gap * (sc - 1)) / sc;
+                float slotH = cell + nameHeight;
+                int rows = (n + sc - 1) / sc;
+                for (int k = 0; k < n; k++)
+                {
+                    RectTransform r = items[start + k];
+                    if (r == null) continue;
+                    int c = k % sc, row = k / sc;
+                    r.anchorMin = r.anchorMax = new Vector2(0f, 1f);
+                    r.pivot = new Vector2(0.5f, 0.5f); // centered so the tap bounce scales in place
+                    r.sizeDelta = new Vector2(cell, slotH);
+                    r.anchoredPosition = new Vector2(pad + c * (cell + gap) + cell * 0.5f, -(y + row * (slotH + gap) + slotH * 0.5f));
+                }
+                y += rows * slotH + Mathf.Max(0, rows - 1) * gap + gap;
             }
+
+            float h = y - gap + pad;
+            page.anchorMin = new Vector2(0f, 1f);
+            page.anchorMax = new Vector2(1f, 1f);
+            page.pivot = new Vector2(0.5f, 1f);
+            page.sizeDelta = new Vector2(0f, h);
         }
 
         /// <summary>Background covers the whole screen without stretching (aspect "envelope").</summary>

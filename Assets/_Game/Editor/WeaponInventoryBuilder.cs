@@ -17,6 +17,7 @@ namespace MelonAd.EditorTools
     {
         const string Root = "Assets/_Game/";
         const string IconDir = Root + "Art/Weapons/Icons/";
+        const string LabDir = Root + "Art/Lab/";
         const string UIDir = Root + "Art/Weapons/UI/";
         const string FontPath = Root + "Art/Fonts/BetterVCR.ttf";
         const string TmpFontPath = Root + "Art/Fonts/BetterVCR SDF.asset";
@@ -72,6 +73,30 @@ namespace MelonAd.EditorTools
             { "StickyBomb", "STICKY BOMB" },
         };
 
+        // Laboratory page (Playground Sandbox: Forest, lab-sheet0 / labui-sheet0). DNA: file, name, owned count (0 = GET MORE)
+        static readonly string[,] Dna =
+        {
+            { "Dna_Spider", "SPIDER", "0" },
+            { "Dna_Bat", "BAT", "0" },
+            { "Dna_Shark", "SHARK", "0" },
+            { "Dna_Fire", "FIRE", "0" },
+        };
+
+        // Coin + price + key badges on locked serums/seeds (as in the game). Off: every tile shows the plain icon.
+        static readonly bool ShowLabLocks = false;
+
+        // Serums + seeds: file, name, coin price (0 = unlocked; only drawn when ShowLabLocks is on)
+        static readonly string[,] LabItems =
+        {
+            { "Serum_Awaken", "AWAKEN", "0" },
+            { "Serum_Chaos", "CHAOS", "300" },
+            { "Serum_Feral", "FERAL", "400" },
+            { "Serum_Gold", "GOLD", "1200" },
+            { "Serum_Bone", "BONE", "0" },
+            { "Seed_Night", "NIGHT SEED", "0" },
+            { "Seed_Volt", "VOLT SEED", "350" },
+        };
+
         static readonly Color TextLight = new Color32(236, 238, 242, 255);
         static readonly Color TextDim = new Color32(170, 176, 188, 255);
 
@@ -84,7 +109,6 @@ namespace MelonAd.EditorTools
             Material outlineDark = EnsureOutlineMaterial(font, TmpOutlineDarkPath, new Color32(10, 11, 14, 255), 0.3f);
             Material outlineGreen = EnsureOutlineMaterial(font, TmpOutlineGreenPath, new Color32(16, 60, 12, 255), 0.3f);
             Sprite panelSp = LoadSprite(UIDir + "ui_panel.png");
-            Sprite headerSp = LoadSprite(UIDir + "ui_header.png");
             Sprite frameSp = LoadSprite(UIDir + "ui_slot_frame.png");
             Sprite btnSp = LoadSprite(UIDir + "ui_btn_green.png");
             Texture2D bgTex = AssetDatabase.LoadAssetAtPath<Texture2D>(UIDir + "bg_default.png");
@@ -134,15 +158,13 @@ namespace MelonAd.EditorTools
             header.pivot = new Vector2(0.5f, 1f);
             header.offsetMin = new Vector2(16f, -116f);
             header.offsetMax = new Vector2(-16f, -16f);
-            var headerImg = header.gameObject.AddComponent<Image>();
-            headerImg.sprite = headerSp;
-            headerImg.type = Image.Type.Sliced;
-            headerImg.pixelsPerUnitMultiplier = 0.25f;
-
-            TMP_Text headerTitle = NewText("Title", header, font, "INVENTORY", 58, TextLight, TextAlignmentOptions.Left);
-            Stretch(headerTitle.rectTransform, new Vector2(32f, 0f), new Vector2(-32f, 0f));
-            TMP_Text headerCount = NewText("Count", header, font, Items.GetLength(0) + "/" + Items.GetLength(0), 46, new Color32(120, 220, 90, 255), TextAlignmentOptions.Right);
-            Stretch(headerCount.rectTransform, new Vector2(32f, 0f), new Vector2(-32f, 0f));
+            // tab bar: LABORATORY | INVENTORY (green frame = selected; the lab page opens first)
+            Sprite tabOn = LoadSprite(LabDir + "ui_tab_on.png");
+            Sprite tabOff = LoadSprite(LabDir + "ui_tab_off.png");
+            Image tabInvBg, tabLabBg;
+            TMP_Text tabInvLabel, tabLabLabel;
+            Button tabLabBtn = MakeTab(header, "TabLaboratory", "LABORATORY", font, tabOn, 0f, 0.5f, -6f, out tabLabBg, out tabLabLabel);
+            Button tabInv = MakeTab(header, "TabInventory", "INVENTORY", font, tabOff, 0.5f, 1f, 6f, out tabInvBg, out tabInvLabel);
 
             // scroll view
             RectTransform viewport = NewUI("Viewport", panel);
@@ -210,6 +232,40 @@ namespace MelonAd.EditorTools
                 slots.Add(slot);
             }
 
+            // laboratory page (hidden until its tab is picked)
+            RectTransform labContent = NewUI("LabContent", viewport);
+            labContent.anchorMin = new Vector2(0f, 1f);
+            labContent.anchorMax = new Vector2(1f, 1f);
+            labContent.pivot = new Vector2(0.5f, 1f);
+            labContent.sizeDelta = new Vector2(0f, 2000f);
+            var labItems = new List<RectTransform>();
+            var labIsHeader = new List<bool>();
+            Sprite coinSp = LoadSprite(LabDir + "ui_coin.png");
+            Sprite keySp = LoadSprite(LabDir + "ui_key.png");
+
+            labItems.Add(MakeSectionHeader(labContent, "DNA", font)); labIsHeader.Add(true);
+            for (int i = 0; i < Dna.GetLength(0); i++)
+            {
+                labItems.Add(MakeDnaSlot(labContent, Dna[i, 0], Dna[i, 1], int.Parse(Dna[i, 2]), font, frameSp));
+                labIsHeader.Add(false);
+            }
+            labItems.Add(MakeSectionHeader(labContent, "SERUMS & SEEDS", font)); labIsHeader.Add(true);
+            for (int i = 0; i < LabItems.GetLength(0); i++)
+            {
+                labItems.Add(MakeLabSlot(labContent, LabItems[i, 0], LabItems[i, 1], int.Parse(LabItems[i, 2]), font, outlineDark, coinSp, keySp));
+                labIsHeader.Add(false);
+            }
+            labContent.gameObject.SetActive(false);
+
+            // white selection frame, moved onto the tapped slot at runtime
+            var selFrame = NewUI("SelectFrame", viewport).gameObject.AddComponent<Image>();
+            selFrame.sprite = LoadSprite(UIDir + "ui_select_frame.png");
+            selFrame.type = Image.Type.Sliced;
+            selFrame.fillCenter = false;
+            selFrame.pixelsPerUnitMultiplier = 0.4f;
+            selFrame.raycastTarget = false;
+            selFrame.gameObject.SetActive(false);
+
             // hand tutorial (inside the viewport, above the slots; fingertip = pivot)
             RectTransform hand = NewUI("HandTutorial", viewport);
             hand.anchorMin = hand.anchorMax = new Vector2(0.5f, 0.5f);
@@ -263,8 +319,18 @@ namespace MelonAd.EditorTools
             ctrl.background = bg;
             ctrl.inventoryPanel = panel;
             ctrl.header = header;
-            ctrl.headerTitle = headerTitle;
-            ctrl.headerCount = headerCount;
+            ctrl.tabInventory = tabInv;
+            ctrl.tabLab = tabLabBtn;
+            ctrl.tabInventoryBg = tabInvBg;
+            ctrl.tabLabBg = tabLabBg;
+            ctrl.tabInventoryLabel = tabInvLabel;
+            ctrl.tabLabLabel = tabLabLabel;
+            ctrl.tabOnSprite = tabOn;
+            ctrl.tabOffSprite = tabOff;
+            ctrl.labContent = labContent;
+            ctrl.selectFrame = selFrame;
+            ctrl.labItems = labItems;
+            ctrl.labIsHeader = labIsHeader;
             ctrl.scroll = scroll;
             ctrl.viewport = viewport;
             ctrl.content = content;
@@ -317,6 +383,11 @@ namespace MelonAd.EditorTools
             foreach (string guid in AssetDatabase.FindAssets("t:Texture2D", new[] { IconDir.TrimEnd('/') }))
                 SetupSprite(AssetDatabase.GUIDToAssetPath(guid), Vector4.zero);
             SetupSprite(UIDir + "ui_panel.png", new Vector4(8, 8, 8, 8));
+            SetupSprite(UIDir + "ui_select_frame.png", new Vector4(4, 4, 4, 4));
+            foreach (string guid in AssetDatabase.FindAssets("t:Texture2D", new[] { LabDir.TrimEnd('/') }))
+                SetupSprite(AssetDatabase.GUIDToAssetPath(guid), Vector4.zero);
+            SetupSprite(LabDir + "ui_tab_on.png", new Vector4(4, 4, 4, 4));
+            SetupSprite(LabDir + "ui_tab_off.png", new Vector4(4, 4, 4, 4));
             SetupSprite(UIDir + "ui_header.png", new Vector4(4, 4, 4, 4));
             SetupSprite(UIDir + "ui_slot_frame.png", new Vector4(4, 4, 4, 4));
             SetupSprite(UIDir + "ui_btn_green.png", new Vector4(5, 7, 5, 6));
@@ -346,6 +417,155 @@ namespace MelonAd.EditorTools
         static Sprite LoadSprite(string path)
         {
             return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        }
+
+        static Button MakeTab(RectTransform header, string name, string label, TMP_FontAsset font, Sprite sp,
+            float x0, float x1, float inset, out Image bg, out TMP_Text text)
+        {
+            RectTransform tab = NewUI(name, header);
+            tab.anchorMin = new Vector2(x0, 0f);
+            tab.anchorMax = new Vector2(x1, 1f);
+            tab.offsetMin = new Vector2(inset > 0f ? inset : 0f, 0f);
+            tab.offsetMax = new Vector2(inset < 0f ? inset : 0f, 0f);
+            bg = tab.gameObject.AddComponent<Image>();
+            bg.sprite = sp;
+            bg.type = Image.Type.Sliced;
+            bg.pixelsPerUnitMultiplier = 0.25f;
+            var b = tab.gameObject.AddComponent<Button>();
+            b.targetGraphic = bg;
+            b.transition = Selectable.Transition.None;
+            b.navigation = new Navigation { mode = Navigation.Mode.None };
+            text = NewText("Label", tab, font, label, 44, TextLight, TextAlignmentOptions.Center);
+            Stretch(text.rectTransform, new Vector2(8f, 0f), new Vector2(-8f, 0f));
+            return b;
+        }
+
+        static RectTransform MakeSectionHeader(RectTransform parent, string label, TMP_FontAsset font)
+        {
+            RectTransform row = NewUI("Header_" + label.Replace(" ", "").Replace("&", ""), parent);
+            TMP_Text t = NewText("Label", row, font, label, 40, new Color32(130, 220, 100, 255), TextAlignmentOptions.Left);
+            Stretch(t.rectTransform, new Vector2(6f, 0f), Vector2.zero);
+            var line = NewUI("Line", row).gameObject.AddComponent<Image>();
+            line.color = new Color32(60, 64, 74, 255);
+            line.raycastTarget = false;
+            line.rectTransform.anchorMin = Vector2.zero;
+            line.rectTransform.anchorMax = new Vector2(1f, 0f);
+            line.rectTransform.offsetMin = Vector2.zero;
+            line.rectTransform.offsetMax = new Vector2(0f, 4f);
+            return row;
+        }
+
+        static Button SlotButton(GameObject go, Graphic target)
+        {
+            var b = go.AddComponent<Button>();
+            b.targetGraphic = target;
+            b.transition = Selectable.Transition.ColorTint;
+            var c = b.colors;
+            c.highlightedColor = Color.white;
+            c.selectedColor = Color.white;
+            c.pressedColor = new Color(0.75f, 0.75f, 0.75f, 1f);
+            b.colors = c;
+            b.navigation = new Navigation { mode = Navigation.Mode.None };
+            return b;
+        }
+
+        /// <summary>DNA vial tile: dark tile + vial; owned shows "x1" with a gold frame.</summary>
+        static RectTransform MakeDnaSlot(RectTransform parent, string file, string label, int owned, TMP_FontAsset font, Sprite frameSp)
+        {
+            RectTransform slot = NewUI("Dna_" + label, parent);
+            RectTransform area = NewUI("IconArea", slot);
+            Stretch(area, new Vector2(0f, 48f), Vector2.zero);
+            var bg = area.gameObject.AddComponent<Image>();
+            bg.color = new Color32(30, 33, 38, 255);
+            SlotButton(slot.gameObject, bg);
+
+            var vial = NewUI("Vial", area).gameObject.AddComponent<Image>();
+            vial.sprite = LoadSprite(LabDir + file + ".png");
+            vial.preserveAspect = true;
+            vial.raycastTarget = false;
+            vial.rectTransform.anchorMin = new Vector2(0.18f, 0.15f);
+            vial.rectTransform.anchorMax = new Vector2(0.82f, 0.85f);
+            vial.rectTransform.offsetMin = vial.rectTransform.offsetMax = Vector2.zero;
+
+            var frame = NewUI("Frame", area).gameObject.AddComponent<Image>();
+            frame.sprite = frameSp;
+            frame.type = Image.Type.Sliced;
+            frame.fillCenter = false;
+            frame.pixelsPerUnitMultiplier = 0.2f;
+            frame.raycastTarget = false;
+            frame.color = owned > 0 ? new Color32(255, 200, 40, 255) : Color.white;
+            Stretch(frame.rectTransform);
+
+            if (owned > 0) // owned count only; no "GET MORE" caption on the others
+            {
+                TMP_Text sub = NewText("Count", area, font, "x" + owned, 26, new Color32(255, 210, 60, 255), TextAlignmentOptions.Center);
+                sub.rectTransform.anchorMin = new Vector2(0f, 0.03f);
+                sub.rectTransform.anchorMax = new Vector2(1f, 0.24f);
+                sub.rectTransform.offsetMin = sub.rectTransform.offsetMax = Vector2.zero;
+                sub.enableAutoSizing = true;
+                sub.fontSizeMin = 14f;
+                sub.fontSizeMax = 30f;
+            }
+
+            NameLabel(slot, font, label);
+            return slot;
+        }
+
+        /// <summary>Serum / seed tile (framed game icon). Locked: coin + price top-left and a key bottom-right.</summary>
+        static RectTransform MakeLabSlot(RectTransform parent, string file, string label, int price, TMP_FontAsset font,
+            Material outline, Sprite coinSp, Sprite keySp)
+        {
+            RectTransform slot = NewUI("Lab_" + file, parent);
+            RectTransform area = NewUI("IconArea", slot);
+            Stretch(area, new Vector2(0f, 48f), Vector2.zero);
+            var icon = area.gameObject.AddComponent<Image>();
+            icon.sprite = LoadSprite(LabDir + file + ".png");
+            icon.raycastTarget = true;
+            SlotButton(slot.gameObject, icon);
+
+            if (ShowLabLocks && price > 0)
+            {
+                RectTransform badge = NewUI("Price", area);
+                badge.anchorMin = new Vector2(0.05f, 0.74f);
+                badge.anchorMax = new Vector2(0.8f, 0.97f);
+                badge.offsetMin = badge.offsetMax = Vector2.zero;
+                var coin = NewUI("Coin", badge).gameObject.AddComponent<Image>();
+                coin.sprite = coinSp;
+                coin.preserveAspect = true;
+                coin.raycastTarget = false;
+                coin.rectTransform.anchorMin = Vector2.zero;
+                coin.rectTransform.anchorMax = new Vector2(0.32f, 1f);
+                coin.rectTransform.offsetMin = coin.rectTransform.offsetMax = Vector2.zero;
+                TMP_Text p = NewText("Amount", badge, font, price.ToString(), 40, Color.white, TextAlignmentOptions.Left);
+                p.rectTransform.anchorMin = new Vector2(0.34f, 0f);
+                p.rectTransform.anchorMax = Vector2.one;
+                p.rectTransform.offsetMin = p.rectTransform.offsetMax = Vector2.zero;
+                p.enableAutoSizing = true;
+                p.fontSizeMin = 16f;
+                p.fontSizeMax = 44f;
+                p.fontSharedMaterial = outline;
+
+                var key = NewUI("Key", area).gameObject.AddComponent<Image>();
+                key.sprite = keySp;
+                key.preserveAspect = true;
+                key.raycastTarget = false;
+                key.rectTransform.anchorMin = new Vector2(0.52f, 0.04f);
+                key.rectTransform.anchorMax = new Vector2(0.97f, 0.3f);
+                key.rectTransform.offsetMin = key.rectTransform.offsetMax = Vector2.zero;
+            }
+
+            NameLabel(slot, font, label);
+            return slot;
+        }
+
+        static void NameLabel(RectTransform slot, TMP_FontAsset font, string label)
+        {
+            TMP_Text name = NewText("Name", slot, font, label, 30, TextDim, TextAlignmentOptions.Center);
+            name.rectTransform.anchorMin = Vector2.zero;
+            name.rectTransform.anchorMax = new Vector2(1f, 0f);
+            name.rectTransform.pivot = new Vector2(0.5f, 0f);
+            name.rectTransform.offsetMin = new Vector2(-10f, 0f);
+            name.rectTransform.offsetMax = new Vector2(10f, 46f);
         }
 
         static RectTransform NewUI(string name, Transform parent)

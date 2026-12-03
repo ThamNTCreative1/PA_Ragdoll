@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["LunaController#init","LunaController#Awake","LunaController#Start","LunaController#ApplyCharacter","LunaController#ClickCTA","LunaController#EndGame","MelonAd.Acid#init","MelonAd.Acid#OnTriggerEnter2D","MelonAd.Acid#OnTriggerExit2D","MelonAd.Acid#Update","MelonAd.Acid#ResetState","MelonAd.AudioManager#init","MelonAd.AudioManager#Awake","MelonAd.AudioManager#Play","MelonAd.AudioManager#PlayOverlap","MelonAd.AudioManager#PlayIfIdle","MelonAd.AudioManager#IsPlaying","MelonAd.AudioManager#Stop","MelonAd.Bullet#init","MelonAd.Bullet#Launch","MelonAd.Bullet#Update","MelonAd.Bullet#OnCollisionEnter2D","MelonAd.CharacterSelector#Current#get","MelonAd.CharacterSelector#Apply","MelonAd.CtaOverlay#Awake","MelonAd.CtaOverlay#Show","MelonAd.CtaOverlay#Hide","MelonAd.CtaOverlay#OnClick","MelonAd.FlameParticle#init","MelonAd.FlameParticle#Launch","MelonAd.FlameParticle#Update","MelonAd.FlameParticle#Apply","MelonAd.FlameThrower#init","MelonAd.FlameThrower#Start","MelonAd.FlameThrower#Update","MelonAd.FlameThrower#Emit","MelonAd.FlameThrower#ResetState","MelonAd.FxManager#SetAlpha","MelonAd.FxManager#RandOffset","MelonAd.FxManager#init","MelonAd.FxManager#Awake","MelonAd.FxManager#Create","MelonAd.FxManager#Take","MelonAd.FxManager#BurnPuff","MelonAd.FxManager#Debris","MelonAd.FxManager#Blood","MelonAd.FxManager#Bubble","MelonAd.FxManager#ClearAll","MelonAd.FxManager#Update","MelonAd.GameConfig#init","MelonAd.GameConfig#Awake","MelonAd.GameManager#IsDragging#get","MelonAd.GameManager#init","MelonAd.GameManager#Awake","MelonAd.GameManager#Start","MelonAd.GameManager#TutorialOn","MelonAd.GameManager#BeginRound","MelonAd.GameManager#WorldScale","MelonAd.GameManager#Update","MelonAd.GameManager#FixedUpdate","MelonAd.GameManager#ScreenToWorld","MelonAd.GameManager#OnPointerDown","MelonAd.GameManager#StartDrag","MelonAd.GameManager#RemovePin","MelonAd.GameManager#UpdateTutorial","MelonAd.GameManager#SetDragFingerAlpha","MelonAd.GameManager#HideFingers","MelonAd.GameManager#OnManDied","MelonAd.GameManager#ShowFailLater","MelonAd.GameManager#OnFailButton","MelonAd.GameManager#OnExitReached","MelonAd.GameManager#ConfirmWin","MelonAd.GameManager#DoWin","MelonAd.GameManager#ShowWinLater","MelonAd.GameManager#OnTimeUp","MelonAd.GameManager#ZoomToExit","MelonAd.Grabbable#CanGrab","MelonAd.LevelRefs#init","MelonAd.LevelRefs#Init","MelonAd.LevelRefs#Capture","MelonAd.LevelRefs#ResetLevel","MelonAd.LevelRefs.TState#init","MelonAd.LunaBridge#GameEnded","MelonAd.LunaBridge#InstallFullGame","MelonAd.LunaBridge#Event","MelonAd.MonsterPit#WaveArms","MelonAd.MonsterPit#Grab","MelonAd.MonsterPit#Hide","MelonAd.MonsterPit#init","MelonAd.MonsterPit#Awake","MelonAd.MonsterPit#Update","MelonAd.MonsterPit#Eat","MelonAd.MonsterPit#Closest","MelonAd.MonsterPit#Mouth","MelonAd.MonsterPit#EatRoutine","MelonAd.MonsterPit#Pull","MelonAd.MonsterPit#ResetState","MelonAd.MonsterPit.Mon#init","MelonAd.Pin#init","MelonAd.Pin#Remove","MelonAd.Pin#Fly","MelonAd.Pin#ResetState","MelonAd.Ragdoll#IsGround","MelonAd.Ragdoll#init","MelonAd.Ragdoll#FixedUpdate","MelonAd.Ragdoll#IsFoot","MelonAd.Ragdoll#OnPartCollisionExit","MelonAd.Ragdoll#Grounded","MelonAd.Ragdoll#InExit","MelonAd.Ragdoll#OnPartTriggerExit","MelonAd.Ragdoll#Update","MelonAd.Ragdoll#OnPartCollision","MelonAd.Ragdoll#Blocked","MelonAd.Ragdoll#OnPartTrigger","MelonAd.Ragdoll#Burn","MelonAd.Ragdoll#Melt","MelonAd.Ragdoll#Eaten","MelonAd.Ragdoll#Shot","MelonAd.Ragdoll#StartHole","MelonAd.Ragdoll#Die","MelonAd.Ragdoll#ResetState","MelonAd.RagdollPart#ShowBurnt","MelonAd.RagdollPart#ShowSkeleton","MelonAd.RagdollPart#OnCollisionEnter2D","MelonAd.RagdollPart#OnCollisionExit2D","MelonAd.RagdollPart#OnTriggerEnter2D","MelonAd.RagdollPart#OnTriggerExit2D","MelonAd.Rifle#init","MelonAd.Rifle#Start","MelonAd.Rifle#OnPinRemoved","MelonAd.Rifle#Update","MelonAd.Rifle#Shoot","MelonAd.Rifle#UpdateFlash","MelonAd.Rifle#Fall","MelonAd.Rifle#ResetState","MelonAd.Spike#Break","MelonAd.Spike#OnCollisionEnter2D","MelonAd.Spike#ResetState","MelonAd.StormFx#init","MelonAd.StormFx#Respawn","MelonAd.StormFx#Scale#get","MelonAd.StormFx#init","MelonAd.StormFx#Awake","MelonAd.StormFx#Start","MelonAd.StormFx#CamRect","MelonAd.StormFx#Begin","MelonAd.StormFx#Stop","MelonAd.StormFx#Update","MelonAd.StormFx#LateFlash","MelonAd.StormFx#InitRain","MelonAd.StormFx#UpdateRain","MelonAd.StormFx#Strike","MelonAd.StormFx#CreateBolt","MelonAd.StormFx#Build","MelonAd.StormFx#SetSegment","MelonAd.StormFx#Place","MelonAd.StormFx#Play","MelonAd.StormFx#Flash","MelonAd.StormFx#FlashRoutine","MelonAd.StormFx#SetFlash","MelonAd.StormFx#CreateSprite","MelonAd.StormFx.Bolt#init","MelonAd.UIController#Wiggle","MelonAd.UIController#IntroActive#get","MelonAd.UIController#init","MelonAd.UIController#Awake","MelonAd.UIController#DismissIntro","MelonAd.UIController#TickIntro","MelonAd.UIController#ApplyIntro","MelonAd.UIController#OnRetryClicked","MelonAd.UIController#OnNextClicked","MelonAd.UIController#ShowHint","MelonAd.UIController#ShowFail","MelonAd.UIController#HideFail","MelonAd.UIController#ShowWin","MelonAd.UIController#HideWin","MelonAd.UIController#Update","MelonAd.UIController#AnimateHead","MelonAd.UIController.Popup#Valid#get","MelonAd.UIController.Popup#init","MelonAd.UIController.Popup#Init","MelonAd.UIController.Popup#Show","MelonAd.UIController.Popup#Hide","MelonAd.UIController.Popup#Tick","MelonAd.UIController.Popup#Apply","MelonAd.UIController.Popup#AnimateButton","MelonAd.WeaponInventoryPLA#SetRect","MelonAd.WeaponInventoryPLA#Place","MelonAd.WeaponInventoryPLA#init","MelonAd.WeaponInventoryPLA#Awake","MelonAd.WeaponInventoryPLA#OnSlot","MelonAd.WeaponInventoryPLA#PlaySfx","MelonAd.WeaponInventoryPLA#Pop","MelonAd.WeaponInventoryPLA#Start","MelonAd.WeaponInventoryPLA#EndTimer","MelonAd.WeaponInventoryPLA#Update","MelonAd.WeaponInventoryPLA#LateUpdate","MelonAd.WeaponInventoryPLA#ApplySafeArea","MelonAd.WeaponInventoryPLA#CreateSafeRoot","MelonAd.WeaponInventoryPLA#ApplyLayout","MelonAd.WeaponInventoryPLA#RefreshGridNow","MelonAd.WeaponInventoryPLA#LayoutGrid","MelonAd.WeaponInventoryPLA#FitBackground","MelonAd.WeaponInventoryPLA#ScrollHint","MelonAd.WeaponInventoryPLA#Anim","MelonAd.WeaponInventoryPLA#SetHandScale","MelonAd.WeaponInventoryPLA#SetContentY","MelonAd.WeaponInventoryPLA#SetHandAlpha","MelonAd.WeaponInventoryPLA#OnStart"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["LunaController#init","LunaController#Awake","LunaController#Start","LunaController#ApplyCharacter","LunaController#ClickCTA","LunaController#EndGame","MelonAd.Acid#init","MelonAd.Acid#OnTriggerEnter2D","MelonAd.Acid#OnTriggerExit2D","MelonAd.Acid#Update","MelonAd.Acid#ResetState","MelonAd.AudioManager#init","MelonAd.AudioManager#Awake","MelonAd.AudioManager#Play","MelonAd.AudioManager#PlayOverlap","MelonAd.AudioManager#PlayIfIdle","MelonAd.AudioManager#IsPlaying","MelonAd.AudioManager#Stop","MelonAd.Bullet#init","MelonAd.Bullet#Launch","MelonAd.Bullet#Update","MelonAd.Bullet#OnCollisionEnter2D","MelonAd.CharacterSelector#Current#get","MelonAd.CharacterSelector#Apply","MelonAd.CtaOverlay#Awake","MelonAd.CtaOverlay#Show","MelonAd.CtaOverlay#Hide","MelonAd.CtaOverlay#OnClick","MelonAd.FlameParticle#init","MelonAd.FlameParticle#Launch","MelonAd.FlameParticle#Update","MelonAd.FlameParticle#Apply","MelonAd.FlameThrower#init","MelonAd.FlameThrower#Start","MelonAd.FlameThrower#Update","MelonAd.FlameThrower#Emit","MelonAd.FlameThrower#ResetState","MelonAd.FxManager#SetAlpha","MelonAd.FxManager#RandOffset","MelonAd.FxManager#init","MelonAd.FxManager#Awake","MelonAd.FxManager#Create","MelonAd.FxManager#Take","MelonAd.FxManager#BurnPuff","MelonAd.FxManager#Debris","MelonAd.FxManager#Blood","MelonAd.FxManager#Bubble","MelonAd.FxManager#ClearAll","MelonAd.FxManager#Update","MelonAd.GameConfig#init","MelonAd.GameConfig#Awake","MelonAd.GameManager#IsDragging#get","MelonAd.GameManager#init","MelonAd.GameManager#Awake","MelonAd.GameManager#Start","MelonAd.GameManager#TutorialOn","MelonAd.GameManager#BeginRound","MelonAd.GameManager#WorldScale","MelonAd.GameManager#Update","MelonAd.GameManager#FixedUpdate","MelonAd.GameManager#ScreenToWorld","MelonAd.GameManager#OnPointerDown","MelonAd.GameManager#StartDrag","MelonAd.GameManager#RemovePin","MelonAd.GameManager#UpdateTutorial","MelonAd.GameManager#SetDragFingerAlpha","MelonAd.GameManager#HideFingers","MelonAd.GameManager#OnManDied","MelonAd.GameManager#ShowFailLater","MelonAd.GameManager#OnFailButton","MelonAd.GameManager#OnExitReached","MelonAd.GameManager#ConfirmWin","MelonAd.GameManager#DoWin","MelonAd.GameManager#ShowWinLater","MelonAd.GameManager#OnTimeUp","MelonAd.GameManager#ZoomToExit","MelonAd.Grabbable#CanGrab","MelonAd.LevelRefs#init","MelonAd.LevelRefs#Init","MelonAd.LevelRefs#Capture","MelonAd.LevelRefs#ResetLevel","MelonAd.LevelRefs.TState#init","MelonAd.LunaBridge#GameEnded","MelonAd.LunaBridge#InstallFullGame","MelonAd.LunaBridge#Event","MelonAd.MonsterPit#WaveArms","MelonAd.MonsterPit#Grab","MelonAd.MonsterPit#Hide","MelonAd.MonsterPit#init","MelonAd.MonsterPit#Awake","MelonAd.MonsterPit#Update","MelonAd.MonsterPit#Eat","MelonAd.MonsterPit#Closest","MelonAd.MonsterPit#Mouth","MelonAd.MonsterPit#EatRoutine","MelonAd.MonsterPit#Pull","MelonAd.MonsterPit#ResetState","MelonAd.MonsterPit.Mon#init","MelonAd.Pin#init","MelonAd.Pin#Remove","MelonAd.Pin#Fly","MelonAd.Pin#ResetState","MelonAd.Ragdoll#IsGround","MelonAd.Ragdoll#init","MelonAd.Ragdoll#FixedUpdate","MelonAd.Ragdoll#IsFoot","MelonAd.Ragdoll#OnPartCollisionExit","MelonAd.Ragdoll#Grounded","MelonAd.Ragdoll#InExit","MelonAd.Ragdoll#OnPartTriggerExit","MelonAd.Ragdoll#Update","MelonAd.Ragdoll#OnPartCollision","MelonAd.Ragdoll#Blocked","MelonAd.Ragdoll#OnPartTrigger","MelonAd.Ragdoll#Burn","MelonAd.Ragdoll#Melt","MelonAd.Ragdoll#Eaten","MelonAd.Ragdoll#Shot","MelonAd.Ragdoll#StartHole","MelonAd.Ragdoll#Die","MelonAd.Ragdoll#ResetState","MelonAd.RagdollPart#ShowBurnt","MelonAd.RagdollPart#ShowSkeleton","MelonAd.RagdollPart#OnCollisionEnter2D","MelonAd.RagdollPart#OnCollisionExit2D","MelonAd.RagdollPart#OnTriggerEnter2D","MelonAd.RagdollPart#OnTriggerExit2D","MelonAd.Rifle#init","MelonAd.Rifle#Start","MelonAd.Rifle#OnPinRemoved","MelonAd.Rifle#Update","MelonAd.Rifle#Shoot","MelonAd.Rifle#UpdateFlash","MelonAd.Rifle#Fall","MelonAd.Rifle#ResetState","MelonAd.Spike#Break","MelonAd.Spike#OnCollisionEnter2D","MelonAd.Spike#ResetState","MelonAd.StormFx#init","MelonAd.StormFx#Respawn","MelonAd.StormFx#Scale#get","MelonAd.StormFx#init","MelonAd.StormFx#Awake","MelonAd.StormFx#Start","MelonAd.StormFx#CamRect","MelonAd.StormFx#Begin","MelonAd.StormFx#Stop","MelonAd.StormFx#Update","MelonAd.StormFx#LateFlash","MelonAd.StormFx#InitRain","MelonAd.StormFx#UpdateRain","MelonAd.StormFx#Strike","MelonAd.StormFx#CreateBolt","MelonAd.StormFx#Build","MelonAd.StormFx#SetSegment","MelonAd.StormFx#Place","MelonAd.StormFx#Play","MelonAd.StormFx#Flash","MelonAd.StormFx#FlashRoutine","MelonAd.StormFx#SetFlash","MelonAd.StormFx#CreateSprite","MelonAd.StormFx.Bolt#init","MelonAd.UIController#Wiggle","MelonAd.UIController#IntroActive#get","MelonAd.UIController#init","MelonAd.UIController#Awake","MelonAd.UIController#DismissIntro","MelonAd.UIController#TickIntro","MelonAd.UIController#ApplyIntro","MelonAd.UIController#OnRetryClicked","MelonAd.UIController#OnNextClicked","MelonAd.UIController#ShowHint","MelonAd.UIController#ShowFail","MelonAd.UIController#HideFail","MelonAd.UIController#ShowWin","MelonAd.UIController#HideWin","MelonAd.UIController#Update","MelonAd.UIController#AnimateHead","MelonAd.UIController.Popup#Valid#get","MelonAd.UIController.Popup#init","MelonAd.UIController.Popup#Init","MelonAd.UIController.Popup#Show","MelonAd.UIController.Popup#Hide","MelonAd.UIController.Popup#Tick","MelonAd.UIController.Popup#Apply","MelonAd.UIController.Popup#AnimateButton","MelonAd.WeaponInventoryPLA#SetRect","MelonAd.WeaponInventoryPLA#Place","MelonAd.WeaponInventoryPLA#init","MelonAd.WeaponInventoryPLA#Awake","MelonAd.WeaponInventoryPLA#BindSlot","MelonAd.WeaponInventoryPLA#OnSlot","MelonAd.WeaponInventoryPLA#Select","MelonAd.WeaponInventoryPLA#ShowTab","MelonAd.WeaponInventoryPLA#ApplyTab","MelonAd.WeaponInventoryPLA#StyleTab","MelonAd.WeaponInventoryPLA#PlaySfx","MelonAd.WeaponInventoryPLA#Pop","MelonAd.WeaponInventoryPLA#Start","MelonAd.WeaponInventoryPLA#EndTimer","MelonAd.WeaponInventoryPLA#Update","MelonAd.WeaponInventoryPLA#LateUpdate","MelonAd.WeaponInventoryPLA#ApplySafeArea","MelonAd.WeaponInventoryPLA#CreateSafeRoot","MelonAd.WeaponInventoryPLA#ApplyLayout","MelonAd.WeaponInventoryPLA#RefreshGridNow","MelonAd.WeaponInventoryPLA#LayoutGrid","MelonAd.WeaponInventoryPLA#LayoutPage","MelonAd.WeaponInventoryPLA#FitBackground","MelonAd.WeaponInventoryPLA#ScrollHint","MelonAd.WeaponInventoryPLA#Anim","MelonAd.WeaponInventoryPLA#SetHandScale","MelonAd.WeaponInventoryPLA#SetContentY","MelonAd.WeaponInventoryPLA#SetHandAlpha","MelonAd.WeaponInventoryPLA#OnStart"]' ) ); }
 /**
- * @version 1.0.9811.26568
+ * @version 1.0.9833.25355
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -4638,6 +4638,7 @@ if ( TRACE ) { TRACE( "MelonAd.UIController.Popup#AnimateButton", this ); }
      Portrait: inventory on top, text + CTA in the bottom quarter.
      Landscape: inventory on the left 3/4, text + CTA in the right column.
      Luna Playground: Background texture + BGM clip.
+     Two tabs share the scroll view: INVENTORY (weapons + bombs) and LABORATORY (DNA, serums, seeds).
      Hierarchy is built by Game/Weapon Inventory/Build Scene (WeaponInventoryBuilder).
      *
      * @public
@@ -4687,12 +4688,27 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#Place", this ); }
             background: null,
             inventoryPanel: null,
             header: null,
-            headerTitle: null,
-            headerCount: null,
             scroll: null,
             viewport: null,
             content: null,
             slots: null,
+            tabInventory: null,
+            tabLab: null,
+            tabInventoryBg: null,
+            tabLabBg: null,
+            tabInventoryLabel: null,
+            tabLabLabel: null,
+            tabOnSprite: null,
+            tabOffSprite: null,
+            tabOnText: null,
+            tabOffText: null,
+            startOnLab: false,
+            selectFrame: null,
+            selectFrameOutset: 0,
+            labContent: null,
+            labItems: null,
+            labIsHeader: null,
+            sectionHeaderHeight: 0,
             ctaArea: null,
             title: null,
             startButton: null,
@@ -4728,16 +4744,27 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#Place", this ); }
             lastTouchTime: 0,
             hintAborted: false,
             nextSfx: 0,
-            pops: null
+            pops: null,
+            inventoryContent: null,
+            labOpen: false
         },
         ctors: {
             init: function () {
 if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#init", this ); }
 
+                this.tabOnText = new UnityEngine.Color();
+                this.tabOffText = new UnityEngine.Color();
                 this.lastScreen = new UnityEngine.Vector2();
                 this.lastViewport = new UnityEngine.Vector2();
                 this.EndTime = 30.0;
                 this.slots = new (System.Collections.Generic.List$1(UnityEngine.RectTransform)).ctor();
+                this.tabOnText = UnityEngine.Color32.op_Implicit(new UnityEngine.Color32.$ctor1(236, 238, 242, 255));
+                this.tabOffText = UnityEngine.Color32.op_Implicit(new UnityEngine.Color32.$ctor1(120, 126, 138, 255));
+                this.startOnLab = true;
+                this.selectFrameOutset = 8.0;
+                this.labItems = new (System.Collections.Generic.List$1(UnityEngine.RectTransform)).ctor();
+                this.labIsHeader = new (System.Collections.Generic.List$1(System.Boolean)).ctor();
+                this.sectionHeaderHeight = 64.0;
                 this.minTopPortrait = 140.0;
                 this.minBottomPortrait = 30.0;
                 this.minSideLandscape = 90.0;
@@ -4757,6 +4784,7 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#init", this ); }
                 this.sfxSources = new (System.Collections.Generic.List$1(UnityEngine.AudioSource)).ctor();
                 this.bgmVolume = 0.5;
                 this.sfxVolume = 1.0;
+                this.pops = new (System.Collections.Generic.Dictionary$2(UnityEngine.RectTransform,UnityEngine.Coroutine)).ctor();
             }
         },
         methods: {
@@ -4764,42 +4792,173 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#init", this ); }
             Awake: function () {
 if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#Awake", this ); }
 
+                var $t;
                 if (UnityEngine.Component.op_Inequality(this.startButton, null)) {
                     var b = this.startButton.GetComponent(UnityEngine.UI.Button);
                     if (UnityEngine.MonoBehaviour.op_Inequality(b, null)) {
                         b.onClick.AddListener(Bridge.fn.cacheBind(this, this.OnStart));
                     }
                 }
-                this.pops = System.Array.init(this.slots.Count, null, UnityEngine.Coroutine);
-                for (var i = 0; i < this.slots.Count; i = (i + 1) | 0) {
-                    if (UnityEngine.Component.op_Equality(this.slots.getItem(i), null)) {
-                        continue;
+                $t = Bridge.getEnumerator(this.slots);
+                try {
+                    while ($t.moveNext()) {
+                        var r = $t.Current;
+                        this.BindSlot(r);
                     }
-                    var b1 = this.slots.getItem(i).GetComponent(UnityEngine.UI.Button);
-                    var idx = { v : i };
-                    if (UnityEngine.MonoBehaviour.op_Inequality(b1, null)) {
-                        b1.onClick.AddListener((function ($me, idx) {
-                            return Bridge.fn.bind($me, function () {
-                                this.OnSlot(idx.v);
-                            });
-                        })(this, idx));
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
                     }
                 }
+                for (var i = 0; i < this.labItems.Count; i = (i + 1) | 0) {
+                    if (i >= this.labIsHeader.Count || !this.labIsHeader.getItem(i)) {
+                        this.BindSlot(this.labItems.getItem(i));
+                    }
+                }
+
+                this.inventoryContent = this.content;
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.tabInventory, null)) {
+                    this.tabInventory.onClick.AddListener(Bridge.fn.bind(this, function () {
+                        this.ShowTab(false);
+                    }));
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.tabLab, null)) {
+                    this.tabLab.onClick.AddListener(Bridge.fn.bind(this, function () {
+                        this.ShowTab(true);
+                    }));
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.selectFrame, null)) {
+                    this.selectFrame.gameObject.SetActive(false);
+                }
+                this.ApplyTab(this.startOnLab);
             },
             /*MelonAd.WeaponInventoryPLA.Awake end.*/
 
+            /*MelonAd.WeaponInventoryPLA.BindSlot start.*/
+            BindSlot: function (r) {
+if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#BindSlot", this ); }
+
+                if (UnityEngine.Component.op_Equality(r, null)) {
+                    return;
+                }
+                var b = r.GetComponent(UnityEngine.UI.Button);
+                if (UnityEngine.MonoBehaviour.op_Inequality(b, null)) {
+                    b.onClick.AddListener(Bridge.fn.bind(this, function () {
+                        this.OnSlot(r);
+                    }));
+                }
+            },
+            /*MelonAd.WeaponInventoryPLA.BindSlot end.*/
+
             /*MelonAd.WeaponInventoryPLA.OnSlot start.*/
-            OnSlot: function (i) {
+            OnSlot: function (r) {
 if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#OnSlot", this ); }
 
                 this.PlaySfx(this.selectSfx != null ? this.selectSfx : this.clickSfx, 1.0);
-                this.slots.getItem(i).SetAsLastSibling(); // draw the bouncing slot above its neighbours
-                if (this.pops[i] != null) {
-                    this.StopCoroutine$2(this.pops[i]);
+                r.SetAsLastSibling(); // draw the bouncing slot above its neighbours
+                this.Select(r);
+                var running = { };
+                if (this.pops.tryGetValue(r, running) && running.v != null) {
+                    this.StopCoroutine$2(running.v);
                 }
-                this.pops[i] = this.StartCoroutine$1(this.Pop(this.slots.getItem(i)));
+                this.pops.setItem(r, this.StartCoroutine$1(this.Pop(r)));
             },
             /*MelonAd.WeaponInventoryPLA.OnSlot end.*/
+
+            /*MelonAd.WeaponInventoryPLA.Select start.*/
+            /**
+             * Puts the white frame around the tapped slot's icon (the name label below stays outside).
+             *
+             * @instance
+             * @private
+             * @this MelonAd.WeaponInventoryPLA
+             * @memberof MelonAd.WeaponInventoryPLA
+             * @param   {UnityEngine.RectTransform}    r
+             * @return  {void}
+             */
+            Select: function (r) {
+if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#Select", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Equality(this.selectFrame, null) || UnityEngine.Component.op_Equality(r, null)) {
+                    return;
+                }
+                var f = this.selectFrame.rectTransform;
+                f.SetParent(r, false);
+                f.SetAsLastSibling();
+                f.anchorMin = pc.Vec2.ZERO.clone();
+                f.anchorMax = pc.Vec2.ONE.clone();
+                f.offsetMin = new pc.Vec2( -this.selectFrameOutset, this.nameHeight - this.selectFrameOutset );
+                f.offsetMax = new pc.Vec2( this.selectFrameOutset, this.selectFrameOutset );
+                f.localScale = new pc.Vec3( 1, 1, 1 );
+                this.selectFrame.gameObject.SetActive(true);
+            },
+            /*MelonAd.WeaponInventoryPLA.Select end.*/
+
+            /*MelonAd.WeaponInventoryPLA.ShowTab start.*/
+            ShowTab: function (lab) {
+if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#ShowTab", this ); }
+
+                this.PlaySfx(this.selectSfx != null ? this.selectSfx : this.clickSfx, 1.0);
+                if (lab === this.labOpen) {
+                    return;
+                }
+                this.ApplyTab(lab);
+                this.RefreshGridNow();
+            },
+            /*MelonAd.WeaponInventoryPLA.ShowTab end.*/
+
+            /*MelonAd.WeaponInventoryPLA.ApplyTab start.*/
+            /**
+             * Swaps the page shown in the shared scroll view and restyles the two tabs.
+             *
+             * @instance
+             * @private
+             * @this MelonAd.WeaponInventoryPLA
+             * @memberof MelonAd.WeaponInventoryPLA
+             * @param   {boolean}    lab
+             * @return  {void}
+             */
+            ApplyTab: function (lab) {
+if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#ApplyTab", this ); }
+
+                this.labOpen = lab && UnityEngine.Component.op_Inequality(this.labContent, null);
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.selectFrame, null)) {
+                    this.selectFrame.gameObject.SetActive(false);
+                } // selection belongs to the page left behind
+                if (UnityEngine.Component.op_Inequality(this.inventoryContent, null)) {
+                    this.inventoryContent.gameObject.SetActive(!this.labOpen);
+                }
+                if (UnityEngine.Component.op_Inequality(this.labContent, null)) {
+                    this.labContent.gameObject.SetActive(this.labOpen);
+                }
+                this.content = this.labOpen ? this.labContent : this.inventoryContent;
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.scroll, null)) {
+                    this.scroll.StopMovement();
+                    this.scroll.content = this.content;
+                }
+                if (UnityEngine.Component.op_Inequality(this.content, null)) {
+                    var p = this.content.anchoredPosition.$clone();
+                    p.y = 0.0;
+                    this.content.anchoredPosition = p.$clone();
+                }
+                this.StyleTab(this.tabInventoryBg, this.tabInventoryLabel, !this.labOpen);
+                this.StyleTab(this.tabLabBg, this.tabLabLabel, this.labOpen);
+                this.lastViewport = pc.Vec2.ZERO.clone();
+            },
+            /*MelonAd.WeaponInventoryPLA.ApplyTab end.*/
+
+            /*MelonAd.WeaponInventoryPLA.StyleTab start.*/
+            StyleTab: function (bg, label, on) {
+if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#StyleTab", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Inequality(bg, null) && this.tabOnSprite != null && this.tabOffSprite != null) {
+                    bg.sprite = on ? this.tabOnSprite : this.tabOffSprite;
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(label, null)) {
+                    label.color = on ? this.tabOnText.$clone() : this.tabOffText.$clone();
+                }
+            },
+            /*MelonAd.WeaponInventoryPLA.StyleTab end.*/
 
             /*MelonAd.WeaponInventoryPLA.PlaySfx start.*/
             PlaySfx: function (clip, pitch) {
@@ -4985,6 +5144,12 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#Update", this ); }
                     this.ApplyLayout(false);
                 }
 
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.selectFrame, null) && this.selectFrame.gameObject.activeSelf) {
+                    var fc = this.selectFrame.color.$clone();
+                    fc.a = 0.65 + 0.35 * Math.sin(UnityEngine.Time.time * 8.0);
+                    this.selectFrame.color = fc.$clone();
+                }
+
                 if (UnityEngine.Component.op_Inequality(this.startButton, null)) {
                     var p = 1.0 + 0.06 * Math.sin(UnityEngine.Time.time * 6.0);
                     this.startButton.localScale = new pc.Vec3( p, p, 1.0 );
@@ -5146,7 +5311,6 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#RefreshGridNow", this ); }
             LayoutGrid: function () {
 if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#LayoutGrid", this ); }
 
-                var $t;
                 if (UnityEngine.Component.op_Equality(this.viewport, null) || UnityEngine.Component.op_Equality(this.content, null)) {
                     return;
                 }
@@ -5155,33 +5319,89 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#LayoutGrid", this ); }
                     return;
                 }
                 this.lastViewport = vp.$clone();
-
-                var usable = vp.x - this.pad * 2.0;
-                var target = this.landscape ? this.targetCellLandscape : this.targetCell;
-                var cols = Math.max(this.minColumns, Math.min(Math.floor((usable + this.gap) / (target + this.gap)), this.maxColumns));
-                var cell = (usable - this.gap * (((cols - 1) | 0))) / cols;
-                var slotH = cell + this.nameHeight;
-                var rows = (Bridge.Int.div((((((this.slots.Count + cols) | 0) - 1) | 0)), cols)) | 0;
-
-                var h = this.pad * 2.0 + rows * slotH + UnityEngine.Mathf.Max(0, ((rows - 1) | 0)) * this.gap;
-                this.content.anchorMin = new pc.Vec2( 0.0, 1.0 );
-                this.content.anchorMax = new pc.Vec2( 1.0, 1.0 );
-                this.content.pivot = new pc.Vec2( 0.5, 1.0 );
-                this.content.sizeDelta = new pc.Vec2( 0.0, h );
-
-                for (var i = 0; i < this.slots.Count; i = (i + 1) | 0) {
-                    var r = this.slots.getItem(i);
-                    if (UnityEngine.Component.op_Equality(r, null)) {
-                        continue;
-                    }
-                    var c = i % cols, row = (Bridge.Int.div(i, cols)) | 0;
-                    r.anchorMin = ($t = new pc.Vec2( 0.0, 1.0 ), r.anchorMax = $t.$clone(), $t);
-                    r.pivot = new pc.Vec2( 0.5, 0.5 ); // centered so the tap bounce scales in place
-                    r.sizeDelta = new pc.Vec2( cell, slotH );
-                    r.anchoredPosition = new pc.Vec2( this.pad + c * (cell + this.gap) + cell * 0.5, -(this.pad + row * (slotH + this.gap) + slotH * 0.5) );
+                if (this.labOpen) {
+                    this.LayoutPage(this.labContent, this.labItems, this.labIsHeader, vp.x);
+                } else {
+                    this.LayoutPage(this.inventoryContent, this.slots, null, vp.x);
                 }
             },
             /*MelonAd.WeaponInventoryPLA.LayoutGrid end.*/
+
+            /*MelonAd.WeaponInventoryPLA.LayoutPage start.*/
+            /**
+             * Lays a page out top to bottom: header rows span the full width, the slots between two headers form a grid.
+             A section with just one more item than the column count (4 DNA in 3 columns) gets one row instead of two.
+             *
+             * @instance
+             * @private
+             * @this MelonAd.WeaponInventoryPLA
+             * @memberof MelonAd.WeaponInventoryPLA
+             * @param   {UnityEngine.RectTransform}            page        
+             * @param   {System.Collections.Generic.List$1}    items       
+             * @param   {System.Collections.Generic.List$1}    isHeader    
+             * @param   {number}                               width
+             * @return  {void}
+             */
+            LayoutPage: function (page, items, isHeader, width) {
+if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#LayoutPage", this ); }
+
+                var $t;
+                if (UnityEngine.Component.op_Equality(page, null)) {
+                    return;
+                }
+                var usable = width - this.pad * 2.0;
+                var target = this.landscape ? this.targetCellLandscape : this.targetCell;
+                var cols = Math.max(this.minColumns, Math.min(Math.floor((usable + this.gap) / (target + this.gap)), this.maxColumns));
+
+                var y = this.pad;
+                var i = 0;
+                while (i < items.Count) {
+                    if (isHeader != null && i < isHeader.Count && isHeader.getItem(i)) {
+                        var hr = items.getItem(i);
+                        if (UnityEngine.Component.op_Inequality(hr, null)) {
+                            hr.anchorMin = new pc.Vec2( 0.0, 1.0 );
+                            hr.anchorMax = new pc.Vec2( 1.0, 1.0 );
+                            hr.pivot = new pc.Vec2( 0.5, 1.0 );
+                            hr.offsetMin = new pc.Vec2( this.pad, 0.0 );
+                            hr.offsetMax = new pc.Vec2( -this.pad, 0.0 );
+                            hr.sizeDelta = new pc.Vec2( -this.pad * 2.0, this.sectionHeaderHeight );
+                            hr.anchoredPosition = new pc.Vec2( 0.0, -y );
+                        }
+                        y += this.sectionHeaderHeight + this.gap * 0.5;
+                        i = (i + 1) | 0;
+                        continue;
+                    }
+
+                    var start = i;
+                    while (i < items.Count && !(isHeader != null && i < isHeader.Count && isHeader.getItem(i))) {
+                        i = (i + 1) | 0;
+                    }
+                    var n = (i - start) | 0;
+                    var sc = n === ((cols + 1) | 0) ? n : cols;
+                    var cell = (usable - this.gap * (((sc - 1) | 0))) / sc;
+                    var slotH = cell + this.nameHeight;
+                    var rows = (Bridge.Int.div((((((n + sc) | 0) - 1) | 0)), sc)) | 0;
+                    for (var k = 0; k < n; k = (k + 1) | 0) {
+                        var r = items.getItem(((start + k) | 0));
+                        if (UnityEngine.Component.op_Equality(r, null)) {
+                            continue;
+                        }
+                        var c = k % sc, row = (Bridge.Int.div(k, sc)) | 0;
+                        r.anchorMin = ($t = new pc.Vec2( 0.0, 1.0 ), r.anchorMax = $t.$clone(), $t);
+                        r.pivot = new pc.Vec2( 0.5, 0.5 ); // centered so the tap bounce scales in place
+                        r.sizeDelta = new pc.Vec2( cell, slotH );
+                        r.anchoredPosition = new pc.Vec2( this.pad + c * (cell + this.gap) + cell * 0.5, -(y + row * (slotH + this.gap) + slotH * 0.5) );
+                    }
+                    y += rows * slotH + UnityEngine.Mathf.Max(0, ((rows - 1) | 0)) * this.gap + this.gap;
+                }
+
+                var h = y - this.gap + this.pad;
+                page.anchorMin = new pc.Vec2( 0.0, 1.0 );
+                page.anchorMax = new pc.Vec2( 1.0, 1.0 );
+                page.pivot = new pc.Vec2( 0.5, 1.0 );
+                page.sizeDelta = new pc.Vec2( 0.0, h );
+            },
+            /*MelonAd.WeaponInventoryPLA.LayoutPage end.*/
 
             /*MelonAd.WeaponInventoryPLA.FitBackground start.*/
             /**
@@ -5706,7 +5926,7 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#OnStart", this ); }
     /*MelonAd.UIController+Popup end.*/
 
     /*MelonAd.WeaponInventoryPLA start.*/
-    $m("MelonAd.WeaponInventoryPLA", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Anim","t":8,"pi":[{"n":"dur","pt":$n[0].Single,"ps":0},{"n":"step","pt":Function,"ps":1}],"sn":"Anim","rt":$n[1].IEnumerator,"p":[$n[0].Single,Function]},{"a":1,"n":"ApplyLayout","t":8,"pi":[{"n":"force","pt":$n[0].Boolean,"ps":0}],"sn":"ApplyLayout","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"ApplySafeArea","t":8,"sn":"ApplySafeArea","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"CreateSafeRoot","t":8,"sn":"CreateSafeRoot","rt":$n[0].Void},{"a":1,"n":"EndTimer","t":8,"sn":"EndTimer","rt":$n[1].IEnumerator},{"a":1,"n":"FitBackground","t":8,"sn":"FitBackground","rt":$n[0].Void},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"LayoutGrid","t":8,"sn":"LayoutGrid","rt":$n[0].Void},{"a":1,"n":"OnSlot","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"OnSlot","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"OnStart","t":8,"sn":"OnStart","rt":$n[0].Void},{"a":1,"n":"Place","is":true,"t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0},{"n":"anchor","pt":$n[3].Vector2,"ps":1},{"n":"size","pt":$n[3].Vector2,"ps":2}],"sn":"Place","rt":$n[0].Void,"p":[$n[3].RectTransform,$n[3].Vector2,$n[3].Vector2]},{"a":2,"n":"PlaySfx","t":8,"pi":[{"n":"clip","pt":$n[3].AudioClip,"ps":0},{"n":"pitch","pt":$n[0].Single,"ps":1}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[3].AudioClip,$n[0].Single]},{"a":1,"n":"Pop","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"Pop","rt":$n[1].IEnumerator,"p":[$n[3].RectTransform]},{"a":1,"n":"RefreshGridNow","t":8,"sn":"RefreshGridNow","rt":$n[0].Void},{"a":1,"n":"ScrollHint","t":8,"sn":"ScrollHint","rt":$n[1].IEnumerator},{"a":1,"n":"SetContentY","t":8,"pi":[{"n":"y","pt":$n[0].Single,"ps":0}],"sn":"SetContentY","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetHandAlpha","t":8,"pi":[{"n":"a","pt":$n[0].Single,"ps":0}],"sn":"SetHandAlpha","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetHandScale","t":8,"pi":[{"n":"s","pt":$n[0].Single,"ps":0}],"sn":"SetHandScale","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetRect","is":true,"t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0},{"n":"aMin","pt":$n[3].Vector2,"ps":1},{"n":"aMax","pt":$n[3].Vector2,"ps":2},{"n":"offMin","pt":$n[3].Vector2,"ps":3},{"n":"offMax","pt":$n[3].Vector2,"ps":4}],"sn":"SetRect","rt":$n[0].Void,"p":[$n[3].RectTransform,$n[3].Vector2,$n[3].Vector2,$n[3].Vector2,$n[3].Vector2]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 1, "Weapon Inventory")],"a":2,"n":"BGM","t":4,"rt":$n[3].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("Background", 0, "Weapon Inventory")],"a":2,"n":"BGTexture","t":4,"rt":$n[3].Texture2D,"sn":"BGTexture"},{"at":[new UnityEngine.TooltipAttribute("Seconds from game start until the store opens automatically. 0 = off."),new UnityEngine.LunaPlaygroundFieldAttribute("End Time (s, 0 = off)", 2, "Weapon Inventory", false, null)],"a":2,"n":"EndTime","t":4,"rt":$n[0].Single,"sn":"EndTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"background","t":4,"rt":$n[2].RawImage,"sn":"background"},{"a":2,"n":"bgmSource","t":4,"rt":$n[3].AudioSource,"sn":"bgmSource"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"bgmVolume","t":4,"rt":$n[0].Single,"sn":"bgmVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("START button.")],"a":2,"n":"clickSfx","t":4,"rt":$n[3].AudioClip,"sn":"clickSfx"},{"a":2,"n":"content","t":4,"rt":$n[3].RectTransform,"sn":"content"},{"a":2,"n":"ctaArea","t":4,"rt":$n[3].RectTransform,"sn":"ctaArea"},{"a":2,"n":"gap","t":4,"rt":$n[0].Single,"sn":"gap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Hand tutorial (swipe hint)")],"a":2,"n":"hand","t":4,"rt":$n[3].RectTransform,"sn":"hand"},{"a":2,"n":"handImage","t":4,"rt":$n[2].Image,"sn":"handImage"},{"at":[new UnityEngine.TooltipAttribute("true: finger swipes up (list scrolls to the items below). Auto-flips at the end of the list.")],"a":2,"n":"handSwipeUp","t":4,"rt":$n[0].Boolean,"sn":"handSwipeUp","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"header","t":4,"rt":$n[3].RectTransform,"sn":"header"},{"a":2,"n":"headerCount","t":4,"rt":$n[6].TMP_Text,"sn":"headerCount"},{"a":2,"n":"headerTitle","t":4,"rt":$n[6].TMP_Text,"sn":"headerTitle"},{"a":1,"n":"hintAborted","t":4,"rt":$n[0].Boolean,"sn":"hintAborted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Seconds before the first hint.")],"a":2,"n":"hintDelay","t":4,"rt":$n[0].Single,"sn":"hintDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hintDistance","t":4,"rt":$n[0].Single,"sn":"hintDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds without touch before the hint shows again.")],"a":2,"n":"idleRepeat","t":4,"rt":$n[0].Single,"sn":"idleRepeat","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"inventoryPanel","t":4,"rt":$n[3].RectTransform,"sn":"inventoryPanel"},{"a":1,"n":"landscape","t":4,"rt":$n[0].Boolean,"sn":"landscape","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"lastScreen","t":4,"rt":$n[3].Vector2,"sn":"lastScreen"},{"a":1,"n":"lastTouchTime","t":4,"rt":$n[0].Single,"sn":"lastTouchTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lastViewport","t":4,"rt":$n[3].Vector2,"sn":"lastViewport"},{"at":[new UnityEngine.TooltipAttribute("Pause between two hint loops while the player stays idle.")],"a":2,"n":"loopPause","t":4,"rt":$n[0].Single,"sn":"loopPause","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"maxColumns","t":4,"rt":$n[0].Int32,"sn":"maxColumns","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"minBottomLandscape","t":4,"rt":$n[0].Single,"sn":"minBottomLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minBottomPortrait","t":4,"rt":$n[0].Single,"sn":"minBottomPortrait","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minColumns","t":4,"rt":$n[0].Int32,"sn":"minColumns","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"minSideLandscape","t":4,"rt":$n[0].Single,"sn":"minSideLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minTopPortrait","t":4,"rt":$n[0].Single,"sn":"minTopPortrait","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"nameHeight","t":4,"rt":$n[0].Single,"sn":"nameHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"nextSfx","t":4,"rt":$n[0].Int32,"sn":"nextSfx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"pad","t":4,"rt":$n[0].Single,"sn":"pad","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"pops","t":4,"rt":System.Array.type(UnityEngine.Coroutine),"sn":"pops"},{"at":[new UnityEngine.HeaderAttribute("Safe area (notch / home bar), canvas units"),new UnityEngine.TooltipAttribute("Parent of InventoryPanel + CtaArea. Created at runtime if empty.")],"a":2,"n":"safeRoot","t":4,"rt":$n[3].RectTransform,"sn":"safeRoot"},{"at":[new UnityEngine.HeaderAttribute("Refs")],"a":2,"n":"scaler","t":4,"rt":$n[2].CanvasScaler,"sn":"scaler"},{"a":2,"n":"scroll","t":4,"rt":$n[2].ScrollRect,"sn":"scroll"},{"at":[new UnityEngine.TooltipAttribute("One select sound shared by every weapon slot.")],"a":2,"n":"selectSfx","t":4,"rt":$n[3].AudioClip,"sn":"selectSfx"},{"at":[new UnityEngine.HeaderAttribute("Sound"),new UnityEngine.TooltipAttribute("Pool of sources so overlapping SFX keep their own pitch.")],"a":2,"n":"sfxSources","t":4,"rt":$n[4].List$1(UnityEngine.AudioSource),"sn":"sfxSources"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"sfxVolume","t":4,"rt":$n[0].Single,"sn":"sfxVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"slots","t":4,"rt":$n[4].List$1(UnityEngine.RectTransform),"sn":"slots"},{"a":2,"n":"startButton","t":4,"rt":$n[3].RectTransform,"sn":"startButton"},{"a":2,"n":"startLabel","t":4,"rt":$n[6].TMP_Text,"sn":"startLabel"},{"at":[new UnityEngine.HeaderAttribute("Grid")],"a":2,"n":"targetCell","t":4,"rt":$n[0].Single,"sn":"targetCell","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Smaller cells in landscape so 4-5 columns fit (the panel is short there).")],"a":2,"n":"targetCellLandscape","t":4,"rt":$n[0].Single,"sn":"targetCellLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"title","t":4,"rt":$n[6].TMP_Text,"sn":"title"},{"a":2,"n":"viewport","t":4,"rt":$n[3].RectTransform,"sn":"viewport"}]}; }, $n);
+    $m("MelonAd.WeaponInventoryPLA", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Anim","t":8,"pi":[{"n":"dur","pt":$n[0].Single,"ps":0},{"n":"step","pt":Function,"ps":1}],"sn":"Anim","rt":$n[1].IEnumerator,"p":[$n[0].Single,Function]},{"a":1,"n":"ApplyLayout","t":8,"pi":[{"n":"force","pt":$n[0].Boolean,"ps":0}],"sn":"ApplyLayout","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"ApplySafeArea","t":8,"sn":"ApplySafeArea","rt":$n[0].Void},{"a":1,"n":"ApplyTab","t":8,"pi":[{"n":"lab","pt":$n[0].Boolean,"ps":0}],"sn":"ApplyTab","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"BindSlot","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"BindSlot","rt":$n[0].Void,"p":[$n[3].RectTransform]},{"a":1,"n":"CreateSafeRoot","t":8,"sn":"CreateSafeRoot","rt":$n[0].Void},{"a":1,"n":"EndTimer","t":8,"sn":"EndTimer","rt":$n[1].IEnumerator},{"a":1,"n":"FitBackground","t":8,"sn":"FitBackground","rt":$n[0].Void},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"LayoutGrid","t":8,"sn":"LayoutGrid","rt":$n[0].Void},{"a":1,"n":"LayoutPage","t":8,"pi":[{"n":"page","pt":$n[3].RectTransform,"ps":0},{"n":"items","pt":$n[4].List$1(UnityEngine.RectTransform),"ps":1},{"n":"isHeader","pt":$n[4].List$1(System.Boolean),"ps":2},{"n":"width","pt":$n[0].Single,"ps":3}],"sn":"LayoutPage","rt":$n[0].Void,"p":[$n[3].RectTransform,$n[4].List$1(UnityEngine.RectTransform),$n[4].List$1(System.Boolean),$n[0].Single]},{"a":1,"n":"OnSlot","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"OnSlot","rt":$n[0].Void,"p":[$n[3].RectTransform]},{"a":1,"n":"OnStart","t":8,"sn":"OnStart","rt":$n[0].Void},{"a":1,"n":"Place","is":true,"t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0},{"n":"anchor","pt":$n[3].Vector2,"ps":1},{"n":"size","pt":$n[3].Vector2,"ps":2}],"sn":"Place","rt":$n[0].Void,"p":[$n[3].RectTransform,$n[3].Vector2,$n[3].Vector2]},{"a":2,"n":"PlaySfx","t":8,"pi":[{"n":"clip","pt":$n[3].AudioClip,"ps":0},{"n":"pitch","pt":$n[0].Single,"ps":1}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[3].AudioClip,$n[0].Single]},{"a":1,"n":"Pop","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"Pop","rt":$n[1].IEnumerator,"p":[$n[3].RectTransform]},{"a":1,"n":"RefreshGridNow","t":8,"sn":"RefreshGridNow","rt":$n[0].Void},{"a":1,"n":"ScrollHint","t":8,"sn":"ScrollHint","rt":$n[1].IEnumerator},{"a":1,"n":"Select","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"Select","rt":$n[0].Void,"p":[$n[3].RectTransform]},{"a":1,"n":"SetContentY","t":8,"pi":[{"n":"y","pt":$n[0].Single,"ps":0}],"sn":"SetContentY","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetHandAlpha","t":8,"pi":[{"n":"a","pt":$n[0].Single,"ps":0}],"sn":"SetHandAlpha","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetHandScale","t":8,"pi":[{"n":"s","pt":$n[0].Single,"ps":0}],"sn":"SetHandScale","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetRect","is":true,"t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0},{"n":"aMin","pt":$n[3].Vector2,"ps":1},{"n":"aMax","pt":$n[3].Vector2,"ps":2},{"n":"offMin","pt":$n[3].Vector2,"ps":3},{"n":"offMax","pt":$n[3].Vector2,"ps":4}],"sn":"SetRect","rt":$n[0].Void,"p":[$n[3].RectTransform,$n[3].Vector2,$n[3].Vector2,$n[3].Vector2,$n[3].Vector2]},{"a":1,"n":"ShowTab","t":8,"pi":[{"n":"lab","pt":$n[0].Boolean,"ps":0}],"sn":"ShowTab","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StyleTab","t":8,"pi":[{"n":"bg","pt":$n[2].Image,"ps":0},{"n":"label","pt":$n[6].TMP_Text,"ps":1},{"n":"on","pt":$n[0].Boolean,"ps":2}],"sn":"StyleTab","rt":$n[0].Void,"p":[$n[2].Image,$n[6].TMP_Text,$n[0].Boolean]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 1, "Weapon Inventory")],"a":2,"n":"BGM","t":4,"rt":$n[3].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("Background", 0, "Weapon Inventory")],"a":2,"n":"BGTexture","t":4,"rt":$n[3].Texture2D,"sn":"BGTexture"},{"at":[new UnityEngine.TooltipAttribute("Seconds from game start until the store opens automatically. 0 = off."),new UnityEngine.LunaPlaygroundFieldAttribute("End Time (s, 0 = off)", 2, "Weapon Inventory", false, null)],"a":2,"n":"EndTime","t":4,"rt":$n[0].Single,"sn":"EndTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"background","t":4,"rt":$n[2].RawImage,"sn":"background"},{"a":2,"n":"bgmSource","t":4,"rt":$n[3].AudioSource,"sn":"bgmSource"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"bgmVolume","t":4,"rt":$n[0].Single,"sn":"bgmVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("START button.")],"a":2,"n":"clickSfx","t":4,"rt":$n[3].AudioClip,"sn":"clickSfx"},{"at":[new UnityEngine.TooltipAttribute("Active page content (inventory at start).")],"a":2,"n":"content","t":4,"rt":$n[3].RectTransform,"sn":"content"},{"a":2,"n":"ctaArea","t":4,"rt":$n[3].RectTransform,"sn":"ctaArea"},{"a":2,"n":"gap","t":4,"rt":$n[0].Single,"sn":"gap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Hand tutorial (swipe hint)")],"a":2,"n":"hand","t":4,"rt":$n[3].RectTransform,"sn":"hand"},{"a":2,"n":"handImage","t":4,"rt":$n[2].Image,"sn":"handImage"},{"at":[new UnityEngine.TooltipAttribute("true: finger swipes up (list scrolls to the items below). Auto-flips at the end of the list.")],"a":2,"n":"handSwipeUp","t":4,"rt":$n[0].Boolean,"sn":"handSwipeUp","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"header","t":4,"rt":$n[3].RectTransform,"sn":"header"},{"a":1,"n":"hintAborted","t":4,"rt":$n[0].Boolean,"sn":"hintAborted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Seconds before the first hint.")],"a":2,"n":"hintDelay","t":4,"rt":$n[0].Single,"sn":"hintDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hintDistance","t":4,"rt":$n[0].Single,"sn":"hintDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds without touch before the hint shows again.")],"a":2,"n":"idleRepeat","t":4,"rt":$n[0].Single,"sn":"idleRepeat","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"inventoryContent","t":4,"rt":$n[3].RectTransform,"sn":"inventoryContent"},{"a":2,"n":"inventoryPanel","t":4,"rt":$n[3].RectTransform,"sn":"inventoryPanel"},{"at":[new UnityEngine.HeaderAttribute("Laboratory page")],"a":2,"n":"labContent","t":4,"rt":$n[3].RectTransform,"sn":"labContent"},{"at":[new UnityEngine.TooltipAttribute("Same order as labItems: true = full-width section header row.")],"a":2,"n":"labIsHeader","t":4,"rt":$n[4].List$1(System.Boolean),"sn":"labIsHeader"},{"at":[new UnityEngine.TooltipAttribute("Lab page children in order: section headers and item slots.")],"a":2,"n":"labItems","t":4,"rt":$n[4].List$1(UnityEngine.RectTransform),"sn":"labItems"},{"a":1,"n":"labOpen","t":4,"rt":$n[0].Boolean,"sn":"labOpen","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"landscape","t":4,"rt":$n[0].Boolean,"sn":"landscape","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"lastScreen","t":4,"rt":$n[3].Vector2,"sn":"lastScreen"},{"a":1,"n":"lastTouchTime","t":4,"rt":$n[0].Single,"sn":"lastTouchTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lastViewport","t":4,"rt":$n[3].Vector2,"sn":"lastViewport"},{"at":[new UnityEngine.TooltipAttribute("Pause between two hint loops while the player stays idle.")],"a":2,"n":"loopPause","t":4,"rt":$n[0].Single,"sn":"loopPause","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"maxColumns","t":4,"rt":$n[0].Int32,"sn":"maxColumns","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"minBottomLandscape","t":4,"rt":$n[0].Single,"sn":"minBottomLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minBottomPortrait","t":4,"rt":$n[0].Single,"sn":"minBottomPortrait","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minColumns","t":4,"rt":$n[0].Int32,"sn":"minColumns","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"minSideLandscape","t":4,"rt":$n[0].Single,"sn":"minSideLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minTopPortrait","t":4,"rt":$n[0].Single,"sn":"minTopPortrait","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"nameHeight","t":4,"rt":$n[0].Single,"sn":"nameHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"nextSfx","t":4,"rt":$n[0].Int32,"sn":"nextSfx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"pad","t":4,"rt":$n[0].Single,"sn":"pad","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"pops","t":4,"rt":$n[4].Dictionary$2(UnityEngine.RectTransform,UnityEngine.Coroutine),"sn":"pops","ro":true},{"at":[new UnityEngine.HeaderAttribute("Safe area (notch / home bar), canvas units"),new UnityEngine.TooltipAttribute("Parent of InventoryPanel + CtaArea. Created at runtime if empty.")],"a":2,"n":"safeRoot","t":4,"rt":$n[3].RectTransform,"sn":"safeRoot"},{"at":[new UnityEngine.HeaderAttribute("Refs")],"a":2,"n":"scaler","t":4,"rt":$n[2].CanvasScaler,"sn":"scaler"},{"a":2,"n":"scroll","t":4,"rt":$n[2].ScrollRect,"sn":"scroll"},{"a":2,"n":"sectionHeaderHeight","t":4,"rt":$n[0].Single,"sn":"sectionHeaderHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Selection"),new UnityEngine.TooltipAttribute("White frame moved onto the last tapped slot (pulses).")],"a":2,"n":"selectFrame","t":4,"rt":$n[2].Image,"sn":"selectFrame"},{"a":2,"n":"selectFrameOutset","t":4,"rt":$n[0].Single,"sn":"selectFrameOutset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("One select sound shared by every weapon slot.")],"a":2,"n":"selectSfx","t":4,"rt":$n[3].AudioClip,"sn":"selectSfx"},{"at":[new UnityEngine.HeaderAttribute("Sound"),new UnityEngine.TooltipAttribute("Pool of sources so overlapping SFX keep their own pitch.")],"a":2,"n":"sfxSources","t":4,"rt":$n[4].List$1(UnityEngine.AudioSource),"sn":"sfxSources"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"sfxVolume","t":4,"rt":$n[0].Single,"sn":"sfxVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"slots","t":4,"rt":$n[4].List$1(UnityEngine.RectTransform),"sn":"slots"},{"a":2,"n":"startButton","t":4,"rt":$n[3].RectTransform,"sn":"startButton"},{"a":2,"n":"startLabel","t":4,"rt":$n[6].TMP_Text,"sn":"startLabel"},{"at":[new UnityEngine.TooltipAttribute("Page shown when the playable starts.")],"a":2,"n":"startOnLab","t":4,"rt":$n[0].Boolean,"sn":"startOnLab","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("Tabs")],"a":2,"n":"tabInventory","t":4,"rt":$n[2].Button,"sn":"tabInventory"},{"a":2,"n":"tabInventoryBg","t":4,"rt":$n[2].Image,"sn":"tabInventoryBg"},{"a":2,"n":"tabInventoryLabel","t":4,"rt":$n[6].TMP_Text,"sn":"tabInventoryLabel"},{"a":2,"n":"tabLab","t":4,"rt":$n[2].Button,"sn":"tabLab"},{"a":2,"n":"tabLabBg","t":4,"rt":$n[2].Image,"sn":"tabLabBg"},{"a":2,"n":"tabLabLabel","t":4,"rt":$n[6].TMP_Text,"sn":"tabLabLabel"},{"a":2,"n":"tabOffSprite","t":4,"rt":$n[3].Sprite,"sn":"tabOffSprite"},{"a":2,"n":"tabOffText","t":4,"rt":$n[3].Color,"sn":"tabOffText"},{"a":2,"n":"tabOnSprite","t":4,"rt":$n[3].Sprite,"sn":"tabOnSprite"},{"a":2,"n":"tabOnText","t":4,"rt":$n[3].Color,"sn":"tabOnText"},{"at":[new UnityEngine.HeaderAttribute("Grid")],"a":2,"n":"targetCell","t":4,"rt":$n[0].Single,"sn":"targetCell","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Smaller cells in landscape so 4-5 columns fit (the panel is short there).")],"a":2,"n":"targetCellLandscape","t":4,"rt":$n[0].Single,"sn":"targetCellLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"title","t":4,"rt":$n[6].TMP_Text,"sn":"title"},{"a":2,"n":"viewport","t":4,"rt":$n[3].RectTransform,"sn":"viewport"}]}; }, $n);
     /*MelonAd.WeaponInventoryPLA end.*/
 
     }});
