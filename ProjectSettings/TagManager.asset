@@ -8,19 +8,19 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Thumbnail
   - Water
   - UI
-  - Man
+  - Lights2D
   - World
-  - Flame
-  - Bullet
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - RagdollPart
+  - EnemyPart
+  - Debris
+  - Tile
+  - Bomb
+  - Projectile
+  - Weapon
+  - MonsterPart
   - 
   - 
   - 
@@ -40,6 +40,12 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Rope
+    uniqueID: 894672103
+    locked: 0
+  - name: UI
+    uniqueID: 1426195921
     locked: 0
   m_RenderingLayers:
   - Default
