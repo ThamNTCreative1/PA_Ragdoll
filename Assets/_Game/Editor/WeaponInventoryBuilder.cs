@@ -28,6 +28,8 @@ namespace MelonAd.EditorTools
         const string HandPath = Root + "Art/Sprites/finger.png";
         const int SfxPool = 4;
         const string ScenePath = Root + "Scenes/Main_WeaponInventory.unity";
+        const string EndcardLogoPath = Root + "Art/Endcard/endcard_logo.png";
+        const string EndcardGameName = "Playground Sandbox: Forest";
 
         // in-game order (VuKhi_TongHop): icon file name, display name
         static readonly string[,] Items =
@@ -343,6 +345,8 @@ namespace MelonAd.EditorTools
             ctrl.hand = hand;
             ctrl.handImage = handImg;
 
+            BuildEndcard(canvasGo.transform, ctrl, font, outlineDark, outlineGreen, btnSp);
+
             // safe frame (notch / home bar): inventory + CTA live inside, background stays full screen
             RectTransform safe = NewUI("SafeArea", canvasGo.transform);
             safe.SetSiblingIndex(panel.GetSiblingIndex());
@@ -369,6 +373,83 @@ namespace MelonAd.EditorTools
             Debug.Log("[WeaponInventoryBuilder] Built " + ScenePath);
         }
 
+        /// <summary>Adds the endcard to the scene that is open now (no full rebuild): logo, game name, green PLAY.</summary>
+        [MenuItem("Game/Weapon Inventory/Add Endcard To Open Scene")]
+        public static void AddEndcardToOpenScene()
+        {
+            var ctrl = Object.FindFirstObjectByType<WeaponInventoryPLA>();
+            Canvas canvas = ctrl != null && ctrl.scaler != null ? ctrl.scaler.GetComponent<Canvas>() : null;
+            if (ctrl == null || canvas == null)
+            {
+                Debug.LogError("[WeaponInventoryBuilder] Open Main_WeaponInventory first (WeaponInventoryPLA + its canvas not found).");
+                return;
+            }
+            if (ctrl.endcard != null) Object.DestroyImmediate(ctrl.endcard.gameObject);
+            SetupSprite(EndcardLogoPath, Vector4.zero);
+            TMP_FontAsset font = EnsureTmpFont();
+            Material outlineDark = EnsureOutlineMaterial(font, TmpOutlineDarkPath, new Color32(10, 11, 14, 255), 0.3f);
+            Material outlineGreen = EnsureOutlineMaterial(font, TmpOutlineGreenPath, new Color32(16, 60, 12, 255), 0.3f);
+            BuildEndcard(canvas.transform, ctrl, font, outlineDark, outlineGreen, LoadSprite(UIDir + "ui_btn_green.png"));
+            EditorUtility.SetDirty(ctrl);
+            EditorSceneManager.MarkSceneDirty(ctrl.gameObject.scene);
+            EditorSceneManager.SaveScene(ctrl.gameObject.scene);
+            Debug.Log("[WeaponInventoryBuilder] Endcard added to " + ctrl.gameObject.scene.path);
+        }
+
+        /// <summary>Endcard: full-screen dark backdrop, logo, game name, green PLAY (same style as START). Hidden at
+        /// start; WeaponInventoryPLA shows it when START is pressed, PLAY ends the game and opens the store.</summary>
+        static void BuildEndcard(Transform canvas, WeaponInventoryPLA ctrl, TMP_FontAsset font, Material outlineDark,
+            Material outlineGreen, Sprite btnSp)
+        {
+            RectTransform root = NewUI("Endcard", canvas);
+            Stretch(root);
+            var group = root.gameObject.AddComponent<CanvasGroup>();
+            var dim = root.gameObject.AddComponent<Image>();
+            dim.color = new Color(0.04f, 0.05f, 0.07f, 0.94f);
+            dim.raycastTarget = true; // blocks the inventory underneath
+
+            RectTransform logo = NewUI("Logo", root);
+            var logoImg = logo.gameObject.AddComponent<Image>();
+            logoImg.sprite = LoadSprite(EndcardLogoPath);
+            logoImg.preserveAspect = true;
+            logoImg.raycastTarget = false;
+            logo.anchorMin = logo.anchorMax = new Vector2(0.5f, 0.64f);
+            logo.sizeDelta = new Vector2(560f, 560f);
+
+            TMP_Text name = NewText("GameName", root, font, EndcardGameName, 76, Color.white, TextAlignmentOptions.Center);
+            name.fontSharedMaterial = outlineDark;
+            name.textWrappingMode = TextWrappingModes.Normal;
+            name.raycastTarget = false;
+            SetRect(name.rectTransform, new Vector2(0.06f, 0.4f), new Vector2(0.94f, 0.5f), Vector2.zero, Vector2.zero);
+
+            RectTransform btn = NewUI("PlayButton", root);
+            var btnImg = btn.gameObject.AddComponent<Image>();
+            btnImg.sprite = btnSp;
+            btnImg.type = Image.Type.Sliced;
+            btnImg.pixelsPerUnitMultiplier = 0.15f;
+            var button = btn.gameObject.AddComponent<Button>();
+            button.targetGraphic = btnImg;
+            button.navigation = new Navigation { mode = Navigation.Mode.None };
+            var colors = button.colors;
+            colors.pressedColor = new Color(0.8f, 0.8f, 0.8f, 1f);
+            button.colors = colors;
+            btn.anchorMin = btn.anchorMax = new Vector2(0.5f, 0.24f);
+            btn.sizeDelta = new Vector2(560f, 160f);
+            TMP_Text label = NewText("Label", btn, font, "PLAY", 80, Color.white, TextAlignmentOptions.Center);
+            Stretch(label.rectTransform, new Vector2(0f, 14f), new Vector2(0f, 0f));
+            label.fontSharedMaterial = outlineGreen;
+
+            root.SetAsLastSibling();
+            root.gameObject.SetActive(false);
+
+            ctrl.endcard = root;
+            ctrl.endcardGroup = group;
+            ctrl.endcardLogo = logo;
+            ctrl.endcardTitle = name;
+            ctrl.endcardButton = btn;
+            ctrl.endcardButtonLabel = label;
+        }
+
         static void SetBuildScene()
         {
             var list = new List<EditorBuildSettingsScene> { new EditorBuildSettingsScene(ScenePath, true) };
@@ -391,6 +472,7 @@ namespace MelonAd.EditorTools
             SetupSprite(UIDir + "ui_header.png", new Vector4(4, 4, 4, 4));
             SetupSprite(UIDir + "ui_slot_frame.png", new Vector4(4, 4, 4, 4));
             SetupSprite(UIDir + "ui_btn_green.png", new Vector4(5, 7, 5, 6));
+            SetupSprite(EndcardLogoPath, Vector4.zero);
 
             var bgImp = (TextureImporter)AssetImporter.GetAtPath(UIDir + "bg_default.png");
             bgImp.textureType = TextureImporterType.Default;

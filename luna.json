@@ -20618,7 +20618,7 @@
                     },
                     {
                         "name": "InsertNewLine",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SaveWordWrappingState",
@@ -20626,7 +20626,7 @@
                     },
                     {
                         "name": "RestoreWordWrappingState",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SaveGlyphVertexInfo",
@@ -27800,6 +27800,14 @@
                     },
                     {
                         "name": "Select",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEndcardPlay",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LayoutEndcard",
                         "excluded": false
                     }
                 ]

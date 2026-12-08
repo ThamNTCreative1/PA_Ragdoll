@@ -65,6 +65,14 @@ namespace MelonAd
         public TMP_Text startLabel;
         public AudioSource bgmSource;
 
+        [Header("Endcard (shown by START: logo + game name + green PLAY -> end game + store)")]
+        public RectTransform endcard;
+        public RectTransform endcardLogo;
+        public TMP_Text endcardTitle;
+        public RectTransform endcardButton;
+        public TMP_Text endcardButtonLabel;
+        public CanvasGroup endcardGroup;
+
         [Header("Safe area (notch / home bar), canvas units")]
         [Tooltip("Parent of InventoryPanel + CtaArea. Created at runtime if empty.")]
         public RectTransform safeRoot;
@@ -123,6 +131,12 @@ namespace MelonAd
                 Button b = startButton.GetComponent<Button>();
                 if (b != null) b.onClick.AddListener(OnStart);
             }
+            if (endcardButton != null)
+            {
+                Button eb = endcardButton.GetComponent<Button>();
+                if (eb != null) eb.onClick.AddListener(OnEndcardPlay);
+            }
+            if (endcard != null) endcard.gameObject.SetActive(false);
             foreach (RectTransform r in slots) BindSlot(r);
             for (int i = 0; i < labItems.Count; i++)
                 if (i >= labIsHeader.Count || !labIsHeader[i]) BindSlot(labItems[i]);
@@ -287,6 +301,16 @@ namespace MelonAd
                 float p = 1f + 0.06f * Mathf.Sin(Time.time * 6f);
                 startButton.localScale = new Vector3(p, p, 1f);
             }
+
+            if (endcardShown)
+            {
+                if (endcardGroup != null) endcardGroup.alpha = Mathf.Clamp01((Time.time - endcardShownAt) / 0.25f);
+                if (endcardButton != null)
+                {
+                    float q = 1f + 0.06f * Mathf.Sin(Time.time * 6f);
+                    endcardButton.localScale = new Vector3(q, q, 1f);
+                }
+            }
         }
 
         void LateUpdate()
@@ -389,6 +413,7 @@ namespace MelonAd
 
             FitBackground();
             RefreshGridNow();
+            if (endcardShown) LayoutEndcard();
         }
 
         /// <summary>
@@ -592,11 +617,65 @@ namespace MelonAd
             handImage.color = c;
         }
 
+        bool endcardShown;
+        float endcardShownAt;
+
+        /// <summary>START: shows the endcard (logo + game name + green PLAY). Without an endcard in the scene it
+        /// falls back to the old behaviour (end game + store at once).</summary>
         void OnStart()
         {
             PlaySfx(clickSfx, 1f);
+            if (endcard == null)
+            {
+                OnEndcardPlay();
+                return;
+            }
+            if (endcardShown) return;
+            endcardShown = true;
+            endcardShownAt = Time.time;
+            if (hand != null) hand.gameObject.SetActive(false);
+            hintAborted = true;
+            endcard.SetAsLastSibling();
+            endcard.gameObject.SetActive(true);
+            if (endcardGroup != null) endcardGroup.alpha = 0f;
+            LayoutEndcard();
+        }
+
+        /// <summary>Endcard PLAY: the game ends, then the store opens.</summary>
+        void OnEndcardPlay()
+        {
+            if (endcardShown) PlaySfx(clickSfx, 1f);
             LunaBridge.GameEnded();
             LunaBridge.InstallFullGame();
+        }
+
+        /// <summary>Logo on top, game name under it, PLAY at the bottom; sizes per orientation.</summary>
+        void LayoutEndcard()
+        {
+            if (endcard == null) return;
+            SetRect(endcard, Vector2.zero, Vector2.one, Vector2.zero, Vector2.zero);
+            if (landscape)
+            {
+                Place(endcardLogo, new Vector2(0.5f, 0.66f), new Vector2(380f, 380f));
+                if (endcardTitle != null)
+                {
+                    SetRect(endcardTitle.rectTransform, new Vector2(0.1f, 0.3f), new Vector2(0.9f, 0.42f), Vector2.zero, Vector2.zero);
+                    endcardTitle.fontSize = 70;
+                }
+                Place(endcardButton, new Vector2(0.5f, 0.17f), new Vector2(420f, 140f));
+                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 70;
+            }
+            else
+            {
+                Place(endcardLogo, new Vector2(0.5f, 0.64f), new Vector2(560f, 560f));
+                if (endcardTitle != null)
+                {
+                    SetRect(endcardTitle.rectTransform, new Vector2(0.06f, 0.4f), new Vector2(0.94f, 0.5f), Vector2.zero, Vector2.zero);
+                    endcardTitle.fontSize = 76;
+                }
+                Place(endcardButton, new Vector2(0.5f, 0.24f), new Vector2(560f, 160f));
+                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 80;
+            }
         }
 
         static void SetRect(RectTransform r, Vector2 aMin, Vector2 aMax, Vector2 offMin, Vector2 offMax)
