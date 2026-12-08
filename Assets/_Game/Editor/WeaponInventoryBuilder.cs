@@ -328,6 +328,48 @@ namespace MelonAd.EditorTools
             ctrl.ctaArea = cta;
             ctrl.title = title;
             ctrl.startButton = btn;
+            var logo = AssetDatabase.LoadAssetAtPath<Texture2D>(UIDir + "endcard_logo.png");
+            var overlay = new GameObject("Endcard", typeof(RectTransform), typeof(Image));
+            var root = (RectTransform)overlay.transform;
+            root.SetParent(scaler.transform, false);
+            Stretch(root);
+            overlay.GetComponent<Image>().color = new Color32(17, 21, 30, 255);
+
+            var logoObject = new GameObject("Logo", typeof(RectTransform), typeof(RawImage));
+            var image = logoObject.GetComponent<RawImage>();
+            image.rectTransform.SetParent(root, false);
+            image.texture = logo;
+            float ratio = (float)logo.width / logo.height;
+            image.rectTransform.anchorMin = image.rectTransform.anchorMax = new Vector2(0.5f, 0.72f);
+            image.rectTransform.sizeDelta =
+                new Vector2(Mathf.Min(700f, 510f * ratio), Mathf.Min(510f, 700f / ratio));
+
+            var gameTitle = UnityEngine.Object.Instantiate(title, root);
+            gameTitle.text = "Ragdoll Sandbox:\nNight Monster";
+            gameTitle.enableAutoSizing = true;
+            gameTitle.fontSizeMin = 40f;
+            gameTitle.fontSizeMax = 144f;
+            gameTitle.fontSize = 144f;
+            gameTitle.name = "GameTitle";
+            Stretch(gameTitle.rectTransform);
+            gameTitle.rectTransform.anchorMin = new Vector2(0.05f, 0.34f);
+            gameTitle.rectTransform.anchorMax = new Vector2(0.95f, 0.56f);
+
+            var play = UnityEngine.Object.Instantiate(btn, root);
+            play.localScale = Vector3.one;
+            play.name = "PlayButton";
+            play.anchorMin = play.anchorMax = new Vector2(0.5f, 0.22f);
+            play.anchoredPosition = Vector2.zero;
+            play.sizeDelta = new Vector2(616f, 191f);
+            play.GetComponentInChildren<TMP_Text>().text = "PLAY";
+            ctrl.endcard = overlay;
+            var layout = overlay.AddComponent<EndcardLayout>();
+            layout.logo = image.rectTransform;
+            layout.title = gameTitle.rectTransform;
+            layout.play = play;
+            ctrl.playButton = play.GetComponent<Button>();
+            ctrl.playButton.transition = Selectable.Transition.None;
+            overlay.SetActive(false);
             ctrl.startLabel = startLabel;
             ctrl.bgmSource = bgm;
             ctrl.hand = hand;

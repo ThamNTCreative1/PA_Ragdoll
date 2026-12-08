@@ -63,6 +63,9 @@ namespace MelonAd
         public TMP_Text title;
         public RectTransform startButton;
         public TMP_Text startLabel;
+        public GameObject endcard;
+        public Button playButton;
+        bool endcardVisible;
         public AudioSource bgmSource;
 
         [Header("Safe area (notch / home bar), canvas units")]
@@ -123,6 +126,7 @@ namespace MelonAd
                 Button b = startButton.GetComponent<Button>();
                 if (b != null) b.onClick.AddListener(OnStart);
             }
+            playButton.onClick.AddListener(OnPlay);
             foreach (RectTransform r in slots) BindSlot(r);
             for (int i = 0; i < labItems.Count; i++)
                 if (i >= labIsHeader.Count || !labIsHeader[i]) BindSlot(labItems[i]);
@@ -255,12 +259,21 @@ namespace MelonAd
         IEnumerator EndTimer()
         {
             yield return new WaitForSeconds(EndTime);
-            LunaBridge.GameEnded();
-            LunaBridge.InstallFullGame();
+            OpenStore();
         }
 
         void Update()
         {
+            if (endcardVisible)
+            {
+                bool wide = Screen.width > Screen.height;
+                if (wide != landscape)
+                {
+                    landscape = wide;
+                    scaler.referenceResolution = wide ? new Vector2(1920f, 1080f) : new Vector2(1080f, 1920f);
+                }
+                return;
+            }
             if (Input.GetMouseButtonDown(0) || Input.GetMouseButton(0))
             {
                 // any touch hides the hand at once; it comes back after idleRepeat seconds without touch
@@ -291,6 +304,7 @@ namespace MelonAd
 
         void LateUpdate()
         {
+            if (endcardVisible) return;
             // safety net: the grid follows the viewport size once the canvas settled (CanvasScaler runs in Update)
             if (viewport != null && viewport.rect.size != lastViewport) LayoutGrid();
         }
@@ -594,7 +608,23 @@ namespace MelonAd
 
         void OnStart()
         {
+            if (endcardVisible) return;
+            endcardVisible = true;
             PlaySfx(clickSfx, 1f);
+            StopAllCoroutines();
+            safeRoot.gameObject.SetActive(false);
+
+            endcard.SetActive(true);
+        }
+
+        void OnPlay()
+        {
+            playButton.interactable = false;
+            OpenStore();
+        }
+
+        void OpenStore()
+        {
             LunaBridge.GameEnded();
             LunaBridge.InstallFullGame();
         }

@@ -15186,7 +15186,7 @@
                     },
                     {
                         "name": "op_Equality",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "op_Inequality",
@@ -15234,7 +15234,7 @@
                     },
                     {
                         "name": "position#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "position#set",
@@ -18354,7 +18354,7 @@
                     },
                     {
                         "name": "disabledColor#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "disabledColor#set",
@@ -18550,7 +18550,7 @@
                     },
                     {
                         "name": "disabledSprite#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "disabledSprite#set",
@@ -24844,7 +24844,7 @@
                     },
                     {
                         "name": "disabledTrigger#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "disabledTrigger#set",
@@ -25416,7 +25416,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateMaskGraphicSettings",
@@ -27800,6 +27800,14 @@
                     },
                     {
                         "name": "Select",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPlay",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OpenStore",
                         "excluded": false
                     }
                 ]
@@ -30408,6 +30416,28 @@
                     },
                     {
                         "name": "DestroyImmediate",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "EndcardLayout",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Position",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
                         "excluded": false
                     }
                 ]
