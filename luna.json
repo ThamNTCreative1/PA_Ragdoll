@@ -27809,6 +27809,14 @@
                     {
                         "name": "LayoutEndcard",
                         "excluded": false
+                    },
+                    {
+                        "name": "ShowEndcard",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SendGameEnded",
+                        "excluded": true
                     }
                 ]
             },

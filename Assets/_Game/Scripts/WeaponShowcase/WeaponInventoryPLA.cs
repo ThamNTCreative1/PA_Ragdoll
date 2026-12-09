@@ -265,12 +265,15 @@ namespace MelonAd
             if (EndTime > 0f) StartCoroutine(EndTimer());
         }
 
-        /// <summary>Silent countdown (no UI): when it runs out the game ends and the store opens.</summary>
+        /// <summary>Silent countdown (no UI): when it runs out the game ends and the endcard shows; the store
+        /// only opens when the player taps PLAY on the endcard. Without an endcard it falls back to the store.</summary>
         IEnumerator EndTimer()
         {
             yield return new WaitForSeconds(EndTime);
-            LunaBridge.GameEnded();
-            LunaBridge.InstallFullGame();
+            if (endcardShown) yield break;
+            SendGameEnded();
+            if (endcard != null) ShowEndcard();
+            else LunaBridge.InstallFullGame();
         }
 
         void Update()
@@ -630,6 +633,12 @@ namespace MelonAd
                 OnEndcardPlay();
                 return;
             }
+            ShowEndcard();
+        }
+
+        /// <summary>Shows the endcard (fade in). Used by START and by the end timer.</summary>
+        void ShowEndcard()
+        {
             if (endcardShown) return;
             endcardShown = true;
             endcardShownAt = Time.time;
@@ -645,8 +654,17 @@ namespace MelonAd
         void OnEndcardPlay()
         {
             if (endcardShown) PlaySfx(clickSfx, 1f);
-            LunaBridge.GameEnded();
+            SendGameEnded();
             LunaBridge.InstallFullGame();
+        }
+
+        bool gameEndedSent;
+
+        void SendGameEnded()
+        {
+            if (gameEndedSent) return;
+            gameEndedSent = true;
+            LunaBridge.GameEnded();
         }
 
         /// <summary>Logo on top, game name under it, PLAY at the bottom; sizes per orientation.</summary>

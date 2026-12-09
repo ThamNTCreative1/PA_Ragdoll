@@ -257,7 +257,7 @@ MonoBehaviour:
       - UNITY_UI_ALPHACLIP
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 196
+  version: 207
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0
