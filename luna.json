@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "83336d6262c2dbe44ad1c159a3170903",
     "applicationID": 44783,
-    "creativeName": "C1_2612_HuyNQ_RSFN2_V01_DungNV",
+    "creativeName": "C1_2612_HuyNQ_RSFN2_V02_DungNV",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -2725,14 +2725,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.GradientAlphaKey",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.GradientColorKey",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.GUI",
                 "excluded": true
             },
@@ -2782,10 +2774,6 @@
             },
             {
                 "name": "UnityEngine.JointSuspension2D",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.JointTranslationLimits2D",
                 "excluded": true
             },
             {
@@ -2870,30 +2858,6 @@
             },
             {
                 "name": "UnityEngine.Rendering.GraphicsSettings",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Rendering.Lines.LineHelper",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Rendering.Lines.LineHelper.LineCache",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Rendering.Lines.LineMesh",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Rendering.Lines.LineNormals",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Rendering.Lines.LinePoints",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.Rendering.Lines.LineProperties",
                 "excluded": true
             },
             {
@@ -8245,10 +8209,6 @@
                 "excluded": true
             },
             {
-                "name": "Sandbox.Monster.CatnapProbe",
-                "excluded": true
-            },
-            {
                 "name": "Sandbox.Monster.CatnapRecovery",
                 "excluded": true
             },
@@ -8285,27 +8245,7 @@
                 "excluded": true
             },
             {
-                "name": "Sandbox.Monster.MonsterPoundEffects",
-                "excluded": true
-            },
-            {
                 "name": "Sandbox.Monster.MonsterSweepEffects",
-                "excluded": true
-            },
-            {
-                "name": "Sandbox.Monster.MonsterVfx",
-                "excluded": true
-            },
-            {
-                "name": "Sandbox.Monster.PrototypeJointGuard",
-                "excluded": true
-            },
-            {
-                "name": "Sandbox.Monster.PrototypeRecoverySettings",
-                "excluded": true
-            },
-            {
-                "name": "Sandbox.Monster.PrototypeRig",
                 "excluded": true
             },
             {
@@ -8334,11 +8274,19 @@
             },
             {
                 "name": "Sandbox.Monster.IMonsterRearAttack",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Sandbox.Monster.MonsterGhost.Mode",
                 "excluded": true
+            },
+            {
+                "name": "N99.Playable.N99TutorialMode",
+                "excluded": false
+            },
+            {
+                "name": "Sandbox.Monster.PrototypeAttackPhase",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -16826,11 +16774,11 @@
                     },
                     {
                         "name": "InverseTransformVector",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformVector",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Translate$1",
@@ -17394,7 +17342,7 @@
                     },
                     {
                         "name": "cullingMask#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "cullingMask#set",
@@ -17716,7 +17664,7 @@
                     },
                     {
                         "name": "receiveShadows#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "shadowCastingMode#get",
@@ -17724,7 +17672,7 @@
                     },
                     {
                         "name": "shadowCastingMode#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "motionVectorGenerationMode#get",
@@ -17752,7 +17700,7 @@
                     },
                     {
                         "name": "sharedMaterial#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sharedMaterials#get",
@@ -17760,7 +17708,7 @@
                     },
                     {
                         "name": "sharedMaterials#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localToWorldMatrix#get",
@@ -17796,7 +17744,7 @@
                     },
                     {
                         "name": "sortingLayerID#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sortingLayerIndex#get",
@@ -17828,11 +17776,11 @@
                     },
                     {
                         "name": "lightProbeUsage#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "reflectionProbeUsage#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -23920,7 +23868,7 @@
                     },
                     {
                         "name": "AddForceAtPosition",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddRelativeForce",
@@ -23948,7 +23896,7 @@
                     },
                     {
                         "name": "GetAttachedColliders",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetRotation",
@@ -25928,7 +25876,7 @@
                     },
                     {
                         "name": "RaycastNonAlloc",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CircleCast$2",
@@ -26016,7 +25964,7 @@
                     },
                     {
                         "name": "OverlapBoxNonAlloc",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OverlapArea",
@@ -29522,7 +29470,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "MeasureBand",
@@ -32776,7 +32724,7 @@
                     },
                     {
                         "name": "points#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "points#set",
@@ -32886,7 +32834,7 @@
                     },
                     {
                         "name": "colorGradient#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "textureMode#get",
@@ -32894,7 +32842,7 @@
                     },
                     {
                         "name": "textureMode#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alignment#get",
@@ -32902,15 +32850,15 @@
                     },
                     {
                         "name": "alignment#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "widthCurve#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "widthCurve#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "time#get",
@@ -32918,7 +32866,7 @@
                     },
                     {
                         "name": "time#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "startWidth#get",
@@ -32926,7 +32874,7 @@
                     },
                     {
                         "name": "startWidth#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "endWidth#get",
@@ -32934,15 +32882,15 @@
                     },
                     {
                         "name": "endWidth#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "widthMultiplier#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "widthMultiplier#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "numCornerVertices#get",
@@ -32950,7 +32898,7 @@
                     },
                     {
                         "name": "numCornerVertices#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "numCapVertices#get",
@@ -32958,15 +32906,15 @@
                     },
                     {
                         "name": "numCapVertices#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "minVertexDistance#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "minVertexDistance#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "startColor#get",
@@ -32974,7 +32922,7 @@
                     },
                     {
                         "name": "startColor#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "endColor#get",
@@ -32982,15 +32930,15 @@
                     },
                     {
                         "name": "endColor#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddPosition",
@@ -33014,7 +32962,7 @@
                     },
                     {
                         "name": "OnEnable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDisable",
@@ -33026,15 +32974,15 @@
                     },
                     {
                         "name": "OnCameraPreCull",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Update",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdatePoints",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Clear",
@@ -33386,7 +33334,7 @@
                 "instanceMethods": [
                     {
                         "name": "angle#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "angle#set",
@@ -33406,23 +33354,23 @@
                     },
                     {
                         "name": "useMotor#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "useMotor#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "motor#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "motor#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "useLimits#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "useLimits#set",
@@ -33430,7 +33378,7 @@
                     },
                     {
                         "name": "limits#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "limits#set",
@@ -33442,7 +33390,7 @@
                     },
                     {
                         "name": "jointTranslation#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "jointSpeed#get",
@@ -33450,7 +33398,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetMotorForce",
@@ -33726,7 +33674,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnRectTransformDimensionsChange",
@@ -33820,7 +33768,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CalculateLayoutInputHorizontal",
@@ -33880,7 +33828,7 @@
                     },
                     {
                         "name": "DelayedSetDirty",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -34020,7 +33968,7 @@
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnRectTransformDimensionsChange",
@@ -34634,11 +34582,11 @@
                     },
                     {
                         "name": "Tabs#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ActiveTab#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ActiveCells#get",
@@ -35405,6 +35353,18 @@
                     {
                         "name": "OnFinished",
                         "excluded": false
+                    },
+                    {
+                        "name": "ActiveConfig#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ConfigureMonsterSpawn",
+                        "excluded": true
                     }
                 ]
             },
@@ -37256,7 +37216,7 @@
                     },
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "centroid#get",
@@ -39986,7 +39946,7 @@
                     },
                     {
                         "name": "IsGroundPound#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PoundAhead#get",
@@ -40150,7 +40110,7 @@
                     },
                     {
                         "name": "FallenSettleSeconds#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "BlendSeconds#get",
@@ -40419,6 +40379,10 @@
                     {
                         "name": "DrivePose",
                         "excluded": false
+                    },
+                    {
+                        "name": "Slider#get",
+                        "excluded": false
                     }
                 ]
             },
@@ -40436,7 +40400,7 @@
                     },
                     {
                         "name": "Sandbox$Monster$IMonsterBody$Core#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Head#get",
@@ -40492,7 +40456,7 @@
                     },
                     {
                         "name": "AttackPhase#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsAttacking#get",
@@ -41138,7 +41102,7 @@
                     },
                     {
                         "name": "HasEveryArm#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "HasWholeArm#get",
@@ -41440,11 +41404,11 @@
                     },
                     {
                         "name": "RestoreFloor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RestoreFloorWhenClear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "StrikingArmParts",
@@ -41504,7 +41468,7 @@
                     },
                     {
                         "name": "ApplyStretch",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ReportSkim",
@@ -41590,7 +41554,7 @@
                     },
                     {
                         "name": "ShapeSize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OverlapShape",
@@ -41598,19 +41562,19 @@
                     },
                     {
                         "name": "OverlapShapeNonAlloc",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Box",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PointVelocity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SignedAngle",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -41953,6 +41917,2368 @@
                     {
                         "name": "$clone",
                         "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.GradientAlphaKey",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.GradientColorKey",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.JointTranslationLimits2D",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "min#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "min#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "max#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "max#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Rendering.Lines.LineHelper",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MarkViewAlignmentCacheNormalsDirty",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MarkViewAlignmentCacheMeshDirty",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetOrCreateViewAlignmentCache",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attach",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateProperties",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CheckTransformChanged",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetTransformAlignmentMesh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetMeshForCamera",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Rendering.Lines.LineHelper.LineCache",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Rendering.Lines.LineMesh",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ConfigureMeshData",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Generate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateMesh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateTrianglesLength",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CalculatePointsLength",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StorePoint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StoreTriangle",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CalculatePoints",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CalculateCorner",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CalculateCap",
+                        "excluded": true
+                    },
+                    {
+                        "name": "VectorsToArc",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Rendering.Lines.LineNormals",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GenerateByTransformAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GenerateByViewAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetScaledCornerNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetScaledNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetCornerNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetCornerAngle",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetDirection",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ResizeArrays",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyTransformAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateSegmentsNormalsForTransformAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyViewAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateSegmentsNormalsForViewAlignment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateCornerAndEndNormals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateCornerNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateEndNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleVector",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Rendering.Lines.LinePoints",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Generate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetNormalizedProgress",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetProgress",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetPoint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetUCoordinate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWidth",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ResizeArrays",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopyPoints",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformPoints",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateWidthColorsAndUV",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateSegmentsLengthAndProgress",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateSegmentsCrossProducts",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.Rendering.Lines.LineProperties",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "isValid#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "isLoop#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "transformPoints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "useTransformMatrixForRenderer#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "scaleWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Attach",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Generate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopyPoints",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyTransformMatrix",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.MonsterPoundEffects",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnCocked",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPounded",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnLanded",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Shake",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeBodySettings",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "MoveSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GaitTopSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InputRate#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RideHeight#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ProbeRangeFactor#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LiftReleaseFactor#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Stations#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SuspensionStiffness#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SuspensionDamping#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SuspensionIntegral#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxSuspensionIntegral#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxSuspensionAccel#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SuspensionLead#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AlignStiffness#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AlignDamping#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxAlignAccel#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TractionGain#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxTraction#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StandGain#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StandRecapture#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "YieldSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "YieldFadeEnd#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NormalFollow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NormalTurnSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ForgetDelay#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WallProbeLength#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WallWeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WallProbeDepth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CornerSeekAngle#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DropLook#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DropFaceDepth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DropWeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StanceNormalWeight#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SteepCatchNormalY#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WallCatchSpeed#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InvertedCatchDot#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpeedMemoryFade#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CrossoverSpeed#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CrossoverRecovery#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SlipLimit#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HeldSwingDamping#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearPushSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearPushAcceleration#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeGaitSettings",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StepHeight#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Press#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxLegSag#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TiltCompensation#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpeedHeadroom#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SwingBoostAtRest#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MinStride#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RegroomDrift#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OutOfTurnStretch#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SpeedFollow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScrambleSpread#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RoughFollow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RoughStride#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RoughLift#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlantReach#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HipSpan#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SwingReachLimit#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UnreachEnter#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UnreachExit#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CadenceFloor#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaxCadence#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PairStagger#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SurfaceDot#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GrabLook#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GrabReach#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClawRise#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransferStretch#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CrossingSwingScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReplantTrigger#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LegGain#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LegMaxSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SwingBoost#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PostureGain#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PostureMaxSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ArmMaxSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ArmBrakeAcceleration#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ArmDeadzone#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SeatTorquePerKilogram#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NeckTorquePerKilogram#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ArmTorquePerKilogram#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TailSlideGain#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TailSlideMaxSpeed#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TailSlideDeadzone#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TailSlideAcceleration#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LegAcceleration",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeLeg",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "PairIndex#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PhaseOffset#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LiftScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GateReach#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsIntact#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClawWorld#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RestOffset#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RestClawWorld#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BaseBody#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Segments#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Contains",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Build",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SolveRest",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeRecoverySettings",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "KnockdownSeconds#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RestSpeed#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RestSpin#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RollOverDelay#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RollSpin#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RollHop#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AssistStiffness#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AssistDamping#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MaxAssistAccel#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OverturnedAngle#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeStrikeSettings",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AttackRange#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Damage#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WindupSeconds#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StrikeSeconds#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HoldSeconds#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CooldownSeconds#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BothLegsChance#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LegStagger#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WindupReach#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StrikeReach#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RearPitch#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WindupScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StrikeScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HitImpulse#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "KnockImpulse#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "VictimMask#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeSuspension",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AlignError",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Align",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Hold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HoldOnProbes",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Integrate",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.VerityFace",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "BandOf",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Band#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Subscribe",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDamaged",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Show",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "_Project.Scripts.Tutorial.MonsterSpawnTutorialController",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsCellStep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MonsterOf",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildConditions",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryResolveTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnStepEntered",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RecoverLostTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryResolveTabTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryResolveCellTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PickPlacementPoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindMonsterTab",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindCell",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PrefabNameOf",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DragStep#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EnterDragStep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsDragBodyAlive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryResolveDragTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasSettled",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RecoverDragTarget",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Arm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Disarm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnItemPlaced",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Arm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Disarm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnTabChanged",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnButtonClicked",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Satisfy",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeHingeLeg",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasSegments#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HipWorld#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StrideRange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetSolution",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Solve",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SolveRest",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Drive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Release",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BuildChain",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReachLimit",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sweep",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AimClaw",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BoundedTurn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Wind",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Forward",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeStance",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsLegHeld",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CarriedMass",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Core#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Torso#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Head#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsDormant#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsFallen#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsWalking#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsAttacking#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsStriking#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsActionLost#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CanTurn#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttackRange#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FacingSign#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AttackPhase#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttackHits#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttackLegs#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Legs#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PushedCharacters#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Support#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IntactLegCount#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsFlickedOnRelease#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "KeepsLimbsOnDeath#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsStrikingWith",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Face",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetWalk",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Attack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CancelAttack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AimAttack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClearAttackAim",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Knockdown",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleCarriedVelocity",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsMovingWithRig",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Collapse",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FixedUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Step",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateGhosts",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PushCharactersClear",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DampHeldSwing",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CarryBody",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LimitCrossing",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MarkTakenLegs",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StepLegs",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CommandAlong",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CancelGravity",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MeasurePairs",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ArmRate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DrivePosture",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DriveTails",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CanStrike",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AreFrontLegsIntact",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AnyGrabbed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsTouchingGround",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GoDormant",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReleaseMotors",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReleaseLegs",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RefreshPresence",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsCarried",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsLegPart",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Mirror",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReseatLimits",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RigTurn",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BuildParts",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildPosture",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasRig",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeTelescopeLeg",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasSegments#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HipWorld#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GateReach#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StrideRange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetSolution",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Solve",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Drive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Release",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BuildChain",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReachLimit",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadSlider",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Extension",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MeasureRockers",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateralAt",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Shift",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaceTargets",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShareSlides",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DriveJoints",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.VerityBody",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Core#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "KeepsLimbsOnDeath#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsDragged#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsStrikingWith",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Collapse",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.MonsterVfx",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Emit",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShowSmears",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.CatnapProbe",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsGround",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Cast",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsTouching$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsTouching",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Room",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeCharacterPush",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PushAway",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OwnerOf",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PushedCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Forget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ForgetAll",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Push",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CollectInside",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CollectUnder",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Add",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeGait",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PairMask",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Square",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Target",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Anchor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FootNormal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsChangingSurface",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsSwinging",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsTransferring",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsStanding",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SwingProgress",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Forget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Release",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dangle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClawDirection",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsHangingWithBody",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RestTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BodyRestTarget",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StandingNormalSum",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Step",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateRhythm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShortestWorkingRange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WorkingRange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Scan",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StepLeg",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsLeftBehind",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Drift",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlantAlong",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryStartSwing",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Land",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SwingTarget",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StanceTarget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HoldAnchor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasFooting",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindCrossing",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartTransfer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasUnlikeNeighbour",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AnyTransferring",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlantPoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryGrab",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PlantOn",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeGroundSensor",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TurnToward",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SurfacePoint#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MoveSign#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Mask#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Forget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ForgetWalk",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sense",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Settle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Cast",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Up",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Forward",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ProbeStations",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WallAhead",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DropAhead",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsCatchable",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeJointGuard",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsLive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Tick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Unwind",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HoldSlide",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CollectHanging",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeLegGhost",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsGhosted",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Ghost",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateClearance",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsSunkIntoCharacter",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RestoreAll",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Unghost",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OverlapsCharacter",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeLegStrike",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SmoothSlope",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CanBeHit",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsActive#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsDamaging#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Legs#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Pitch#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PitchMotion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Takes",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsStrikingWith",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Boost",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Begin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Cancel",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Tick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClawTarget",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WindupEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "StrikeEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HoldEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsLegDamaging",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SelectAttackers",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Finish",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ResolveHits",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryStrike",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Knock",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeProbe",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Overlap",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Overlaps",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OverlapNonAlloc",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LocalBox",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeRecovery",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CenterOfMass",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Radius",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsRolling#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IsLanding#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Forget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Tick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Assist",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Roll",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeRig",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Mirror",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RigAngle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ToRig",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ToWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "JointPoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Direction",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Rotate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Smooth",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Drive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Release",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetTurn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetSlide",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DeflectionRange",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ServoRate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ServoRate$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CharacterMask",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sandbox.Monster.PrototypeTraction",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Forget",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Drive",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Arm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Disarm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPressed",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnded",
+                        "excluded": false
                     }
                 ]
             }

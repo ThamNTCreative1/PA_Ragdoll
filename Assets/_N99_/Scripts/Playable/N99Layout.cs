@@ -49,6 +49,10 @@ namespace N99.Playable
         [Tooltip("Portrait: how far the top-right buttons move down so the notch never covers them.")]
         [SerializeField] private float portraitTopButtonsDrop = 90f;
 
+        [Header("Landscape")]
+        [Tooltip("Landscape: how far the left palette moves right, and the right-edge UI (top-right buttons, zoom slider) moves left, so a notch on either side never covers them. Canvas units at 1920x1080.")]
+        [SerializeField] private float landscapeSideInset = 140f;
+
         [Header("Grid (game values)")]
         [SerializeField] private float cell = 190f;
         [SerializeField] private float spacing = 8f;
@@ -160,6 +164,10 @@ namespace N99.Playable
         private void ApplyLandscape()
         {
             foreach (KeyValuePair<RectTransform, RectState> kv in this._landscape) kv.Value.ApplyTo(kv.Key);
+            // clear the notch: palette in from the left edge, top-right buttons and zoom slider in from the right
+            if (this.paletteRoot) this.paletteRoot.anchoredPosition += new Vector2(this.landscapeSideInset, 0f);
+            if (this.safeArea) this.safeArea.anchoredPosition += new Vector2(-this.landscapeSideInset, 0f);
+            if (this.zoomSlider) this.zoomSlider.anchoredPosition += new Vector2(-this.landscapeSideInset, 0f);
             SetLayoutGroups(this.categoryContent, true);
             SetLayoutGroups(this.buttonColumn, true);
             if (this.scrollbar) this.scrollbar.gameObject.SetActive(true);

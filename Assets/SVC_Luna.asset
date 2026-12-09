@@ -482,7 +482,7 @@ MonoBehaviour:
       "\L\u2025": []
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 646
+  version: 740
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0

@@ -9,6 +9,9 @@ namespace Sandbox.Monster
     /// <item>A hinge wound more than half a turn away from the middle of its range (a body spun round its joint) is
     /// turned back by whole turns, and every body hanging from it with it, so the pose is unchanged but the joint's
     /// angle is back in range and its limits and servo see the true angle again.</item>
+    /// <item>A slider pulled further past its limits than the slip limit (a telescope leg yanked out, the "rubber
+    /// leg") is put back onto the limit, moving the section and everything hanging from it (The Prototype; Catnap has
+    /// hinges only).</item>
     /// </list>
     /// The reference's tear of a joint moved while the game is paused is a sandbox pause tool this game does not have.
     /// O(joints²) per step for the hanging-body walk, on the few dozen joints of one rig; no allocation.
@@ -24,8 +27,7 @@ namespace Sandbox.Monster
         {
             foreach (AnchoredJoint2D joint in rig.GetComponentsInChildren<AnchoredJoint2D>(true))
             {
-                // Catnap has hinges only; the source's slider hold (The Prototype's telescope legs) is not ported.
-                if (joint.connectedBody && (joint is HingeJoint2D)) this._joints.Add(joint);
+                if (joint.connectedBody && ((joint is HingeJoint2D) || (joint is SliderJoint2D))) this._joints.Add(joint);
             }
         }
 
@@ -36,7 +38,13 @@ namespace Sandbox.Monster
                 if (!IsLive(joint)) continue;
 
                 HingeJoint2D hinge = joint as HingeJoint2D;
-                if (hinge) this.Unwind(hinge);
+                if (hinge)
+                {
+                    this.Unwind(hinge);
+                    continue;
+                }
+                SliderJoint2D slider = joint as SliderJoint2D;
+                if (slider) this.HoldSlide(slider, slipLimit);
             }
         }
 
@@ -68,6 +76,26 @@ namespace Sandbox.Monster
             for (int i = 1; i < this._piece.Count; i++)
             {
                 this._piece[i].rotation += delta;
+            }
+        }
+
+        // The slider's angle is in its own body's frame, and its translation runs along that axis from its own
+        // anchor to the connected body's (see PrototypeTelescopeLeg.ReadSlider), so moving the section by -axis
+        // raises the translation.
+        private void HoldSlide(SliderJoint2D slider, float slipLimit)
+        {
+            if (!slider.useLimits) return;
+
+            float translation = slider.jointTranslation;
+            float allowed = Mathf.Clamp(translation, slider.limits.min, slider.limits.max);
+            if (Mathf.Abs(allowed - translation) <= slipLimit) return;
+
+            Vector2 axis = ((Vector2)slider.transform.TransformVector(PrototypeRig.Direction(slider.angle))).normalized;
+            Vector2 shift = -axis * (allowed - translation);
+            this.CollectHanging(slider.attachedRigidbody, slider.connectedBody);
+            foreach (Rigidbody2D body in this._piece)
+            {
+                body.position += shift;
             }
         }
 

@@ -38,6 +38,7 @@ namespace Sandbox.Monster
 
         private Rigidbody2D _body;
         private HingeJoint2D _hinge;
+        private SliderJoint2D _slider;
 
         public float RestRotation
         {
@@ -58,6 +59,10 @@ namespace Sandbox.Monster
         public Rigidbody2D Body => this._body ? this._body : this._body = this.GetComponent<Rigidbody2D>();
 
         public HingeJoint2D Hinge => this._hinge ? this._hinge : this._hinge = this.GetComponent<HingeJoint2D>();
+
+        /// <summary>The joint holding a part that slides on its lead instead of turning (The Prototype's claw arms and
+        /// its middle legs' telescope sections, source); null on a hinged part.</summary>
+        public SliderJoint2D Slider => this._slider ? this._slider : this._slider = this.GetComponent<SliderJoint2D>();
 
         /// <summary>The pose drive is off (the reference's isForceRelax): the torso always, every part while limp.</summary>
         public bool IsRelaxed { get; set; }

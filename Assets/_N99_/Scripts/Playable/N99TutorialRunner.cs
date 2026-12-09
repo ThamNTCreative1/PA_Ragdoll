@@ -9,15 +9,28 @@ using UnityEngine;
 
 namespace N99.Playable
 {
+    /// <summary>Which tutorial the playable runs at scene start.</summary>
+    public enum N99TutorialMode
+    {
+        /// <summary>Choose a character, tap to place it, hold-drag it.</summary>
+        Onboarding = 0,
+        /// <summary>Open the Monster tab, choose and spawn each monster in <c>spawnMonsters</c>, then drag it.</summary>
+        MonsterSpawn = 1,
+    }
+
     /// <summary>
-    /// Playable replacement for the game's TutorialManager (onboarding only). Starts the onboarding tutorial at
+    /// Playable replacement for the game's TutorialManager (onboarding or monster spawn). Starts the onboarding tutorial at
     /// scene start with no delay - like the game, minus the PlayerPrefs "already done" check - and ticks it every
     /// frame after the camera has moved (the game ticked on CinemachineCore.CameraUpdatedEvent).
     /// </summary>
     [DefaultExecutionOrder(1000)]
     public sealed class N99TutorialRunner : MonoBehaviour
     {
+        [SerializeField] private N99TutorialMode mode = N99TutorialMode.MonsterSpawn;
         [SerializeField] private TutorialConfig onboardingConfig;
+        [SerializeField] private TutorialConfig monsterSpawnConfig;
+        [Tooltip("Monster cells (display or prefab name), in tutorial order. The last one is then dragged. The config needs 2 + 2 x this many steps.")]
+        [SerializeField] private string[] spawnMonsters = { "VerityMonster" };
         [SerializeField] private Canvas referenceCanvas;
         [SerializeField] private Camera worldCamera;
         [SerializeField] private PalettePanelController palettePanel;
@@ -26,12 +39,12 @@ namespace N99.Playable
         [SerializeField] private PointerGestureInput pointerGesture;
         [SerializeField] private CameraPanController cameraPan;
 
-        private OnboardingTutorialController _controller;
+        private TutorialControllerBase _controller;
 
-        /// <summary>The onboarding tutorial completed (all three steps).</summary>
+        /// <summary>The running tutorial completed (all of its steps).</summary>
         public event Action Completed;
 
-        /// <summary>Index of the step just entered (0..2).</summary>
+        /// <summary>Index of the step just entered.</summary>
         public event Action<int> StepEntered;
 
         public bool IsRunning => this._controller != null && this._controller.IsRunning;
@@ -49,25 +62,44 @@ namespace N99.Playable
             this.cameraPan = pan;
         }
 
+        public void ConfigureMonsterSpawn(N99TutorialMode tutorialMode, TutorialConfig config, string[] monsters)
+        {
+            this.mode = tutorialMode;
+            this.monsterSpawnConfig = config;
+            if (monsters != null && monsters.Length > 0) this.spawnMonsters = monsters;
+        }
+
+        private TutorialConfig ActiveConfig => this.mode == N99TutorialMode.MonsterSpawn ? this.monsterSpawnConfig : this.onboardingConfig;
+
         private void Start()
         {
-            if (!this.onboardingConfig || !this.referenceCanvas || !this.worldCamera || !this.palettePanel || !this.paletteGrid
+            TutorialConfig config = this.ActiveConfig;
+            if (!config || !this.referenceCanvas || !this.worldCamera || !this.palettePanel || !this.paletteGrid
                 || !this.characterPlacement || !this.pointerGesture || !this.cameraPan)
             {
                 Debug.LogError("[N99TutorialRunner] missing references - tutorial will not run.", this);
                 return;
             }
 
-            if (!TutorialOverlayHost.TryCreate(this.onboardingConfig, this.referenceCanvas, out TutorialOverlayHost host))
+            if (!TutorialOverlayHost.TryCreate(config, this.referenceCanvas, out TutorialOverlayHost host))
             {
                 Debug.LogError("[N99TutorialRunner] could not create the tutorial overlay.", this);
                 return;
             }
 
             ITutorialOcclusionProbe occlusionProbe = new EventSystemOcclusionProbe(host.transform);
-            this._controller = new OnboardingTutorialController(this.onboardingConfig, new InMemoryTutorialCheckpointStore(), host,
-                this.worldCamera, this.palettePanel, this.paletteGrid, this.characterPlacement, this.pointerGesture, this.cameraPan,
-                occlusionProbe);
+            if (this.mode == N99TutorialMode.MonsterSpawn)
+            {
+                this._controller = new MonsterSpawnTutorialController(config, new InMemoryTutorialCheckpointStore(), host,
+                    this.worldCamera, this.palettePanel, this.paletteGrid, this.characterPlacement, this.pointerGesture,
+                    this.cameraPan, occlusionProbe, this.spawnMonsters);
+            }
+            else
+            {
+                this._controller = new OnboardingTutorialController(config, new InMemoryTutorialCheckpointStore(), host,
+                    this.worldCamera, this.palettePanel, this.paletteGrid, this.characterPlacement, this.pointerGesture, this.cameraPan,
+                    occlusionProbe);
+            }
             this._controller.StepEntered += this.OnStepEntered;
             this._controller.Finished += this.OnFinished;
             this._controller.Begin();

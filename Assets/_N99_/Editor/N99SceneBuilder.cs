@@ -63,8 +63,11 @@ namespace N99.EditorTools
         // exist yet is skipped, so each later task only adds its prefabs and rebuilds.
         static readonly string[,] TabItems =
         {
-            { "1", "HuggyWuggyMonster", "HuggyWuggyMonster", "" }, { "1", "HuggyWuggyNightmare", "HuggyWuggyNightmare", "" },
-            { "1", "MamaLongLegs", "MamaLongLegs", "Art/NewSprites/Characters/MamaLongLegs/MamaLong_Icon.png" }, { "1", "VerityMonster", "VerityMonster", "Art/NewSprites/Characters/VerityMonster/VerityMonster_Icon.png" },
+            // Monster tab. Portrait lays the grid out column by column (0 top, 1 bottom, 2 top, ...), so the even cells
+            // 0/2/4 form the top row: the tutorial's three monsters sit there.
+            { "1", "VerityMonster", "VerityMonster", "Art/NewSprites/Characters/VerityMonster/VerityMonster_Icon.png" }, { "1", "HuggyWuggyMonster", "HuggyWuggyMonster", "" },
+            { "1", "Verity", "Verity", "Art/NewSprites/Characters/Verity/Verity_Icon.png" }, { "1", "HuggyWuggyNightmare", "HuggyWuggyNightmare", "" },
+            { "1", "ThePrototype", "ThePrototype", "Art/NewSprites/Characters/ThePrototype/ThePrototype_Icon.png" }, { "1", "MamaLongLegs", "MamaLongLegs", "Art/NewSprites/Characters/MamaLongLegs/MamaLong_Icon.png" },
             { "1", "Catnap", "Catnap", "Art/NewSprites/Characters/Catnap/Catnap_Icon.png" },
             { "2", "Shotgun", "WeaponShotgun", "" }, { "2", "Pistol", "WeaponPistol", "" }, { "2", "Axe", "WeaponAxe", "" },
             { "2", "IceGun", "WeaponIceGun", "" }, { "2", "RicochetGun", "WeaponRicochetGun", "" },
@@ -247,6 +250,11 @@ namespace N99.EditorTools
             var runner = tutorialGo.AddComponent<N99TutorialRunner>();
             runner.Configure(AssetDatabase.LoadAssetAtPath<TutorialConfig>(Root + "Catalog/Tutorials/SO_Tutorial_Onboarding.asset"), canvas, cam,
                 paletteCtl, adapter, placement, gesture, pan);
+            // Monster-spawn tutorial (spawn Verity Monster, then drag it) is the one this playable runs; switch the
+            // runner's Mode back to Onboarding in the Inspector for the character tutorial.
+            runner.ConfigureMonsterSpawn(N99TutorialMode.MonsterSpawn,
+                AssetDatabase.LoadAssetAtPath<TutorialConfig>(Root + "Catalog/Tutorials/SO_Tutorial_MonsterSpawn.asset"),
+                new[] { "VerityMonster" });
 
             // ---------- endgame screen ----------
             N99EndgameView endgame = BuildEndgame();

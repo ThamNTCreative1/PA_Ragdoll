@@ -43,11 +43,16 @@ namespace N99.EditorTests
             {
                 GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(MonsterRoot + name + ".prefab");
                 Assert.IsNull(prefab.GetComponent<CharacterHandle>(), name + ": placed as an item, not a character");
-                Assert.IsNotNull(prefab.GetComponent<IMonsterLocomotion>(), name + " body");
-                Assert.IsNotNull(prefab.GetComponent<MonsterBrain>(), name);
+                Assert.IsNotNull(prefab.GetComponent<IMonsterBody>(), name + " body");
+                // Verity is a sphere that never moves on its own: no locomotion, no brain (as the source).
+                if (!prefab.GetComponent<VerityBody>())
+                {
+                    Assert.IsNotNull(prefab.GetComponent<IMonsterLocomotion>(), name + " locomotion");
+                    Assert.IsNotNull(prefab.GetComponent<MonsterBrain>(), name);
+                }
                 Assert.IsNotNull(prefab.GetComponent<MonsterHealth>(), name);
-                // Verity Monster's source prefab has no voice: silent, as the source.
-                if (name != "VerityMonster") Assert.IsNotNull(prefab.GetComponent<MonsterSounds>(), name);
+                // Verity Monster's and Verity's source prefabs have no attack voice: silent, as the source.
+                if ((name != "VerityMonster") && (name != "Verity")) Assert.IsNotNull(prefab.GetComponent<MonsterSounds>(), name);
                 // The humanoid rigs play AC_VerityMonster; Catnap's gait is procedural, with no Animator.
                 if (prefab.GetComponent<MonsterStance>())
                     Assert.IsNotNull(prefab.GetComponentInChildren<Animator>(true).runtimeAnimatorController, name + " animator");
@@ -64,6 +69,7 @@ namespace N99.EditorTests
             foreach (string name in Monsters())
             {
                 MonsterBrain brain = this.New(name).GetComponent<MonsterBrain>();
+                if (!brain) continue; // Verity never hunts
                 brain.Initialize(); // what Awake runs on a placed instance
                 Assert.IsTrue(brain.IsOn, name + " starts switched ON");
                 Assert.IsTrue(brain.IsHostile, name + " is a target for humans and zombies");
@@ -177,7 +183,7 @@ namespace N99.EditorTests
                 Assert.AreEqual(before - 1f, piece.Health, 1e-4f, name + " weapon hit");
                 count++;
             }
-            Assert.AreEqual(5, count, "all five ported monsters exist");
+            Assert.AreEqual(7, count, "all seven ported monsters exist");
         }
 
         [Test]
@@ -209,6 +215,30 @@ namespace N99.EditorTests
             var so = new SerializedObject(prefab.GetComponent<MonsterStance>());
             foreach (string f in new[] { "isUppercut", "isTwoHanded", "isSweep", "isGroundPound" })
                 Assert.AreEqual(f == flag, so.FindProperty("attackSettings." + f).boolValue, name + " " + f);
+        }
+
+        [Test]
+        public void Verity_IsAFacedSphere_AndThePrototype_HasItsSixLegs()
+        {
+            GameObject verity = AssetDatabase.LoadAssetAtPath<GameObject>(MonsterRoot + "Verity.prefab");
+            Assert.IsNotNull(verity, "Verity ported");
+            Assert.IsNotNull(verity.GetComponent<VerityBody>());
+            Assert.IsNull(verity.GetComponent<MonsterBrain>(), "Verity never hunts");
+            var face = new SerializedObject(verity.GetComponent<VerityFace>());
+            Assert.AreEqual(4, face.FindProperty("faces").arraySize, "one face per HP band");
+            for (int i = 0; i < 4; i++) Assert.IsNotNull(face.FindProperty("faces").GetArrayElementAtIndex(i).objectReferenceValue, "face " + i);
+            Assert.AreEqual(1, VerityFace.BandOf(0.75f, new[] { 75f, 50f, 25f }), "75 % is already the second face");
+
+            GameObject prototype = AssetDatabase.LoadAssetAtPath<GameObject>(MonsterRoot + "ThePrototype.prefab");
+            Assert.IsNotNull(prototype, "The Prototype ported");
+            PrototypeStance stance = prototype.GetComponent<PrototypeStance>();
+            Assert.IsNotNull(stance);
+            Assert.AreEqual(6, stance.Legs.Count, "six legs");
+            Assert.AreEqual(4, prototype.GetComponentsInChildren<PrototypeHingeLeg>(true).Length, "outer legs hinged");
+            Assert.AreEqual(2, prototype.GetComponentsInChildren<PrototypeTelescopeLeg>(true).Length, "middle legs telescope");
+            var sounds = new SerializedObject(prototype.GetComponent<MonsterSounds>());
+            foreach (string clip in new[] { "attackStart", "attackHit" })
+                Assert.IsNotNull(sounds.FindProperty(clip).objectReferenceValue, "The Prototype sound " + clip);
         }
 
         [Test]
@@ -328,7 +358,10 @@ namespace N99.EditorTests
             health.Initialize();
             foreach (MonsterPartHealth p in health.Pieces)
                 if (p.name.StartsWith("armNear_1") || (p.name == "legBackNearPaw")) return p;
-            Assert.Fail("no armNear_1 / legBackNearPaw piece");
+            // The Prototype's claw arm, Verity's sphere (only tried when the humanoid / Catnap pieces are absent).
+            foreach (MonsterPartHealth p in health.Pieces)
+                if ((p.name == "armNear") || (p.name == "body")) return p;
+            Assert.Fail("no armNear_1 / legBackNearPaw / armNear / body piece");
             return null;
         }
 

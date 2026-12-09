@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["_Project.Scripts.Bomb.BlastMath#init","_Project.Scripts.Bomb.BlastMath#Impulse","_Project.Scripts.Bomb.BlastMath#IsPointArea","_Project.Scripts.Bomb.BlastMath#HalfExtentOf","_Project.Scripts.Bomb.BlastMath#SnapToCellCentre","_Project.Scripts.Bomb.BlastMath#DamageBoxSize","_Project.Scripts.Bomb.BlastMath#DamageAt","_Project.Scripts.Bomb.BlastQueue#Pending#get","_Project.Scripts.Bomb.BlastQueue#init","_Project.Scripts.Bomb.BlastQueue#Enqueue","_Project.Scripts.Bomb.BlastQueue#Enqueue$1","_Project.Scripts.Bomb.BlastQueue#Remove","_Project.Scripts.Bomb.BlastQueue#ProcessAll","_Project.Scripts.Bomb.BlastQueue#Clear","_Project.Scripts.Bomb.BlastQueue#ResetStatics","_Project.Scripts.Bomb.BlastQueueRunner#LateUpdate","_Project.Scripts.Bomb.BlastQueueRunner#OnDestroy","_Project.Scripts.Bomb.BombBlast#init","_Project.Scripts.Bomb.BombBlast#Apply","_Project.Scripts.Bomb.BombBlast#ApplyDamage","_Project.Scripts.Bomb.BombBlast#ResetStatics","_Project.Scripts.Bomb.BombContactArming#init","_Project.Scripts.Bomb.BombContactArming#init","_Project.Scripts.Bomb.BombContactArming#Configure","_Project.Scripts.Bomb.BombContactArming#RegisterContact","_Project.Scripts.Bomb.BombFrameBlink#init","_Project.Scripts.Bomb.BombFrameBlink#OnBombArmed","_Project.Scripts.Bomb.BombFrameBlink#OnBombAdvanced","_Project.Scripts.Bomb.BombFrameBlink#ShowCurrentFrame","_Project.Scripts.Bomb.BombRules#ImpactShouldDetonate","_Project.Scripts.Bomb.BombTriggeredFrame#TriggeredFrame#get","_Project.Scripts.Bomb.BombTriggeredFrame#OnBombTriggered","_Project.Scripts.Bomb.CameraShake#Instance#get","_Project.Scripts.Bomb.CameraShake#Shake","_Project.Scripts.Bomb.CameraShake#ResetStatics","_Project.Scripts.Bomb.CameraShake#AppliedOffset#get","_Project.Scripts.Bomb.CameraShake#init","_Project.Scripts.Bomb.CameraShake#Begin","_Project.Scripts.Bomb.CameraShake#OnEnable","_Project.Scripts.Bomb.CameraShake#OnDisable","_Project.Scripts.Bomb.CameraShake#Update","_Project.Scripts.Bomb.CameraShake#LateUpdate","_Project.Scripts.Bomb.CameraShake#RemoveOffset","_Project.Scripts.Breakable.BreakablePiece#LiveDebrisCount#get","_Project.Scripts.Breakable.BreakablePiece#FadeAlpha","_Project.Scripts.Breakable.BreakablePiece#ResetStatics","_Project.Scripts.Breakable.BreakablePiece#CopyIndex#get","_Project.Scripts.Breakable.BreakablePiece#IsDetached#get","_Project.Scripts.Breakable.BreakablePiece#Awake","_Project.Scripts.Breakable.BreakablePiece#EnsureInitialized","_Project.Scripts.Breakable.BreakablePiece#Detach","_Project.Scripts.Breakable.BreakablePiece#Update","_Project.Scripts.Breakable.BreakablePiece#OnDestroy","_Project.Scripts.Breakable.BreakablePiece#SetAlpha","_Project.Scripts.Breakable.BreakRules#init","_Project.Scripts.Breakable.BreakRules#MaskOf","_Project.Scripts.Breakable.BreakRules#IsImmune","_Project.Scripts.Breakable.BreakRules#ShouldBreak","_Project.Scripts.CameraRig.CameraZoomController#init","_Project.Scripts.CameraRig.CameraZoomController#Configure","_Project.Scripts.CameraRig.CameraZoomController#OnEnable","_Project.Scripts.CameraRig.CameraZoomController#OnDisable","_Project.Scripts.CameraRig.CameraZoomController#Start","_Project.Scripts.CameraRig.CameraZoomController#OnZoomChanged","_Project.Scripts.CameraRig.UI.ZoomSliderInput#init","_Project.Scripts.CameraRig.UI.ZoomSliderInput#SizeOf","_Project.Scripts.CameraRig.UI.ZoomSliderInput#CurrentValue#get","_Project.Scripts.CameraRig.UI.ZoomSliderInput#init","_Project.Scripts.CameraRig.UI.ZoomSliderInput#Awake","_Project.Scripts.CameraRig.UI.ZoomSliderInput#Start","_Project.Scripts.CameraRig.UI.ZoomSliderInput#ResetToDefault","_Project.Scripts.CameraRig.UI.ZoomSliderInput#Update","_Project.Scripts.CameraRig.UI.ZoomSliderInput#ApplyPinch","_Project.Scripts.Weapon.BulletHitBehaviour#OnPartHit","_Project.Scripts.Weapon.BulletHitBehaviour#OnMonsterHit","_Project.Scripts.Weapon.BulletHitBehaviour#OnGroundHit","_Project.Scripts.Weapon.BulletHitBehaviour#OnOtherHit","_Project.Scripts.Interaction.CameraPanController#ActiveCamera#get","_Project.Scripts.Interaction.CameraPanController#PanTransform#get","_Project.Scripts.Interaction.CameraPanController#init","_Project.Scripts.Interaction.CameraPanController#Awake","_Project.Scripts.Interaction.CameraPanController#OnEnable","_Project.Scripts.Interaction.CameraPanController#OnDisable","_Project.Scripts.Interaction.CameraPanController#Update","_Project.Scripts.Interaction.CameraPanController#GetEffectiveBounds","_Project.Scripts.Interaction.CameraPanController#ResetTo","_Project.Scripts.Interaction.CameraPanController#SetBounds","_Project.Scripts.Interaction.CameraPanController#JumpTo","_Project.Scripts.Interaction.CameraPanController#OnPressed","_Project.Scripts.Interaction.CameraPanController#OnDragMoved","_Project.Scripts.Interaction.CameraPanController#OnGestureEnded","_Project.Scripts.Interaction.CameraPanController#FollowPinch","_Project.Scripts.Interaction.CameraPanController#ReclampImmediate","_Project.Scripts.Interaction.CameraPanController#SmoothAxis","_Project.Scripts.Interaction.CameraViewObstruction#LeftPixels#get","_Project.Scripts.Interaction.CameraViewObstruction#RightPixels#get","_Project.Scripts.Interaction.CameraViewObstruction#init","_Project.Scripts.Interaction.CameraViewObstruction#ResetStatics","_Project.Scripts.Interaction.CameraViewObstruction#WidestBand","_Project.Scripts.Interaction.CameraViewObstruction#init","_Project.Scripts.Interaction.CameraViewObstruction#Awake","_Project.Scripts.Interaction.CameraViewObstruction#OnEnable","_Project.Scripts.Interaction.CameraViewObstruction#OnDisable","_Project.Scripts.Interaction.CameraViewObstruction#MeasureBand","_Project.Scripts.Interaction.PointerAnchor#Body#get","_Project.Scripts.Interaction.PointerAnchor#ActiveCamera#get","_Project.Scripts.Interaction.PointerAnchor#init","_Project.Scripts.Interaction.PointerAnchor#Awake","_Project.Scripts.Interaction.PointerAnchor#EnsureInitialized","_Project.Scripts.Interaction.PointerAnchor#FixedUpdate","_Project.Scripts.Interaction.PointerAnchor#MoveTo","_Project.Scripts.Interaction.PointerGestureInfo#getDefaultValue","_Project.Scripts.Interaction.PointerGestureInfo#init","_Project.Scripts.Interaction.PointerGestureInfo#$ctor1","_Project.Scripts.Interaction.PointerGestureInfo#ctor","_Project.Scripts.Interaction.PointerGestureInfo#getHashCode","_Project.Scripts.Interaction.PointerGestureInfo#equals","_Project.Scripts.Interaction.PointerGestureInfo#$clone","_Project.Scripts.Interaction.PointerGestureMachine#DragThreshold#get","_Project.Scripts.Interaction.PointerGestureMachine#DragThreshold#set","_Project.Scripts.Interaction.PointerGestureMachine#init","_Project.Scripts.Interaction.PointerGestureMachine#Press","_Project.Scripts.Interaction.PointerGestureMachine#Tick","_Project.Scripts.Interaction.PointerGestureMachine#Release","_Project.Scripts.Interaction.PointerGestureMachine#Cancel","_Project.Scripts.Interaction.PointerGestureMachine#KindForState","_Project.Scripts.Interaction.PointerGestureMachine#MakeInfo","_Project.Scripts.Palette.UI.CharacterPaletteSource#init","_Project.Scripts.Palette.UI.PaletteCell#Root#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#init","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#RelativeBounds","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#Scroll#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#Cells#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#IsInitialized#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#init","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#SetCells","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#Awake","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#OnBeginDrag","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#OnEndDrag","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#ScrollTo","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#TryGetCellRect","_Project.Scripts.Palette.UI.PalettePanelController#init","_Project.Scripts.Palette.UI.PalettePanelController#Cells#get","_Project.Scripts.Palette.UI.PalettePanelController#Tabs#get","_Project.Scripts.Palette.UI.PalettePanelController#ActiveTab#get","_Project.Scripts.Palette.UI.PalettePanelController#ArmedIndex#get","_Project.Scripts.Palette.UI.PalettePanelController#ActiveCells#get","_Project.Scripts.Palette.UI.PalettePanelController#init","_Project.Scripts.Palette.UI.PalettePanelController#Configure","_Project.Scripts.Palette.UI.PalettePanelController#Awake","_Project.Scripts.Palette.UI.PalettePanelController#Wire","_Project.Scripts.Palette.UI.PalettePanelController#FirstUnlockedIndex","_Project.Scripts.Palette.UI.PalettePanelController#ClearSelection","_Project.Scripts.Palette.UI.PalettePanelController#NotifyButtonClicked","_Project.Scripts.Palette.UI.PalettePanelController#ShowTab","_Project.Scripts.Palette.UI.PalettePanelController#OnTabTapped","_Project.Scripts.Palette.UI.PalettePanelController#ApplyTab","_Project.Scripts.Palette.UI.PalettePanelController#OnCellTapped","_Project.Scripts.Palette.UI.PalettePanelController#SetArmed","_Project.Scripts.Palette.UI.PaletteTab#init","_Project.Scripts.Ricochet.RicochetBounce#Reflect","_Project.Scripts.Ricochet.RicochetBounce#Solve","_Project.Scripts.Ricochet.RicochetBounce#Rotate","_Project.Scripts.Ricochet.RicochetRound#init","_Project.Scripts.Ricochet.RicochetRound#Radius#get","_Project.Scripts.Ricochet.RicochetRound#init","_Project.Scripts.Ricochet.RicochetRound#SetDirection","_Project.Scripts.Ricochet.RicochetRound#Launch","_Project.Scripts.Ricochet.RicochetRound#Classify","_Project.Scripts.Ricochet.RicochetRound#Step","_Project.Scripts.Ricochet.RicochetRound#Strike","_Project.Scripts.Ricochet.RicochetRound#RecordContacts","_Project.Scripts.Ricochet.RicochetRound#Pose","_Project.Scripts.Ricochet.RicochetRound#Awake","_Project.Scripts.Ricochet.RicochetRound.Target#getDefaultValue","_Project.Scripts.Ricochet.RicochetRound.Target#ctor","_Project.Scripts.Ricochet.RicochetRound.Target#getHashCode","_Project.Scripts.Ricochet.RicochetRound.Target#equals","_Project.Scripts.Ricochet.RicochetRound.Target#$clone","_Project.Scripts.Ricochet.RicochetSystem#Instance#get","_Project.Scripts.Ricochet.RicochetSystem#ResetStatics","_Project.Scripts.Ricochet.RicochetSystem#LiveCount#get","_Project.Scripts.Ricochet.RicochetSystem#init","_Project.Scripts.Ricochet.RicochetSystem#Awake","_Project.Scripts.Ricochet.RicochetSystem#OnDestroy","_Project.Scripts.Ricochet.RicochetSystem#Fire","_Project.Scripts.Ricochet.RicochetSystem#Create","_Project.Scripts.Ricochet.RicochetSystem#FixedUpdate","_Project.Scripts.Rope.RopeTool#ResetStatics","_Project.Scripts.Rope.RopeTool#CancelPendingUnder","_Project.Scripts.Rope.RopeTool#HasPending#get","_Project.Scripts.Rope.RopeTool#Active#get","_Project.Scripts.Rope.RopeTool#Active#set","_Project.Scripts.Rope.RopeTool#init","_Project.Scripts.Rope.RopeTool#Configure","_Project.Scripts.Rope.RopeTool#OnEnable","_Project.Scripts.Rope.RopeTool#OnDisable","_Project.Scripts.Rope.RopeTool#HandleTap","_Project.Scripts.Rope.RopeTool#ShowMarker","_Project.Scripts.Rope.RopeTool#UpdateMarker","_Project.Scripts.Rope.RopeTool#CancelPending","_Project.Scripts.Rope.RopeTool#LateUpdate","_Project.Scripts.Tutorial.Config.TutorialConfig#TutorialId#get","_Project.Scripts.Tutorial.Config.TutorialConfig#SavePolicy#get","_Project.Scripts.Tutorial.Config.TutorialConfig#PanelPrefab#get","_Project.Scripts.Tutorial.Config.TutorialConfig#CanvasSortingOrder#get","_Project.Scripts.Tutorial.Config.TutorialConfig#ShouldBlockInput#get","_Project.Scripts.Tutorial.Config.TutorialConfig#BlockerColor#get","_Project.Scripts.Tutorial.Config.TutorialConfig#HoleCircleSprite#get","_Project.Scripts.Tutorial.Config.TutorialConfig#DimColor#get","_Project.Scripts.Tutorial.Config.TutorialConfig#Steps#get","_Project.Scripts.Tutorial.Config.TutorialConfig#init","_Project.Scripts.Tutorial.Config.TutorialStepConfig#AnalyticsId#get","_Project.Scripts.Tutorial.Config.TutorialStepConfig#InstructionText#get","_Project.Scripts.Tutorial.Config.TutorialStepConfig#init","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#IsRunning#get","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#IsCompleted#get","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#ctor","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#Enter","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#Advance","_Project.Scripts.Tutorial.TutorialControllerBase#init","_Project.Scripts.Tutorial.TutorialControllerBase#IsValidConfiguration","_Project.Scripts.Tutorial.TutorialControllerBase#UiCameraOf","_Project.Scripts.Tutorial.TutorialControllerBase#Config#get","_Project.Scripts.Tutorial.TutorialControllerBase#Camera#get","_Project.Scripts.Tutorial.TutorialControllerBase#ctor","_Project.Scripts.Tutorial.TutorialControllerBase#OnStepEntered","_Project.Scripts.Tutorial.TutorialControllerBase#RecoverLostTarget","_Project.Scripts.Tutorial.TutorialControllerBase#RewindTo","_Project.Scripts.Tutorial.TutorialControllerBase#Begin","_Project.Scripts.Tutorial.TutorialControllerBase#Tick","_Project.Scripts.Tutorial.TutorialControllerBase#Abort","_Project.Scripts.Tutorial.TutorialControllerBase#OnFlowStepEntered","_Project.Scripts.Tutorial.TutorialControllerBase#OnConditionSatisfied","_Project.Scripts.Tutorial.TutorialControllerBase#OnFlowCompleted","_Project.Scripts.Tutorial.TutorialControllerBase#DisarmAllConditions","_Project.Scripts.Tutorial.TutorialControllerBase#ProjectUiRect","_Project.Scripts.Tutorial.TutorialControllerBase#PadRect","_Project.Scripts.Tutorial.TutorialControllerBase#ProjectWorldHole","_Project.Scripts.Tutorial.TutorialControllerBase#ResolveHandDragOffset","_Project.Scripts.Tutorial.TutorialControllerBase#IsDragStartClear","_Project.Scripts.Tutorial.TutorialDimmer#init","_Project.Scripts.Tutorial.TutorialDimmer#Create","_Project.Scripts.Tutorial.TutorialDimmer#init","_Project.Scripts.Tutorial.TutorialDimmer#SetCircular","_Project.Scripts.Tutorial.TutorialDimmer#SetDimmed","_Project.Scripts.Tutorial.TutorialDimmer#SetHole","_Project.Scripts.Tutorial.TutorialDimmer#ClearHole","_Project.Scripts.Tutorial.TutorialDimmer#TryToLocal","_Project.Scripts.Tutorial.TutorialDimmer#Place","_Project.Scripts.Tutorial.TutorialDimmer#SetStripsActive","_Project.Scripts.Tutorial.TutorialDimmer#OnDestroy","_Project.Scripts.Tutorial.TutorialDimmer#CreateDisc","_Project.Scripts.Tutorial.TutorialDimmer#PlaceDisc","_Project.Scripts.Tutorial.TutorialInputBlocker#init","_Project.Scripts.Tutorial.TutorialInputBlocker#SetCircular","_Project.Scripts.Tutorial.TutorialInputBlocker#SetHole","_Project.Scripts.Tutorial.TutorialInputBlocker#ClearHole","_Project.Scripts.Tutorial.TutorialInputBlocker#IsRaycastLocationValid","_Project.Scripts.Tutorial.TutorialInputBlocker#HoleContains","_Project.Scripts.Tutorial.TutorialPanelView#FindRect","_Project.Scripts.Tutorial.TutorialPanelView#init","_Project.Scripts.Tutorial.TutorialPanelView#Awake","_Project.Scripts.Tutorial.TutorialPanelView#LateUpdate","_Project.Scripts.Tutorial.TutorialPanelView#OnEnable","_Project.Scripts.Tutorial.TutorialPanelView#OnDisable","_Project.Scripts.Tutorial.TutorialPanelView#ShowStep","_Project.Scripts.Tutorial.TutorialPanelView#SetHandDragOffset","_Project.Scripts.Tutorial.TutorialPanelView#SetHandScreenPoint","_Project.Scripts.Tutorial.TutorialPanelView#RefreshInstruction","_Project.Scripts.Tutorial.TutorialPanelView#StartPendingGesture","_Project.Scripts.Tutorial.TutorialPanelView#HideHand","_Project.Scripts.Tutorial.TutorialPanelView#ShowHand","_Project.Scripts.Tutorial.TutorialPanelView#StopActiveGesture","_Project.Scripts.Tutorial.TutorialPanelView#PlayTapLoop","_Project.Scripts.Tutorial.TutorialPanelView#PlayHoldDragLoop","_Project.Scripts.Tutorial.TutorialPanelView#EvaluateEase","_Project.Scripts.Tutorial.TutorialPanelView#SetHandScale","_Project.Scripts.Tutorial.TutorialPanelView#SetHandAlpha","_Project.Scripts.Tutorial.TutorialTarget#Ui","_Project.Scripts.Tutorial.TutorialTarget#Ui$1","_Project.Scripts.Tutorial.TutorialTarget#HoleOnly","_Project.Scripts.Tutorial.TutorialTarget#World","_Project.Scripts.Tutorial.TutorialTarget#getDefaultValue","_Project.Scripts.Tutorial.TutorialTarget#init","_Project.Scripts.Tutorial.TutorialTarget#$ctor1","_Project.Scripts.Tutorial.TutorialTarget#ctor","_Project.Scripts.Tutorial.TutorialTarget#getHashCode","_Project.Scripts.Tutorial.TutorialTarget#equals","_Project.Scripts.Tutorial.TutorialTarget#$clone","_Project.Scripts.Weapon.BulletBody#init","_Project.Scripts.Weapon.BulletBody#SortByDistance","_Project.Scripts.Weapon.BulletBody#SortByDistance$1","_Project.Scripts.Weapon.BulletBody#ResolveHit","_Project.Scripts.Weapon.BulletBody#HitMonster","_Project.Scripts.Weapon.BulletBody#ResetStatics","_Project.Scripts.Weapon.BulletBody#HitPart","_Project.Scripts.Weapon.BulletBody#Speed#get","_Project.Scripts.Weapon.BulletBody#TipOffset#get","_Project.Scripts.Weapon.BulletBody#Position#get","_Project.Scripts.Weapon.BulletBody#HitBehaviour#get","_Project.Scripts.Weapon.BulletBody#init","_Project.Scripts.Weapon.BulletBody#Awake","_Project.Scripts.Weapon.BulletBody#EnsureInitialized","_Project.Scripts.Weapon.BulletBody#Launch","_Project.Scripts.Weapon.BulletBody#Step","_Project.Scripts.Weapon.BulletBody#TryHit","_Project.Scripts.Weapon.EnemyTargetCache#init","_Project.Scripts.Weapon.EnemyTargetCache#HasTarget#get","_Project.Scripts.Weapon.EnemyTargetCache#Clear","_Project.Scripts.Weapon.EnemyTargetCache#Store","_Project.Scripts.Weapon.EnemyTargetCache#TryCurrent","_Project.Scripts.Weapon.MuzzleEffect#ResetStatics","_Project.Scripts.Weapon.MuzzleEffect#Play","_Project.Scripts.Weapon.MuzzleEffect#SortAbove","_Project.Scripts.Weapon.RangedShot#getDefaultValue","_Project.Scripts.Weapon.RangedShot#init","_Project.Scripts.Weapon.RangedShot#$ctor1","_Project.Scripts.Weapon.RangedShot#ctor","_Project.Scripts.Weapon.RangedShot#getHashCode","_Project.Scripts.Weapon.RangedShot#equals","_Project.Scripts.Weapon.RangedShot#$clone","_Project.Scripts.Weapon.WeaponHold#init","_Project.Scripts.Weapon.WeaponHold#FreeHandFor","_Project.Scripts.Weapon.WeaponHold#IsHandFree","_Project.Scripts.Weapon.WeaponHold#Rotate","_Project.Scripts.Weapon.WeaponHold#IsHeld#get","_Project.Scripts.Weapon.WeaponHold#Holder#get","_Project.Scripts.Weapon.WeaponHold#Hand#get","_Project.Scripts.Weapon.WeaponHold#IsMirrored#get","_Project.Scripts.Weapon.WeaponHold#HolderAlive#get","_Project.Scripts.Weapon.WeaponHold#FacingSign#get","_Project.Scripts.Weapon.WeaponHold#init","_Project.Scripts.Weapon.WeaponHold#ctor","_Project.Scripts.Weapon.WeaponHold#Attach","_Project.Scripts.Weapon.WeaponHold#Sync","_Project.Scripts.Weapon.WeaponHold#LateSync","_Project.Scripts.Weapon.WeaponHold#PoseFor","_Project.Scripts.Weapon.WeaponHold#ApplyTransformPose","_Project.Scripts.Weapon.WeaponHold#ApplyMirrorScale","_Project.Scripts.Weapon.WeaponHold#ApplyAim","_Project.Scripts.Weapon.WeaponHold#ClearAim","_Project.Scripts.Weapon.WeaponHold#Release","_Project.Scripts.Weapon.WeaponRules#init","_Project.Scripts.Weapon.WeaponRules#InCone","_Project.Scripts.Weapon.WeaponRules#MeleeHits","_Project.Scripts.Weapon.WeaponRules#NextShotTime","_Project.Scripts.Weapon.WeaponRules#CanFire","_Project.Scripts.Weapon.WeaponRules#PelletCount","_Project.Scripts.Weapon.WeaponRules#Cooldown","_Project.Scripts.Weapon.WeaponRules#RecoilTorque","_Project.Scripts.Weapon.WeaponRules#HitImpulse","_Project.Scripts.Weapon.WeaponRules#CanHurt","_Project.Scripts.Weapon.WeaponSystem#LiveBulletCount#get","_Project.Scripts.Weapon.WeaponSystem#Weapons#get","_Project.Scripts.Weapon.WeaponSystem#Instance#get","_Project.Scripts.Weapon.WeaponSystem#RagdollLayer#get","_Project.Scripts.Weapon.WeaponSystem#TileLayer#get","_Project.Scripts.Weapon.WeaponSystem#WeaponLayer#get","_Project.Scripts.Weapon.WeaponSystem#WorldLayer#get","_Project.Scripts.Weapon.WeaponSystem#EnemyMask#get","_Project.Scripts.Weapon.WeaponSystem#TileMask#get","_Project.Scripts.Weapon.WeaponSystem#init","_Project.Scripts.Weapon.WeaponSystem#Register","_Project.Scripts.Weapon.WeaponSystem#Unregister","_Project.Scripts.Weapon.WeaponSystem#EnsureLayers","_Project.Scripts.Weapon.WeaponSystem#Bit","_Project.Scripts.Weapon.WeaponSystem#IsEnemyLayer","_Project.Scripts.Weapon.WeaponSystem#BulletMask","_Project.Scripts.Weapon.WeaponSystem#IsHittablePart","_Project.Scripts.Weapon.WeaponSystem#AimPoint","_Project.Scripts.Weapon.WeaponSystem#IsAlive","_Project.Scripts.Weapon.WeaponSystem#NearestEnemy","_Project.Scripts.Weapon.WeaponSystem#TryNearestEnemyPoint$1","_Project.Scripts.Weapon.WeaponSystem#TryNearestEnemyPoint","_Project.Scripts.Weapon.WeaponSystem#SearchEnemyPoint","_Project.Scripts.Weapon.WeaponSystem#ResetStatics","_Project.Scripts.Weapon.WeaponSystem#init","_Project.Scripts.Weapon.WeaponSystem#Awake","_Project.Scripts.Weapon.WeaponSystem#OnDestroy","_Project.Scripts.Weapon.WeaponSystem#FixedUpdate","_Project.Scripts.Weapon.WeaponSystem#LateUpdate","_Project.Scripts.Weapon.WeaponSystem#FireBullet","_Project.Scripts.Weapon.WeaponSystem#CreateBullet","_Project.Scripts.Weapon.WeaponSystem#Recycle","_Project.Scripts.Weapon.WeaponSystem#PlayClip","_Project.Scripts.World.EraseTool#HasSolidCollider","_Project.Scripts.World.EraseTool#Drag#get","_Project.Scripts.World.EraseTool#Drag#set","_Project.Scripts.World.EraseTool#Active#get","_Project.Scripts.World.EraseTool#Active#set","_Project.Scripts.World.EraseTool#TryEraseAt","_Project.Scripts.World.EraseTool#ResetAll","_Project.Scripts.World.EraseTool#Remove","_Project.Scripts.World.PlacedObjects#All#get","_Project.Scripts.World.PlacedObjects#init","_Project.Scripts.World.PlacedObjects#Register","_Project.Scripts.World.PlacedObjects#Unregister","_Project.Scripts.World.PlacedObjects#RootOf","_Project.Scripts.World.PlacedObjects#Despawn","_Project.Scripts.World.PlacedObjects#DespawnAll","_Project.Scripts.World.PlacedObjects#Prune","_Project.Scripts.World.PlacedObjects#ResetStatics","_Project.Scripts.World.TileChunkView#init","N99.Playable.ButtonPressEffect#OutQuad","N99.Playable.ButtonPressEffect#OutBack","N99.Playable.ButtonPressEffect#init","N99.Playable.ButtonPressEffect#Awake","N99.Playable.ButtonPressEffect#OnPointerDown","N99.Playable.ButtonPressEffect#OnPointerUp","N99.Playable.ButtonPressEffect#Begin","N99.Playable.ButtonPressEffect#Update","N99.Playable.N99EndgameView#init","N99.Playable.N99EndgameView#Configure","N99.Playable.N99EndgameView#Awake","N99.Playable.N99EndgameView#Hide","N99.Playable.N99EndgameView#Show","N99.Playable.N99EndgameView#Update","N99.Playable.N99Layout#SetLayoutGroups","N99.Playable.N99Layout#Set","N99.Playable.N99Layout#IsPortrait#get","N99.Playable.N99Layout#init","N99.Playable.N99Layout#Configure","N99.Playable.N99Layout#Capture","N99.Playable.N99Layout#Awake","N99.Playable.N99Layout#OnEnable","N99.Playable.N99Layout#OnDisable","N99.Playable.N99Layout#OnTabChanged","N99.Playable.N99Layout#Update","N99.Playable.N99Layout#Apply","N99.Playable.N99Layout#ApplyLandscape","N99.Playable.N99Layout#ApplyPortrait","N99.Playable.N99Layout#LayoutCells","N99.Playable.N99Layout#UpdateCameraRect","N99.Playable.N99Layout.RectState#Of","N99.Playable.N99Layout.RectState#getDefaultValue","N99.Playable.N99Layout.RectState#init","N99.Playable.N99Layout.RectState#ctor","N99.Playable.N99Layout.RectState#ApplyTo","N99.Playable.N99Layout.RectState#getHashCode","N99.Playable.N99Layout.RectState#equals","N99.Playable.N99Layout.RectState#$clone","N99.Playable.N99LunaBridge#GameEnded","N99.Playable.N99LunaBridge#InstallFullGame","N99.Playable.N99PaletteTools#init","N99.Playable.N99PaletteTools#Configure","N99.Playable.N99PaletteTools#Awake","N99.Playable.N99PaletteTools#ConfigureErase","N99.Playable.N99PaletteTools#OnErase","N99.Playable.N99PaletteTools#ConfigureRope","N99.Playable.N99PaletteTools#OnRope","N99.Playable.N99PaletteTools#OnRopeActiveChanged","N99.Playable.N99PaletteTools#OnReset","N99.Playable.N99PaletteTools#OnEraseActiveChanged","N99.Playable.N99PaletteTools#OnTabChanged","N99.Playable.N99PaletteTools#OnDestroy","N99.Playable.N99PaletteTools#OnToggle","N99.Playable.N99PaletteTools#ClosedOffset","N99.Playable.N99PaletteTools#OnMode","N99.Playable.N99PaletteTools#Update","N99.Playable.N99PaletteTools#Snap","N99.Playable.N99Playable#HasEnded#get","N99.Playable.N99Playable#Redirected#get","N99.Playable.N99Playable#init","N99.Playable.N99Playable#Configure","N99.Playable.N99Playable#OnEnable","N99.Playable.N99Playable#OnDisable","N99.Playable.N99Playable#Start","N99.Playable.N99Playable#Update","N99.Playable.N99Playable#OnTutorialCompleted","N99.Playable.N99Playable#EndGame","N99.Playable.N99Playable#Redirect","N99.Playable.N99Playable#PlayClick","N99.Playable.N99Playable#OnHardImpact","N99.Playable.N99Playable#OnInertButton","N99.Playable.N99TutorialRunner#IsRunning#get","N99.Playable.N99TutorialRunner#Configure","N99.Playable.N99TutorialRunner#Start","N99.Playable.N99TutorialRunner#LateUpdate","N99.Playable.N99TutorialRunner#Abort","N99.Playable.N99TutorialRunner#OnDestroy","N99.Playable.N99TutorialRunner#OnStepEntered","N99.Playable.N99TutorialRunner#OnFinished","Sandbox.Character.CharacterConverter#init","Sandbox.Character.CharacterConverter#Convert","Sandbox.Character.CharacterConverter#CopyOrDetach","Sandbox.Character.CharacterConverter#FlailHands","Sandbox.Character.CharacterConverter#FlailHand","Sandbox.Character.CharacterConverter#ResetStatics","Sandbox.Character.CharacterHandle#AliveCount#get","Sandbox.Character.CharacterHandle#init","Sandbox.Character.CharacterHandle#DespawnAll","Sandbox.Character.CharacterHandle#Prefab#get","Sandbox.Character.CharacterHandle#ResetForSpawn","Sandbox.Character.CharacterHandle#Bind","Sandbox.Character.CharacterHandle#RestoreJoints","Sandbox.Character.CharacterHandle#CanRecycle","Sandbox.Character.CharacterHandle#PrepareForSpawn","Sandbox.Character.CharacterHandle#Despawn","Sandbox.Character.CharacterHandle#OnEnable","Sandbox.Character.CharacterHandle#OnDisable","Sandbox.Character.CharacterHandle.RestPose#getDefaultValue","Sandbox.Character.CharacterHandle.RestPose#init","Sandbox.Character.CharacterHandle.RestPose#$ctor1","Sandbox.Character.CharacterHandle.RestPose#ctor","Sandbox.Character.CharacterHandle.RestPose#getHashCode","Sandbox.Character.CharacterHandle.RestPose#equals","Sandbox.Character.CharacterHandle.RestPose#$clone","Sandbox.Character.CharacterIdentity#AnalyticsId#get","Sandbox.Character.CharacterIdentity#init","Sandbox.Character.CharacterImpact#getDefaultValue","Sandbox.Character.CharacterImpact#init","Sandbox.Character.CharacterImpact#$ctor1","Sandbox.Character.CharacterImpact#ctor","Sandbox.Character.CharacterImpact#getHashCode","Sandbox.Character.CharacterImpact#equals","Sandbox.Character.CharacterImpact#$clone","Sandbox.Character.CharacterImpactConfig#init","Sandbox.Character.CharacterMirror#init","Sandbox.Character.CharacterMirror#DrawOrder","Sandbox.Character.CharacterMirror#IsMirrored","Sandbox.Character.CharacterMirror#Apply","Sandbox.Character.CharacterMirror#Face","Sandbox.Character.CharacterMirror#FaceToward","Sandbox.Character.CharacterPlacementController#ArmedKind#get","Sandbox.Character.CharacterPlacementController#ArmedPrefab#get","Sandbox.Character.CharacterPlacementController#TilePlacer#set","Sandbox.Character.CharacterPlacementController#SelectedCharacter#get","Sandbox.Character.CharacterPlacementController#SelectedCharacter#set","Sandbox.Character.CharacterPlacementController#EraseTool#get","Sandbox.Character.CharacterPlacementController#EraseTool#set","Sandbox.Character.CharacterPlacementController#RopeTool#get","Sandbox.Character.CharacterPlacementController#RopeTool#set","Sandbox.Character.CharacterPlacementController#ActiveCamera#get","Sandbox.Character.CharacterPlacementController#init","Sandbox.Character.CharacterPlacementController#Arm","Sandbox.Character.CharacterPlacementController#Awake","Sandbox.Character.CharacterPlacementController#OnEnable","Sandbox.Character.CharacterPlacementController#OnDisable","Sandbox.Character.CharacterPlacementController#OnPressed","Sandbox.Character.CharacterPlacementController#OnGestureEnded","Sandbox.Character.CharacterPlacementController#PlaceTile","Sandbox.Character.CharacterPlacementController#PlaceItem","Sandbox.Character.CharacterPlacementController#PlaceCharacter","Sandbox.Character.CharacterPlacementController#PlayPlaceSound","Sandbox.Character.CharacterPlacementController#PlaySpawnEffect","Sandbox.Character.CharacterRoster#init","Sandbox.Character.CharacterRoster#ZombieFor","Sandbox.Character.CharacterRoster#HumanFor","Sandbox.Character.CharacterSorting#init","Sandbox.Character.CharacterSorting#NextGroupOrder","Sandbox.Character.CharacterSorting#Apply","Sandbox.Character.CharacterSorting#Reset","Sandbox.Character.CharacterSorting#ResetStatics","Sandbox.Character.CharacterSystem#init","Sandbox.Character.CharacterSystem#Spawn","Sandbox.Character.CharacterSystem#Release","Sandbox.Character.CharacterSystem#Clear","Sandbox.Character.CharacterSystem#GetOrCreatePool","Sandbox.Character.CharacterSystem#CreateInstance","Sandbox.Character.CharacterSystem#OnGetInstance","Sandbox.Character.CharacterSystem#OnReleaseInstance","Sandbox.Character.CharacterSystem#OnDestroyInstance","Sandbox.Character.CharacterSystem#ResetComponents","Sandbox.Character.CharacterSystem#ReleaseGrabs","Sandbox.Character.CharacterSystem#InstallSceneHook","Sandbox.Character.CharacterSystem#OnSceneUnloaded","Sandbox.Character.CharacterSystem#ResetStatics","Sandbox.Character.EveryClock#ctor","Sandbox.Character.EveryClock#TryEvaluate","Sandbox.Character.EveryClock#Reset","Sandbox.Character.ObjectPool$1#CountInactive#get","Sandbox.Character.ObjectPool$1#ctor","Sandbox.Character.ObjectPool$1#Get","Sandbox.Character.ObjectPool$1#Release","Sandbox.Character.ObjectPool$1#Clear","Sandbox.Combat.BloodFx#init","Sandbox.Combat.BloodFx#Spawn","Sandbox.Combat.BloodFx#ResetStatics","Sandbox.Combat.BloodFx#init","Sandbox.Combat.BloodFx#Configure","Sandbox.Combat.BloodFx#OnEnable","Sandbox.Combat.BloodFx#OnDisable","Sandbox.Combat.BloodFx#Play","Sandbox.Combat.BloodFx#Take","Sandbox.Combat.BloodFx#NewItem","Sandbox.Combat.BloodFx#Update","Sandbox.Combat.Damage#Hit$1","Sandbox.Combat.Damage#Hit","Sandbox.Combat.Damage#MonsterPartOf","Sandbox.Combat.Damage#IsHittable","Sandbox.Combat.Damage#Push","Sandbox.Combat.Damage#ResetStatics","Sandbox.Combat.PartFade#Begin","Sandbox.Combat.PartFade#Capture","Sandbox.Combat.PartFade#BelongsToBody","Sandbox.Combat.PartFade#SetAlpha","Sandbox.Combat.PartFade#Update","Sandbox.Combat.PartHealth#Hp#get","Sandbox.Combat.PartHealth#IsDepleted#get","Sandbox.Combat.PartHealth#init","Sandbox.Combat.PartHealth#ResetHp","Sandbox.Combat.PartHealth#Apply","Sandbox.Core.CharacterTickSystem#IsTicking#get","Sandbox.Core.CharacterTickSystem#init","Sandbox.Core.CharacterTickSystem#Register","Sandbox.Core.CharacterTickSystem#Unregister","Sandbox.Core.CharacterTickSystem#Tick","Sandbox.Core.CharacterTickSystem#Insert","Sandbox.Core.CharacterTickSystem#Compact","Sandbox.Core.CharacterTickSystem#ResetStatics","Sandbox.Core.CharacterTickSystem#CreateDriver","Sandbox.Core.CharacterTickSystem#FixedUpdate","Sandbox.Core.CharacterTickSystem.Entry#getDefaultValue","Sandbox.Core.CharacterTickSystem.Entry#$ctor1","Sandbox.Core.CharacterTickSystem.Entry#ctor","Sandbox.Core.CharacterTickSystem.Entry#getHashCode","Sandbox.Core.CharacterTickSystem.Entry#equals","Sandbox.Core.CharacterTickSystem.Entry#$clone","Sandbox.Equipment.HelmetAttach#IsWearableLayer","Sandbox.Equipment.HelmetAttach#WearerOf","Sandbox.Equipment.HelmetAttach#SlotPart","Sandbox.Equipment.HelmetAttach#IsAlive","Sandbox.Equipment.HelmetAttach#IsTaken","Sandbox.Equipment.HelmetAttach#FreeSlot","Sandbox.Equipment.HelmetAttach#AnchorWorld","Sandbox.Equipment.HelmetAttach#WornOrder","Sandbox.Interaction.BodyPicker#init","Sandbox.Interaction.BodyPicker#Pick","Sandbox.Interaction.BodyPicker#IsPickable","Sandbox.Interaction.BodyPicker#FamilyOf","Sandbox.Interaction.BodyPicker#IsLiveBodyPart","Sandbox.Interaction.BodyPicker#DrawOrderOf","Sandbox.Interaction.CameraMath#PixelRect","Sandbox.Interaction.CameraMath#ScreenToWorld$1","Sandbox.Interaction.CameraMath#ScreenToWorld","Sandbox.Interaction.CameraMath#WorldToScreen$1","Sandbox.Interaction.CameraMath#WorldToScreen","Sandbox.Interaction.DragController#init","Sandbox.Interaction.DragController#ReleaseGrabsOnAll","Sandbox.Interaction.DragController#ResetLiveControllers","Sandbox.Interaction.DragController#DragTargetOf","Sandbox.Interaction.DragController#CssPixels","Sandbox.Interaction.DragController#DevicePixelsPerCssPixel","Sandbox.Interaction.DragController#ActiveCamera#get","Sandbox.Interaction.DragController#GrabCount#get","Sandbox.Interaction.DragController#init","Sandbox.Interaction.DragController#OnEnable","Sandbox.Interaction.DragController#OnDisable","Sandbox.Interaction.DragController#Update","Sandbox.Interaction.DragController#ReadDevices","Sandbox.Interaction.DragController#MoveGrabs","Sandbox.Interaction.DragController#MoveFrozenDrags","Sandbox.Interaction.DragController#LateUpdate","Sandbox.Interaction.DragController#BeginPointer","Sandbox.Interaction.DragController#BeginFrozenDrag","Sandbox.Interaction.DragController#MovePointer","Sandbox.Interaction.DragController#EndPointer","Sandbox.Interaction.DragController#FixedUpdate","Sandbox.Interaction.DragController#HandlePointer","Sandbox.Interaction.DragController#Begin","Sandbox.Interaction.DragController#Begin$1","Sandbox.Interaction.DragController#ReportCharacterGrabbed","Sandbox.Interaction.DragController#SamplePointerSpeed","Sandbox.Interaction.DragController#Release","Sandbox.Interaction.DragController#Release$1","Sandbox.Interaction.DragController#ScaleCarriedMomentum","Sandbox.Interaction.DragController#Throw","Sandbox.Interaction.DragController#ReleaseGrabsOn","Sandbox.Interaction.DragController#ReleaseAll","Sandbox.Interaction.DragController.ActivePointer#getDefaultValue","Sandbox.Interaction.DragController.ActivePointer#init","Sandbox.Interaction.DragController.ActivePointer#ctor","Sandbox.Interaction.DragController.ActivePointer#getHashCode","Sandbox.Interaction.DragController.ActivePointer#equals","Sandbox.Interaction.DragController.ActivePointer#$clone","Sandbox.Interaction.DragController.EndedPointer#getDefaultValue","Sandbox.Interaction.DragController.EndedPointer#init","Sandbox.Interaction.DragController.EndedPointer#$ctor1","Sandbox.Interaction.DragController.EndedPointer#ctor","Sandbox.Interaction.DragController.EndedPointer#getHashCode","Sandbox.Interaction.DragController.EndedPointer#equals","Sandbox.Interaction.DragController.EndedPointer#$clone","Sandbox.Interaction.DragController.Grab#init","Sandbox.Interaction.DragController.Grab#SpeedAt","Sandbox.Interaction.DragHandle#init","Sandbox.Interaction.DragHandle#ProxyInertia","Sandbox.Interaction.DragHandle#Alive#get","Sandbox.Interaction.DragHandle#ProxyPosition#get","Sandbox.Interaction.DragHandle#init","Sandbox.Interaction.DragHandle#ctor","Sandbox.Interaction.DragHandle#Move","Sandbox.Interaction.DragHandle#SynchronizeAfterPhysics","Sandbox.Interaction.DragHandle#Follow","Sandbox.Interaction.DragHandle#SynchronizePhysicsBody","Sandbox.Interaction.DragHandle#CommitPointerPosition","Sandbox.Interaction.DragHandle#Dispose","Sandbox.Interaction.FrozenDrag#init","Sandbox.Interaction.FrozenDrag#FindObjectRoot","Sandbox.Interaction.FrozenDrag#BlocksOnTiles","Sandbox.Interaction.FrozenDrag#Alive#get","Sandbox.Interaction.FrozenDrag#init","Sandbox.Interaction.FrozenDrag#ctor","Sandbox.Interaction.FrozenDrag#MoveTo","Sandbox.Interaction.FrozenDrag#MoveAlong","Sandbox.Interaction.FrozenDrag#FreeDistance","Sandbox.Interaction.FrozenDrag#Translate","Sandbox.Interaction.LegacyPointer#Began#get","Sandbox.Interaction.LegacyPointer#Ended#get","Sandbox.Interaction.LegacyPointer#Held#get","Sandbox.Interaction.LegacyPointer#ActiveCount#get","Sandbox.Interaction.LegacyPointer#init","Sandbox.Interaction.LegacyPointer#Refresh","Sandbox.Interaction.LegacyPointer#TryGetNewPress","Sandbox.Interaction.LegacyPointer#TryRead","Sandbox.Interaction.LegacyPointer#AnyPressThisFrame","Sandbox.Interaction.LegacyPointer.Pointer#getDefaultValue","Sandbox.Interaction.LegacyPointer.Pointer#init","Sandbox.Interaction.LegacyPointer.Pointer#ctor","Sandbox.Interaction.LegacyPointer.Pointer#getHashCode","Sandbox.Interaction.LegacyPointer.Pointer#equals","Sandbox.Interaction.LegacyPointer.Pointer#$clone","Sandbox.Interaction.PointerGestureInput#init","Sandbox.Interaction.PointerGestureInput#IsOverUi","Sandbox.Interaction.PointerGestureInput#State#get","Sandbox.Interaction.PointerGestureInput#HasActivePointer#get","Sandbox.Interaction.PointerGestureInput#PointerPosition#get","Sandbox.Interaction.PointerGestureInput#init","Sandbox.Interaction.PointerGestureInput#addPressed","Sandbox.Interaction.PointerGestureInput#removePressed","Sandbox.Interaction.PointerGestureInput#addHoldBegan","Sandbox.Interaction.PointerGestureInput#removeHoldBegan","Sandbox.Interaction.PointerGestureInput#addDragBegan","Sandbox.Interaction.PointerGestureInput#removeDragBegan","Sandbox.Interaction.PointerGestureInput#addDragMoved","Sandbox.Interaction.PointerGestureInput#removeDragMoved","Sandbox.Interaction.PointerGestureInput#addEnded","Sandbox.Interaction.PointerGestureInput#removeEnded","Sandbox.Interaction.PointerGestureInput#Awake","Sandbox.Interaction.PointerGestureInput#OnDisable","Sandbox.Interaction.PointerGestureInput#OnValidate","Sandbox.Interaction.PointerGestureInput#ApplyDragThreshold","Sandbox.Interaction.PointerGestureInput#Update","Sandbox.Interaction.PointerGestureInput#TryBeginPress","Sandbox.Interaction.PointerGestureInput#CancelActive","Sandbox.Interaction.PointerGestureInput#OnApplicationFocus","Sandbox.Interaction.PointerGestureInput#OnApplicationPause","Sandbox.Interaction.TwoFingerPinch#IsActive#get","Sandbox.Interaction.TwoFingerPinch#Distance#get","Sandbox.Interaction.TwoFingerPinch#Midpoint#get","Sandbox.Interaction.TwoFingerPinch#init","Sandbox.Interaction.TwoFingerPinch#Refresh","Sandbox.Interaction.TwoFingerPinch#TryBegin","Sandbox.Interaction.TwoFingerPinch#StartedOnEmptyWorld","Sandbox.Interaction.TwoFingerPinch#TryReadPosition","Sandbox.Interaction.TwoFingerPinch#ResetStatics","Sandbox.Monster.CatnapAttack#init","Sandbox.Monster.CatnapAttack#Current#get","Sandbox.Monster.CatnapAttack#IsActive#get","Sandbox.Monster.CatnapAttack#IsDamaging#get","Sandbox.Monster.CatnapAttack#HoldsBody#get","Sandbox.Monster.CatnapAttack#HitCount#get","Sandbox.Monster.CatnapAttack#Crouch#get","Sandbox.Monster.CatnapAttack#ForeCrouch#get","Sandbox.Monster.CatnapAttack#LegBoostShare#get","Sandbox.Monster.CatnapAttack#BracesLegs#get","Sandbox.Monster.CatnapAttack#IsReady#get","Sandbox.Monster.CatnapAttack#ctor","Sandbox.Monster.CatnapAttack#IsStrikingWith","Sandbox.Monster.CatnapAttack#PoseLeg","Sandbox.Monster.CatnapAttack#TryGetBodyPose","Sandbox.Monster.CatnapAttack#BlockRear","Sandbox.Monster.CatnapAttack#TryGetTailPose","Sandbox.Monster.CatnapAttack#BeginAhead","Sandbox.Monster.CatnapAttack#BeginBehind","Sandbox.Monster.CatnapAttack#Cancel","Sandbox.Monster.CatnapAttack#Restore","Sandbox.Monster.CatnapAttack#Reset","Sandbox.Monster.CatnapAttack#Tick","Sandbox.Monster.CatnapAttack#AnnounceThrownBlow","Sandbox.Monster.CatnapAttack#OnBlow","Sandbox.Monster.CatnapAttack#Start","Sandbox.Monster.CatnapAttackEffects#init","Sandbox.Monster.CatnapAttackEffects#init","Sandbox.Monster.CatnapAttackEffects#OnEnable","Sandbox.Monster.CatnapAttackEffects#OnDisable","Sandbox.Monster.CatnapAttackEffects#LateUpdate","Sandbox.Monster.CatnapAttackEffects#OnBlowLanded","Sandbox.Monster.CatnapAttackEffects#Shake","Sandbox.Monster.CatnapAttackSettings#StompRange#get","Sandbox.Monster.CatnapAttackSettings#RearSeconds#get","Sandbox.Monster.CatnapAttackSettings#RearTopSeconds#get","Sandbox.Monster.CatnapAttackSettings#SlamSeconds#get","Sandbox.Monster.CatnapAttackSettings#StompRecoverSeconds#get","Sandbox.Monster.CatnapAttackSettings#RearPitch#get","Sandbox.Monster.CatnapAttackSettings#SlamPitch#get","Sandbox.Monster.CatnapAttackSettings#Lunge#get","Sandbox.Monster.CatnapAttackSettings#SlamReach#get","Sandbox.Monster.CatnapAttackSettings#ForeTuck#get","Sandbox.Monster.CatnapAttackSettings#TuckPawAngle#get","Sandbox.Monster.CatnapAttackSettings#RearDrops#get","Sandbox.Monster.CatnapAttackSettings#StompDamage#get","Sandbox.Monster.CatnapAttackSettings#StompHitLinger#get","Sandbox.Monster.CatnapAttackSettings#ShockwaveRadius#get","Sandbox.Monster.CatnapAttackSettings#ShockwaveSpeed#get","Sandbox.Monster.CatnapAttackSettings#KnockTipSpin#get","Sandbox.Monster.CatnapAttackSettings#MaxRearSpin#get","Sandbox.Monster.CatnapAttackSettings#KickRange#get","Sandbox.Monster.CatnapAttackSettings#ChamberSeconds#get","Sandbox.Monster.CatnapAttackSettings#ChamberHoldSeconds#get","Sandbox.Monster.CatnapAttackSettings#KickSeconds#get","Sandbox.Monster.CatnapAttackSettings#KickFollowSeconds#get","Sandbox.Monster.CatnapAttackSettings#KickRecoverSeconds#get","Sandbox.Monster.CatnapAttackSettings#ChamberOffset#get","Sandbox.Monster.CatnapAttackSettings#KickCrouch#get","Sandbox.Monster.CatnapAttackSettings#KickPawAngles#get","Sandbox.Monster.CatnapAttackSettings#KickAimRise#get","Sandbox.Monster.CatnapAttackSettings#KickDamage#get","Sandbox.Monster.CatnapAttackSettings#KickHitLinger#get","Sandbox.Monster.CatnapAttackSettings#KickLaunchSpeed#get","Sandbox.Monster.CatnapAttackSettings#KickLaunchAngle#get","Sandbox.Monster.CatnapAttackSettings#WhipRange#get","Sandbox.Monster.CatnapAttackSettings#WhipWindupSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipTopSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipStrikeSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipImpactSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipRecoverSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipDrops#get","Sandbox.Monster.CatnapAttackSettings#WhipWindupArc#get","Sandbox.Monster.CatnapAttackSettings#WhipMaxMiss#get","Sandbox.Monster.CatnapAttackSettings#SpadeRadius#get","Sandbox.Monster.CatnapAttackSettings#WhipDamage#get","Sandbox.Monster.CatnapAttackSettings#WhipLaunchSpeed#get","Sandbox.Monster.CatnapAttackSettings#WhipLaunchAngle#get","Sandbox.Monster.CatnapAttackSettings#CooldownSeconds#get","Sandbox.Monster.CatnapAttackSettings#KnockDownSeconds#get","Sandbox.Monster.CatnapAttackSettings#AttackLegBoost#get","Sandbox.Monster.CatnapAttackSettings#VictimMask#get","Sandbox.Monster.CatnapAttackSettings#init","Sandbox.Monster.CatnapBodySettings#SupportSlack#get","Sandbox.Monster.CatnapBodySettings#SupportLead#get","Sandbox.Monster.CatnapBodySettings#RightingStiffness#get","Sandbox.Monster.CatnapBodySettings#RightingDamping#get","Sandbox.Monster.CatnapBodySettings#MaxRightingAccel#get","Sandbox.Monster.CatnapBodySettings#RollClearance#get","Sandbox.Monster.CatnapBodySettings#WalkSpeed#get","Sandbox.Monster.CatnapBodySettings#ChaseSpeed#get","Sandbox.Monster.CatnapBodySettings#ChaseDistance#get","Sandbox.Monster.CatnapBodySettings#LimpSpeedShare#get","Sandbox.Monster.CatnapBodySettings#InputRate#get","Sandbox.Monster.CatnapBodySettings#RideDrop#get","Sandbox.Monster.CatnapBodySettings#StandRiseRate#get","Sandbox.Monster.CatnapBodySettings#ChestDip#get","Sandbox.Monster.CatnapBodySettings#SuspensionStiffness#get","Sandbox.Monster.CatnapBodySettings#SuspensionDamping#get","Sandbox.Monster.CatnapBodySettings#SuspensionIntegral#get","Sandbox.Monster.CatnapBodySettings#MaxSuspensionIntegral#get","Sandbox.Monster.CatnapBodySettings#MaxSuspensionAccel#get","Sandbox.Monster.CatnapBodySettings#TractionGain#get","Sandbox.Monster.CatnapBodySettings#MaxTraction#get","Sandbox.Monster.CatnapBodySettings#StandGain#get","Sandbox.Monster.CatnapBodySettings#StandRecapture#get","Sandbox.Monster.CatnapBodySettings#YieldSpeed#get","Sandbox.Monster.CatnapBodySettings#YieldFadeEnd#get","Sandbox.Monster.CatnapBodySettings#ProbeRangeFactor#get","Sandbox.Monster.CatnapBodySettings#PostureGain#get","Sandbox.Monster.CatnapBodySettings#PostureMaxSpeed#get","Sandbox.Monster.CatnapBodySettings#WaistTorquePerKilogram#get","Sandbox.Monster.CatnapBodySettings#NeckTorquePerKilogram#get","Sandbox.Monster.CatnapBodySettings#SpineSway#get","Sandbox.Monster.CatnapBodySettings#HeadStabilization#get","Sandbox.Monster.CatnapBodySettings#HeldSwingDamping#get","Sandbox.Monster.CatnapBodySettings#init","Sandbox.Monster.CatnapGait#init","Sandbox.Monster.CatnapGait#HangingAnkle","Sandbox.Monster.CatnapGait#SameSideFore","Sandbox.Monster.CatnapGait#CrossedInto","Sandbox.Monster.CatnapGait#Clock#get","Sandbox.Monster.CatnapGait#ctor","Sandbox.Monster.CatnapGait#IsPlanted","Sandbox.Monster.CatnapGait#ForeSwingArc","Sandbox.Monster.CatnapGait#IsSwinging","Sandbox.Monster.CatnapGait#SwingProgress","Sandbox.Monster.CatnapGait#Anchor","Sandbox.Monster.CatnapGait#Normal","Sandbox.Monster.CatnapGait#Forget","Sandbox.Monster.CatnapGait#Step","Sandbox.Monster.CatnapGait#AnkleTarget","Sandbox.Monster.CatnapGait#PawAngle","Sandbox.Monster.CatnapGait#SwingFold","Sandbox.Monster.CatnapGait#GroundAngle","Sandbox.Monster.CatnapGait#PlantedAnkle","Sandbox.Monster.CatnapGait#TryTouchDown","Sandbox.Monster.CatnapGait#StepDown","Sandbox.Monster.CatnapGait#Lift","Sandbox.Monster.CatnapGait#PrintLead","Sandbox.Monster.CatnapGait#AdvanceSwing","Sandbox.Monster.CatnapGait#FindLanding","Sandbox.Monster.CatnapGait#ProbeLanding","Sandbox.Monster.CatnapGait#ShortOfWall","Sandbox.Monster.CatnapGait#RestDistance","Sandbox.Monster.CatnapGait#IsUnsupported","Sandbox.Monster.CatnapGait#Probe","Sandbox.Monster.CatnapGaitSettings#WalkDuty#get","Sandbox.Monster.CatnapGaitSettings#ChaseDuty#get","Sandbox.Monster.CatnapGaitSettings#Stride#get","Sandbox.Monster.CatnapGaitSettings#ChaseStride#get","Sandbox.Monster.CatnapGaitSettings#MinCadence#get","Sandbox.Monster.CatnapGaitSettings#MaxCadence#get","Sandbox.Monster.CatnapGaitSettings#LiftHeight#get","Sandbox.Monster.CatnapGaitSettings#SwingFold#get","Sandbox.Monster.CatnapGaitSettings#RestSlack#get","Sandbox.Monster.CatnapGaitSettings#Overreach#get","Sandbox.Monster.CatnapGaitSettings#MaxStepHeight#get","Sandbox.Monster.CatnapGaitSettings#LegGain#get","Sandbox.Monster.CatnapGaitSettings#LegMaxSpeed#get","Sandbox.Monster.CatnapGaitSettings#LegAcceleration#get","Sandbox.Monster.CatnapGaitSettings#init","Sandbox.Monster.CatnapMove#Smooth","Sandbox.Monster.CatnapMove#IsActive#get","Sandbox.Monster.CatnapMove#Progress#get","Sandbox.Monster.CatnapMove#Crouch#get","Sandbox.Monster.CatnapMove#ForeCrouch#get","Sandbox.Monster.CatnapMove#IsDamaging#get","Sandbox.Monster.CatnapMove#LegBoostShare#get","Sandbox.Monster.CatnapMove#BracesLegs#get","Sandbox.Monster.CatnapMove#init","Sandbox.Monster.CatnapMove#IsStrikingWith","Sandbox.Monster.CatnapMove#PoseLeg","Sandbox.Monster.CatnapMove#TryGetBodyPose","Sandbox.Monster.CatnapMove#TryGetTailPose","Sandbox.Monster.CatnapMove#Tick","Sandbox.Monster.CatnapMove#Stop","Sandbox.Monster.CatnapMove#Settle","Sandbox.Monster.CatnapMove#Play","Sandbox.Monster.CatnapMove#OnPhase","Sandbox.Monster.CatnapLeg#init","Sandbox.Monster.CatnapLeg#Brake","Sandbox.Monster.CatnapLeg#Angle","Sandbox.Monster.CatnapLeg#IsFront#get","Sandbox.Monster.CatnapLeg#Phase#get","Sandbox.Monster.CatnapLeg#Upper#get","Sandbox.Monster.CatnapLeg#Lower#get","Sandbox.Monster.CatnapLeg#Paw#get","Sandbox.Monster.CatnapLeg#BaseBody#get","Sandbox.Monster.CatnapLeg#IsIntact#get","Sandbox.Monster.CatnapLeg#HasParts#get","Sandbox.Monster.CatnapLeg#HipWorld#get","Sandbox.Monster.CatnapLeg#AnkleWorld#get","Sandbox.Monster.CatnapLeg#Reach#get","Sandbox.Monster.CatnapLeg#init","Sandbox.Monster.CatnapLeg#ShareRest","Sandbox.Monster.CatnapLeg#Contains","Sandbox.Monster.CatnapLeg#IsHeld","Sandbox.Monster.CatnapLeg#Build","Sandbox.Monster.CatnapLeg#ResetSolution","Sandbox.Monster.CatnapLeg#Solve","Sandbox.Monster.CatnapLeg#PawTurn","Sandbox.Monster.CatnapLeg#SoleDrop","Sandbox.Monster.CatnapLeg#Pose","Sandbox.Monster.CatnapLeg#Drive","Sandbox.Monster.CatnapLeg#Release","Sandbox.Monster.CatnapLeg#SetTargets","Sandbox.Monster.CatnapLeg#SoleHeight","Sandbox.Monster.CatnapLeg#SoleOutline","Sandbox.Monster.CatnapLeg#ToRig","Sandbox.Monster.CatnapProbe#init","Sandbox.Monster.CatnapProbe#IsGround","Sandbox.Monster.CatnapProbe#Cast","Sandbox.Monster.CatnapProbe#IsTouching$1","Sandbox.Monster.CatnapProbe#IsTouching","Sandbox.Monster.CatnapProbe#Room","Sandbox.Monster.CatnapRecovery#init","Sandbox.Monster.CatnapRecovery#CenterOfMass","Sandbox.Monster.CatnapRecovery#Reach","Sandbox.Monster.CatnapRecovery#Forget","Sandbox.Monster.CatnapRecovery#Tick","Sandbox.Monster.CatnapRecovery#Hop","Sandbox.Monster.CatnapStrike#init","Sandbox.Monster.CatnapStrike#CanBeHit","Sandbox.Monster.CatnapStrike#Mask#get","Sandbox.Monster.CatnapStrike#init","Sandbox.Monster.CatnapStrike#ctor","Sandbox.Monster.CatnapStrike#Clear","Sandbox.Monster.CatnapStrike#ResetCount","Sandbox.Monster.CatnapStrike#Overlaps","Sandbox.Monster.CatnapStrike#Sweep","Sandbox.Monster.CatnapStrike#Shockwave","Sandbox.Monster.CatnapStrike#Hit","Sandbox.Monster.CatnapStrike#Throw","Sandbox.Monster.CatnapSuspension#init","Sandbox.Monster.CatnapSuspension#init","Sandbox.Monster.CatnapSuspension#Reset","Sandbox.Monster.CatnapSuspension#ForgetAnchor","Sandbox.Monster.CatnapSuspension#Hold","Sandbox.Monster.CatnapSuspension#Drive","Sandbox.Monster.CatnapTail#Chain#get","Sandbox.Monster.CatnapTail#init","Sandbox.Monster.CatnapTail#Awake","Sandbox.Monster.CatnapTail#IsBuildable","Sandbox.Monster.CatnapTail#BuildChain","Sandbox.Monster.CatnapTail#OnDisable","Sandbox.Monster.CatnapTail#LateUpdate","Sandbox.Monster.CatnapTail#PoseWhip","Sandbox.Monster.CatnapTail#Target","Sandbox.Monster.CatnapTail#Turning","Sandbox.Monster.CatnapTail#CopyColour","Sandbox.Monster.CatnapTailChain#init","Sandbox.Monster.CatnapTailChain#Direction","Sandbox.Monster.CatnapTailChain#Count#get","Sandbox.Monster.CatnapTailChain#init","Sandbox.Monster.CatnapTailChain#ctor","Sandbox.Monster.CatnapTailChain#Angle","Sandbox.Monster.CatnapTailChain#Turn","Sandbox.Monster.CatnapTailChain#Tip","Sandbox.Monster.CatnapTailChain#Solve","Sandbox.Monster.CatnapTailChain#Cost","Sandbox.Monster.CatnapTailStrip#Build","Sandbox.Monster.CatnapTailStrip#init","Sandbox.Monster.CatnapTailStrip#Awake","Sandbox.Monster.CatnapTailStrip#OnDestroy","Sandbox.Monster.CatnapTailStrip#LateUpdate","Sandbox.Monster.CatnapTailStrip#Draw","Sandbox.Monster.CatnapTailStrip#Place","Sandbox.Monster.CatnapTailStrip.Point#getDefaultValue","Sandbox.Monster.CatnapTailStrip.Point#init","Sandbox.Monster.CatnapTailStrip.Point#ctor","Sandbox.Monster.CatnapTailStrip.Point#getHashCode","Sandbox.Monster.CatnapTailStrip.Point#equals","Sandbox.Monster.CatnapTailStrip.Point#$clone","Sandbox.Monster.MonsterArmStretch#init","Sandbox.Monster.MonsterArmStretch#SetStretch","Sandbox.Monster.MonsterArmStretch#CaptureRest","Sandbox.Monster.MonsterArmStretch#OnDisable","Sandbox.Monster.MonsterAttackEvents#RaiseStarted","Sandbox.Monster.MonsterAttackEvents#RaiseCancelled","Sandbox.Monster.MonsterAttackEvents#RaiseLanded","Sandbox.Monster.MonsterAttackEvents#RaiseSweepHit","Sandbox.Monster.MonsterAttackEvents#RaiseSweepSkimmed","Sandbox.Monster.MonsterAttackEvents#RaisePounded","Sandbox.Monster.MonsterAttackEvents#RaiseShake","Sandbox.Monster.MonsterAttackEvents#RaiseCocked","Sandbox.Monster.MonsterAttackEvents#RaiseStruck","Sandbox.Monster.MonsterAttackEvents#ResetStatics","Sandbox.Monster.MonsterAttackSettings#AttackRange#get","Sandbox.Monster.MonsterAttackSettings#Damage#get","Sandbox.Monster.MonsterAttackSettings#WindupSeconds#get","Sandbox.Monster.MonsterAttackSettings#StrikeSeconds#get","Sandbox.Monster.MonsterAttackSettings#HoldSeconds#get","Sandbox.Monster.MonsterAttackSettings#CooldownSeconds#get","Sandbox.Monster.MonsterAttackSettings#RaiseHeight#get","Sandbox.Monster.MonsterAttackSettings#StrikeDepth#get","Sandbox.Monster.MonsterAttackSettings#UnaimedPoint#get","Sandbox.Monster.MonsterAttackSettings#TorsoLean#get","Sandbox.Monster.MonsterAttackSettings#HeadGaze#get","Sandbox.Monster.MonsterAttackSettings#GuardPose#get","Sandbox.Monster.MonsterAttackSettings#RecoverySeconds#get","Sandbox.Monster.MonsterAttackSettings#RecoveryElbowFold#get","Sandbox.Monster.MonsterAttackSettings#WindupTorqueScale#get","Sandbox.Monster.MonsterAttackSettings#StrikeTorqueScale#get","Sandbox.Monster.MonsterAttackSettings#StrikeShoulderTorqueScale#get","Sandbox.Monster.MonsterAttackSettings#HitImpulse#get","Sandbox.Monster.MonsterAttackSettings#VictimMask#get","Sandbox.Monster.MonsterAttackSettings#FightsOneArmed#get","Sandbox.Monster.MonsterAttackSettings#IsTwoHanded#get","Sandbox.Monster.MonsterAttackSettings#SecondFistOffset#get","Sandbox.Monster.MonsterAttackSettings#OverheadPoint#get","Sandbox.Monster.MonsterAttackSettings#IsUppercut#get","Sandbox.Monster.MonsterAttackSettings#SquatDepth#get","Sandbox.Monster.MonsterAttackSettings#UppercutLow#get","Sandbox.Monster.MonsterAttackSettings#UppercutHigh#get","Sandbox.Monster.MonsterAttackSettings#IsSweep#get","Sandbox.Monster.MonsterAttackSettings#SweepAngles#get","Sandbox.Monster.MonsterAttackSettings#SweepClearance#get","Sandbox.Monster.MonsterAttackSettings#SweepStretch#get","Sandbox.Monster.MonsterAttackSettings#IsLaunching#get","Sandbox.Monster.MonsterAttackSettings#LaunchAngle#get","Sandbox.Monster.MonsterAttackSettings#KnockDownSeconds#get","Sandbox.Monster.MonsterAttackSettings#WallProbeDistance#get","Sandbox.Monster.MonsterAttackSettings#WallMask#get","Sandbox.Monster.MonsterAttackSettings#IsGroundPound#get","Sandbox.Monster.MonsterAttackSettings#PoundAhead#get","Sandbox.Monster.MonsterAttackSettings#PoundClearance#get","Sandbox.Monster.MonsterAttackSettings#PoundArmDrive#get","Sandbox.Monster.MonsterAttackSettings#PoundWindupArmDrive#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveRadius#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveSpeed#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveTipSpin#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveDamage#get","Sandbox.Monster.MonsterAttackSettings#init","Sandbox.Monster.MonsterBoneMuscles#init","Sandbox.Monster.MonsterBoneMuscles#ctor","Sandbox.Monster.MonsterBoneMuscles#Drive","Sandbox.Monster.MonsterBoneMuscles#TargetAngle","Sandbox.Monster.MonsterBrain#Live#get","Sandbox.Monster.MonsterBrain#init","Sandbox.Monster.MonsterBrain#Register","Sandbox.Monster.MonsterBrain#ResetStatics","Sandbox.Monster.MonsterBrain#Locomotion#get","Sandbox.Monster.MonsterBrain#IsDragged#get","Sandbox.Monster.MonsterBrain#IsCollapsed#get","Sandbox.Monster.MonsterBrain#IsHostile#get","Sandbox.Monster.MonsterBrain#Head#get","Sandbox.Monster.MonsterBrain#IsFallen#get","Sandbox.Monster.MonsterBrain#Health#get","Sandbox.Monster.MonsterBrain#init","Sandbox.Monster.MonsterBrain#TryGetAimPoint","Sandbox.Monster.MonsterBrain#Initialize","Sandbox.Monster.MonsterBrain#SetOn","Sandbox.Monster.MonsterBrain#Awake","Sandbox.Monster.MonsterBrain#FixedUpdate","Sandbox.Monster.MonsterBrain#Think","Sandbox.Monster.MonsterBrain#TryResolveLocomotion","Sandbox.Monster.MonsterBrain#Idle","Sandbox.Monster.MonsterBrain#OnEnable","Sandbox.Monster.MonsterBrain#OnDisable","Sandbox.Monster.MonsterBrain#Rest","Sandbox.Monster.MonsterBrain#Hunt","Sandbox.Monster.MonsterBrain#AttacksBehind","Sandbox.Monster.MonsterBrain#IsBehind","Sandbox.Monster.MonsterBrain#BacksOff","Sandbox.Monster.MonsterBrain#EndBackOff","Sandbox.Monster.MonsterClipState#init","Sandbox.Monster.MonsterClipState#HasAnimator#get","Sandbox.Monster.MonsterClipState#IsWalk#get","Sandbox.Monster.MonsterClipState#InTransition#get","Sandbox.Monster.MonsterClipState#ctor","Sandbox.Monster.MonsterClipState#Sync","Sandbox.Monster.MonsterClipState#Rewind","Sandbox.Monster.MonsterClipState#Enter","Sandbox.Monster.MonsterClipState#SetSpeed","Sandbox.Monster.MonsterClipState#SetPace","Sandbox.Monster.MonsterFistSprites#init","Sandbox.Monster.MonsterFistSprites#Awake","Sandbox.Monster.MonsterFistSprites#OnDisable","Sandbox.Monster.MonsterFistSprites#LateUpdate","Sandbox.Monster.MonsterFistSprites#Show","Sandbox.Monster.MonsterFollowBone#IsPresent#get","Sandbox.Monster.MonsterFollowBone#IsConnected#get","Sandbox.Monster.MonsterFollowBone#IsDriveable#get","Sandbox.Monster.MonsterFollowBone#RelativeAngle#get","Sandbox.Monster.MonsterFollowBone#init","Sandbox.Monster.MonsterFollowBone#ReleaseMotor","Sandbox.Monster.MonsterFollowBone#CaptureBlendPose","Sandbox.Monster.MonsterFollowBone#MotorSign","Sandbox.Monster.MonsterFollowBone#ForgetMotorSign","Sandbox.Monster.MonsterFollowSettings#PinStiffness#get","Sandbox.Monster.MonsterFollowSettings#PinDamping#get","Sandbox.Monster.MonsterFollowSettings#MaxPinAccel#get","Sandbox.Monster.MonsterFollowSettings#StandPinScale#get","Sandbox.Monster.MonsterFollowSettings#AlignStiffness#get","Sandbox.Monster.MonsterFollowSettings#AlignDamping#get","Sandbox.Monster.MonsterFollowSettings#MaxAlignAccel#get","Sandbox.Monster.MonsterFollowSettings#init","Sandbox.Monster.MonsterFollowSettings#Stiffness","Sandbox.Monster.MonsterFollowSettings#Damping","Sandbox.Monster.MonsterFootContact#init","Sandbox.Monster.MonsterFootContact#init","Sandbox.Monster.MonsterFootContact#ctor","Sandbox.Monster.MonsterFootContact#Weight","Sandbox.Monster.MonsterFootContact#Normal","Sandbox.Monster.MonsterFootContact#IsGrounded","Sandbox.Monster.MonsterFootContact#Update","Sandbox.Monster.MonsterFootContact#Restore","Sandbox.Monster.MonsterFootContact#Dispose","Sandbox.Monster.MonsterFootContact#IsPresent","Sandbox.Monster.MonsterFootContact#IsDetached","Sandbox.Monster.MonsterFootContact#Assign","Sandbox.Monster.MonsterFootContact#IsGroundedByTrack","Sandbox.Monster.MonsterFootContact#SlipMaterial","Sandbox.Monster.MonsterFootContact#GripMaterial","Sandbox.Monster.MonsterFootSettings#GroundBlend#get","Sandbox.Monster.MonsterFootSettings#GroundedFriction#get","Sandbox.Monster.MonsterFootSettings#GroundReach#get","Sandbox.Monster.MonsterFootSettings#ReachUp#get","Sandbox.Monster.MonsterFootSettings#ReachDown#get","Sandbox.Monster.MonsterFootSettings#RampIn#get","Sandbox.Monster.MonsterFootSettings#RampOut#get","Sandbox.Monster.MonsterFootSettings#ReachWeight#get","Sandbox.Monster.MonsterFootSettings#init","Sandbox.Monster.MonsterFootTracks#getDefaultValue","Sandbox.Monster.MonsterFootTracks#$ctor1","Sandbox.Monster.MonsterFootTracks#ctor","Sandbox.Monster.MonsterFootTracks#getHashCode","Sandbox.Monster.MonsterFootTracks#equals","Sandbox.Monster.MonsterFootTracks#$clone","Sandbox.Monster.MonsterGeometry#ClosestPoint","Sandbox.Monster.MonsterGeometry#ShapeSize","Sandbox.Monster.MonsterGeometry#OverlapShape","Sandbox.Monster.MonsterGeometry#OverlapShapeNonAlloc","Sandbox.Monster.MonsterGeometry#Box","Sandbox.Monster.MonsterGeometry#PointVelocity","Sandbox.Monster.MonsterGeometry#SignedAngle","Sandbox.Monster.MonsterGetUpSequence#Blend#get","Sandbox.Monster.MonsterGetUpSequence#TorqueScale#get","Sandbox.Monster.MonsterGetUpSequence#ctor","Sandbox.Monster.MonsterGetUpSequence#UpdateHoldWeight","Sandbox.Monster.MonsterGetUpSequence#UpdateHold","Sandbox.Monster.MonsterGetUpSequence#BeginStanding","Sandbox.Monster.MonsterGetUpSequence#Abort","Sandbox.Monster.MonsterGetUpSequence#Interrupt","Sandbox.Monster.MonsterGetUpSequence#UpdateState","Sandbox.Monster.MonsterGetUpSettings#AfterFall#get","Sandbox.Monster.MonsterGetUpSettings#FallenTiltAngle#get","Sandbox.Monster.MonsterGetUpSettings#FallenSettleSeconds#get","Sandbox.Monster.MonsterGetUpSettings#BlendSeconds#get","Sandbox.Monster.MonsterGetUpSettings#TorqueScale#get","Sandbox.Monster.MonsterGetUpSettings#init","Sandbox.Monster.MonsterGhost#init","Sandbox.Monster.MonsterGhost#init","Sandbox.Monster.MonsterGhost#ctor","Sandbox.Monster.MonsterGhost#Ghost","Sandbox.Monster.MonsterGhost#Restore","Sandbox.Monster.MonsterGhost#RestoreWhenClear","Sandbox.Monster.MonsterGhost#Overlaps","Sandbox.Monster.MonsterGroundProbe#init","Sandbox.Monster.MonsterGroundProbe#Cast","Sandbox.Monster.MonsterGroundProbe#Reference#get","Sandbox.Monster.MonsterGroundProbe#init","Sandbox.Monster.MonsterGroundProbe#ctor","Sandbox.Monster.MonsterGroundProbe#TrySurfaceHeight","Sandbox.Monster.MonsterGroundProbe#TryReachSurface","Sandbox.Monster.MonsterGroundProbe#UpdateReference","Sandbox.Monster.MonsterGroundProbe#Forget","Sandbox.Monster.MonsterGroundProbe#CanBearSoles","Sandbox.Monster.MonsterIkLeg#init","Sandbox.Monster.MonsterIkLeg#IsIntact#get","Sandbox.Monster.MonsterIkLeg#init","Sandbox.Monster.MonsterIkLeg#KneeWithinLimits","Sandbox.Monster.MonsterJointSign#init","Sandbox.Monster.MonsterJointSign#Forget","Sandbox.Monster.MonsterJointSign#Read","Sandbox.Monster.MonsterLegReach#init","Sandbox.Monster.MonsterLegReach#LegPose","Sandbox.Monster.MonsterLegReach#SolveLeg","Sandbox.Monster.MonsterLegReach#Rotate","Sandbox.Monster.MonsterLegReach#ScaleBy","Sandbox.Monster.MonsterLegReach#Aim","Sandbox.Monster.MonsterLegReach#ctor","Sandbox.Monster.MonsterLegReach#Solve","Sandbox.Monster.MonsterLegReach#TryFootOffset","Sandbox.Monster.MonsterLegReach#Fade","Sandbox.Monster.MonsterLegReach#TryGoal","Sandbox.Monster.MonsterMuscleSettings#Kp#get","Sandbox.Monster.MonsterMuscleSettings#MaxTorque#get","Sandbox.Monster.MonsterMuscleSettings#Feedforward#get","Sandbox.Monster.MonsterMuscleSettings#init","Sandbox.Monster.MonsterPartHealth#MaxHealth#get","Sandbox.Monster.MonsterPartHealth#CanBeHit#get","Sandbox.Monster.MonsterPartHealth#IsStriking#get","Sandbox.Monster.MonsterPartHealth#init","Sandbox.Monster.MonsterPartHealth#Apply","Sandbox.Monster.MonsterPartHealth#Bind","Sandbox.Monster.MonsterPartHealth#BindToRoot","Sandbox.Monster.MonsterPartHealth#TryGetNearestPoint","Sandbox.Monster.MonsterPartHealth#MarkDetached","Sandbox.Monster.MonsterPelvisPin#init","Sandbox.Monster.MonsterPelvisPin#Target#get","Sandbox.Monster.MonsterPelvisPin#init","Sandbox.Monster.MonsterPelvisPin#ctor","Sandbox.Monster.MonsterPelvisPin#SetRigMass","Sandbox.Monster.MonsterPelvisPin#SetFacing","Sandbox.Monster.MonsterPelvisPin#UpdateTarget","Sandbox.Monster.MonsterPelvisPin#Apply","Sandbox.Monster.MonsterPelvisPin#HoldUpright","Sandbox.Monster.MonsterPelvisPin#Shift","Sandbox.Monster.MonsterPelvisPin#Carry","Sandbox.Monster.MonsterPelvisPin#Rebase","Sandbox.Monster.MonsterPelvisPin#Forget","Sandbox.Monster.MonsterPelvisPin#CarryTo","Sandbox.Monster.MonsterPelvisSettings#TrackBlendSeconds#get","Sandbox.Monster.MonsterPelvisSettings#LiftReleaseFactor#get","Sandbox.Monster.MonsterPelvisSettings#Facing#get","Sandbox.Monster.MonsterPelvisSettings#init","Sandbox.Monster.MonsterPoundEffects#init","Sandbox.Monster.MonsterPoundEffects#init","Sandbox.Monster.MonsterPoundEffects#OnEnable","Sandbox.Monster.MonsterPoundEffects#OnDisable","Sandbox.Monster.MonsterPoundEffects#LateUpdate","Sandbox.Monster.MonsterPoundEffects#OnCocked","Sandbox.Monster.MonsterPoundEffects#OnPounded","Sandbox.Monster.MonsterPoundEffects#OnLanded","Sandbox.Monster.MonsterPoundEffects#Shake","Sandbox.Monster.MonsterRagdollSettings#MaxPinDrift#get","Sandbox.Monster.MonsterRagdollSettings#MaxPinTilt#get","Sandbox.Monster.MonsterRagdollSettings#DriftSeconds#get","Sandbox.Monster.MonsterRagdollSettings#SettleSpeed#get","Sandbox.Monster.MonsterRagdollSettings#SettleSeconds#get","Sandbox.Monster.MonsterRagdollSettings#init","Sandbox.Monster.MonsterRagdollSwitch#init","Sandbox.Monster.MonsterRagdollSwitch#init","Sandbox.Monster.MonsterRagdollSwitch#ctor","Sandbox.Monster.MonsterRagdollSwitch#CollectParts","Sandbox.Monster.MonsterRagdollSwitch#UpdateDrift","Sandbox.Monster.MonsterRagdollSwitch#UpdateSettle","Sandbox.Monster.MonsterRagdollSwitch#SetLimp","Sandbox.Monster.MonsterRagdollSwitch#Release","Sandbox.Monster.MonsterRagdollSwitch#Enter","Sandbox.Monster.MonsterRigBoneSet#init","Sandbox.Monster.MonsterRigBoneSet#IsHeadLost#get","Sandbox.Monster.MonsterRigBoneSet#HasEveryArm#get","Sandbox.Monster.MonsterRigBoneSet#HasWholeArm#get","Sandbox.Monster.MonsterRigBoneSet#init","Sandbox.Monster.MonsterRigBoneSet#ctor","Sandbox.Monster.MonsterRigBoneSet#IsArmWhole","Sandbox.Monster.MonsterRigBoneSet#Collect","Sandbox.Monster.MonsterRigBoneSet#RefreshPresence","Sandbox.Monster.MonsterRigBoneSet#Find","Sandbox.Monster.MonsterRigBoneSet#ReleaseMotors","Sandbox.Monster.MonsterRigBoneSet#CaptureBlendPose","Sandbox.Monster.MonsterRigBoneSet#ForgetMotorSigns","Sandbox.Monster.MonsterRigBoneSet#CollectLegParts","Sandbox.Monster.MonsterRigBoneSet#CollectLegs","Sandbox.Monster.MonsterSlamAttack#init","Sandbox.Monster.MonsterSlamAttack#ArmRoot","Sandbox.Monster.MonsterSlamAttack#CollidersOf","Sandbox.Monster.MonsterSlamAttack#FarEnd","Sandbox.Monster.MonsterSlamAttack#Rotate","Sandbox.Monster.MonsterSlamAttack#Cube","Sandbox.Monster.MonsterSlamAttack#CompareFraction","Sandbox.Monster.MonsterSlamAttack#CanBeHit","Sandbox.Monster.MonsterSlamAttack#MassOf","Sandbox.Monster.MonsterSlamAttack#LaunchWhole","Sandbox.Monster.MonsterSlamAttack#IsActive#get","Sandbox.Monster.MonsterSlamAttack#IsReady#get","Sandbox.Monster.MonsterSlamAttack#IsPosing#get","Sandbox.Monster.MonsterSlamAttack#IsRooted#get","Sandbox.Monster.MonsterSlamAttack#IsDamaging#get","Sandbox.Monster.MonsterSlamAttack#ArmIndex#get","Sandbox.Monster.MonsterSlamAttack#RigScale#get","Sandbox.Monster.MonsterSlamAttack#init","Sandbox.Monster.MonsterSlamAttack#ctor","Sandbox.Monster.MonsterSlamAttack#IsStrikingWith","Sandbox.Monster.MonsterSlamAttack#Aim","Sandbox.Monster.MonsterSlamAttack#ClearAim","Sandbox.Monster.MonsterSlamAttack#Reset","Sandbox.Monster.MonsterSlamAttack#Begin","Sandbox.Monster.MonsterSlamAttack#Cancel","Sandbox.Monster.MonsterSlamAttack#Abort","Sandbox.Monster.MonsterSlamAttack#Tick","Sandbox.Monster.MonsterSlamAttack#PickStriker","Sandbox.Monster.MonsterSlamAttack#CollectShoulders","Sandbox.Monster.MonsterSlamAttack#IsStriking","Sandbox.Monster.MonsterSlamAttack#IsStrikingArm","Sandbox.Monster.MonsterSlamAttack#AdvancePhase","Sandbox.Monster.MonsterSlamAttack#Enter","Sandbox.Monster.MonsterSlamAttack#GhostArms","Sandbox.Monster.MonsterSlamAttack#GhostFloor","Sandbox.Monster.MonsterSlamAttack#GhostRadius","Sandbox.Monster.MonsterSlamAttack#IgnoreStruck","Sandbox.Monster.MonsterSlamAttack#RestoreFloor","Sandbox.Monster.MonsterSlamAttack#RestoreFloorWhenClear","Sandbox.Monster.MonsterSlamAttack#StrikingArmParts","Sandbox.Monster.MonsterSlamAttack#Finish","Sandbox.Monster.MonsterSlamAttack#ResetTorque","Sandbox.Monster.MonsterSlamAttack#ReleasePose","Sandbox.Monster.MonsterSlamAttack#EnsureBuffers","Sandbox.Monster.MonsterSlamAttack#ReadClip","Sandbox.Monster.MonsterSlamAttack#Write","Sandbox.Monster.MonsterSlamAttack#WriteTorso","Sandbox.Monster.MonsterSlamAttack#WritePose","Sandbox.Monster.MonsterSlamAttack#BraceNeck","Sandbox.Monster.MonsterSlamAttack#ReleaseNeck","Sandbox.Monster.MonsterSlamAttack#ChainAngle","Sandbox.Monster.MonsterSlamAttack#AreFistsDown","Sandbox.Monster.MonsterSlamAttack#Swing","Sandbox.Monster.MonsterSlamAttack#PoundPoint","Sandbox.Monster.MonsterSlamAttack#ShortOfWall","Sandbox.Monster.MonsterSlamAttack#WallMargin","Sandbox.Monster.MonsterSlamAttack#WallLayers","Sandbox.Monster.MonsterSlamAttack#Pound","Sandbox.Monster.MonsterSlamAttack#DamageInWave","Sandbox.Monster.MonsterSlamAttack#Shockwave","Sandbox.Monster.MonsterSlamAttack#Throw","Sandbox.Monster.MonsterSlamAttack#OnFloor","Sandbox.Monster.MonsterSlamAttack#IsNearFloor","Sandbox.Monster.MonsterSlamAttack#LowestFist","Sandbox.Monster.MonsterSlamAttack#FistOf","Sandbox.Monster.MonsterSlamAttack#TuckPoint","Sandbox.Monster.MonsterSlamAttack#SecondFistOffset","Sandbox.Monster.MonsterSlamAttack#OverheadPoint","Sandbox.Monster.MonsterSlamAttack#SweepPoint","Sandbox.Monster.MonsterSlamAttack#ApplyStretch","Sandbox.Monster.MonsterSlamAttack#ReportSkim","Sandbox.Monster.MonsterSlamAttack#UppercutPoint","Sandbox.Monster.MonsterSlamAttack#SlamAim","Sandbox.Monster.MonsterSlamAttack#Solve","Sandbox.Monster.MonsterSlamAttack#Measure","Sandbox.Monster.MonsterSlamAttack#Recover","Sandbox.Monster.MonsterSlamAttack#ResolveHits","Sandbox.Monster.MonsterSlamAttack#SweepHits","Sandbox.Monster.MonsterSlamAttack#SweepPiece","Sandbox.Monster.MonsterSlamAttack#TryStrike","Sandbox.Monster.MonsterSlamAttack#Launch","Sandbox.Monster.MonsterSlamAttack#IsWallBehind","Sandbox.Monster.MonsterSlamAttack#VictimMask","Sandbox.Monster.MonsterSlamAttack.SweepHit#getDefaultValue","Sandbox.Monster.MonsterSlamAttack.SweepHit#ctor","Sandbox.Monster.MonsterSlamAttack.SweepHit#getHashCode","Sandbox.Monster.MonsterSlamAttack.SweepHit#equals","Sandbox.Monster.MonsterSlamAttack.SweepHit#$clone","Sandbox.Monster.MonsterSlamAttack.WaveTarget#getDefaultValue","Sandbox.Monster.MonsterSlamAttack.WaveTarget#ctor","Sandbox.Monster.MonsterSlamAttack.WaveTarget#getHashCode","Sandbox.Monster.MonsterSlamAttack.WaveTarget#equals","Sandbox.Monster.MonsterSlamAttack.WaveTarget#$clone","Sandbox.Monster.MonsterSounds#ResetStatics","Sandbox.Monster.MonsterSounds#Play","Sandbox.Monster.MonsterSounds#init","Sandbox.Monster.MonsterSounds#Awake","Sandbox.Monster.MonsterSounds#OnEnable","Sandbox.Monster.MonsterSounds#OnDisable","Sandbox.Monster.MonsterSounds#OnStarted","Sandbox.Monster.MonsterSounds#OnStruck","Sandbox.Monster.MonsterSounds#OnLanded","Sandbox.Monster.MonsterSweepEffects#init","Sandbox.Monster.MonsterSweepEffects#init","Sandbox.Monster.MonsterSweepEffects#OnEnable","Sandbox.Monster.MonsterSweepEffects#OnDisable","Sandbox.Monster.MonsterSweepEffects#LateUpdate","Sandbox.Monster.MonsterSweepEffects#OnSweepHit","Sandbox.Monster.MonsterSweepEffects#OnSweepSkimmed","Sandbox.Monster.MonsterTargeting#FindNearestHostile","Sandbox.Monster.MonsterTrackBlend#Offset#get","Sandbox.Monster.MonsterTrackBlend#ctor","Sandbox.Monster.MonsterTrackBlend#Reset","Sandbox.Monster.MonsterTrackBlend#Sample","Sandbox.Monster.MonsterVfx#Emit","Sandbox.Monster.MonsterVfx#ShowSmears","Sandbox.Monster.MonsterWalkInput#init","Sandbox.Monster.MonsterWalkInput#ctor","Sandbox.Monster.MonsterWalkInput#SetControlled","Sandbox.Monster.MonsterWalkInput#Suspend","Sandbox.Monster.MonsterWalkInput#Resume","Sandbox.Monster.MonsterWalkInput#Tick","Sandbox.Monster.MonsterWalkInput#StartWalk","Sandbox.Monster.MonsterWalkInput#Halt","Sandbox.Monster.PrototypeJointGuard#init","Sandbox.Monster.PrototypeJointGuard#IsLive","Sandbox.Monster.PrototypeJointGuard#init","Sandbox.Monster.PrototypeJointGuard#ctor","Sandbox.Monster.PrototypeJointGuard#Tick","Sandbox.Monster.PrototypeJointGuard#Unwind","Sandbox.Monster.PrototypeJointGuard#CollectHanging","Sandbox.Monster.PrototypeRecoverySettings#KnockdownSeconds#get","Sandbox.Monster.PrototypeRecoverySettings#RestSpeed#get","Sandbox.Monster.PrototypeRecoverySettings#RestSpin#get","Sandbox.Monster.PrototypeRecoverySettings#RollOverDelay#get","Sandbox.Monster.PrototypeRecoverySettings#RollSpin#get","Sandbox.Monster.PrototypeRecoverySettings#RollHop#get","Sandbox.Monster.PrototypeRecoverySettings#AssistStiffness#get","Sandbox.Monster.PrototypeRecoverySettings#AssistDamping#get","Sandbox.Monster.PrototypeRecoverySettings#MaxAssistAccel#get","Sandbox.Monster.PrototypeRecoverySettings#OverturnedAngle#get","Sandbox.Monster.PrototypeRecoverySettings#init","Sandbox.Monster.PrototypeRig#init","Sandbox.Monster.PrototypeRig#Mirror","Sandbox.Monster.PrototypeRig#RigAngle","Sandbox.Monster.PrototypeRig#ToRig","Sandbox.Monster.PrototypeRig#ToWorld","Sandbox.Monster.PrototypeRig#JointPoint","Sandbox.Monster.PrototypeRig#Direction","Sandbox.Monster.PrototypeRig#Rotate","Sandbox.Monster.PrototypeRig#Smooth","Sandbox.Monster.PrototypeRig#Drive","Sandbox.Monster.PrototypeRig#Release","Sandbox.Monster.PrototypeRig#SetTurn","Sandbox.Monster.PrototypeRig#SetSlide","Sandbox.Monster.PrototypeRig#DeflectionRange","Sandbox.Monster.PrototypeRig#ServoRate","Sandbox.Monster.PrototypeRig#ServoRate$1","Sandbox.Monster.PrototypeRig#CharacterMask","Sandbox.Ragdoll.LunaPhysicsCompat#init","Sandbox.Ragdoll.LunaPhysicsCompat#IsTouchingLayers","Sandbox.Ragdoll.LunaPhysicsCompat#OverlapsOther","Sandbox.Ragdoll.LunaPhysicsCompat#IsResting","Sandbox.Ragdoll.LunaPhysicsCompat#WorldCenterOfMass","Sandbox.Ragdoll.LunaPhysicsCompat#CollidersOf","Sandbox.Ragdoll.RagdollConfig#init","Sandbox.Ragdoll.RagdollPose#Stand#get","Sandbox.Ragdoll.RagdollPose#init","Sandbox.Ragdoll.RagdollPose#getDefaultValue","Sandbox.Ragdoll.RagdollPose#IsIdle#get","Sandbox.Ragdoll.RagdollPose#init","Sandbox.Ragdoll.RagdollPose#ctor","Sandbox.Ragdoll.RagdollPose#getHashCode","Sandbox.Ragdoll.RagdollPose#equals","Sandbox.Ragdoll.RagdollPose#$clone","Sandbox.Ragdoll.RagdollUprightBalancer#Rights","Sandbox.Ragdoll.RagdollUprightBalancer#Reset","Sandbox.Ragdoll.RagdollUprightBalancer#Drive","Sandbox.Ragdoll.ReferenceScale#init","Sandbox.Zombie.InfectionCounter#Life#get","Sandbox.Zombie.InfectionCounter#init","Sandbox.Zombie.InfectionCounter#ResetLife","Sandbox.Zombie.InfectionCounter#Take","Sandbox.Zombie.ZombieAttackClock#Begin","Sandbox.Zombie.ZombieAttackClock#Advance","Sandbox.Zombie.ZombieAttackClock#Reset","Sandbox.Zombie.ZombieInfector.PendingContact#getDefaultValue","Sandbox.Zombie.ZombieInfector.PendingContact#ctor","Sandbox.Zombie.ZombieInfector.PendingContact#getHashCode","Sandbox.Zombie.ZombieInfector.PendingContact#equals","Sandbox.Zombie.ZombieInfector.PendingContact#$clone","Sandbox.Zombie.ZombieJumpObserver#init","Sandbox.Zombie.ZombieJumpObserver#Ready#get","Sandbox.Zombie.ZombieJumpObserver#init","Sandbox.Zombie.ZombieJumpObserver#Advance","Sandbox.Zombie.ZombieJumpObserver#ShouldJump","Sandbox.Zombie.ZombieJumpObserver#Reset","Sandbox.Zombie.ZombiePartContact#TrackedCount#get","Sandbox.Zombie.ZombiePartContact#Part#get","Sandbox.Zombie.ZombiePartContact#Infector#get","Sandbox.Zombie.ZombiePartContact#init","Sandbox.Zombie.ZombiePartContact#TouchesLayers","Sandbox.Zombie.ZombiePartContact#ClearContacts","Sandbox.Zombie.ZombiePartContact#OnDisable","Sandbox.Zombie.ZombiePartContact#OnCollisionEnter2D","Sandbox.Zombie.ZombiePartContact#OnCollisionExit2D","Sandbox.Zombie.ZombieTargeting#init","Sandbox.Zombie.ZombieTargeting#FindNearestHead","Sandbox.Zombie.ZombieTargeting#FindNearestHeadLive","Sandbox.Zombie.ZombieTargeting#TakeSnapshot","Sandbox.Zombie.ZombieTargeting#NearestInSnapshot","Sandbox.Zombie.ZombieTargeting#TryReadHead","Sandbox.Zombie.ZombieTargeting#CreateBuckets","Sandbox.Zombie.ZombieTargeting#ResetStatics","Sandbox.Zombie.ZombieTargeting.Candidate#getDefaultValue","Sandbox.Zombie.ZombieTargeting.Candidate#init","Sandbox.Zombie.ZombieTargeting.Candidate#ctor","Sandbox.Zombie.ZombieTargeting.Candidate#getHashCode","Sandbox.Zombie.ZombieTargeting.Candidate#equals","Sandbox.Zombie.ZombieTargeting.Candidate#$clone","_Project.Scripts.Bomb.BombBody#init","_Project.Scripts.Bomb.BombBody#TryTakeVfxSlot","_Project.Scripts.Bomb.BombBody#PlayBlastAudio","_Project.Scripts.Bomb.BombBody#ResetStatics","_Project.Scripts.Bomb.BombBody#Phase#get","_Project.Scripts.Bomb.BombBody#IsHeld#get","_Project.Scripts.Bomb.BombBody#IsAtomic#get","_Project.Scripts.Bomb.BombBody#UsesTimer#get","_Project.Scripts.Bomb.BombBody#UsesImpact#get","_Project.Scripts.Bomb.BombBody#UsesContactTrip#get","_Project.Scripts.Bomb.BombBody#IsContactArmed#get","_Project.Scripts.Bomb.BombBody#SelfDetonateSeconds#get","_Project.Scripts.Bomb.BombBody#FuseSeconds#get","_Project.Scripts.Bomb.BombBody#BlastRadius#get","_Project.Scripts.Bomb.BombBody#ActorBlastRadius#get","_Project.Scripts.Bomb.BombBody#Damage#get","_Project.Scripts.Bomb.BombBody#DamageArea#get","_Project.Scripts.Bomb.BombBody#DamagesTiles#get","_Project.Scripts.Bomb.BombBody#DamagesActors#get","_Project.Scripts.Bomb.BombBody#AffectsBreakables#get","_Project.Scripts.Bomb.BombBody#DamageLayers#get","_Project.Scripts.Bomb.BombBody#KnockbackImpulse#get","_Project.Scripts.Bomb.BombBody#ExplosionVfx#get","_Project.Scripts.Bomb.BombBody#Body#get","_Project.Scripts.Bomb.BombBody#DragTarget#get","_Project.Scripts.Bomb.BombBody#DragProxyMassScale#get","_Project.Scripts.Bomb.BombBody#init","_Project.Scripts.Bomb.BombBody#Awake","_Project.Scripts.Bomb.BombBody#EnsureInitialized","_Project.Scripts.Bomb.BombBody#Start","_Project.Scripts.Bomb.BombBody#Arm","_Project.Scripts.Bomb.BombBody#Update","_Project.Scripts.Bomb.BombBody#Advance","_Project.Scripts.Bomb.BombBody#FixedUpdate","_Project.Scripts.Bomb.BombBody#OnCollisionEnter2D","_Project.Scripts.Bomb.BombBody#EvaluateContact","_Project.Scripts.Bomb.BombBody#StartFuse","_Project.Scripts.Bomb.BombBody#QueueBlast","_Project.Scripts.Bomb.BombBody#IsChainedBy","_Project.Scripts.Bomb.BombBody#Chain","_Project.Scripts.Bomb.BombBody#Detonate","_Project.Scripts.Bomb.BombBody#MarkSpent","_Project.Scripts.Bomb.BombBody#PlayBlastPresentation","_Project.Scripts.Bomb.BombBody#BeginGrab","_Project.Scripts.Bomb.BombBody#EndGrab","_Project.Scripts.Bomb.BombBody#OnDespawning","_Project.Scripts.Breakable.BreakableBody#init","_Project.Scripts.Breakable.BreakableBody#ResetStatics","_Project.Scripts.Breakable.BreakableBody#IsBroken#get","_Project.Scripts.Breakable.BreakableBody#IsHeld#get","_Project.Scripts.Breakable.BreakableBody#Immunity#get","_Project.Scripts.Breakable.BreakableBody#DragTarget#get","_Project.Scripts.Breakable.BreakableBody#DragProxyMassScale#get","_Project.Scripts.Breakable.BreakableBody#init","_Project.Scripts.Breakable.BreakableBody#Awake","_Project.Scripts.Breakable.BreakableBody#EnsureInitialized","_Project.Scripts.Breakable.BreakableBody#BeginGrab","_Project.Scripts.Breakable.BreakableBody#EndGrab","_Project.Scripts.Breakable.BreakableBody#OnCollisionEnter2D","_Project.Scripts.Breakable.BreakableBody#Break","_Project.Scripts.Breakable.BreakableBody#PlayBreakSound","_Project.Scripts.Ice.CharacterIce#init","_Project.Scripts.Ice.CharacterIce#Remaining#get","_Project.Scripts.Ice.CharacterIce#init","_Project.Scripts.Ice.CharacterIce#Awake","_Project.Scripts.Ice.CharacterIce#OnEnable","_Project.Scripts.Ice.CharacterIce#OnDisable","_Project.Scripts.Ice.CharacterIce#Initialize","_Project.Scripts.Ice.CharacterIce#Bind","_Project.Scripts.Ice.CharacterIce#OnDied","_Project.Scripts.Ice.CharacterIce#Freeze","_Project.Scripts.Ice.CharacterIce#Tick","_Project.Scripts.Ice.CharacterIce#FixedUpdate","_Project.Scripts.Ice.CharacterIce#Thaw","_Project.Scripts.Ice.CharacterIce#CaptureAndTint","_Project.Scripts.Ice.IceBulletHit#FreezeSeconds#get","_Project.Scripts.Ice.IceBulletHit#init","_Project.Scripts.Ice.IceBulletHit#OnPartHit","_Project.Scripts.Ricochet.RicochetPayload#Speed#get","_Project.Scripts.Ricochet.RicochetPayload#init","_Project.Scripts.Ricochet.RicochetPayload#Launch","_Project.Scripts.Rope.RopeLink#init","_Project.Scripts.Rope.RopeLink#Create","_Project.Scripts.Rope.RopeLink#NewRenderer","_Project.Scripts.Rope.RopeLink#TryEraseNear","_Project.Scripts.Rope.RopeLink#OnBodyReleased","_Project.Scripts.Rope.RopeLink#IsReferencing","_Project.Scripts.Rope.RopeLink#DistanceToSegment","_Project.Scripts.Rope.RopeLink#ResetStatics","_Project.Scripts.Rope.RopeLink#Alive#get","_Project.Scripts.Rope.RopeLink#init","_Project.Scripts.Rope.RopeLink#PointA","_Project.Scripts.Rope.RopeLink#PointB","_Project.Scripts.Rope.RopeLink#OnEnable","_Project.Scripts.Rope.RopeLink#LateUpdate","_Project.Scripts.Rope.RopeLink#Redraw","_Project.Scripts.Rope.RopeLink#OnDespawning","_Project.Scripts.Rope.RopeLink#DropJoint","_Project.Scripts.Rope.RopeLink#OnDestroy","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#init","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#ctor","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#IsCoveredByUi","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#HasUnexcludedHit","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#EnsurePointerEventData","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#init","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#IsCompleted","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#GetStep","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#SaveStep","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#SaveCompleted","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#Flush","_Project.Scripts.Tutorial.OnboardingTutorialController#init","_Project.Scripts.Tutorial.OnboardingTutorialController#GroundLayerMask#get","_Project.Scripts.Tutorial.OnboardingTutorialController#init","_Project.Scripts.Tutorial.OnboardingTutorialController#ctor","_Project.Scripts.Tutorial.OnboardingTutorialController#BuildConditions","_Project.Scripts.Tutorial.OnboardingTutorialController#TryResolveTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#OnStepEntered","_Project.Scripts.Tutorial.OnboardingTutorialController#RecoverLostTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#TryResolvePaletteTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#TryResolveDragTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#RecoverDragTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#IsTorsoAlive","_Project.Scripts.Tutorial.OnboardingTutorialController#HasLanded","_Project.Scripts.Tutorial.OnboardingTutorialController#IsFootTouchingGround","_Project.Scripts.Tutorial.OnboardingTutorialController#IsTorsoBelowSettleThresholdStreak","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#ctor","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#Arm","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#Disarm","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#OnPressed","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#OnEnded","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#ctor","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#Arm","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#Disarm","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#OnCharacterPlaced","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#init","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#ctor","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#Arm","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#Disarm","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#OnItemSelected","_Project.Scripts.Tutorial.TutorialOverlayHost#TryCreate","_Project.Scripts.Tutorial.TutorialOverlayHost#CreateBlocker","_Project.Scripts.Tutorial.TutorialOverlayHost#CopyCanvasSettings","_Project.Scripts.Tutorial.TutorialOverlayHost#CopyScalerSettings","_Project.Scripts.Tutorial.TutorialOverlayHost#StretchFull","_Project.Scripts.Tutorial.TutorialOverlayHost#PixelsPerReferenceUnit#get","_Project.Scripts.Tutorial.TutorialOverlayHost#ShowStep","_Project.Scripts.Tutorial.TutorialOverlayHost#SetTarget","_Project.Scripts.Tutorial.TutorialOverlayHost#SetHoleOnly","_Project.Scripts.Tutorial.TutorialOverlayHost#ClearTarget","_Project.Scripts.Tutorial.TutorialOverlayHost#SetHandDragOffset","_Project.Scripts.Tutorial.TutorialOverlayHost#Dismiss","_Project.Scripts.Weapon.WeaponBody#ReleaseAll","_Project.Scripts.Weapon.WeaponBody#ResetStatics","_Project.Scripts.Weapon.WeaponBody#Damage#get","_Project.Scripts.Weapon.WeaponBody#TargetCache#get","_Project.Scripts.Weapon.WeaponBody#HandHeldAnchor#get","_Project.Scripts.Weapon.WeaponBody#AimRange#get","_Project.Scripts.Weapon.WeaponBody#AnalyticsId#get","_Project.Scripts.Weapon.WeaponBody#PickFamily#get","_Project.Scripts.Weapon.WeaponBody#Body#get","_Project.Scripts.Weapon.WeaponBody#Collider#get","_Project.Scripts.Weapon.WeaponBody#MainRenderer#get","_Project.Scripts.Weapon.WeaponBody#Hold#get","_Project.Scripts.Weapon.WeaponBody#IsHeld#get","_Project.Scripts.Weapon.WeaponBody#Holder#get","_Project.Scripts.Weapon.WeaponBody#HoldingHand#get","_Project.Scripts.Weapon.WeaponBody#IsGrabbedByPlayer#get","_Project.Scripts.Weapon.WeaponBody#Muzzle#get","_Project.Scripts.Weapon.WeaponBody#Forward#get","_Project.Scripts.Weapon.WeaponBody#DragTarget#get","_Project.Scripts.Weapon.WeaponBody#DragProxyMassScale#get","_Project.Scripts.Weapon.WeaponBody#init","_Project.Scripts.Weapon.WeaponBody#Awake","_Project.Scripts.Weapon.WeaponBody#EnsureInitialized","_Project.Scripts.Weapon.WeaponBody#OnInitialize","_Project.Scripts.Weapon.WeaponBody#OnEnable","_Project.Scripts.Weapon.WeaponBody#OnDisable","_Project.Scripts.Weapon.WeaponBody#OnCollisionEnter2D","_Project.Scripts.Weapon.WeaponBody#OnContact","_Project.Scripts.Weapon.WeaponBody#TryPickup","_Project.Scripts.Weapon.WeaponBody#PickUp","_Project.Scripts.Weapon.WeaponBody#OnPickedUp","_Project.Scripts.Weapon.WeaponBody#Release","_Project.Scripts.Weapon.WeaponBody#OnReleased","_Project.Scripts.Weapon.WeaponBody#Tick","_Project.Scripts.Weapon.WeaponBody#LateTick","_Project.Scripts.Weapon.WeaponBody#BeginGrab","_Project.Scripts.Weapon.WeaponBody#EndGrab","_Project.Scripts.Weapon.WeaponBody#OnDespawning","_Project.Scripts.World.PlacedTileGrid#init","_Project.Scripts.World.PlacedTileGrid#CellOf","_Project.Scripts.World.PlacedTileGrid#CenterOf","_Project.Scripts.World.PlacedTileGrid#Blocked","_Project.Scripts.World.PlacedTileGrid#Count#get","_Project.Scripts.World.PlacedTileGrid#init","_Project.Scripts.World.PlacedTileGrid#Configure","_Project.Scripts.World.PlacedTileGrid#Has","_Project.Scripts.World.PlacedTileGrid#TryPlace","_Project.Scripts.World.PlacedTileGrid#TryErase","_Project.Scripts.World.PlacedTileGrid#DamageCircle","_Project.Scripts.World.PlacedTileGrid#DamageBox","_Project.Scripts.World.PlacedTileGrid#Clear","_Project.Scripts.World.PlacedTileGrid#RemoveScratch","_Project.Scripts.World.PlacedTileGrid#RemoveAt","_Project.Scripts.World.PlacedTileGrid#Prune","_Project.Scripts.World.PlacedTileGrid#Awake","_Project.Scripts.World.PlacedTileGrid#OnDestroy","Sandbox.Character.CharacterImpactSensor#TickOrder#get","Sandbox.Character.CharacterImpactSensor#Cfg#get","Sandbox.Character.CharacterImpactSensor#init","Sandbox.Character.CharacterImpactSensor#Awake","Sandbox.Character.CharacterImpactSensor#OnEnable","Sandbox.Character.CharacterImpactSensor#OnDisable","Sandbox.Character.CharacterImpactSensor#Initialize","Sandbox.Character.CharacterImpactSensor#Tick","Sandbox.Character.CharacterImpactSensor#IsDown","Sandbox.Character.CharacterImpactSensor#EnsureContactFilter","Sandbox.Combat.CharacterLife#init","Sandbox.Combat.CharacterLife#Body#get","Sandbox.Combat.CharacterLife#Awake","Sandbox.Combat.CharacterLife#Initialize","Sandbox.Combat.CharacterLife#Kill","Sandbox.Combat.CharacterLife#OnPartDepleted","Sandbox.Combat.CharacterLife#Update","Sandbox.Combat.CharacterLife#CaptureAlpha","Sandbox.Combat.CharacterLife#RestoreAlpha","Sandbox.Equipment.EquipmentBody#ReleaseAll","Sandbox.Equipment.EquipmentBody#ResetStatics","Sandbox.Equipment.EquipmentBody#Slot#get","Sandbox.Equipment.EquipmentBody#Protection#get","Sandbox.Equipment.EquipmentBody#IsWorn#get","Sandbox.Equipment.EquipmentBody#WornOn#get","Sandbox.Equipment.EquipmentBody#Wearer#get","Sandbox.Equipment.EquipmentBody#IsHeld#get","Sandbox.Equipment.EquipmentBody#AnalyticsId#get","Sandbox.Equipment.EquipmentBody#PickFamily#get","Sandbox.Equipment.EquipmentBody#DragTarget#get","Sandbox.Equipment.EquipmentBody#DragProxyMassScale#get","Sandbox.Equipment.EquipmentBody#init","Sandbox.Equipment.EquipmentBody#Awake","Sandbox.Equipment.EquipmentBody#EnsureInitialized","Sandbox.Equipment.EquipmentBody#OnCollisionEnter2D","Sandbox.Equipment.EquipmentBody#Wear","Sandbox.Equipment.EquipmentBody#Drop","Sandbox.Equipment.EquipmentBody#LateUpdate","Sandbox.Equipment.EquipmentBody#SyncSorting","Sandbox.Equipment.EquipmentBody#OnWearerDied","Sandbox.Equipment.EquipmentBody#OnDestroy","Sandbox.Equipment.EquipmentBody#PlayEquipSound","Sandbox.Equipment.EquipmentBody#BeginGrab","Sandbox.Equipment.EquipmentBody#EndGrab","Sandbox.Equipment.EquipmentBody#OnDespawning","Sandbox.Monster.CatnapKick#init","Sandbox.Monster.CatnapKick#Bowed","Sandbox.Monster.CatnapKick#Crouch#get","Sandbox.Monster.CatnapKick#IsDamaging#get","Sandbox.Monster.CatnapKick#CanKick#get","Sandbox.Monster.CatnapKick#init","Sandbox.Monster.CatnapKick#ctor","Sandbox.Monster.CatnapKick#IsStrikingWith","Sandbox.Monster.CatnapKick#Begin","Sandbox.Monster.CatnapKick#PoseLeg","Sandbox.Monster.CatnapKick#Settle","Sandbox.Monster.CatnapKick#Restore","Sandbox.Monster.CatnapKick#Run","Sandbox.Monster.CatnapKick#Chamber","Sandbox.Monster.CatnapKick#LockedOut","Sandbox.Monster.CatnapKick#PickLeg","Sandbox.Monster.CatnapKick#IsPawDown","Sandbox.Monster.CatnapKick#Swung","Sandbox.Monster.CatnapStance#init","Sandbox.Monster.CatnapStance#CarriedMass","Sandbox.Monster.CatnapStance#Core#get","Sandbox.Monster.CatnapStance#Torso#get","Sandbox.Monster.CatnapStance#Head#get","Sandbox.Monster.CatnapStance#IsDormant#get","Sandbox.Monster.CatnapStance#IsFallen#get","Sandbox.Monster.CatnapStance#IsWalking#get","Sandbox.Monster.CatnapStance#IsAttacking#get","Sandbox.Monster.CatnapStance#IsStriking#get","Sandbox.Monster.CatnapStance#IsActionLost#get","Sandbox.Monster.CatnapStance#CanTurn#get","Sandbox.Monster.CatnapStance#AttackRange#get","Sandbox.Monster.CatnapStance#FacingSign#get","Sandbox.Monster.CatnapStance#KeepsLimbsOnDeath#get","Sandbox.Monster.CatnapStance#IsFlickedOnRelease#get","Sandbox.Monster.CatnapStance#AttackPhase#get","Sandbox.Monster.CatnapStance#AttackHits#get","Sandbox.Monster.CatnapStance#Support#get","Sandbox.Monster.CatnapStance#Legs#get","Sandbox.Monster.CatnapStance#LostLegCount#get","Sandbox.Monster.CatnapStance#IsRearing#get","Sandbox.Monster.CatnapStance#init","Sandbox.Monster.CatnapStance#TryGetTailPose","Sandbox.Monster.CatnapStance#IsStrikingWith","Sandbox.Monster.CatnapStance#Initialize","Sandbox.Monster.CatnapStance#Face","Sandbox.Monster.CatnapStance#SetWalk","Sandbox.Monster.CatnapStance#Attack","Sandbox.Monster.CatnapStance#RoomAhead","Sandbox.Monster.CatnapStance#AttackBehind","Sandbox.Monster.CatnapStance#MeanHindPaw","Sandbox.Monster.CatnapStance#CancelAttack","Sandbox.Monster.CatnapStance#AimAttack","Sandbox.Monster.CatnapStance#ClearAttackAim","Sandbox.Monster.CatnapStance#Knockdown","Sandbox.Monster.CatnapStance#ScaleCarriedVelocity","Sandbox.Monster.CatnapStance#Collapse","Sandbox.Monster.CatnapStance#Start","Sandbox.Monster.CatnapStance#OnDisable","Sandbox.Monster.CatnapStance#FixedUpdate","Sandbox.Monster.CatnapStance#Step","Sandbox.Monster.CatnapStance#RigMomentum","Sandbox.Monster.CatnapStance#KeepMomentum","Sandbox.Monster.CatnapStance#CanAttack","Sandbox.Monster.CatnapStance#UpdateInput","Sandbox.Monster.CatnapStance#CommandAlong","Sandbox.Monster.CatnapStance#WalkSpeed","Sandbox.Monster.CatnapStance#IsChasing","Sandbox.Monster.CatnapStance#Sense","Sandbox.Monster.CatnapStance#MeanHip","Sandbox.Monster.CatnapStance#CarryBody","Sandbox.Monster.CatnapStance#StandLift","Sandbox.Monster.CatnapStance#CancelGravity","Sandbox.Monster.CatnapStance#StepLegs","Sandbox.Monster.CatnapStance#HangLegs","Sandbox.Monster.CatnapStance#CarryRear","Sandbox.Monster.CatnapStance#IsRigAgainstWall","Sandbox.Monster.CatnapStance#DrivePosture","Sandbox.Monster.CatnapStance#Servo","Sandbox.Monster.CatnapStance#RightInAir","Sandbox.Monster.CatnapStance#TurnRig","Sandbox.Monster.CatnapStance#DampHeldSwing","Sandbox.Monster.CatnapStance#AnyGrabbed","Sandbox.Monster.CatnapStance#IsTouchingGround","Sandbox.Monster.CatnapStance#GoDormant","Sandbox.Monster.CatnapStance#ReleaseMotors","Sandbox.Monster.CatnapStance#IsMovingWithRig","Sandbox.Monster.CatnapStance#RefreshPresence","Sandbox.Monster.CatnapStance#Mirror","Sandbox.Monster.CatnapStance#ReseatLimits","Sandbox.Monster.CatnapStance#RigTurn","Sandbox.Monster.CatnapStance#BuildParts","Sandbox.Monster.CatnapStance#OnBlow","Sandbox.Monster.CatnapStance#HasRig","Sandbox.Monster.CatnapStomp#init","Sandbox.Monster.CatnapStomp#IsDamaging#get","Sandbox.Monster.CatnapStomp#LegBoostShare#get","Sandbox.Monster.CatnapStomp#BracesLegs#get","Sandbox.Monster.CatnapStomp#init","Sandbox.Monster.CatnapStomp#ctor","Sandbox.Monster.CatnapStomp#IsStrikingWith","Sandbox.Monster.CatnapStomp#Begin","Sandbox.Monster.CatnapStomp#Blocked","Sandbox.Monster.CatnapStomp#TryGetBodyPose","Sandbox.Monster.CatnapStomp#PoseLeg","Sandbox.Monster.CatnapStomp#StepBack","Sandbox.Monster.CatnapStomp#Settle","Sandbox.Monster.CatnapStomp#OnPhase","Sandbox.Monster.CatnapStomp#Run","Sandbox.Monster.CatnapStomp#MoveHomesByLunge","Sandbox.Monster.CatnapStomp#HasForeLeg","Sandbox.Monster.CatnapStomp#Restore","Sandbox.Monster.CatnapTailWhip#init","Sandbox.Monster.CatnapTailWhip#Crouch#get","Sandbox.Monster.CatnapTailWhip#IsDamaging#get","Sandbox.Monster.CatnapTailWhip#init","Sandbox.Monster.CatnapTailWhip#ctor","Sandbox.Monster.CatnapTailWhip#Begin","Sandbox.Monster.CatnapTailWhip#TryGetTailPose","Sandbox.Monster.CatnapTailWhip#Run","Sandbox.Monster.MonsterHealth#DestroyJoint","Sandbox.Monster.MonsterHealth#Pieces#get","Sandbox.Monster.MonsterHealth#init","Sandbox.Monster.MonsterHealth#Initialize","Sandbox.Monster.MonsterHealth#Awake","Sandbox.Monster.MonsterHealth#OnDespawning","Sandbox.Monster.MonsterHealth#OnPieceDepleted","Sandbox.Monster.MonsterHealth#NotifyDamaged","Sandbox.Monster.MonsterHealth#TryGetNearestHittablePiece","Sandbox.Monster.MonsterHealth#IsStriking","Sandbox.Monster.MonsterHealth#Die","Sandbox.Monster.MonsterHealth#ShedLimbs","Sandbox.Monster.MonsterHealth#Sever","Sandbox.Monster.MonsterHealth#IsVital","Sandbox.Monster.MonsterHealth#IsLimbRoot","Sandbox.Monster.MonsterPart#init","Sandbox.Monster.MonsterPart#RestRotation#get","Sandbox.Monster.MonsterPart#RestRotation#set","Sandbox.Monster.MonsterPart#IsHead#get","Sandbox.Monster.MonsterPart#IsVital#get","Sandbox.Monster.MonsterPart#IsOutOfReach#get","Sandbox.Monster.MonsterPart#Lead#get","Sandbox.Monster.MonsterPart#Body#get","Sandbox.Monster.MonsterPart#Hinge#get","Sandbox.Monster.MonsterPart#IsPresent#get","Sandbox.Monster.MonsterPart#DragTarget#get","Sandbox.Monster.MonsterPart#DragProxyMassScale#get","Sandbox.Monster.MonsterPart#init","Sandbox.Monster.MonsterPart#BeginGrab","Sandbox.Monster.MonsterPart#EndGrab","Sandbox.Monster.MonsterPart#MarkDetached","Sandbox.Monster.MonsterPart#ClearGrabs","Sandbox.Monster.MonsterPart#DrivePose","Sandbox.Monster.MonsterStance#init","Sandbox.Monster.MonsterStance#Torso#get","Sandbox.Monster.MonsterStance#Sandbox$Monster$IMonsterBody$Core#get","Sandbox.Monster.MonsterStance#Head#get","Sandbox.Monster.MonsterStance#WalkInput#get","Sandbox.Monster.MonsterStance#KeepsLimbsOnDeath#get","Sandbox.Monster.MonsterStance#IsArmLost#get","Sandbox.Monster.MonsterStance#IsDisarmed#get","Sandbox.Monster.MonsterStance#Sandbox$Monster$IMonsterLocomotion$IsActionLost#get","Sandbox.Monster.MonsterStance#IsIncapacitated#get","Sandbox.Monster.MonsterStance#IsRagdoll#get","Sandbox.Monster.MonsterStance#IsGettingUp#get","Sandbox.Monster.MonsterStance#IsFallen#get","Sandbox.Monster.MonsterStance#IsWalking#get","Sandbox.Monster.MonsterStance#CanTurn#get","Sandbox.Monster.MonsterStance#AttackRange#get","Sandbox.Monster.MonsterStance#AttackPhase#get","Sandbox.Monster.MonsterStance#IsAttacking#get","Sandbox.Monster.MonsterStance#IsStriking#get","Sandbox.Monster.MonsterStance#AttackArm#get","Sandbox.Monster.MonsterStance#AttackHits#get","Sandbox.Monster.MonsterStance#FacingSign#get","Sandbox.Monster.MonsterStance#Legs#get","Sandbox.Monster.MonsterStance#TorsoTargetAngle#get","Sandbox.Monster.MonsterStance#FootTracks#get","Sandbox.Monster.MonsterStance#init","Sandbox.Monster.MonsterStance#IsStrikingWith","Sandbox.Monster.MonsterStance#Initialize","Sandbox.Monster.MonsterStance#Face","Sandbox.Monster.MonsterStance#Knockdown","Sandbox.Monster.MonsterStance#Attack","Sandbox.Monster.MonsterStance#AimAttack","Sandbox.Monster.MonsterStance#ClearAttackAim","Sandbox.Monster.MonsterStance#CancelAttack","Sandbox.Monster.MonsterStance#SetWalk","Sandbox.Monster.MonsterStance#Start","Sandbox.Monster.MonsterStance#OnEnable","Sandbox.Monster.MonsterStance#OnDisable","Sandbox.Monster.MonsterStance#OnDestroy","Sandbox.Monster.MonsterStance#FixedUpdate","Sandbox.Monster.MonsterStance#Step","Sandbox.Monster.MonsterStance#TrackSquat","Sandbox.Monster.MonsterStance#CenterOverFeet","Sandbox.Monster.MonsterStance#HasPelvisSettled","Sandbox.Monster.MonsterStance#WatchForFall","Sandbox.Monster.MonsterStance#CanSwing","Sandbox.Monster.MonsterStance#DrivePoses","Sandbox.Monster.MonsterStance#AnyGrabbed","Sandbox.Monster.MonsterStance#CompensateNeckGravity","Sandbox.Monster.MonsterStance#FollowRigScale","Sandbox.Monster.MonsterStance#UpdateRelaxLimp","Sandbox.Monster.MonsterStance#UpdateClipState","Sandbox.Monster.MonsterStance#Collapse","Sandbox.Monster.MonsterStance#FollowFacing","Sandbox.Monster.MonsterStance#HasEveryLeg","Sandbox.Monster.MonsterStance#Mirror","Sandbox.Monster.MonsterStance#MirrorLimits","Sandbox.Monster.MonsterStance#BuildParts","Sandbox.Ragdoll.Ragdoll#ActiveCount#get","Sandbox.Ragdoll.Ragdoll#init","Sandbox.Ragdoll.Ragdoll#Active","Sandbox.Ragdoll.Ragdoll#ActiveAt","Sandbox.Ragdoll.Ragdoll#Register","Sandbox.Ragdoll.Ragdoll#ResetStatics","Sandbox.Ragdoll.Ragdoll#DestroyJoint","Sandbox.Ragdoll.Ragdoll#AimHand","Sandbox.Ragdoll.Ragdoll#TickOrder#get","Sandbox.Ragdoll.Ragdoll#Cfg#get","Sandbox.Ragdoll.Ragdoll#Head#get","Sandbox.Ragdoll.Ragdoll#HandLeft#get","Sandbox.Ragdoll.Ragdoll#HandRight#get","Sandbox.Ragdoll.Ragdoll#FootLeft#get","Sandbox.Ragdoll.Ragdoll#FootRight#get","Sandbox.Ragdoll.Ragdoll#Parts#get","Sandbox.Ragdoll.Ragdoll#IsRigid#get","Sandbox.Ragdoll.Ragdoll#IsFloating#get","Sandbox.Ragdoll.Ragdoll#IsOffBalance#get","Sandbox.Ragdoll.Ragdoll#IsKnockedDown#get","Sandbox.Ragdoll.Ragdoll#Life#get","Sandbox.Ragdoll.Ragdoll#AnyGrabbed#get","Sandbox.Ragdoll.Ragdoll#Tilt#get","Sandbox.Ragdoll.Ragdoll#init","Sandbox.Ragdoll.Ragdoll#Awake","Sandbox.Ragdoll.Ragdoll#OnEnable","Sandbox.Ragdoll.Ragdoll#OnDisable","Sandbox.Ragdoll.Ragdoll#Initialize","Sandbox.Ragdoll.Ragdoll#ConfigureBodyPart","Sandbox.Ragdoll.Ragdoll#Apply","Sandbox.Ragdoll.Ragdoll#ApplySpawnTorques","Sandbox.Ragdoll.Ragdoll#SetLimp","Sandbox.Ragdoll.Ragdoll#SetRigid","Sandbox.Ragdoll.Ragdoll#SetFloating","Sandbox.Ragdoll.Ragdoll#SetOffBalance","Sandbox.Ragdoll.Ragdoll#KnockDown","Sandbox.Ragdoll.Ragdoll#UnlockHinges","Sandbox.Ragdoll.Ragdoll#DetachPart","Sandbox.Ragdoll.Ragdoll#Tick","Sandbox.Ragdoll.Ragdoll#CountKnockDown","Sandbox.Ragdoll.Ragdoll#IsResting","Sandbox.Ragdoll.RagdollPart#MirrorPaths","Sandbox.Ragdoll.RagdollPart#KindFromName","Sandbox.Ragdoll.RagdollPart#IsLimb#get","Sandbox.Ragdoll.RagdollPart#JointAngle#get","Sandbox.Ragdoll.RagdollPart#ConnectedAnchor#get","Sandbox.Ragdoll.RagdollPart#IsGrabbed#get","Sandbox.Ragdoll.RagdollPart#DragTarget#get","Sandbox.Ragdoll.RagdollPart#DragProxyMassScale#get","Sandbox.Ragdoll.RagdollPart#Touching#get","Sandbox.Ragdoll.RagdollPart#Sprite#get","Sandbox.Ragdoll.RagdollPart#Collider#get","Sandbox.Ragdoll.RagdollPart#EquipmentAnchor#get","Sandbox.Ragdoll.RagdollPart#init","Sandbox.Ragdoll.RagdollPart#BeginGrab","Sandbox.Ragdoll.RagdollPart#EndGrab","Sandbox.Ragdoll.RagdollPart#MirrorColliders","Sandbox.Ragdoll.RagdollPart#LimbTipLocal","Sandbox.Zombie.HumanInfection#Awake","Sandbox.Zombie.HumanInfection#Initialize","Sandbox.Zombie.HumanInfection#MarkInfected","Sandbox.Zombie.HumanInfection#ClearInfected","Sandbox.Zombie.ZombieChaseAgent#AimPointOf","Sandbox.Zombie.ZombieChaseAgent#HandAimAngle","Sandbox.Zombie.ZombieChaseAgent#TickOrder#get","Sandbox.Zombie.ZombieChaseAgent#Attacking#get","Sandbox.Zombie.ZombieChaseAgent#DamageValue#get","Sandbox.Zombie.ZombieChaseAgent#init","Sandbox.Zombie.ZombieChaseAgent#Awake","Sandbox.Zombie.ZombieChaseAgent#OnEnable","Sandbox.Zombie.ZombieChaseAgent#OnDisable","Sandbox.Zombie.ZombieChaseAgent#Initialize","Sandbox.Zombie.ZombieChaseAgent#Tick","Sandbox.Zombie.ZombieChaseAgent#TorsoTouches","Sandbox.Zombie.ZombieInfector#init","Sandbox.Zombie.ZombieInfector#ResetStatics","Sandbox.Zombie.ZombieInfector#TickOrder#get","Sandbox.Zombie.ZombieInfector#CanBite#get","Sandbox.Zombie.ZombieInfector#init","Sandbox.Zombie.ZombieInfector#Awake","Sandbox.Zombie.ZombieInfector#OnEnable","Sandbox.Zombie.ZombieInfector#OnDisable","Sandbox.Zombie.ZombieInfector#Initialize","Sandbox.Zombie.ZombieInfector#OnContact","Sandbox.Zombie.ZombieInfector#Tick","Sandbox.Zombie.ZombieInfector#RegisterBite","Sandbox.Zombie.ZombieInfector#RegisterBite$1","Sandbox.Zombie.ZombieInfector#HitMonster","_Project.Scripts.Weapon.MeleeWeapon#init","_Project.Scripts.Weapon.MeleeWeapon#IsSwinging#get","_Project.Scripts.Weapon.MeleeWeapon#AttackRange#get","_Project.Scripts.Weapon.MeleeWeapon#init","_Project.Scripts.Weapon.MeleeWeapon#OnInitialize","_Project.Scripts.Weapon.MeleeWeapon#OnContact","_Project.Scripts.Weapon.MeleeWeapon#OnTick","_Project.Scripts.Weapon.MeleeWeapon#ScanHeld","_Project.Scripts.Weapon.MeleeWeapon#HitPart","_Project.Scripts.Weapon.MeleeWeapon#HitMonster","_Project.Scripts.Weapon.MeleeWeapon#OnReleased","_Project.Scripts.Weapon.RangedWeapon#init","_Project.Scripts.Weapon.RangedWeapon#Rotate","_Project.Scripts.Weapon.RangedWeapon#PelletsMin#get","_Project.Scripts.Weapon.RangedWeapon#PelletsMax#get","_Project.Scripts.Weapon.RangedWeapon#SpreadDegrees#get","_Project.Scripts.Weapon.RangedWeapon#AutoCooldownMin#get","_Project.Scripts.Weapon.RangedWeapon#AutoCooldownMax#get","_Project.Scripts.Weapon.RangedWeapon#BulletPrefab#get","_Project.Scripts.Weapon.RangedWeapon#Payload#get","_Project.Scripts.Weapon.RangedWeapon#MuzzleTransform#get","_Project.Scripts.Weapon.RangedWeapon#Muzzle#get","_Project.Scripts.Weapon.RangedWeapon#Forward#get","_Project.Scripts.Weapon.RangedWeapon#init","_Project.Scripts.Weapon.RangedWeapon#OnTick","_Project.Scripts.Weapon.RangedWeapon#TickHeld","_Project.Scripts.Weapon.RangedWeapon#Fire","_Project.Scripts.Weapon.RangedWeapon#OnReleased"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["_Project.Scripts.Bomb.BlastMath#init","_Project.Scripts.Bomb.BlastMath#Impulse","_Project.Scripts.Bomb.BlastMath#IsPointArea","_Project.Scripts.Bomb.BlastMath#HalfExtentOf","_Project.Scripts.Bomb.BlastMath#SnapToCellCentre","_Project.Scripts.Bomb.BlastMath#DamageBoxSize","_Project.Scripts.Bomb.BlastMath#DamageAt","_Project.Scripts.Bomb.BlastQueue#Pending#get","_Project.Scripts.Bomb.BlastQueue#init","_Project.Scripts.Bomb.BlastQueue#Enqueue","_Project.Scripts.Bomb.BlastQueue#Enqueue$1","_Project.Scripts.Bomb.BlastQueue#Remove","_Project.Scripts.Bomb.BlastQueue#ProcessAll","_Project.Scripts.Bomb.BlastQueue#Clear","_Project.Scripts.Bomb.BlastQueue#ResetStatics","_Project.Scripts.Bomb.BlastQueueRunner#LateUpdate","_Project.Scripts.Bomb.BlastQueueRunner#OnDestroy","_Project.Scripts.Bomb.BombBlast#init","_Project.Scripts.Bomb.BombBlast#Apply","_Project.Scripts.Bomb.BombBlast#ApplyDamage","_Project.Scripts.Bomb.BombBlast#ResetStatics","_Project.Scripts.Bomb.BombContactArming#init","_Project.Scripts.Bomb.BombContactArming#init","_Project.Scripts.Bomb.BombContactArming#Configure","_Project.Scripts.Bomb.BombContactArming#RegisterContact","_Project.Scripts.Bomb.BombFrameBlink#init","_Project.Scripts.Bomb.BombFrameBlink#OnBombArmed","_Project.Scripts.Bomb.BombFrameBlink#OnBombAdvanced","_Project.Scripts.Bomb.BombFrameBlink#ShowCurrentFrame","_Project.Scripts.Bomb.BombRules#ImpactShouldDetonate","_Project.Scripts.Bomb.BombTriggeredFrame#TriggeredFrame#get","_Project.Scripts.Bomb.BombTriggeredFrame#OnBombTriggered","_Project.Scripts.Bomb.CameraShake#Instance#get","_Project.Scripts.Bomb.CameraShake#Shake","_Project.Scripts.Bomb.CameraShake#ResetStatics","_Project.Scripts.Bomb.CameraShake#AppliedOffset#get","_Project.Scripts.Bomb.CameraShake#init","_Project.Scripts.Bomb.CameraShake#Begin","_Project.Scripts.Bomb.CameraShake#OnEnable","_Project.Scripts.Bomb.CameraShake#OnDisable","_Project.Scripts.Bomb.CameraShake#Update","_Project.Scripts.Bomb.CameraShake#LateUpdate","_Project.Scripts.Bomb.CameraShake#RemoveOffset","_Project.Scripts.Breakable.BreakablePiece#LiveDebrisCount#get","_Project.Scripts.Breakable.BreakablePiece#FadeAlpha","_Project.Scripts.Breakable.BreakablePiece#ResetStatics","_Project.Scripts.Breakable.BreakablePiece#CopyIndex#get","_Project.Scripts.Breakable.BreakablePiece#IsDetached#get","_Project.Scripts.Breakable.BreakablePiece#Awake","_Project.Scripts.Breakable.BreakablePiece#EnsureInitialized","_Project.Scripts.Breakable.BreakablePiece#Detach","_Project.Scripts.Breakable.BreakablePiece#Update","_Project.Scripts.Breakable.BreakablePiece#OnDestroy","_Project.Scripts.Breakable.BreakablePiece#SetAlpha","_Project.Scripts.Breakable.BreakRules#init","_Project.Scripts.Breakable.BreakRules#MaskOf","_Project.Scripts.Breakable.BreakRules#IsImmune","_Project.Scripts.Breakable.BreakRules#ShouldBreak","_Project.Scripts.CameraRig.CameraZoomController#init","_Project.Scripts.CameraRig.CameraZoomController#Configure","_Project.Scripts.CameraRig.CameraZoomController#OnEnable","_Project.Scripts.CameraRig.CameraZoomController#OnDisable","_Project.Scripts.CameraRig.CameraZoomController#Start","_Project.Scripts.CameraRig.CameraZoomController#OnZoomChanged","_Project.Scripts.CameraRig.UI.ZoomSliderInput#init","_Project.Scripts.CameraRig.UI.ZoomSliderInput#SizeOf","_Project.Scripts.CameraRig.UI.ZoomSliderInput#CurrentValue#get","_Project.Scripts.CameraRig.UI.ZoomSliderInput#init","_Project.Scripts.CameraRig.UI.ZoomSliderInput#Awake","_Project.Scripts.CameraRig.UI.ZoomSliderInput#Start","_Project.Scripts.CameraRig.UI.ZoomSliderInput#ResetToDefault","_Project.Scripts.CameraRig.UI.ZoomSliderInput#Update","_Project.Scripts.CameraRig.UI.ZoomSliderInput#ApplyPinch","_Project.Scripts.Weapon.BulletHitBehaviour#OnPartHit","_Project.Scripts.Weapon.BulletHitBehaviour#OnMonsterHit","_Project.Scripts.Weapon.BulletHitBehaviour#OnGroundHit","_Project.Scripts.Weapon.BulletHitBehaviour#OnOtherHit","_Project.Scripts.Interaction.CameraPanController#ActiveCamera#get","_Project.Scripts.Interaction.CameraPanController#PanTransform#get","_Project.Scripts.Interaction.CameraPanController#init","_Project.Scripts.Interaction.CameraPanController#Awake","_Project.Scripts.Interaction.CameraPanController#OnEnable","_Project.Scripts.Interaction.CameraPanController#OnDisable","_Project.Scripts.Interaction.CameraPanController#Update","_Project.Scripts.Interaction.CameraPanController#GetEffectiveBounds","_Project.Scripts.Interaction.CameraPanController#ResetTo","_Project.Scripts.Interaction.CameraPanController#SetBounds","_Project.Scripts.Interaction.CameraPanController#JumpTo","_Project.Scripts.Interaction.CameraPanController#OnPressed","_Project.Scripts.Interaction.CameraPanController#OnDragMoved","_Project.Scripts.Interaction.CameraPanController#OnGestureEnded","_Project.Scripts.Interaction.CameraPanController#FollowPinch","_Project.Scripts.Interaction.CameraPanController#ReclampImmediate","_Project.Scripts.Interaction.CameraPanController#SmoothAxis","_Project.Scripts.Interaction.CameraViewObstruction#LeftPixels#get","_Project.Scripts.Interaction.CameraViewObstruction#RightPixels#get","_Project.Scripts.Interaction.CameraViewObstruction#init","_Project.Scripts.Interaction.CameraViewObstruction#ResetStatics","_Project.Scripts.Interaction.CameraViewObstruction#WidestBand","_Project.Scripts.Interaction.CameraViewObstruction#init","_Project.Scripts.Interaction.CameraViewObstruction#Awake","_Project.Scripts.Interaction.CameraViewObstruction#OnEnable","_Project.Scripts.Interaction.CameraViewObstruction#OnDisable","_Project.Scripts.Interaction.CameraViewObstruction#MeasureBand","_Project.Scripts.Interaction.PointerAnchor#Body#get","_Project.Scripts.Interaction.PointerAnchor#ActiveCamera#get","_Project.Scripts.Interaction.PointerAnchor#init","_Project.Scripts.Interaction.PointerAnchor#Awake","_Project.Scripts.Interaction.PointerAnchor#EnsureInitialized","_Project.Scripts.Interaction.PointerAnchor#FixedUpdate","_Project.Scripts.Interaction.PointerAnchor#MoveTo","_Project.Scripts.Interaction.PointerGestureInfo#getDefaultValue","_Project.Scripts.Interaction.PointerGestureInfo#init","_Project.Scripts.Interaction.PointerGestureInfo#$ctor1","_Project.Scripts.Interaction.PointerGestureInfo#ctor","_Project.Scripts.Interaction.PointerGestureInfo#getHashCode","_Project.Scripts.Interaction.PointerGestureInfo#equals","_Project.Scripts.Interaction.PointerGestureInfo#$clone","_Project.Scripts.Interaction.PointerGestureMachine#DragThreshold#get","_Project.Scripts.Interaction.PointerGestureMachine#DragThreshold#set","_Project.Scripts.Interaction.PointerGestureMachine#init","_Project.Scripts.Interaction.PointerGestureMachine#Press","_Project.Scripts.Interaction.PointerGestureMachine#Tick","_Project.Scripts.Interaction.PointerGestureMachine#Release","_Project.Scripts.Interaction.PointerGestureMachine#Cancel","_Project.Scripts.Interaction.PointerGestureMachine#KindForState","_Project.Scripts.Interaction.PointerGestureMachine#MakeInfo","_Project.Scripts.Palette.UI.CharacterPaletteSource#init","_Project.Scripts.Palette.UI.PaletteCell#Root#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#init","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#RelativeBounds","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#Scroll#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#Cells#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#IsInitialized#get","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#init","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#SetCells","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#Awake","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#OnBeginDrag","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#OnEndDrag","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#ScrollTo","_Project.Scripts.Palette.UI.PaletteItemGridAdapter#TryGetCellRect","_Project.Scripts.Palette.UI.PalettePanelController#init","_Project.Scripts.Palette.UI.PalettePanelController#Cells#get","_Project.Scripts.Palette.UI.PalettePanelController#Tabs#get","_Project.Scripts.Palette.UI.PalettePanelController#ActiveTab#get","_Project.Scripts.Palette.UI.PalettePanelController#ArmedIndex#get","_Project.Scripts.Palette.UI.PalettePanelController#ActiveCells#get","_Project.Scripts.Palette.UI.PalettePanelController#init","_Project.Scripts.Palette.UI.PalettePanelController#Configure","_Project.Scripts.Palette.UI.PalettePanelController#Awake","_Project.Scripts.Palette.UI.PalettePanelController#Wire","_Project.Scripts.Palette.UI.PalettePanelController#FirstUnlockedIndex","_Project.Scripts.Palette.UI.PalettePanelController#ClearSelection","_Project.Scripts.Palette.UI.PalettePanelController#NotifyButtonClicked","_Project.Scripts.Palette.UI.PalettePanelController#ShowTab","_Project.Scripts.Palette.UI.PalettePanelController#OnTabTapped","_Project.Scripts.Palette.UI.PalettePanelController#ApplyTab","_Project.Scripts.Palette.UI.PalettePanelController#OnCellTapped","_Project.Scripts.Palette.UI.PalettePanelController#SetArmed","_Project.Scripts.Palette.UI.PaletteTab#init","_Project.Scripts.Ricochet.RicochetBounce#Reflect","_Project.Scripts.Ricochet.RicochetBounce#Solve","_Project.Scripts.Ricochet.RicochetBounce#Rotate","_Project.Scripts.Ricochet.RicochetRound#init","_Project.Scripts.Ricochet.RicochetRound#Radius#get","_Project.Scripts.Ricochet.RicochetRound#init","_Project.Scripts.Ricochet.RicochetRound#SetDirection","_Project.Scripts.Ricochet.RicochetRound#Launch","_Project.Scripts.Ricochet.RicochetRound#Classify","_Project.Scripts.Ricochet.RicochetRound#Step","_Project.Scripts.Ricochet.RicochetRound#Strike","_Project.Scripts.Ricochet.RicochetRound#RecordContacts","_Project.Scripts.Ricochet.RicochetRound#Pose","_Project.Scripts.Ricochet.RicochetRound#Awake","_Project.Scripts.Ricochet.RicochetRound.Target#getDefaultValue","_Project.Scripts.Ricochet.RicochetRound.Target#ctor","_Project.Scripts.Ricochet.RicochetRound.Target#getHashCode","_Project.Scripts.Ricochet.RicochetRound.Target#equals","_Project.Scripts.Ricochet.RicochetRound.Target#$clone","_Project.Scripts.Ricochet.RicochetSystem#Instance#get","_Project.Scripts.Ricochet.RicochetSystem#ResetStatics","_Project.Scripts.Ricochet.RicochetSystem#LiveCount#get","_Project.Scripts.Ricochet.RicochetSystem#init","_Project.Scripts.Ricochet.RicochetSystem#Awake","_Project.Scripts.Ricochet.RicochetSystem#OnDestroy","_Project.Scripts.Ricochet.RicochetSystem#Fire","_Project.Scripts.Ricochet.RicochetSystem#Create","_Project.Scripts.Ricochet.RicochetSystem#FixedUpdate","_Project.Scripts.Rope.RopeTool#ResetStatics","_Project.Scripts.Rope.RopeTool#CancelPendingUnder","_Project.Scripts.Rope.RopeTool#HasPending#get","_Project.Scripts.Rope.RopeTool#Active#get","_Project.Scripts.Rope.RopeTool#Active#set","_Project.Scripts.Rope.RopeTool#init","_Project.Scripts.Rope.RopeTool#Configure","_Project.Scripts.Rope.RopeTool#OnEnable","_Project.Scripts.Rope.RopeTool#OnDisable","_Project.Scripts.Rope.RopeTool#HandleTap","_Project.Scripts.Rope.RopeTool#ShowMarker","_Project.Scripts.Rope.RopeTool#UpdateMarker","_Project.Scripts.Rope.RopeTool#CancelPending","_Project.Scripts.Rope.RopeTool#LateUpdate","_Project.Scripts.Tutorial.Config.TutorialConfig#TutorialId#get","_Project.Scripts.Tutorial.Config.TutorialConfig#SavePolicy#get","_Project.Scripts.Tutorial.Config.TutorialConfig#PanelPrefab#get","_Project.Scripts.Tutorial.Config.TutorialConfig#CanvasSortingOrder#get","_Project.Scripts.Tutorial.Config.TutorialConfig#ShouldBlockInput#get","_Project.Scripts.Tutorial.Config.TutorialConfig#BlockerColor#get","_Project.Scripts.Tutorial.Config.TutorialConfig#HoleCircleSprite#get","_Project.Scripts.Tutorial.Config.TutorialConfig#DimColor#get","_Project.Scripts.Tutorial.Config.TutorialConfig#Steps#get","_Project.Scripts.Tutorial.Config.TutorialConfig#init","_Project.Scripts.Tutorial.Config.TutorialStepConfig#AnalyticsId#get","_Project.Scripts.Tutorial.Config.TutorialStepConfig#InstructionText#get","_Project.Scripts.Tutorial.Config.TutorialStepConfig#init","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#IsRunning#get","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#IsCompleted#get","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#ctor","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#Enter","_Project.Scripts.Tutorial.Core.TutorialFlowMachine#Advance","_Project.Scripts.Tutorial.TutorialControllerBase#init","_Project.Scripts.Tutorial.TutorialControllerBase#IsValidConfiguration","_Project.Scripts.Tutorial.TutorialControllerBase#UiCameraOf","_Project.Scripts.Tutorial.TutorialControllerBase#Config#get","_Project.Scripts.Tutorial.TutorialControllerBase#Camera#get","_Project.Scripts.Tutorial.TutorialControllerBase#ctor","_Project.Scripts.Tutorial.TutorialControllerBase#OnStepEntered","_Project.Scripts.Tutorial.TutorialControllerBase#RecoverLostTarget","_Project.Scripts.Tutorial.TutorialControllerBase#RewindTo","_Project.Scripts.Tutorial.TutorialControllerBase#Begin","_Project.Scripts.Tutorial.TutorialControllerBase#Tick","_Project.Scripts.Tutorial.TutorialControllerBase#Abort","_Project.Scripts.Tutorial.TutorialControllerBase#OnFlowStepEntered","_Project.Scripts.Tutorial.TutorialControllerBase#OnConditionSatisfied","_Project.Scripts.Tutorial.TutorialControllerBase#OnFlowCompleted","_Project.Scripts.Tutorial.TutorialControllerBase#DisarmAllConditions","_Project.Scripts.Tutorial.TutorialControllerBase#ProjectUiRect","_Project.Scripts.Tutorial.TutorialControllerBase#PadRect","_Project.Scripts.Tutorial.TutorialControllerBase#ProjectWorldHole","_Project.Scripts.Tutorial.TutorialControllerBase#ResolveHandDragOffset","_Project.Scripts.Tutorial.TutorialControllerBase#IsDragStartClear","_Project.Scripts.Tutorial.TutorialDimmer#init","_Project.Scripts.Tutorial.TutorialDimmer#Create","_Project.Scripts.Tutorial.TutorialDimmer#init","_Project.Scripts.Tutorial.TutorialDimmer#SetCircular","_Project.Scripts.Tutorial.TutorialDimmer#SetDimmed","_Project.Scripts.Tutorial.TutorialDimmer#SetHole","_Project.Scripts.Tutorial.TutorialDimmer#ClearHole","_Project.Scripts.Tutorial.TutorialDimmer#TryToLocal","_Project.Scripts.Tutorial.TutorialDimmer#Place","_Project.Scripts.Tutorial.TutorialDimmer#SetStripsActive","_Project.Scripts.Tutorial.TutorialDimmer#OnDestroy","_Project.Scripts.Tutorial.TutorialDimmer#CreateDisc","_Project.Scripts.Tutorial.TutorialDimmer#PlaceDisc","_Project.Scripts.Tutorial.TutorialInputBlocker#init","_Project.Scripts.Tutorial.TutorialInputBlocker#SetCircular","_Project.Scripts.Tutorial.TutorialInputBlocker#SetHole","_Project.Scripts.Tutorial.TutorialInputBlocker#ClearHole","_Project.Scripts.Tutorial.TutorialInputBlocker#IsRaycastLocationValid","_Project.Scripts.Tutorial.TutorialInputBlocker#HoleContains","_Project.Scripts.Tutorial.TutorialPanelView#FindRect","_Project.Scripts.Tutorial.TutorialPanelView#init","_Project.Scripts.Tutorial.TutorialPanelView#Awake","_Project.Scripts.Tutorial.TutorialPanelView#LateUpdate","_Project.Scripts.Tutorial.TutorialPanelView#OnEnable","_Project.Scripts.Tutorial.TutorialPanelView#OnDisable","_Project.Scripts.Tutorial.TutorialPanelView#ShowStep","_Project.Scripts.Tutorial.TutorialPanelView#SetHandDragOffset","_Project.Scripts.Tutorial.TutorialPanelView#SetHandScreenPoint","_Project.Scripts.Tutorial.TutorialPanelView#RefreshInstruction","_Project.Scripts.Tutorial.TutorialPanelView#StartPendingGesture","_Project.Scripts.Tutorial.TutorialPanelView#HideHand","_Project.Scripts.Tutorial.TutorialPanelView#ShowHand","_Project.Scripts.Tutorial.TutorialPanelView#StopActiveGesture","_Project.Scripts.Tutorial.TutorialPanelView#PlayTapLoop","_Project.Scripts.Tutorial.TutorialPanelView#PlayHoldDragLoop","_Project.Scripts.Tutorial.TutorialPanelView#EvaluateEase","_Project.Scripts.Tutorial.TutorialPanelView#SetHandScale","_Project.Scripts.Tutorial.TutorialPanelView#SetHandAlpha","_Project.Scripts.Tutorial.TutorialTarget#Ui","_Project.Scripts.Tutorial.TutorialTarget#Ui$1","_Project.Scripts.Tutorial.TutorialTarget#HoleOnly","_Project.Scripts.Tutorial.TutorialTarget#World","_Project.Scripts.Tutorial.TutorialTarget#getDefaultValue","_Project.Scripts.Tutorial.TutorialTarget#init","_Project.Scripts.Tutorial.TutorialTarget#$ctor1","_Project.Scripts.Tutorial.TutorialTarget#ctor","_Project.Scripts.Tutorial.TutorialTarget#getHashCode","_Project.Scripts.Tutorial.TutorialTarget#equals","_Project.Scripts.Tutorial.TutorialTarget#$clone","_Project.Scripts.Weapon.BulletBody#init","_Project.Scripts.Weapon.BulletBody#SortByDistance","_Project.Scripts.Weapon.BulletBody#SortByDistance$1","_Project.Scripts.Weapon.BulletBody#ResolveHit","_Project.Scripts.Weapon.BulletBody#HitMonster","_Project.Scripts.Weapon.BulletBody#ResetStatics","_Project.Scripts.Weapon.BulletBody#HitPart","_Project.Scripts.Weapon.BulletBody#Speed#get","_Project.Scripts.Weapon.BulletBody#TipOffset#get","_Project.Scripts.Weapon.BulletBody#Position#get","_Project.Scripts.Weapon.BulletBody#HitBehaviour#get","_Project.Scripts.Weapon.BulletBody#init","_Project.Scripts.Weapon.BulletBody#Awake","_Project.Scripts.Weapon.BulletBody#EnsureInitialized","_Project.Scripts.Weapon.BulletBody#Launch","_Project.Scripts.Weapon.BulletBody#Step","_Project.Scripts.Weapon.BulletBody#TryHit","_Project.Scripts.Weapon.EnemyTargetCache#init","_Project.Scripts.Weapon.EnemyTargetCache#HasTarget#get","_Project.Scripts.Weapon.EnemyTargetCache#Clear","_Project.Scripts.Weapon.EnemyTargetCache#Store","_Project.Scripts.Weapon.EnemyTargetCache#TryCurrent","_Project.Scripts.Weapon.MuzzleEffect#ResetStatics","_Project.Scripts.Weapon.MuzzleEffect#Play","_Project.Scripts.Weapon.MuzzleEffect#SortAbove","_Project.Scripts.Weapon.RangedShot#getDefaultValue","_Project.Scripts.Weapon.RangedShot#init","_Project.Scripts.Weapon.RangedShot#$ctor1","_Project.Scripts.Weapon.RangedShot#ctor","_Project.Scripts.Weapon.RangedShot#getHashCode","_Project.Scripts.Weapon.RangedShot#equals","_Project.Scripts.Weapon.RangedShot#$clone","_Project.Scripts.Weapon.WeaponHold#init","_Project.Scripts.Weapon.WeaponHold#FreeHandFor","_Project.Scripts.Weapon.WeaponHold#IsHandFree","_Project.Scripts.Weapon.WeaponHold#Rotate","_Project.Scripts.Weapon.WeaponHold#IsHeld#get","_Project.Scripts.Weapon.WeaponHold#Holder#get","_Project.Scripts.Weapon.WeaponHold#Hand#get","_Project.Scripts.Weapon.WeaponHold#IsMirrored#get","_Project.Scripts.Weapon.WeaponHold#HolderAlive#get","_Project.Scripts.Weapon.WeaponHold#FacingSign#get","_Project.Scripts.Weapon.WeaponHold#init","_Project.Scripts.Weapon.WeaponHold#ctor","_Project.Scripts.Weapon.WeaponHold#Attach","_Project.Scripts.Weapon.WeaponHold#Sync","_Project.Scripts.Weapon.WeaponHold#LateSync","_Project.Scripts.Weapon.WeaponHold#PoseFor","_Project.Scripts.Weapon.WeaponHold#ApplyTransformPose","_Project.Scripts.Weapon.WeaponHold#ApplyMirrorScale","_Project.Scripts.Weapon.WeaponHold#ApplyAim","_Project.Scripts.Weapon.WeaponHold#ClearAim","_Project.Scripts.Weapon.WeaponHold#Release","_Project.Scripts.Weapon.WeaponRules#init","_Project.Scripts.Weapon.WeaponRules#InCone","_Project.Scripts.Weapon.WeaponRules#MeleeHits","_Project.Scripts.Weapon.WeaponRules#NextShotTime","_Project.Scripts.Weapon.WeaponRules#CanFire","_Project.Scripts.Weapon.WeaponRules#PelletCount","_Project.Scripts.Weapon.WeaponRules#Cooldown","_Project.Scripts.Weapon.WeaponRules#RecoilTorque","_Project.Scripts.Weapon.WeaponRules#HitImpulse","_Project.Scripts.Weapon.WeaponRules#CanHurt","_Project.Scripts.Weapon.WeaponSystem#LiveBulletCount#get","_Project.Scripts.Weapon.WeaponSystem#Weapons#get","_Project.Scripts.Weapon.WeaponSystem#Instance#get","_Project.Scripts.Weapon.WeaponSystem#RagdollLayer#get","_Project.Scripts.Weapon.WeaponSystem#TileLayer#get","_Project.Scripts.Weapon.WeaponSystem#WeaponLayer#get","_Project.Scripts.Weapon.WeaponSystem#WorldLayer#get","_Project.Scripts.Weapon.WeaponSystem#EnemyMask#get","_Project.Scripts.Weapon.WeaponSystem#TileMask#get","_Project.Scripts.Weapon.WeaponSystem#init","_Project.Scripts.Weapon.WeaponSystem#Register","_Project.Scripts.Weapon.WeaponSystem#Unregister","_Project.Scripts.Weapon.WeaponSystem#EnsureLayers","_Project.Scripts.Weapon.WeaponSystem#Bit","_Project.Scripts.Weapon.WeaponSystem#IsEnemyLayer","_Project.Scripts.Weapon.WeaponSystem#BulletMask","_Project.Scripts.Weapon.WeaponSystem#IsHittablePart","_Project.Scripts.Weapon.WeaponSystem#AimPoint","_Project.Scripts.Weapon.WeaponSystem#IsAlive","_Project.Scripts.Weapon.WeaponSystem#NearestEnemy","_Project.Scripts.Weapon.WeaponSystem#TryNearestEnemyPoint$1","_Project.Scripts.Weapon.WeaponSystem#TryNearestEnemyPoint","_Project.Scripts.Weapon.WeaponSystem#SearchEnemyPoint","_Project.Scripts.Weapon.WeaponSystem#ResetStatics","_Project.Scripts.Weapon.WeaponSystem#init","_Project.Scripts.Weapon.WeaponSystem#Awake","_Project.Scripts.Weapon.WeaponSystem#OnDestroy","_Project.Scripts.Weapon.WeaponSystem#FixedUpdate","_Project.Scripts.Weapon.WeaponSystem#LateUpdate","_Project.Scripts.Weapon.WeaponSystem#FireBullet","_Project.Scripts.Weapon.WeaponSystem#CreateBullet","_Project.Scripts.Weapon.WeaponSystem#Recycle","_Project.Scripts.Weapon.WeaponSystem#PlayClip","_Project.Scripts.World.EraseTool#HasSolidCollider","_Project.Scripts.World.EraseTool#Drag#get","_Project.Scripts.World.EraseTool#Drag#set","_Project.Scripts.World.EraseTool#Active#get","_Project.Scripts.World.EraseTool#Active#set","_Project.Scripts.World.EraseTool#TryEraseAt","_Project.Scripts.World.EraseTool#ResetAll","_Project.Scripts.World.EraseTool#Remove","_Project.Scripts.World.PlacedObjects#All#get","_Project.Scripts.World.PlacedObjects#init","_Project.Scripts.World.PlacedObjects#Register","_Project.Scripts.World.PlacedObjects#Unregister","_Project.Scripts.World.PlacedObjects#RootOf","_Project.Scripts.World.PlacedObjects#Despawn","_Project.Scripts.World.PlacedObjects#DespawnAll","_Project.Scripts.World.PlacedObjects#Prune","_Project.Scripts.World.PlacedObjects#ResetStatics","_Project.Scripts.World.TileChunkView#init","N99.Playable.ButtonPressEffect#OutQuad","N99.Playable.ButtonPressEffect#OutBack","N99.Playable.ButtonPressEffect#init","N99.Playable.ButtonPressEffect#Awake","N99.Playable.ButtonPressEffect#OnPointerDown","N99.Playable.ButtonPressEffect#OnPointerUp","N99.Playable.ButtonPressEffect#Begin","N99.Playable.ButtonPressEffect#Update","N99.Playable.N99EndgameView#init","N99.Playable.N99EndgameView#Configure","N99.Playable.N99EndgameView#Awake","N99.Playable.N99EndgameView#Hide","N99.Playable.N99EndgameView#Show","N99.Playable.N99EndgameView#Update","N99.Playable.N99Layout#SetLayoutGroups","N99.Playable.N99Layout#Set","N99.Playable.N99Layout#IsPortrait#get","N99.Playable.N99Layout#init","N99.Playable.N99Layout#Configure","N99.Playable.N99Layout#Capture","N99.Playable.N99Layout#Awake","N99.Playable.N99Layout#OnEnable","N99.Playable.N99Layout#OnDisable","N99.Playable.N99Layout#OnTabChanged","N99.Playable.N99Layout#Update","N99.Playable.N99Layout#Apply","N99.Playable.N99Layout#ApplyLandscape","N99.Playable.N99Layout#ApplyPortrait","N99.Playable.N99Layout#LayoutCells","N99.Playable.N99Layout#UpdateCameraRect","N99.Playable.N99Layout.RectState#Of","N99.Playable.N99Layout.RectState#getDefaultValue","N99.Playable.N99Layout.RectState#init","N99.Playable.N99Layout.RectState#ctor","N99.Playable.N99Layout.RectState#ApplyTo","N99.Playable.N99Layout.RectState#getHashCode","N99.Playable.N99Layout.RectState#equals","N99.Playable.N99Layout.RectState#$clone","N99.Playable.N99LunaBridge#GameEnded","N99.Playable.N99LunaBridge#InstallFullGame","N99.Playable.N99PaletteTools#init","N99.Playable.N99PaletteTools#Configure","N99.Playable.N99PaletteTools#Awake","N99.Playable.N99PaletteTools#ConfigureErase","N99.Playable.N99PaletteTools#OnErase","N99.Playable.N99PaletteTools#ConfigureRope","N99.Playable.N99PaletteTools#OnRope","N99.Playable.N99PaletteTools#OnRopeActiveChanged","N99.Playable.N99PaletteTools#OnReset","N99.Playable.N99PaletteTools#OnEraseActiveChanged","N99.Playable.N99PaletteTools#OnTabChanged","N99.Playable.N99PaletteTools#OnDestroy","N99.Playable.N99PaletteTools#OnToggle","N99.Playable.N99PaletteTools#ClosedOffset","N99.Playable.N99PaletteTools#OnMode","N99.Playable.N99PaletteTools#Update","N99.Playable.N99PaletteTools#Snap","N99.Playable.N99Playable#HasEnded#get","N99.Playable.N99Playable#Redirected#get","N99.Playable.N99Playable#init","N99.Playable.N99Playable#Configure","N99.Playable.N99Playable#OnEnable","N99.Playable.N99Playable#OnDisable","N99.Playable.N99Playable#Start","N99.Playable.N99Playable#Update","N99.Playable.N99Playable#OnTutorialCompleted","N99.Playable.N99Playable#EndGame","N99.Playable.N99Playable#Redirect","N99.Playable.N99Playable#PlayClick","N99.Playable.N99Playable#OnHardImpact","N99.Playable.N99Playable#OnInertButton","N99.Playable.N99TutorialRunner#IsRunning#get","N99.Playable.N99TutorialRunner#ActiveConfig#get","N99.Playable.N99TutorialRunner#init","N99.Playable.N99TutorialRunner#Configure","N99.Playable.N99TutorialRunner#ConfigureMonsterSpawn","N99.Playable.N99TutorialRunner#Start","N99.Playable.N99TutorialRunner#LateUpdate","N99.Playable.N99TutorialRunner#Abort","N99.Playable.N99TutorialRunner#OnDestroy","N99.Playable.N99TutorialRunner#OnStepEntered","N99.Playable.N99TutorialRunner#OnFinished","Sandbox.Character.CharacterConverter#init","Sandbox.Character.CharacterConverter#Convert","Sandbox.Character.CharacterConverter#CopyOrDetach","Sandbox.Character.CharacterConverter#FlailHands","Sandbox.Character.CharacterConverter#FlailHand","Sandbox.Character.CharacterConverter#ResetStatics","Sandbox.Character.CharacterHandle#AliveCount#get","Sandbox.Character.CharacterHandle#init","Sandbox.Character.CharacterHandle#DespawnAll","Sandbox.Character.CharacterHandle#Prefab#get","Sandbox.Character.CharacterHandle#ResetForSpawn","Sandbox.Character.CharacterHandle#Bind","Sandbox.Character.CharacterHandle#RestoreJoints","Sandbox.Character.CharacterHandle#CanRecycle","Sandbox.Character.CharacterHandle#PrepareForSpawn","Sandbox.Character.CharacterHandle#Despawn","Sandbox.Character.CharacterHandle#OnEnable","Sandbox.Character.CharacterHandle#OnDisable","Sandbox.Character.CharacterHandle.RestPose#getDefaultValue","Sandbox.Character.CharacterHandle.RestPose#init","Sandbox.Character.CharacterHandle.RestPose#$ctor1","Sandbox.Character.CharacterHandle.RestPose#ctor","Sandbox.Character.CharacterHandle.RestPose#getHashCode","Sandbox.Character.CharacterHandle.RestPose#equals","Sandbox.Character.CharacterHandle.RestPose#$clone","Sandbox.Character.CharacterIdentity#AnalyticsId#get","Sandbox.Character.CharacterIdentity#init","Sandbox.Character.CharacterImpact#getDefaultValue","Sandbox.Character.CharacterImpact#init","Sandbox.Character.CharacterImpact#$ctor1","Sandbox.Character.CharacterImpact#ctor","Sandbox.Character.CharacterImpact#getHashCode","Sandbox.Character.CharacterImpact#equals","Sandbox.Character.CharacterImpact#$clone","Sandbox.Character.CharacterImpactConfig#init","Sandbox.Character.CharacterMirror#init","Sandbox.Character.CharacterMirror#DrawOrder","Sandbox.Character.CharacterMirror#IsMirrored","Sandbox.Character.CharacterMirror#Apply","Sandbox.Character.CharacterMirror#Face","Sandbox.Character.CharacterMirror#FaceToward","Sandbox.Character.CharacterPlacementController#ArmedKind#get","Sandbox.Character.CharacterPlacementController#ArmedPrefab#get","Sandbox.Character.CharacterPlacementController#TilePlacer#set","Sandbox.Character.CharacterPlacementController#SelectedCharacter#get","Sandbox.Character.CharacterPlacementController#SelectedCharacter#set","Sandbox.Character.CharacterPlacementController#EraseTool#get","Sandbox.Character.CharacterPlacementController#EraseTool#set","Sandbox.Character.CharacterPlacementController#RopeTool#get","Sandbox.Character.CharacterPlacementController#RopeTool#set","Sandbox.Character.CharacterPlacementController#ActiveCamera#get","Sandbox.Character.CharacterPlacementController#init","Sandbox.Character.CharacterPlacementController#Arm","Sandbox.Character.CharacterPlacementController#Awake","Sandbox.Character.CharacterPlacementController#OnEnable","Sandbox.Character.CharacterPlacementController#OnDisable","Sandbox.Character.CharacterPlacementController#OnPressed","Sandbox.Character.CharacterPlacementController#OnGestureEnded","Sandbox.Character.CharacterPlacementController#PlaceTile","Sandbox.Character.CharacterPlacementController#PlaceItem","Sandbox.Character.CharacterPlacementController#PlaceCharacter","Sandbox.Character.CharacterPlacementController#PlayPlaceSound","Sandbox.Character.CharacterPlacementController#PlaySpawnEffect","Sandbox.Character.CharacterRoster#init","Sandbox.Character.CharacterRoster#ZombieFor","Sandbox.Character.CharacterRoster#HumanFor","Sandbox.Character.CharacterSorting#init","Sandbox.Character.CharacterSorting#NextGroupOrder","Sandbox.Character.CharacterSorting#Apply","Sandbox.Character.CharacterSorting#Reset","Sandbox.Character.CharacterSorting#ResetStatics","Sandbox.Character.CharacterSystem#init","Sandbox.Character.CharacterSystem#Spawn","Sandbox.Character.CharacterSystem#Release","Sandbox.Character.CharacterSystem#Clear","Sandbox.Character.CharacterSystem#GetOrCreatePool","Sandbox.Character.CharacterSystem#CreateInstance","Sandbox.Character.CharacterSystem#OnGetInstance","Sandbox.Character.CharacterSystem#OnReleaseInstance","Sandbox.Character.CharacterSystem#OnDestroyInstance","Sandbox.Character.CharacterSystem#ResetComponents","Sandbox.Character.CharacterSystem#ReleaseGrabs","Sandbox.Character.CharacterSystem#InstallSceneHook","Sandbox.Character.CharacterSystem#OnSceneUnloaded","Sandbox.Character.CharacterSystem#ResetStatics","Sandbox.Character.EveryClock#ctor","Sandbox.Character.EveryClock#TryEvaluate","Sandbox.Character.EveryClock#Reset","Sandbox.Character.ObjectPool$1#CountInactive#get","Sandbox.Character.ObjectPool$1#ctor","Sandbox.Character.ObjectPool$1#Get","Sandbox.Character.ObjectPool$1#Release","Sandbox.Character.ObjectPool$1#Clear","Sandbox.Combat.BloodFx#init","Sandbox.Combat.BloodFx#Spawn","Sandbox.Combat.BloodFx#ResetStatics","Sandbox.Combat.BloodFx#init","Sandbox.Combat.BloodFx#Configure","Sandbox.Combat.BloodFx#OnEnable","Sandbox.Combat.BloodFx#OnDisable","Sandbox.Combat.BloodFx#Play","Sandbox.Combat.BloodFx#Take","Sandbox.Combat.BloodFx#NewItem","Sandbox.Combat.BloodFx#Update","Sandbox.Combat.Damage#Hit$1","Sandbox.Combat.Damage#Hit","Sandbox.Combat.Damage#MonsterPartOf","Sandbox.Combat.Damage#IsHittable","Sandbox.Combat.Damage#Push","Sandbox.Combat.Damage#ResetStatics","Sandbox.Combat.PartFade#Begin","Sandbox.Combat.PartFade#Capture","Sandbox.Combat.PartFade#BelongsToBody","Sandbox.Combat.PartFade#SetAlpha","Sandbox.Combat.PartFade#Update","Sandbox.Combat.PartHealth#Hp#get","Sandbox.Combat.PartHealth#IsDepleted#get","Sandbox.Combat.PartHealth#init","Sandbox.Combat.PartHealth#ResetHp","Sandbox.Combat.PartHealth#Apply","Sandbox.Core.CharacterTickSystem#IsTicking#get","Sandbox.Core.CharacterTickSystem#init","Sandbox.Core.CharacterTickSystem#Register","Sandbox.Core.CharacterTickSystem#Unregister","Sandbox.Core.CharacterTickSystem#Tick","Sandbox.Core.CharacterTickSystem#Insert","Sandbox.Core.CharacterTickSystem#Compact","Sandbox.Core.CharacterTickSystem#ResetStatics","Sandbox.Core.CharacterTickSystem#CreateDriver","Sandbox.Core.CharacterTickSystem#FixedUpdate","Sandbox.Core.CharacterTickSystem.Entry#getDefaultValue","Sandbox.Core.CharacterTickSystem.Entry#$ctor1","Sandbox.Core.CharacterTickSystem.Entry#ctor","Sandbox.Core.CharacterTickSystem.Entry#getHashCode","Sandbox.Core.CharacterTickSystem.Entry#equals","Sandbox.Core.CharacterTickSystem.Entry#$clone","Sandbox.Equipment.HelmetAttach#IsWearableLayer","Sandbox.Equipment.HelmetAttach#WearerOf","Sandbox.Equipment.HelmetAttach#SlotPart","Sandbox.Equipment.HelmetAttach#IsAlive","Sandbox.Equipment.HelmetAttach#IsTaken","Sandbox.Equipment.HelmetAttach#FreeSlot","Sandbox.Equipment.HelmetAttach#AnchorWorld","Sandbox.Equipment.HelmetAttach#WornOrder","Sandbox.Interaction.BodyPicker#init","Sandbox.Interaction.BodyPicker#Pick","Sandbox.Interaction.BodyPicker#IsPickable","Sandbox.Interaction.BodyPicker#FamilyOf","Sandbox.Interaction.BodyPicker#IsLiveBodyPart","Sandbox.Interaction.BodyPicker#DrawOrderOf","Sandbox.Interaction.CameraMath#PixelRect","Sandbox.Interaction.CameraMath#ScreenToWorld$1","Sandbox.Interaction.CameraMath#ScreenToWorld","Sandbox.Interaction.CameraMath#WorldToScreen$1","Sandbox.Interaction.CameraMath#WorldToScreen","Sandbox.Interaction.DragController#init","Sandbox.Interaction.DragController#ReleaseGrabsOnAll","Sandbox.Interaction.DragController#ResetLiveControllers","Sandbox.Interaction.DragController#DragTargetOf","Sandbox.Interaction.DragController#CssPixels","Sandbox.Interaction.DragController#DevicePixelsPerCssPixel","Sandbox.Interaction.DragController#ActiveCamera#get","Sandbox.Interaction.DragController#GrabCount#get","Sandbox.Interaction.DragController#init","Sandbox.Interaction.DragController#OnEnable","Sandbox.Interaction.DragController#OnDisable","Sandbox.Interaction.DragController#Update","Sandbox.Interaction.DragController#ReadDevices","Sandbox.Interaction.DragController#MoveGrabs","Sandbox.Interaction.DragController#MoveFrozenDrags","Sandbox.Interaction.DragController#LateUpdate","Sandbox.Interaction.DragController#BeginPointer","Sandbox.Interaction.DragController#BeginFrozenDrag","Sandbox.Interaction.DragController#MovePointer","Sandbox.Interaction.DragController#EndPointer","Sandbox.Interaction.DragController#FixedUpdate","Sandbox.Interaction.DragController#HandlePointer","Sandbox.Interaction.DragController#Begin","Sandbox.Interaction.DragController#Begin$1","Sandbox.Interaction.DragController#ReportCharacterGrabbed","Sandbox.Interaction.DragController#SamplePointerSpeed","Sandbox.Interaction.DragController#Release","Sandbox.Interaction.DragController#Release$1","Sandbox.Interaction.DragController#ScaleCarriedMomentum","Sandbox.Interaction.DragController#Throw","Sandbox.Interaction.DragController#ReleaseGrabsOn","Sandbox.Interaction.DragController#ReleaseAll","Sandbox.Interaction.DragController.ActivePointer#getDefaultValue","Sandbox.Interaction.DragController.ActivePointer#init","Sandbox.Interaction.DragController.ActivePointer#ctor","Sandbox.Interaction.DragController.ActivePointer#getHashCode","Sandbox.Interaction.DragController.ActivePointer#equals","Sandbox.Interaction.DragController.ActivePointer#$clone","Sandbox.Interaction.DragController.EndedPointer#getDefaultValue","Sandbox.Interaction.DragController.EndedPointer#init","Sandbox.Interaction.DragController.EndedPointer#$ctor1","Sandbox.Interaction.DragController.EndedPointer#ctor","Sandbox.Interaction.DragController.EndedPointer#getHashCode","Sandbox.Interaction.DragController.EndedPointer#equals","Sandbox.Interaction.DragController.EndedPointer#$clone","Sandbox.Interaction.DragController.Grab#init","Sandbox.Interaction.DragController.Grab#SpeedAt","Sandbox.Interaction.DragHandle#init","Sandbox.Interaction.DragHandle#ProxyInertia","Sandbox.Interaction.DragHandle#Alive#get","Sandbox.Interaction.DragHandle#ProxyPosition#get","Sandbox.Interaction.DragHandle#init","Sandbox.Interaction.DragHandle#ctor","Sandbox.Interaction.DragHandle#Move","Sandbox.Interaction.DragHandle#SynchronizeAfterPhysics","Sandbox.Interaction.DragHandle#Follow","Sandbox.Interaction.DragHandle#SynchronizePhysicsBody","Sandbox.Interaction.DragHandle#CommitPointerPosition","Sandbox.Interaction.DragHandle#Dispose","Sandbox.Interaction.FrozenDrag#init","Sandbox.Interaction.FrozenDrag#FindObjectRoot","Sandbox.Interaction.FrozenDrag#BlocksOnTiles","Sandbox.Interaction.FrozenDrag#Alive#get","Sandbox.Interaction.FrozenDrag#init","Sandbox.Interaction.FrozenDrag#ctor","Sandbox.Interaction.FrozenDrag#MoveTo","Sandbox.Interaction.FrozenDrag#MoveAlong","Sandbox.Interaction.FrozenDrag#FreeDistance","Sandbox.Interaction.FrozenDrag#Translate","Sandbox.Interaction.LegacyPointer#Began#get","Sandbox.Interaction.LegacyPointer#Ended#get","Sandbox.Interaction.LegacyPointer#Held#get","Sandbox.Interaction.LegacyPointer#ActiveCount#get","Sandbox.Interaction.LegacyPointer#init","Sandbox.Interaction.LegacyPointer#Refresh","Sandbox.Interaction.LegacyPointer#TryGetNewPress","Sandbox.Interaction.LegacyPointer#TryRead","Sandbox.Interaction.LegacyPointer#AnyPressThisFrame","Sandbox.Interaction.LegacyPointer.Pointer#getDefaultValue","Sandbox.Interaction.LegacyPointer.Pointer#init","Sandbox.Interaction.LegacyPointer.Pointer#ctor","Sandbox.Interaction.LegacyPointer.Pointer#getHashCode","Sandbox.Interaction.LegacyPointer.Pointer#equals","Sandbox.Interaction.LegacyPointer.Pointer#$clone","Sandbox.Interaction.PointerGestureInput#init","Sandbox.Interaction.PointerGestureInput#IsOverUi","Sandbox.Interaction.PointerGestureInput#State#get","Sandbox.Interaction.PointerGestureInput#HasActivePointer#get","Sandbox.Interaction.PointerGestureInput#PointerPosition#get","Sandbox.Interaction.PointerGestureInput#init","Sandbox.Interaction.PointerGestureInput#addPressed","Sandbox.Interaction.PointerGestureInput#removePressed","Sandbox.Interaction.PointerGestureInput#addHoldBegan","Sandbox.Interaction.PointerGestureInput#removeHoldBegan","Sandbox.Interaction.PointerGestureInput#addDragBegan","Sandbox.Interaction.PointerGestureInput#removeDragBegan","Sandbox.Interaction.PointerGestureInput#addDragMoved","Sandbox.Interaction.PointerGestureInput#removeDragMoved","Sandbox.Interaction.PointerGestureInput#addEnded","Sandbox.Interaction.PointerGestureInput#removeEnded","Sandbox.Interaction.PointerGestureInput#Awake","Sandbox.Interaction.PointerGestureInput#OnDisable","Sandbox.Interaction.PointerGestureInput#OnValidate","Sandbox.Interaction.PointerGestureInput#ApplyDragThreshold","Sandbox.Interaction.PointerGestureInput#Update","Sandbox.Interaction.PointerGestureInput#TryBeginPress","Sandbox.Interaction.PointerGestureInput#CancelActive","Sandbox.Interaction.PointerGestureInput#OnApplicationFocus","Sandbox.Interaction.PointerGestureInput#OnApplicationPause","Sandbox.Interaction.TwoFingerPinch#IsActive#get","Sandbox.Interaction.TwoFingerPinch#Distance#get","Sandbox.Interaction.TwoFingerPinch#Midpoint#get","Sandbox.Interaction.TwoFingerPinch#init","Sandbox.Interaction.TwoFingerPinch#Refresh","Sandbox.Interaction.TwoFingerPinch#TryBegin","Sandbox.Interaction.TwoFingerPinch#StartedOnEmptyWorld","Sandbox.Interaction.TwoFingerPinch#TryReadPosition","Sandbox.Interaction.TwoFingerPinch#ResetStatics","Sandbox.Monster.CatnapAttack#init","Sandbox.Monster.CatnapAttack#Current#get","Sandbox.Monster.CatnapAttack#IsActive#get","Sandbox.Monster.CatnapAttack#IsDamaging#get","Sandbox.Monster.CatnapAttack#HoldsBody#get","Sandbox.Monster.CatnapAttack#HitCount#get","Sandbox.Monster.CatnapAttack#Crouch#get","Sandbox.Monster.CatnapAttack#ForeCrouch#get","Sandbox.Monster.CatnapAttack#LegBoostShare#get","Sandbox.Monster.CatnapAttack#BracesLegs#get","Sandbox.Monster.CatnapAttack#IsReady#get","Sandbox.Monster.CatnapAttack#ctor","Sandbox.Monster.CatnapAttack#IsStrikingWith","Sandbox.Monster.CatnapAttack#PoseLeg","Sandbox.Monster.CatnapAttack#TryGetBodyPose","Sandbox.Monster.CatnapAttack#BlockRear","Sandbox.Monster.CatnapAttack#TryGetTailPose","Sandbox.Monster.CatnapAttack#BeginAhead","Sandbox.Monster.CatnapAttack#BeginBehind","Sandbox.Monster.CatnapAttack#Cancel","Sandbox.Monster.CatnapAttack#Restore","Sandbox.Monster.CatnapAttack#Reset","Sandbox.Monster.CatnapAttack#Tick","Sandbox.Monster.CatnapAttack#AnnounceThrownBlow","Sandbox.Monster.CatnapAttack#OnBlow","Sandbox.Monster.CatnapAttack#Start","Sandbox.Monster.CatnapAttackEffects#init","Sandbox.Monster.CatnapAttackEffects#init","Sandbox.Monster.CatnapAttackEffects#OnEnable","Sandbox.Monster.CatnapAttackEffects#OnDisable","Sandbox.Monster.CatnapAttackEffects#LateUpdate","Sandbox.Monster.CatnapAttackEffects#OnBlowLanded","Sandbox.Monster.CatnapAttackEffects#Shake","Sandbox.Monster.CatnapAttackSettings#StompRange#get","Sandbox.Monster.CatnapAttackSettings#RearSeconds#get","Sandbox.Monster.CatnapAttackSettings#RearTopSeconds#get","Sandbox.Monster.CatnapAttackSettings#SlamSeconds#get","Sandbox.Monster.CatnapAttackSettings#StompRecoverSeconds#get","Sandbox.Monster.CatnapAttackSettings#RearPitch#get","Sandbox.Monster.CatnapAttackSettings#SlamPitch#get","Sandbox.Monster.CatnapAttackSettings#Lunge#get","Sandbox.Monster.CatnapAttackSettings#SlamReach#get","Sandbox.Monster.CatnapAttackSettings#ForeTuck#get","Sandbox.Monster.CatnapAttackSettings#TuckPawAngle#get","Sandbox.Monster.CatnapAttackSettings#RearDrops#get","Sandbox.Monster.CatnapAttackSettings#StompDamage#get","Sandbox.Monster.CatnapAttackSettings#StompHitLinger#get","Sandbox.Monster.CatnapAttackSettings#ShockwaveRadius#get","Sandbox.Monster.CatnapAttackSettings#ShockwaveSpeed#get","Sandbox.Monster.CatnapAttackSettings#KnockTipSpin#get","Sandbox.Monster.CatnapAttackSettings#MaxRearSpin#get","Sandbox.Monster.CatnapAttackSettings#KickRange#get","Sandbox.Monster.CatnapAttackSettings#ChamberSeconds#get","Sandbox.Monster.CatnapAttackSettings#ChamberHoldSeconds#get","Sandbox.Monster.CatnapAttackSettings#KickSeconds#get","Sandbox.Monster.CatnapAttackSettings#KickFollowSeconds#get","Sandbox.Monster.CatnapAttackSettings#KickRecoverSeconds#get","Sandbox.Monster.CatnapAttackSettings#ChamberOffset#get","Sandbox.Monster.CatnapAttackSettings#KickCrouch#get","Sandbox.Monster.CatnapAttackSettings#KickPawAngles#get","Sandbox.Monster.CatnapAttackSettings#KickAimRise#get","Sandbox.Monster.CatnapAttackSettings#KickDamage#get","Sandbox.Monster.CatnapAttackSettings#KickHitLinger#get","Sandbox.Monster.CatnapAttackSettings#KickLaunchSpeed#get","Sandbox.Monster.CatnapAttackSettings#KickLaunchAngle#get","Sandbox.Monster.CatnapAttackSettings#WhipRange#get","Sandbox.Monster.CatnapAttackSettings#WhipWindupSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipTopSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipStrikeSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipImpactSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipRecoverSeconds#get","Sandbox.Monster.CatnapAttackSettings#WhipDrops#get","Sandbox.Monster.CatnapAttackSettings#WhipWindupArc#get","Sandbox.Monster.CatnapAttackSettings#WhipMaxMiss#get","Sandbox.Monster.CatnapAttackSettings#SpadeRadius#get","Sandbox.Monster.CatnapAttackSettings#WhipDamage#get","Sandbox.Monster.CatnapAttackSettings#WhipLaunchSpeed#get","Sandbox.Monster.CatnapAttackSettings#WhipLaunchAngle#get","Sandbox.Monster.CatnapAttackSettings#CooldownSeconds#get","Sandbox.Monster.CatnapAttackSettings#KnockDownSeconds#get","Sandbox.Monster.CatnapAttackSettings#AttackLegBoost#get","Sandbox.Monster.CatnapAttackSettings#VictimMask#get","Sandbox.Monster.CatnapAttackSettings#init","Sandbox.Monster.CatnapBodySettings#SupportSlack#get","Sandbox.Monster.CatnapBodySettings#SupportLead#get","Sandbox.Monster.CatnapBodySettings#RightingStiffness#get","Sandbox.Monster.CatnapBodySettings#RightingDamping#get","Sandbox.Monster.CatnapBodySettings#MaxRightingAccel#get","Sandbox.Monster.CatnapBodySettings#RollClearance#get","Sandbox.Monster.CatnapBodySettings#WalkSpeed#get","Sandbox.Monster.CatnapBodySettings#ChaseSpeed#get","Sandbox.Monster.CatnapBodySettings#ChaseDistance#get","Sandbox.Monster.CatnapBodySettings#LimpSpeedShare#get","Sandbox.Monster.CatnapBodySettings#InputRate#get","Sandbox.Monster.CatnapBodySettings#RideDrop#get","Sandbox.Monster.CatnapBodySettings#StandRiseRate#get","Sandbox.Monster.CatnapBodySettings#ChestDip#get","Sandbox.Monster.CatnapBodySettings#SuspensionStiffness#get","Sandbox.Monster.CatnapBodySettings#SuspensionDamping#get","Sandbox.Monster.CatnapBodySettings#SuspensionIntegral#get","Sandbox.Monster.CatnapBodySettings#MaxSuspensionIntegral#get","Sandbox.Monster.CatnapBodySettings#MaxSuspensionAccel#get","Sandbox.Monster.CatnapBodySettings#TractionGain#get","Sandbox.Monster.CatnapBodySettings#MaxTraction#get","Sandbox.Monster.CatnapBodySettings#StandGain#get","Sandbox.Monster.CatnapBodySettings#StandRecapture#get","Sandbox.Monster.CatnapBodySettings#YieldSpeed#get","Sandbox.Monster.CatnapBodySettings#YieldFadeEnd#get","Sandbox.Monster.CatnapBodySettings#ProbeRangeFactor#get","Sandbox.Monster.CatnapBodySettings#PostureGain#get","Sandbox.Monster.CatnapBodySettings#PostureMaxSpeed#get","Sandbox.Monster.CatnapBodySettings#WaistTorquePerKilogram#get","Sandbox.Monster.CatnapBodySettings#NeckTorquePerKilogram#get","Sandbox.Monster.CatnapBodySettings#SpineSway#get","Sandbox.Monster.CatnapBodySettings#HeadStabilization#get","Sandbox.Monster.CatnapBodySettings#HeldSwingDamping#get","Sandbox.Monster.CatnapBodySettings#init","Sandbox.Monster.CatnapGait#init","Sandbox.Monster.CatnapGait#HangingAnkle","Sandbox.Monster.CatnapGait#SameSideFore","Sandbox.Monster.CatnapGait#CrossedInto","Sandbox.Monster.CatnapGait#Clock#get","Sandbox.Monster.CatnapGait#ctor","Sandbox.Monster.CatnapGait#IsPlanted","Sandbox.Monster.CatnapGait#ForeSwingArc","Sandbox.Monster.CatnapGait#IsSwinging","Sandbox.Monster.CatnapGait#SwingProgress","Sandbox.Monster.CatnapGait#Anchor","Sandbox.Monster.CatnapGait#Normal","Sandbox.Monster.CatnapGait#Forget","Sandbox.Monster.CatnapGait#Step","Sandbox.Monster.CatnapGait#AnkleTarget","Sandbox.Monster.CatnapGait#PawAngle","Sandbox.Monster.CatnapGait#SwingFold","Sandbox.Monster.CatnapGait#GroundAngle","Sandbox.Monster.CatnapGait#PlantedAnkle","Sandbox.Monster.CatnapGait#TryTouchDown","Sandbox.Monster.CatnapGait#StepDown","Sandbox.Monster.CatnapGait#Lift","Sandbox.Monster.CatnapGait#PrintLead","Sandbox.Monster.CatnapGait#AdvanceSwing","Sandbox.Monster.CatnapGait#FindLanding","Sandbox.Monster.CatnapGait#ProbeLanding","Sandbox.Monster.CatnapGait#ShortOfWall","Sandbox.Monster.CatnapGait#RestDistance","Sandbox.Monster.CatnapGait#IsUnsupported","Sandbox.Monster.CatnapGait#Probe","Sandbox.Monster.CatnapGaitSettings#WalkDuty#get","Sandbox.Monster.CatnapGaitSettings#ChaseDuty#get","Sandbox.Monster.CatnapGaitSettings#Stride#get","Sandbox.Monster.CatnapGaitSettings#ChaseStride#get","Sandbox.Monster.CatnapGaitSettings#MinCadence#get","Sandbox.Monster.CatnapGaitSettings#MaxCadence#get","Sandbox.Monster.CatnapGaitSettings#LiftHeight#get","Sandbox.Monster.CatnapGaitSettings#SwingFold#get","Sandbox.Monster.CatnapGaitSettings#RestSlack#get","Sandbox.Monster.CatnapGaitSettings#Overreach#get","Sandbox.Monster.CatnapGaitSettings#MaxStepHeight#get","Sandbox.Monster.CatnapGaitSettings#LegGain#get","Sandbox.Monster.CatnapGaitSettings#LegMaxSpeed#get","Sandbox.Monster.CatnapGaitSettings#LegAcceleration#get","Sandbox.Monster.CatnapGaitSettings#init","Sandbox.Monster.CatnapMove#Smooth","Sandbox.Monster.CatnapMove#IsActive#get","Sandbox.Monster.CatnapMove#Progress#get","Sandbox.Monster.CatnapMove#Crouch#get","Sandbox.Monster.CatnapMove#ForeCrouch#get","Sandbox.Monster.CatnapMove#IsDamaging#get","Sandbox.Monster.CatnapMove#LegBoostShare#get","Sandbox.Monster.CatnapMove#BracesLegs#get","Sandbox.Monster.CatnapMove#init","Sandbox.Monster.CatnapMove#IsStrikingWith","Sandbox.Monster.CatnapMove#PoseLeg","Sandbox.Monster.CatnapMove#TryGetBodyPose","Sandbox.Monster.CatnapMove#TryGetTailPose","Sandbox.Monster.CatnapMove#Tick","Sandbox.Monster.CatnapMove#Stop","Sandbox.Monster.CatnapMove#Settle","Sandbox.Monster.CatnapMove#Play","Sandbox.Monster.CatnapMove#OnPhase","Sandbox.Monster.CatnapLeg#init","Sandbox.Monster.CatnapLeg#Brake","Sandbox.Monster.CatnapLeg#Angle","Sandbox.Monster.CatnapLeg#IsFront#get","Sandbox.Monster.CatnapLeg#Phase#get","Sandbox.Monster.CatnapLeg#Upper#get","Sandbox.Monster.CatnapLeg#Lower#get","Sandbox.Monster.CatnapLeg#Paw#get","Sandbox.Monster.CatnapLeg#BaseBody#get","Sandbox.Monster.CatnapLeg#IsIntact#get","Sandbox.Monster.CatnapLeg#HasParts#get","Sandbox.Monster.CatnapLeg#HipWorld#get","Sandbox.Monster.CatnapLeg#AnkleWorld#get","Sandbox.Monster.CatnapLeg#Reach#get","Sandbox.Monster.CatnapLeg#init","Sandbox.Monster.CatnapLeg#ShareRest","Sandbox.Monster.CatnapLeg#Contains","Sandbox.Monster.CatnapLeg#IsHeld","Sandbox.Monster.CatnapLeg#Build","Sandbox.Monster.CatnapLeg#ResetSolution","Sandbox.Monster.CatnapLeg#Solve","Sandbox.Monster.CatnapLeg#PawTurn","Sandbox.Monster.CatnapLeg#SoleDrop","Sandbox.Monster.CatnapLeg#Pose","Sandbox.Monster.CatnapLeg#Drive","Sandbox.Monster.CatnapLeg#Release","Sandbox.Monster.CatnapLeg#SetTargets","Sandbox.Monster.CatnapLeg#SoleHeight","Sandbox.Monster.CatnapLeg#SoleOutline","Sandbox.Monster.CatnapLeg#ToRig","Sandbox.Monster.CatnapProbe#init","Sandbox.Monster.CatnapProbe#IsGround","Sandbox.Monster.CatnapProbe#Cast","Sandbox.Monster.CatnapProbe#IsTouching$1","Sandbox.Monster.CatnapProbe#IsTouching","Sandbox.Monster.CatnapProbe#Room","Sandbox.Monster.CatnapRecovery#init","Sandbox.Monster.CatnapRecovery#CenterOfMass","Sandbox.Monster.CatnapRecovery#Reach","Sandbox.Monster.CatnapRecovery#Forget","Sandbox.Monster.CatnapRecovery#Tick","Sandbox.Monster.CatnapRecovery#Hop","Sandbox.Monster.CatnapStrike#init","Sandbox.Monster.CatnapStrike#CanBeHit","Sandbox.Monster.CatnapStrike#Mask#get","Sandbox.Monster.CatnapStrike#init","Sandbox.Monster.CatnapStrike#ctor","Sandbox.Monster.CatnapStrike#Clear","Sandbox.Monster.CatnapStrike#ResetCount","Sandbox.Monster.CatnapStrike#Overlaps","Sandbox.Monster.CatnapStrike#Sweep","Sandbox.Monster.CatnapStrike#Shockwave","Sandbox.Monster.CatnapStrike#Hit","Sandbox.Monster.CatnapStrike#Throw","Sandbox.Monster.CatnapSuspension#init","Sandbox.Monster.CatnapSuspension#init","Sandbox.Monster.CatnapSuspension#Reset","Sandbox.Monster.CatnapSuspension#ForgetAnchor","Sandbox.Monster.CatnapSuspension#Hold","Sandbox.Monster.CatnapSuspension#Drive","Sandbox.Monster.CatnapTail#Chain#get","Sandbox.Monster.CatnapTail#init","Sandbox.Monster.CatnapTail#Awake","Sandbox.Monster.CatnapTail#IsBuildable","Sandbox.Monster.CatnapTail#BuildChain","Sandbox.Monster.CatnapTail#OnDisable","Sandbox.Monster.CatnapTail#LateUpdate","Sandbox.Monster.CatnapTail#PoseWhip","Sandbox.Monster.CatnapTail#Target","Sandbox.Monster.CatnapTail#Turning","Sandbox.Monster.CatnapTail#CopyColour","Sandbox.Monster.CatnapTailChain#init","Sandbox.Monster.CatnapTailChain#Direction","Sandbox.Monster.CatnapTailChain#Count#get","Sandbox.Monster.CatnapTailChain#init","Sandbox.Monster.CatnapTailChain#ctor","Sandbox.Monster.CatnapTailChain#Angle","Sandbox.Monster.CatnapTailChain#Turn","Sandbox.Monster.CatnapTailChain#Tip","Sandbox.Monster.CatnapTailChain#Solve","Sandbox.Monster.CatnapTailChain#Cost","Sandbox.Monster.CatnapTailStrip#Build","Sandbox.Monster.CatnapTailStrip#init","Sandbox.Monster.CatnapTailStrip#Awake","Sandbox.Monster.CatnapTailStrip#OnDestroy","Sandbox.Monster.CatnapTailStrip#LateUpdate","Sandbox.Monster.CatnapTailStrip#Draw","Sandbox.Monster.CatnapTailStrip#Place","Sandbox.Monster.CatnapTailStrip.Point#getDefaultValue","Sandbox.Monster.CatnapTailStrip.Point#init","Sandbox.Monster.CatnapTailStrip.Point#ctor","Sandbox.Monster.CatnapTailStrip.Point#getHashCode","Sandbox.Monster.CatnapTailStrip.Point#equals","Sandbox.Monster.CatnapTailStrip.Point#$clone","Sandbox.Monster.MonsterArmStretch#init","Sandbox.Monster.MonsterArmStretch#SetStretch","Sandbox.Monster.MonsterArmStretch#CaptureRest","Sandbox.Monster.MonsterArmStretch#OnDisable","Sandbox.Monster.MonsterAttackEvents#RaiseStarted","Sandbox.Monster.MonsterAttackEvents#RaiseCancelled","Sandbox.Monster.MonsterAttackEvents#RaiseLanded","Sandbox.Monster.MonsterAttackEvents#RaiseSweepHit","Sandbox.Monster.MonsterAttackEvents#RaiseSweepSkimmed","Sandbox.Monster.MonsterAttackEvents#RaisePounded","Sandbox.Monster.MonsterAttackEvents#RaiseShake","Sandbox.Monster.MonsterAttackEvents#RaiseCocked","Sandbox.Monster.MonsterAttackEvents#RaiseStruck","Sandbox.Monster.MonsterAttackEvents#ResetStatics","Sandbox.Monster.MonsterAttackSettings#AttackRange#get","Sandbox.Monster.MonsterAttackSettings#Damage#get","Sandbox.Monster.MonsterAttackSettings#WindupSeconds#get","Sandbox.Monster.MonsterAttackSettings#StrikeSeconds#get","Sandbox.Monster.MonsterAttackSettings#HoldSeconds#get","Sandbox.Monster.MonsterAttackSettings#CooldownSeconds#get","Sandbox.Monster.MonsterAttackSettings#RaiseHeight#get","Sandbox.Monster.MonsterAttackSettings#StrikeDepth#get","Sandbox.Monster.MonsterAttackSettings#UnaimedPoint#get","Sandbox.Monster.MonsterAttackSettings#TorsoLean#get","Sandbox.Monster.MonsterAttackSettings#HeadGaze#get","Sandbox.Monster.MonsterAttackSettings#GuardPose#get","Sandbox.Monster.MonsterAttackSettings#RecoverySeconds#get","Sandbox.Monster.MonsterAttackSettings#RecoveryElbowFold#get","Sandbox.Monster.MonsterAttackSettings#WindupTorqueScale#get","Sandbox.Monster.MonsterAttackSettings#StrikeTorqueScale#get","Sandbox.Monster.MonsterAttackSettings#StrikeShoulderTorqueScale#get","Sandbox.Monster.MonsterAttackSettings#HitImpulse#get","Sandbox.Monster.MonsterAttackSettings#VictimMask#get","Sandbox.Monster.MonsterAttackSettings#FightsOneArmed#get","Sandbox.Monster.MonsterAttackSettings#IsTwoHanded#get","Sandbox.Monster.MonsterAttackSettings#SecondFistOffset#get","Sandbox.Monster.MonsterAttackSettings#OverheadPoint#get","Sandbox.Monster.MonsterAttackSettings#IsUppercut#get","Sandbox.Monster.MonsterAttackSettings#SquatDepth#get","Sandbox.Monster.MonsterAttackSettings#UppercutLow#get","Sandbox.Monster.MonsterAttackSettings#UppercutHigh#get","Sandbox.Monster.MonsterAttackSettings#IsSweep#get","Sandbox.Monster.MonsterAttackSettings#SweepAngles#get","Sandbox.Monster.MonsterAttackSettings#SweepClearance#get","Sandbox.Monster.MonsterAttackSettings#SweepStretch#get","Sandbox.Monster.MonsterAttackSettings#IsLaunching#get","Sandbox.Monster.MonsterAttackSettings#LaunchAngle#get","Sandbox.Monster.MonsterAttackSettings#KnockDownSeconds#get","Sandbox.Monster.MonsterAttackSettings#WallProbeDistance#get","Sandbox.Monster.MonsterAttackSettings#WallMask#get","Sandbox.Monster.MonsterAttackSettings#IsGroundPound#get","Sandbox.Monster.MonsterAttackSettings#PoundAhead#get","Sandbox.Monster.MonsterAttackSettings#PoundClearance#get","Sandbox.Monster.MonsterAttackSettings#PoundArmDrive#get","Sandbox.Monster.MonsterAttackSettings#PoundWindupArmDrive#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveRadius#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveSpeed#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveTipSpin#get","Sandbox.Monster.MonsterAttackSettings#ShockwaveDamage#get","Sandbox.Monster.MonsterAttackSettings#init","Sandbox.Monster.MonsterBoneMuscles#init","Sandbox.Monster.MonsterBoneMuscles#ctor","Sandbox.Monster.MonsterBoneMuscles#Drive","Sandbox.Monster.MonsterBoneMuscles#TargetAngle","Sandbox.Monster.MonsterBrain#Live#get","Sandbox.Monster.MonsterBrain#init","Sandbox.Monster.MonsterBrain#Register","Sandbox.Monster.MonsterBrain#ResetStatics","Sandbox.Monster.MonsterBrain#Locomotion#get","Sandbox.Monster.MonsterBrain#IsDragged#get","Sandbox.Monster.MonsterBrain#IsCollapsed#get","Sandbox.Monster.MonsterBrain#IsHostile#get","Sandbox.Monster.MonsterBrain#Head#get","Sandbox.Monster.MonsterBrain#IsFallen#get","Sandbox.Monster.MonsterBrain#Health#get","Sandbox.Monster.MonsterBrain#init","Sandbox.Monster.MonsterBrain#TryGetAimPoint","Sandbox.Monster.MonsterBrain#Initialize","Sandbox.Monster.MonsterBrain#SetOn","Sandbox.Monster.MonsterBrain#Awake","Sandbox.Monster.MonsterBrain#FixedUpdate","Sandbox.Monster.MonsterBrain#Think","Sandbox.Monster.MonsterBrain#TryResolveLocomotion","Sandbox.Monster.MonsterBrain#Idle","Sandbox.Monster.MonsterBrain#OnEnable","Sandbox.Monster.MonsterBrain#OnDisable","Sandbox.Monster.MonsterBrain#Rest","Sandbox.Monster.MonsterBrain#Hunt","Sandbox.Monster.MonsterBrain#AttacksBehind","Sandbox.Monster.MonsterBrain#IsBehind","Sandbox.Monster.MonsterBrain#BacksOff","Sandbox.Monster.MonsterBrain#EndBackOff","Sandbox.Monster.MonsterClipState#init","Sandbox.Monster.MonsterClipState#HasAnimator#get","Sandbox.Monster.MonsterClipState#IsWalk#get","Sandbox.Monster.MonsterClipState#InTransition#get","Sandbox.Monster.MonsterClipState#ctor","Sandbox.Monster.MonsterClipState#Sync","Sandbox.Monster.MonsterClipState#Rewind","Sandbox.Monster.MonsterClipState#Enter","Sandbox.Monster.MonsterClipState#SetSpeed","Sandbox.Monster.MonsterClipState#SetPace","Sandbox.Monster.MonsterFistSprites#init","Sandbox.Monster.MonsterFistSprites#Awake","Sandbox.Monster.MonsterFistSprites#OnDisable","Sandbox.Monster.MonsterFistSprites#LateUpdate","Sandbox.Monster.MonsterFistSprites#Show","Sandbox.Monster.MonsterFollowBone#IsPresent#get","Sandbox.Monster.MonsterFollowBone#IsConnected#get","Sandbox.Monster.MonsterFollowBone#IsDriveable#get","Sandbox.Monster.MonsterFollowBone#RelativeAngle#get","Sandbox.Monster.MonsterFollowBone#init","Sandbox.Monster.MonsterFollowBone#ReleaseMotor","Sandbox.Monster.MonsterFollowBone#CaptureBlendPose","Sandbox.Monster.MonsterFollowBone#MotorSign","Sandbox.Monster.MonsterFollowBone#ForgetMotorSign","Sandbox.Monster.MonsterFollowSettings#PinStiffness#get","Sandbox.Monster.MonsterFollowSettings#PinDamping#get","Sandbox.Monster.MonsterFollowSettings#MaxPinAccel#get","Sandbox.Monster.MonsterFollowSettings#StandPinScale#get","Sandbox.Monster.MonsterFollowSettings#AlignStiffness#get","Sandbox.Monster.MonsterFollowSettings#AlignDamping#get","Sandbox.Monster.MonsterFollowSettings#MaxAlignAccel#get","Sandbox.Monster.MonsterFollowSettings#init","Sandbox.Monster.MonsterFollowSettings#Stiffness","Sandbox.Monster.MonsterFollowSettings#Damping","Sandbox.Monster.MonsterFootContact#init","Sandbox.Monster.MonsterFootContact#init","Sandbox.Monster.MonsterFootContact#ctor","Sandbox.Monster.MonsterFootContact#Weight","Sandbox.Monster.MonsterFootContact#Normal","Sandbox.Monster.MonsterFootContact#IsGrounded","Sandbox.Monster.MonsterFootContact#Update","Sandbox.Monster.MonsterFootContact#Restore","Sandbox.Monster.MonsterFootContact#Dispose","Sandbox.Monster.MonsterFootContact#IsPresent","Sandbox.Monster.MonsterFootContact#IsDetached","Sandbox.Monster.MonsterFootContact#Assign","Sandbox.Monster.MonsterFootContact#IsGroundedByTrack","Sandbox.Monster.MonsterFootContact#SlipMaterial","Sandbox.Monster.MonsterFootContact#GripMaterial","Sandbox.Monster.MonsterFootSettings#GroundBlend#get","Sandbox.Monster.MonsterFootSettings#GroundedFriction#get","Sandbox.Monster.MonsterFootSettings#GroundReach#get","Sandbox.Monster.MonsterFootSettings#ReachUp#get","Sandbox.Monster.MonsterFootSettings#ReachDown#get","Sandbox.Monster.MonsterFootSettings#RampIn#get","Sandbox.Monster.MonsterFootSettings#RampOut#get","Sandbox.Monster.MonsterFootSettings#ReachWeight#get","Sandbox.Monster.MonsterFootSettings#init","Sandbox.Monster.MonsterFootTracks#getDefaultValue","Sandbox.Monster.MonsterFootTracks#$ctor1","Sandbox.Monster.MonsterFootTracks#ctor","Sandbox.Monster.MonsterFootTracks#getHashCode","Sandbox.Monster.MonsterFootTracks#equals","Sandbox.Monster.MonsterFootTracks#$clone","Sandbox.Monster.MonsterGeometry#ClosestPoint","Sandbox.Monster.MonsterGeometry#ShapeSize","Sandbox.Monster.MonsterGeometry#OverlapShape","Sandbox.Monster.MonsterGeometry#OverlapShapeNonAlloc","Sandbox.Monster.MonsterGeometry#Box","Sandbox.Monster.MonsterGeometry#PointVelocity","Sandbox.Monster.MonsterGeometry#SignedAngle","Sandbox.Monster.MonsterGetUpSequence#Blend#get","Sandbox.Monster.MonsterGetUpSequence#TorqueScale#get","Sandbox.Monster.MonsterGetUpSequence#ctor","Sandbox.Monster.MonsterGetUpSequence#UpdateHoldWeight","Sandbox.Monster.MonsterGetUpSequence#UpdateHold","Sandbox.Monster.MonsterGetUpSequence#BeginStanding","Sandbox.Monster.MonsterGetUpSequence#Abort","Sandbox.Monster.MonsterGetUpSequence#Interrupt","Sandbox.Monster.MonsterGetUpSequence#UpdateState","Sandbox.Monster.MonsterGetUpSettings#AfterFall#get","Sandbox.Monster.MonsterGetUpSettings#FallenTiltAngle#get","Sandbox.Monster.MonsterGetUpSettings#FallenSettleSeconds#get","Sandbox.Monster.MonsterGetUpSettings#BlendSeconds#get","Sandbox.Monster.MonsterGetUpSettings#TorqueScale#get","Sandbox.Monster.MonsterGetUpSettings#init","Sandbox.Monster.MonsterGhost#init","Sandbox.Monster.MonsterGhost#init","Sandbox.Monster.MonsterGhost#ctor","Sandbox.Monster.MonsterGhost#Ghost","Sandbox.Monster.MonsterGhost#Restore","Sandbox.Monster.MonsterGhost#RestoreWhenClear","Sandbox.Monster.MonsterGhost#Overlaps","Sandbox.Monster.MonsterGroundProbe#init","Sandbox.Monster.MonsterGroundProbe#Cast","Sandbox.Monster.MonsterGroundProbe#Reference#get","Sandbox.Monster.MonsterGroundProbe#init","Sandbox.Monster.MonsterGroundProbe#ctor","Sandbox.Monster.MonsterGroundProbe#TrySurfaceHeight","Sandbox.Monster.MonsterGroundProbe#TryReachSurface","Sandbox.Monster.MonsterGroundProbe#UpdateReference","Sandbox.Monster.MonsterGroundProbe#Forget","Sandbox.Monster.MonsterGroundProbe#CanBearSoles","Sandbox.Monster.MonsterIkLeg#init","Sandbox.Monster.MonsterIkLeg#IsIntact#get","Sandbox.Monster.MonsterIkLeg#init","Sandbox.Monster.MonsterIkLeg#KneeWithinLimits","Sandbox.Monster.MonsterJointSign#init","Sandbox.Monster.MonsterJointSign#Forget","Sandbox.Monster.MonsterJointSign#Read","Sandbox.Monster.MonsterLegReach#init","Sandbox.Monster.MonsterLegReach#LegPose","Sandbox.Monster.MonsterLegReach#SolveLeg","Sandbox.Monster.MonsterLegReach#Rotate","Sandbox.Monster.MonsterLegReach#ScaleBy","Sandbox.Monster.MonsterLegReach#Aim","Sandbox.Monster.MonsterLegReach#ctor","Sandbox.Monster.MonsterLegReach#Solve","Sandbox.Monster.MonsterLegReach#TryFootOffset","Sandbox.Monster.MonsterLegReach#Fade","Sandbox.Monster.MonsterLegReach#TryGoal","Sandbox.Monster.MonsterMuscleSettings#Kp#get","Sandbox.Monster.MonsterMuscleSettings#MaxTorque#get","Sandbox.Monster.MonsterMuscleSettings#Feedforward#get","Sandbox.Monster.MonsterMuscleSettings#init","Sandbox.Monster.MonsterPartHealth#MaxHealth#get","Sandbox.Monster.MonsterPartHealth#CanBeHit#get","Sandbox.Monster.MonsterPartHealth#IsStriking#get","Sandbox.Monster.MonsterPartHealth#init","Sandbox.Monster.MonsterPartHealth#Apply","Sandbox.Monster.MonsterPartHealth#Bind","Sandbox.Monster.MonsterPartHealth#BindToRoot","Sandbox.Monster.MonsterPartHealth#TryGetNearestPoint","Sandbox.Monster.MonsterPartHealth#MarkDetached","Sandbox.Monster.MonsterPelvisPin#init","Sandbox.Monster.MonsterPelvisPin#Target#get","Sandbox.Monster.MonsterPelvisPin#init","Sandbox.Monster.MonsterPelvisPin#ctor","Sandbox.Monster.MonsterPelvisPin#SetRigMass","Sandbox.Monster.MonsterPelvisPin#SetFacing","Sandbox.Monster.MonsterPelvisPin#UpdateTarget","Sandbox.Monster.MonsterPelvisPin#Apply","Sandbox.Monster.MonsterPelvisPin#HoldUpright","Sandbox.Monster.MonsterPelvisPin#Shift","Sandbox.Monster.MonsterPelvisPin#Carry","Sandbox.Monster.MonsterPelvisPin#Rebase","Sandbox.Monster.MonsterPelvisPin#Forget","Sandbox.Monster.MonsterPelvisPin#CarryTo","Sandbox.Monster.MonsterPelvisSettings#TrackBlendSeconds#get","Sandbox.Monster.MonsterPelvisSettings#LiftReleaseFactor#get","Sandbox.Monster.MonsterPelvisSettings#Facing#get","Sandbox.Monster.MonsterPelvisSettings#init","Sandbox.Monster.MonsterPoundEffects#init","Sandbox.Monster.MonsterPoundEffects#init","Sandbox.Monster.MonsterPoundEffects#OnEnable","Sandbox.Monster.MonsterPoundEffects#OnDisable","Sandbox.Monster.MonsterPoundEffects#LateUpdate","Sandbox.Monster.MonsterPoundEffects#OnCocked","Sandbox.Monster.MonsterPoundEffects#OnPounded","Sandbox.Monster.MonsterPoundEffects#OnLanded","Sandbox.Monster.MonsterPoundEffects#Shake","Sandbox.Monster.MonsterRagdollSettings#MaxPinDrift#get","Sandbox.Monster.MonsterRagdollSettings#MaxPinTilt#get","Sandbox.Monster.MonsterRagdollSettings#DriftSeconds#get","Sandbox.Monster.MonsterRagdollSettings#SettleSpeed#get","Sandbox.Monster.MonsterRagdollSettings#SettleSeconds#get","Sandbox.Monster.MonsterRagdollSettings#init","Sandbox.Monster.MonsterRagdollSwitch#init","Sandbox.Monster.MonsterRagdollSwitch#init","Sandbox.Monster.MonsterRagdollSwitch#ctor","Sandbox.Monster.MonsterRagdollSwitch#CollectParts","Sandbox.Monster.MonsterRagdollSwitch#UpdateDrift","Sandbox.Monster.MonsterRagdollSwitch#UpdateSettle","Sandbox.Monster.MonsterRagdollSwitch#SetLimp","Sandbox.Monster.MonsterRagdollSwitch#Release","Sandbox.Monster.MonsterRagdollSwitch#Enter","Sandbox.Monster.MonsterRigBoneSet#init","Sandbox.Monster.MonsterRigBoneSet#IsHeadLost#get","Sandbox.Monster.MonsterRigBoneSet#HasEveryArm#get","Sandbox.Monster.MonsterRigBoneSet#HasWholeArm#get","Sandbox.Monster.MonsterRigBoneSet#init","Sandbox.Monster.MonsterRigBoneSet#ctor","Sandbox.Monster.MonsterRigBoneSet#IsArmWhole","Sandbox.Monster.MonsterRigBoneSet#Collect","Sandbox.Monster.MonsterRigBoneSet#RefreshPresence","Sandbox.Monster.MonsterRigBoneSet#Find","Sandbox.Monster.MonsterRigBoneSet#ReleaseMotors","Sandbox.Monster.MonsterRigBoneSet#CaptureBlendPose","Sandbox.Monster.MonsterRigBoneSet#ForgetMotorSigns","Sandbox.Monster.MonsterRigBoneSet#CollectLegParts","Sandbox.Monster.MonsterRigBoneSet#CollectLegs","Sandbox.Monster.MonsterSlamAttack#init","Sandbox.Monster.MonsterSlamAttack#ArmRoot","Sandbox.Monster.MonsterSlamAttack#CollidersOf","Sandbox.Monster.MonsterSlamAttack#FarEnd","Sandbox.Monster.MonsterSlamAttack#Rotate","Sandbox.Monster.MonsterSlamAttack#Cube","Sandbox.Monster.MonsterSlamAttack#CompareFraction","Sandbox.Monster.MonsterSlamAttack#CanBeHit","Sandbox.Monster.MonsterSlamAttack#MassOf","Sandbox.Monster.MonsterSlamAttack#LaunchWhole","Sandbox.Monster.MonsterSlamAttack#IsActive#get","Sandbox.Monster.MonsterSlamAttack#IsReady#get","Sandbox.Monster.MonsterSlamAttack#IsPosing#get","Sandbox.Monster.MonsterSlamAttack#IsRooted#get","Sandbox.Monster.MonsterSlamAttack#IsDamaging#get","Sandbox.Monster.MonsterSlamAttack#ArmIndex#get","Sandbox.Monster.MonsterSlamAttack#RigScale#get","Sandbox.Monster.MonsterSlamAttack#init","Sandbox.Monster.MonsterSlamAttack#ctor","Sandbox.Monster.MonsterSlamAttack#IsStrikingWith","Sandbox.Monster.MonsterSlamAttack#Aim","Sandbox.Monster.MonsterSlamAttack#ClearAim","Sandbox.Monster.MonsterSlamAttack#Reset","Sandbox.Monster.MonsterSlamAttack#Begin","Sandbox.Monster.MonsterSlamAttack#Cancel","Sandbox.Monster.MonsterSlamAttack#Abort","Sandbox.Monster.MonsterSlamAttack#Tick","Sandbox.Monster.MonsterSlamAttack#PickStriker","Sandbox.Monster.MonsterSlamAttack#CollectShoulders","Sandbox.Monster.MonsterSlamAttack#IsStriking","Sandbox.Monster.MonsterSlamAttack#IsStrikingArm","Sandbox.Monster.MonsterSlamAttack#AdvancePhase","Sandbox.Monster.MonsterSlamAttack#Enter","Sandbox.Monster.MonsterSlamAttack#GhostArms","Sandbox.Monster.MonsterSlamAttack#GhostFloor","Sandbox.Monster.MonsterSlamAttack#GhostRadius","Sandbox.Monster.MonsterSlamAttack#IgnoreStruck","Sandbox.Monster.MonsterSlamAttack#RestoreFloor","Sandbox.Monster.MonsterSlamAttack#RestoreFloorWhenClear","Sandbox.Monster.MonsterSlamAttack#StrikingArmParts","Sandbox.Monster.MonsterSlamAttack#Finish","Sandbox.Monster.MonsterSlamAttack#ResetTorque","Sandbox.Monster.MonsterSlamAttack#ReleasePose","Sandbox.Monster.MonsterSlamAttack#EnsureBuffers","Sandbox.Monster.MonsterSlamAttack#ReadClip","Sandbox.Monster.MonsterSlamAttack#Write","Sandbox.Monster.MonsterSlamAttack#WriteTorso","Sandbox.Monster.MonsterSlamAttack#WritePose","Sandbox.Monster.MonsterSlamAttack#BraceNeck","Sandbox.Monster.MonsterSlamAttack#ReleaseNeck","Sandbox.Monster.MonsterSlamAttack#ChainAngle","Sandbox.Monster.MonsterSlamAttack#AreFistsDown","Sandbox.Monster.MonsterSlamAttack#Swing","Sandbox.Monster.MonsterSlamAttack#PoundPoint","Sandbox.Monster.MonsterSlamAttack#ShortOfWall","Sandbox.Monster.MonsterSlamAttack#WallMargin","Sandbox.Monster.MonsterSlamAttack#WallLayers","Sandbox.Monster.MonsterSlamAttack#Pound","Sandbox.Monster.MonsterSlamAttack#DamageInWave","Sandbox.Monster.MonsterSlamAttack#Shockwave","Sandbox.Monster.MonsterSlamAttack#Throw","Sandbox.Monster.MonsterSlamAttack#OnFloor","Sandbox.Monster.MonsterSlamAttack#IsNearFloor","Sandbox.Monster.MonsterSlamAttack#LowestFist","Sandbox.Monster.MonsterSlamAttack#FistOf","Sandbox.Monster.MonsterSlamAttack#TuckPoint","Sandbox.Monster.MonsterSlamAttack#SecondFistOffset","Sandbox.Monster.MonsterSlamAttack#OverheadPoint","Sandbox.Monster.MonsterSlamAttack#SweepPoint","Sandbox.Monster.MonsterSlamAttack#ApplyStretch","Sandbox.Monster.MonsterSlamAttack#ReportSkim","Sandbox.Monster.MonsterSlamAttack#UppercutPoint","Sandbox.Monster.MonsterSlamAttack#SlamAim","Sandbox.Monster.MonsterSlamAttack#Solve","Sandbox.Monster.MonsterSlamAttack#Measure","Sandbox.Monster.MonsterSlamAttack#Recover","Sandbox.Monster.MonsterSlamAttack#ResolveHits","Sandbox.Monster.MonsterSlamAttack#SweepHits","Sandbox.Monster.MonsterSlamAttack#SweepPiece","Sandbox.Monster.MonsterSlamAttack#TryStrike","Sandbox.Monster.MonsterSlamAttack#Launch","Sandbox.Monster.MonsterSlamAttack#IsWallBehind","Sandbox.Monster.MonsterSlamAttack#VictimMask","Sandbox.Monster.MonsterSlamAttack.SweepHit#getDefaultValue","Sandbox.Monster.MonsterSlamAttack.SweepHit#ctor","Sandbox.Monster.MonsterSlamAttack.SweepHit#getHashCode","Sandbox.Monster.MonsterSlamAttack.SweepHit#equals","Sandbox.Monster.MonsterSlamAttack.SweepHit#$clone","Sandbox.Monster.MonsterSlamAttack.WaveTarget#getDefaultValue","Sandbox.Monster.MonsterSlamAttack.WaveTarget#ctor","Sandbox.Monster.MonsterSlamAttack.WaveTarget#getHashCode","Sandbox.Monster.MonsterSlamAttack.WaveTarget#equals","Sandbox.Monster.MonsterSlamAttack.WaveTarget#$clone","Sandbox.Monster.MonsterSounds#ResetStatics","Sandbox.Monster.MonsterSounds#Play","Sandbox.Monster.MonsterSounds#init","Sandbox.Monster.MonsterSounds#Awake","Sandbox.Monster.MonsterSounds#OnEnable","Sandbox.Monster.MonsterSounds#OnDisable","Sandbox.Monster.MonsterSounds#OnStarted","Sandbox.Monster.MonsterSounds#OnStruck","Sandbox.Monster.MonsterSounds#OnLanded","Sandbox.Monster.MonsterSweepEffects#init","Sandbox.Monster.MonsterSweepEffects#init","Sandbox.Monster.MonsterSweepEffects#OnEnable","Sandbox.Monster.MonsterSweepEffects#OnDisable","Sandbox.Monster.MonsterSweepEffects#LateUpdate","Sandbox.Monster.MonsterSweepEffects#OnSweepHit","Sandbox.Monster.MonsterSweepEffects#OnSweepSkimmed","Sandbox.Monster.MonsterTargeting#FindNearestHostile","Sandbox.Monster.MonsterTrackBlend#Offset#get","Sandbox.Monster.MonsterTrackBlend#ctor","Sandbox.Monster.MonsterTrackBlend#Reset","Sandbox.Monster.MonsterTrackBlend#Sample","Sandbox.Monster.MonsterVfx#Emit","Sandbox.Monster.MonsterVfx#ShowSmears","Sandbox.Monster.MonsterWalkInput#init","Sandbox.Monster.MonsterWalkInput#ctor","Sandbox.Monster.MonsterWalkInput#SetControlled","Sandbox.Monster.MonsterWalkInput#Suspend","Sandbox.Monster.MonsterWalkInput#Resume","Sandbox.Monster.MonsterWalkInput#Tick","Sandbox.Monster.MonsterWalkInput#StartWalk","Sandbox.Monster.MonsterWalkInput#Halt","Sandbox.Monster.PrototypeBodySettings#MoveSpeed#get","Sandbox.Monster.PrototypeBodySettings#GaitTopSpeed#get","Sandbox.Monster.PrototypeBodySettings#InputRate#get","Sandbox.Monster.PrototypeBodySettings#RideHeight#get","Sandbox.Monster.PrototypeBodySettings#ProbeRangeFactor#get","Sandbox.Monster.PrototypeBodySettings#LiftReleaseFactor#get","Sandbox.Monster.PrototypeBodySettings#Stations#get","Sandbox.Monster.PrototypeBodySettings#SuspensionStiffness#get","Sandbox.Monster.PrototypeBodySettings#SuspensionDamping#get","Sandbox.Monster.PrototypeBodySettings#SuspensionIntegral#get","Sandbox.Monster.PrototypeBodySettings#MaxSuspensionIntegral#get","Sandbox.Monster.PrototypeBodySettings#MaxSuspensionAccel#get","Sandbox.Monster.PrototypeBodySettings#SuspensionLead#get","Sandbox.Monster.PrototypeBodySettings#AlignStiffness#get","Sandbox.Monster.PrototypeBodySettings#AlignDamping#get","Sandbox.Monster.PrototypeBodySettings#MaxAlignAccel#get","Sandbox.Monster.PrototypeBodySettings#TractionGain#get","Sandbox.Monster.PrototypeBodySettings#MaxTraction#get","Sandbox.Monster.PrototypeBodySettings#StandGain#get","Sandbox.Monster.PrototypeBodySettings#StandRecapture#get","Sandbox.Monster.PrototypeBodySettings#YieldSpeed#get","Sandbox.Monster.PrototypeBodySettings#YieldFadeEnd#get","Sandbox.Monster.PrototypeBodySettings#NormalFollow#get","Sandbox.Monster.PrototypeBodySettings#NormalTurnSpeed#get","Sandbox.Monster.PrototypeBodySettings#ForgetDelay#get","Sandbox.Monster.PrototypeBodySettings#WallProbeLength#get","Sandbox.Monster.PrototypeBodySettings#WallWeight#get","Sandbox.Monster.PrototypeBodySettings#WallProbeDepth#get","Sandbox.Monster.PrototypeBodySettings#CornerSeekAngle#get","Sandbox.Monster.PrototypeBodySettings#DropLook#get","Sandbox.Monster.PrototypeBodySettings#DropFaceDepth#get","Sandbox.Monster.PrototypeBodySettings#DropWeight#get","Sandbox.Monster.PrototypeBodySettings#StanceNormalWeight#get","Sandbox.Monster.PrototypeBodySettings#SteepCatchNormalY#get","Sandbox.Monster.PrototypeBodySettings#WallCatchSpeed#get","Sandbox.Monster.PrototypeBodySettings#InvertedCatchDot#get","Sandbox.Monster.PrototypeBodySettings#SpeedMemoryFade#get","Sandbox.Monster.PrototypeBodySettings#CrossoverSpeed#get","Sandbox.Monster.PrototypeBodySettings#CrossoverRecovery#get","Sandbox.Monster.PrototypeBodySettings#SlipLimit#get","Sandbox.Monster.PrototypeBodySettings#HeldSwingDamping#get","Sandbox.Monster.PrototypeBodySettings#ClearPushSpeed#get","Sandbox.Monster.PrototypeBodySettings#ClearPushAcceleration#get","Sandbox.Monster.PrototypeBodySettings#init","Sandbox.Monster.PrototypeCharacterPush#init","Sandbox.Monster.PrototypeCharacterPush#PushAway","Sandbox.Monster.PrototypeCharacterPush#OwnerOf","Sandbox.Monster.PrototypeCharacterPush#PushedCount#get","Sandbox.Monster.PrototypeCharacterPush#init","Sandbox.Monster.PrototypeCharacterPush#ctor","Sandbox.Monster.PrototypeCharacterPush#Forget","Sandbox.Monster.PrototypeCharacterPush#ForgetAll","Sandbox.Monster.PrototypeCharacterPush#Push","Sandbox.Monster.PrototypeCharacterPush#CollectInside","Sandbox.Monster.PrototypeCharacterPush#CollectUnder","Sandbox.Monster.PrototypeCharacterPush#Add","Sandbox.Monster.PrototypeGait#init","Sandbox.Monster.PrototypeGait#PairMask","Sandbox.Monster.PrototypeGait#Square","Sandbox.Monster.PrototypeGait#init","Sandbox.Monster.PrototypeGait#ctor","Sandbox.Monster.PrototypeGait#Target","Sandbox.Monster.PrototypeGait#Anchor","Sandbox.Monster.PrototypeGait#FootNormal","Sandbox.Monster.PrototypeGait#IsChangingSurface","Sandbox.Monster.PrototypeGait#IsSwinging","Sandbox.Monster.PrototypeGait#IsTransferring","Sandbox.Monster.PrototypeGait#IsStanding","Sandbox.Monster.PrototypeGait#SwingProgress","Sandbox.Monster.PrototypeGait#Forget","Sandbox.Monster.PrototypeGait#Release","Sandbox.Monster.PrototypeGait#Dangle","Sandbox.Monster.PrototypeGait#ClawDirection","Sandbox.Monster.PrototypeGait#IsHangingWithBody","Sandbox.Monster.PrototypeGait#RestTarget","Sandbox.Monster.PrototypeGait#BodyRestTarget","Sandbox.Monster.PrototypeGait#StandingNormalSum","Sandbox.Monster.PrototypeGait#Step","Sandbox.Monster.PrototypeGait#UpdateRhythm","Sandbox.Monster.PrototypeGait#ShortestWorkingRange","Sandbox.Monster.PrototypeGait#WorkingRange","Sandbox.Monster.PrototypeGait#Scan","Sandbox.Monster.PrototypeGait#StepLeg","Sandbox.Monster.PrototypeGait#IsLeftBehind","Sandbox.Monster.PrototypeGait#Drift","Sandbox.Monster.PrototypeGait#PlantAlong","Sandbox.Monster.PrototypeGait#TryStartSwing","Sandbox.Monster.PrototypeGait#Land","Sandbox.Monster.PrototypeGait#SwingTarget","Sandbox.Monster.PrototypeGait#StanceTarget","Sandbox.Monster.PrototypeGait#HoldAnchor","Sandbox.Monster.PrototypeGait#HasFooting","Sandbox.Monster.PrototypeGait#FindCrossing","Sandbox.Monster.PrototypeGait#StartTransfer","Sandbox.Monster.PrototypeGait#HasUnlikeNeighbour","Sandbox.Monster.PrototypeGait#AnyTransferring","Sandbox.Monster.PrototypeGait#PlantPoint","Sandbox.Monster.PrototypeGait#TryGrab","Sandbox.Monster.PrototypeGait#PlantOn","Sandbox.Monster.PrototypeGaitSettings#init","Sandbox.Monster.PrototypeGaitSettings#StepHeight#get","Sandbox.Monster.PrototypeGaitSettings#Press#get","Sandbox.Monster.PrototypeGaitSettings#MaxLegSag#get","Sandbox.Monster.PrototypeGaitSettings#TiltCompensation#get","Sandbox.Monster.PrototypeGaitSettings#SpeedHeadroom#get","Sandbox.Monster.PrototypeGaitSettings#SwingBoostAtRest#get","Sandbox.Monster.PrototypeGaitSettings#MinStride#get","Sandbox.Monster.PrototypeGaitSettings#RegroomDrift#get","Sandbox.Monster.PrototypeGaitSettings#OutOfTurnStretch#get","Sandbox.Monster.PrototypeGaitSettings#SpeedFollow#get","Sandbox.Monster.PrototypeGaitSettings#ScrambleSpread#get","Sandbox.Monster.PrototypeGaitSettings#RoughFollow#get","Sandbox.Monster.PrototypeGaitSettings#RoughStride#get","Sandbox.Monster.PrototypeGaitSettings#RoughLift#get","Sandbox.Monster.PrototypeGaitSettings#PlantReach#get","Sandbox.Monster.PrototypeGaitSettings#HipSpan#get","Sandbox.Monster.PrototypeGaitSettings#SwingReachLimit#get","Sandbox.Monster.PrototypeGaitSettings#UnreachEnter#get","Sandbox.Monster.PrototypeGaitSettings#UnreachExit#get","Sandbox.Monster.PrototypeGaitSettings#CadenceFloor#get","Sandbox.Monster.PrototypeGaitSettings#MaxCadence#get","Sandbox.Monster.PrototypeGaitSettings#PairStagger#get","Sandbox.Monster.PrototypeGaitSettings#SurfaceDot#get","Sandbox.Monster.PrototypeGaitSettings#GrabLook#get","Sandbox.Monster.PrototypeGaitSettings#GrabReach#get","Sandbox.Monster.PrototypeGaitSettings#ClawRise#get","Sandbox.Monster.PrototypeGaitSettings#TransferStretch#get","Sandbox.Monster.PrototypeGaitSettings#CrossingSwingScale#get","Sandbox.Monster.PrototypeGaitSettings#ReplantTrigger#get","Sandbox.Monster.PrototypeGaitSettings#LegGain#get","Sandbox.Monster.PrototypeGaitSettings#LegMaxSpeed#get","Sandbox.Monster.PrototypeGaitSettings#SwingBoost#get","Sandbox.Monster.PrototypeGaitSettings#PostureGain#get","Sandbox.Monster.PrototypeGaitSettings#PostureMaxSpeed#get","Sandbox.Monster.PrototypeGaitSettings#ArmMaxSpeed#get","Sandbox.Monster.PrototypeGaitSettings#ArmBrakeAcceleration#get","Sandbox.Monster.PrototypeGaitSettings#ArmDeadzone#get","Sandbox.Monster.PrototypeGaitSettings#SeatTorquePerKilogram#get","Sandbox.Monster.PrototypeGaitSettings#NeckTorquePerKilogram#get","Sandbox.Monster.PrototypeGaitSettings#ArmTorquePerKilogram#get","Sandbox.Monster.PrototypeGaitSettings#TailSlideGain#get","Sandbox.Monster.PrototypeGaitSettings#TailSlideMaxSpeed#get","Sandbox.Monster.PrototypeGaitSettings#TailSlideDeadzone#get","Sandbox.Monster.PrototypeGaitSettings#TailSlideAcceleration#get","Sandbox.Monster.PrototypeGaitSettings#init","Sandbox.Monster.PrototypeGaitSettings#LegAcceleration","Sandbox.Monster.PrototypeGroundSensor#init","Sandbox.Monster.PrototypeGroundSensor#TurnToward","Sandbox.Monster.PrototypeGroundSensor#SurfacePoint#get","Sandbox.Monster.PrototypeGroundSensor#MoveSign#get","Sandbox.Monster.PrototypeGroundSensor#Mask#get","Sandbox.Monster.PrototypeGroundSensor#init","Sandbox.Monster.PrototypeGroundSensor#ctor","Sandbox.Monster.PrototypeGroundSensor#Forget","Sandbox.Monster.PrototypeGroundSensor#ForgetWalk","Sandbox.Monster.PrototypeGroundSensor#Sense","Sandbox.Monster.PrototypeGroundSensor#Settle","Sandbox.Monster.PrototypeGroundSensor#Cast","Sandbox.Monster.PrototypeGroundSensor#Up","Sandbox.Monster.PrototypeGroundSensor#Forward","Sandbox.Monster.PrototypeGroundSensor#ProbeStations","Sandbox.Monster.PrototypeGroundSensor#WallAhead","Sandbox.Monster.PrototypeGroundSensor#DropAhead","Sandbox.Monster.PrototypeGroundSensor#IsCatchable","Sandbox.Monster.PrototypeLeg#PairIndex#get","Sandbox.Monster.PrototypeLeg#PhaseOffset#get","Sandbox.Monster.PrototypeLeg#LiftScale#get","Sandbox.Monster.PrototypeLeg#GateReach#get","Sandbox.Monster.PrototypeLeg#IsIntact#get","Sandbox.Monster.PrototypeLeg#ClawWorld#get","Sandbox.Monster.PrototypeLeg#RestOffset#get","Sandbox.Monster.PrototypeLeg#RestClawWorld#get","Sandbox.Monster.PrototypeLeg#BaseBody#get","Sandbox.Monster.PrototypeLeg#Segments#get","Sandbox.Monster.PrototypeLeg#init","Sandbox.Monster.PrototypeLeg#Contains","Sandbox.Monster.PrototypeLeg#Build","Sandbox.Monster.PrototypeLeg#SolveRest","Sandbox.Monster.PrototypeJointGuard#init","Sandbox.Monster.PrototypeJointGuard#IsLive","Sandbox.Monster.PrototypeJointGuard#init","Sandbox.Monster.PrototypeJointGuard#ctor","Sandbox.Monster.PrototypeJointGuard#Tick","Sandbox.Monster.PrototypeJointGuard#Unwind","Sandbox.Monster.PrototypeJointGuard#HoldSlide","Sandbox.Monster.PrototypeJointGuard#CollectHanging","Sandbox.Monster.PrototypeLegGhost#init","Sandbox.Monster.PrototypeLegGhost#ctor","Sandbox.Monster.PrototypeLegGhost#IsGhosted","Sandbox.Monster.PrototypeLegGhost#Ghost","Sandbox.Monster.PrototypeLegGhost#UpdateClearance","Sandbox.Monster.PrototypeLegGhost#IsSunkIntoCharacter","Sandbox.Monster.PrototypeLegGhost#RestoreAll","Sandbox.Monster.PrototypeLegGhost#Unghost","Sandbox.Monster.PrototypeLegGhost#OverlapsCharacter","Sandbox.Monster.PrototypeLegStrike#init","Sandbox.Monster.PrototypeLegStrike#SmoothSlope","Sandbox.Monster.PrototypeLegStrike#CanBeHit","Sandbox.Monster.PrototypeLegStrike#IsActive#get","Sandbox.Monster.PrototypeLegStrike#IsDamaging#get","Sandbox.Monster.PrototypeLegStrike#Legs#get","Sandbox.Monster.PrototypeLegStrike#Pitch#get","Sandbox.Monster.PrototypeLegStrike#init","Sandbox.Monster.PrototypeLegStrike#ctor","Sandbox.Monster.PrototypeLegStrike#PitchMotion","Sandbox.Monster.PrototypeLegStrike#Takes","Sandbox.Monster.PrototypeLegStrike#IsStrikingWith","Sandbox.Monster.PrototypeLegStrike#Boost","Sandbox.Monster.PrototypeLegStrike#Begin","Sandbox.Monster.PrototypeLegStrike#Cancel","Sandbox.Monster.PrototypeLegStrike#Reset","Sandbox.Monster.PrototypeLegStrike#Tick","Sandbox.Monster.PrototypeLegStrike#ClawTarget","Sandbox.Monster.PrototypeLegStrike#WindupEnd","Sandbox.Monster.PrototypeLegStrike#StrikeEnd","Sandbox.Monster.PrototypeLegStrike#HoldEnd","Sandbox.Monster.PrototypeLegStrike#IsLegDamaging","Sandbox.Monster.PrototypeLegStrike#SelectAttackers","Sandbox.Monster.PrototypeLegStrike#Finish","Sandbox.Monster.PrototypeLegStrike#ResolveHits","Sandbox.Monster.PrototypeLegStrike#TryStrike","Sandbox.Monster.PrototypeLegStrike#Knock","Sandbox.Monster.PrototypeProbe#init","Sandbox.Monster.PrototypeProbe#Overlap","Sandbox.Monster.PrototypeProbe#Overlaps","Sandbox.Monster.PrototypeProbe#OverlapNonAlloc","Sandbox.Monster.PrototypeProbe#LocalBox","Sandbox.Monster.PrototypeRecovery#init","Sandbox.Monster.PrototypeRecovery#CenterOfMass","Sandbox.Monster.PrototypeRecovery#Radius","Sandbox.Monster.PrototypeRecovery#IsRolling#get","Sandbox.Monster.PrototypeRecovery#IsLanding#get","Sandbox.Monster.PrototypeRecovery#Forget","Sandbox.Monster.PrototypeRecovery#Tick","Sandbox.Monster.PrototypeRecovery#Assist","Sandbox.Monster.PrototypeRecovery#Roll","Sandbox.Monster.PrototypeRecoverySettings#KnockdownSeconds#get","Sandbox.Monster.PrototypeRecoverySettings#RestSpeed#get","Sandbox.Monster.PrototypeRecoverySettings#RestSpin#get","Sandbox.Monster.PrototypeRecoverySettings#RollOverDelay#get","Sandbox.Monster.PrototypeRecoverySettings#RollSpin#get","Sandbox.Monster.PrototypeRecoverySettings#RollHop#get","Sandbox.Monster.PrototypeRecoverySettings#AssistStiffness#get","Sandbox.Monster.PrototypeRecoverySettings#AssistDamping#get","Sandbox.Monster.PrototypeRecoverySettings#MaxAssistAccel#get","Sandbox.Monster.PrototypeRecoverySettings#OverturnedAngle#get","Sandbox.Monster.PrototypeRecoverySettings#init","Sandbox.Monster.PrototypeRig#init","Sandbox.Monster.PrototypeRig#Mirror","Sandbox.Monster.PrototypeRig#RigAngle","Sandbox.Monster.PrototypeRig#ToRig","Sandbox.Monster.PrototypeRig#ToWorld","Sandbox.Monster.PrototypeRig#JointPoint","Sandbox.Monster.PrototypeRig#Direction","Sandbox.Monster.PrototypeRig#Rotate","Sandbox.Monster.PrototypeRig#Smooth","Sandbox.Monster.PrototypeRig#Drive","Sandbox.Monster.PrototypeRig#Release","Sandbox.Monster.PrototypeRig#SetTurn","Sandbox.Monster.PrototypeRig#SetSlide","Sandbox.Monster.PrototypeRig#DeflectionRange","Sandbox.Monster.PrototypeRig#ServoRate","Sandbox.Monster.PrototypeRig#ServoRate$1","Sandbox.Monster.PrototypeRig#CharacterMask","Sandbox.Monster.PrototypeStrikeSettings#AttackRange#get","Sandbox.Monster.PrototypeStrikeSettings#Damage#get","Sandbox.Monster.PrototypeStrikeSettings#WindupSeconds#get","Sandbox.Monster.PrototypeStrikeSettings#StrikeSeconds#get","Sandbox.Monster.PrototypeStrikeSettings#HoldSeconds#get","Sandbox.Monster.PrototypeStrikeSettings#CooldownSeconds#get","Sandbox.Monster.PrototypeStrikeSettings#BothLegsChance#get","Sandbox.Monster.PrototypeStrikeSettings#LegStagger#get","Sandbox.Monster.PrototypeStrikeSettings#WindupReach#get","Sandbox.Monster.PrototypeStrikeSettings#StrikeReach#get","Sandbox.Monster.PrototypeStrikeSettings#RearPitch#get","Sandbox.Monster.PrototypeStrikeSettings#WindupScale#get","Sandbox.Monster.PrototypeStrikeSettings#StrikeScale#get","Sandbox.Monster.PrototypeStrikeSettings#HitImpulse#get","Sandbox.Monster.PrototypeStrikeSettings#KnockImpulse#get","Sandbox.Monster.PrototypeStrikeSettings#VictimMask#get","Sandbox.Monster.PrototypeStrikeSettings#init","Sandbox.Monster.PrototypeSuspension#init","Sandbox.Monster.PrototypeSuspension#AlignError","Sandbox.Monster.PrototypeSuspension#Align","Sandbox.Monster.PrototypeSuspension#init","Sandbox.Monster.PrototypeSuspension#Reset","Sandbox.Monster.PrototypeSuspension#Hold","Sandbox.Monster.PrototypeSuspension#HoldOnProbes","Sandbox.Monster.PrototypeSuspension#Integrate","Sandbox.Monster.PrototypeTraction#init","Sandbox.Monster.PrototypeTraction#init","Sandbox.Monster.PrototypeTraction#Forget","Sandbox.Monster.PrototypeTraction#Drive","Sandbox.Monster.VerityFace#BandOf","Sandbox.Monster.VerityFace#Band#get","Sandbox.Monster.VerityFace#init","Sandbox.Monster.VerityFace#Initialize","Sandbox.Monster.VerityFace#OnEnable","Sandbox.Monster.VerityFace#Start","Sandbox.Monster.VerityFace#OnDisable","Sandbox.Monster.VerityFace#Subscribe","Sandbox.Monster.VerityFace#OnDamaged","Sandbox.Monster.VerityFace#Show","Sandbox.Ragdoll.LunaPhysicsCompat#init","Sandbox.Ragdoll.LunaPhysicsCompat#IsTouchingLayers","Sandbox.Ragdoll.LunaPhysicsCompat#OverlapsOther","Sandbox.Ragdoll.LunaPhysicsCompat#IsResting","Sandbox.Ragdoll.LunaPhysicsCompat#WorldCenterOfMass","Sandbox.Ragdoll.LunaPhysicsCompat#CollidersOf","Sandbox.Ragdoll.RagdollConfig#init","Sandbox.Ragdoll.RagdollPose#Stand#get","Sandbox.Ragdoll.RagdollPose#init","Sandbox.Ragdoll.RagdollPose#getDefaultValue","Sandbox.Ragdoll.RagdollPose#IsIdle#get","Sandbox.Ragdoll.RagdollPose#init","Sandbox.Ragdoll.RagdollPose#ctor","Sandbox.Ragdoll.RagdollPose#getHashCode","Sandbox.Ragdoll.RagdollPose#equals","Sandbox.Ragdoll.RagdollPose#$clone","Sandbox.Ragdoll.RagdollUprightBalancer#Rights","Sandbox.Ragdoll.RagdollUprightBalancer#Reset","Sandbox.Ragdoll.RagdollUprightBalancer#Drive","Sandbox.Ragdoll.ReferenceScale#init","Sandbox.Zombie.InfectionCounter#Life#get","Sandbox.Zombie.InfectionCounter#init","Sandbox.Zombie.InfectionCounter#ResetLife","Sandbox.Zombie.InfectionCounter#Take","Sandbox.Zombie.ZombieAttackClock#Begin","Sandbox.Zombie.ZombieAttackClock#Advance","Sandbox.Zombie.ZombieAttackClock#Reset","Sandbox.Zombie.ZombieInfector.PendingContact#getDefaultValue","Sandbox.Zombie.ZombieInfector.PendingContact#ctor","Sandbox.Zombie.ZombieInfector.PendingContact#getHashCode","Sandbox.Zombie.ZombieInfector.PendingContact#equals","Sandbox.Zombie.ZombieInfector.PendingContact#$clone","Sandbox.Zombie.ZombieJumpObserver#init","Sandbox.Zombie.ZombieJumpObserver#Ready#get","Sandbox.Zombie.ZombieJumpObserver#init","Sandbox.Zombie.ZombieJumpObserver#Advance","Sandbox.Zombie.ZombieJumpObserver#ShouldJump","Sandbox.Zombie.ZombieJumpObserver#Reset","Sandbox.Zombie.ZombiePartContact#TrackedCount#get","Sandbox.Zombie.ZombiePartContact#Part#get","Sandbox.Zombie.ZombiePartContact#Infector#get","Sandbox.Zombie.ZombiePartContact#init","Sandbox.Zombie.ZombiePartContact#TouchesLayers","Sandbox.Zombie.ZombiePartContact#ClearContacts","Sandbox.Zombie.ZombiePartContact#OnDisable","Sandbox.Zombie.ZombiePartContact#OnCollisionEnter2D","Sandbox.Zombie.ZombiePartContact#OnCollisionExit2D","Sandbox.Zombie.ZombieTargeting#init","Sandbox.Zombie.ZombieTargeting#FindNearestHead","Sandbox.Zombie.ZombieTargeting#FindNearestHeadLive","Sandbox.Zombie.ZombieTargeting#TakeSnapshot","Sandbox.Zombie.ZombieTargeting#NearestInSnapshot","Sandbox.Zombie.ZombieTargeting#TryReadHead","Sandbox.Zombie.ZombieTargeting#CreateBuckets","Sandbox.Zombie.ZombieTargeting#ResetStatics","Sandbox.Zombie.ZombieTargeting.Candidate#getDefaultValue","Sandbox.Zombie.ZombieTargeting.Candidate#init","Sandbox.Zombie.ZombieTargeting.Candidate#ctor","Sandbox.Zombie.ZombieTargeting.Candidate#getHashCode","Sandbox.Zombie.ZombieTargeting.Candidate#equals","Sandbox.Zombie.ZombieTargeting.Candidate#$clone","_Project.Scripts.Bomb.BombBody#init","_Project.Scripts.Bomb.BombBody#TryTakeVfxSlot","_Project.Scripts.Bomb.BombBody#PlayBlastAudio","_Project.Scripts.Bomb.BombBody#ResetStatics","_Project.Scripts.Bomb.BombBody#Phase#get","_Project.Scripts.Bomb.BombBody#IsHeld#get","_Project.Scripts.Bomb.BombBody#IsAtomic#get","_Project.Scripts.Bomb.BombBody#UsesTimer#get","_Project.Scripts.Bomb.BombBody#UsesImpact#get","_Project.Scripts.Bomb.BombBody#UsesContactTrip#get","_Project.Scripts.Bomb.BombBody#IsContactArmed#get","_Project.Scripts.Bomb.BombBody#SelfDetonateSeconds#get","_Project.Scripts.Bomb.BombBody#FuseSeconds#get","_Project.Scripts.Bomb.BombBody#BlastRadius#get","_Project.Scripts.Bomb.BombBody#ActorBlastRadius#get","_Project.Scripts.Bomb.BombBody#Damage#get","_Project.Scripts.Bomb.BombBody#DamageArea#get","_Project.Scripts.Bomb.BombBody#DamagesTiles#get","_Project.Scripts.Bomb.BombBody#DamagesActors#get","_Project.Scripts.Bomb.BombBody#AffectsBreakables#get","_Project.Scripts.Bomb.BombBody#DamageLayers#get","_Project.Scripts.Bomb.BombBody#KnockbackImpulse#get","_Project.Scripts.Bomb.BombBody#ExplosionVfx#get","_Project.Scripts.Bomb.BombBody#Body#get","_Project.Scripts.Bomb.BombBody#DragTarget#get","_Project.Scripts.Bomb.BombBody#DragProxyMassScale#get","_Project.Scripts.Bomb.BombBody#init","_Project.Scripts.Bomb.BombBody#Awake","_Project.Scripts.Bomb.BombBody#EnsureInitialized","_Project.Scripts.Bomb.BombBody#Start","_Project.Scripts.Bomb.BombBody#Arm","_Project.Scripts.Bomb.BombBody#Update","_Project.Scripts.Bomb.BombBody#Advance","_Project.Scripts.Bomb.BombBody#FixedUpdate","_Project.Scripts.Bomb.BombBody#OnCollisionEnter2D","_Project.Scripts.Bomb.BombBody#EvaluateContact","_Project.Scripts.Bomb.BombBody#StartFuse","_Project.Scripts.Bomb.BombBody#QueueBlast","_Project.Scripts.Bomb.BombBody#IsChainedBy","_Project.Scripts.Bomb.BombBody#Chain","_Project.Scripts.Bomb.BombBody#Detonate","_Project.Scripts.Bomb.BombBody#MarkSpent","_Project.Scripts.Bomb.BombBody#PlayBlastPresentation","_Project.Scripts.Bomb.BombBody#BeginGrab","_Project.Scripts.Bomb.BombBody#EndGrab","_Project.Scripts.Bomb.BombBody#OnDespawning","_Project.Scripts.Breakable.BreakableBody#init","_Project.Scripts.Breakable.BreakableBody#ResetStatics","_Project.Scripts.Breakable.BreakableBody#IsBroken#get","_Project.Scripts.Breakable.BreakableBody#IsHeld#get","_Project.Scripts.Breakable.BreakableBody#Immunity#get","_Project.Scripts.Breakable.BreakableBody#DragTarget#get","_Project.Scripts.Breakable.BreakableBody#DragProxyMassScale#get","_Project.Scripts.Breakable.BreakableBody#init","_Project.Scripts.Breakable.BreakableBody#Awake","_Project.Scripts.Breakable.BreakableBody#EnsureInitialized","_Project.Scripts.Breakable.BreakableBody#BeginGrab","_Project.Scripts.Breakable.BreakableBody#EndGrab","_Project.Scripts.Breakable.BreakableBody#OnCollisionEnter2D","_Project.Scripts.Breakable.BreakableBody#Break","_Project.Scripts.Breakable.BreakableBody#PlayBreakSound","_Project.Scripts.Ice.CharacterIce#init","_Project.Scripts.Ice.CharacterIce#Remaining#get","_Project.Scripts.Ice.CharacterIce#init","_Project.Scripts.Ice.CharacterIce#Awake","_Project.Scripts.Ice.CharacterIce#OnEnable","_Project.Scripts.Ice.CharacterIce#OnDisable","_Project.Scripts.Ice.CharacterIce#Initialize","_Project.Scripts.Ice.CharacterIce#Bind","_Project.Scripts.Ice.CharacterIce#OnDied","_Project.Scripts.Ice.CharacterIce#Freeze","_Project.Scripts.Ice.CharacterIce#Tick","_Project.Scripts.Ice.CharacterIce#FixedUpdate","_Project.Scripts.Ice.CharacterIce#Thaw","_Project.Scripts.Ice.CharacterIce#CaptureAndTint","_Project.Scripts.Ice.IceBulletHit#FreezeSeconds#get","_Project.Scripts.Ice.IceBulletHit#init","_Project.Scripts.Ice.IceBulletHit#OnPartHit","_Project.Scripts.Ricochet.RicochetPayload#Speed#get","_Project.Scripts.Ricochet.RicochetPayload#init","_Project.Scripts.Ricochet.RicochetPayload#Launch","_Project.Scripts.Rope.RopeLink#init","_Project.Scripts.Rope.RopeLink#Create","_Project.Scripts.Rope.RopeLink#NewRenderer","_Project.Scripts.Rope.RopeLink#TryEraseNear","_Project.Scripts.Rope.RopeLink#OnBodyReleased","_Project.Scripts.Rope.RopeLink#IsReferencing","_Project.Scripts.Rope.RopeLink#DistanceToSegment","_Project.Scripts.Rope.RopeLink#ResetStatics","_Project.Scripts.Rope.RopeLink#Alive#get","_Project.Scripts.Rope.RopeLink#init","_Project.Scripts.Rope.RopeLink#PointA","_Project.Scripts.Rope.RopeLink#PointB","_Project.Scripts.Rope.RopeLink#OnEnable","_Project.Scripts.Rope.RopeLink#LateUpdate","_Project.Scripts.Rope.RopeLink#Redraw","_Project.Scripts.Rope.RopeLink#OnDespawning","_Project.Scripts.Rope.RopeLink#DropJoint","_Project.Scripts.Rope.RopeLink#OnDestroy","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#init","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#ctor","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#IsCoveredByUi","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#HasUnexcludedHit","_Project.Scripts.Tutorial.EventSystemOcclusionProbe#EnsurePointerEventData","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#init","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#IsCompleted","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#GetStep","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#SaveStep","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#SaveCompleted","_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore#Flush","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#init","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#MonsterOf","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#DragStep#get","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#init","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#ctor","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#IsCellStep","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#BuildConditions","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveTarget","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#OnStepEntered","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#RecoverLostTarget","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#EnterDragStep","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#IsDragBodyAlive","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveDragTarget","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#HasSettled","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#RecoverDragTarget","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveTabTarget","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveCellTarget","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#PickPlacementPoint","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#FindMonsterTab","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#FindCell","_Project.Scripts.Tutorial.MonsterSpawnTutorialController#PrefabNameOf","_Project.Scripts.Tutorial.OnboardingTutorialController#init","_Project.Scripts.Tutorial.OnboardingTutorialController#GroundLayerMask#get","_Project.Scripts.Tutorial.OnboardingTutorialController#init","_Project.Scripts.Tutorial.OnboardingTutorialController#ctor","_Project.Scripts.Tutorial.OnboardingTutorialController#BuildConditions","_Project.Scripts.Tutorial.OnboardingTutorialController#TryResolveTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#OnStepEntered","_Project.Scripts.Tutorial.OnboardingTutorialController#RecoverLostTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#TryResolvePaletteTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#TryResolveDragTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#RecoverDragTarget","_Project.Scripts.Tutorial.OnboardingTutorialController#IsTorsoAlive","_Project.Scripts.Tutorial.OnboardingTutorialController#HasLanded","_Project.Scripts.Tutorial.OnboardingTutorialController#IsFootTouchingGround","_Project.Scripts.Tutorial.OnboardingTutorialController#IsTorsoBelowSettleThresholdStreak","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#ctor","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#Arm","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#Disarm","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#OnPressed","_Project.Scripts.Tutorial.Steps.CharacterDraggedCondition#OnEnded","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#ctor","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#Arm","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#Disarm","_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#OnCharacterPlaced","_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#ctor","_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#Arm","_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#Disarm","_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#OnPressed","_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#OnEnded","_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#ctor","_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#Arm","_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#Disarm","_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#OnItemPlaced","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#init","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#ctor","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#Arm","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#Disarm","_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition#OnItemSelected","_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#ctor","_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#Arm","_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#Disarm","_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#OnTabChanged","_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#OnButtonClicked","_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#Satisfy","_Project.Scripts.Tutorial.TutorialOverlayHost#TryCreate","_Project.Scripts.Tutorial.TutorialOverlayHost#CreateBlocker","_Project.Scripts.Tutorial.TutorialOverlayHost#CopyCanvasSettings","_Project.Scripts.Tutorial.TutorialOverlayHost#CopyScalerSettings","_Project.Scripts.Tutorial.TutorialOverlayHost#StretchFull","_Project.Scripts.Tutorial.TutorialOverlayHost#PixelsPerReferenceUnit#get","_Project.Scripts.Tutorial.TutorialOverlayHost#ShowStep","_Project.Scripts.Tutorial.TutorialOverlayHost#SetTarget","_Project.Scripts.Tutorial.TutorialOverlayHost#SetHoleOnly","_Project.Scripts.Tutorial.TutorialOverlayHost#ClearTarget","_Project.Scripts.Tutorial.TutorialOverlayHost#SetHandDragOffset","_Project.Scripts.Tutorial.TutorialOverlayHost#Dismiss","_Project.Scripts.Weapon.WeaponBody#ReleaseAll","_Project.Scripts.Weapon.WeaponBody#ResetStatics","_Project.Scripts.Weapon.WeaponBody#Damage#get","_Project.Scripts.Weapon.WeaponBody#TargetCache#get","_Project.Scripts.Weapon.WeaponBody#HandHeldAnchor#get","_Project.Scripts.Weapon.WeaponBody#AimRange#get","_Project.Scripts.Weapon.WeaponBody#AnalyticsId#get","_Project.Scripts.Weapon.WeaponBody#PickFamily#get","_Project.Scripts.Weapon.WeaponBody#Body#get","_Project.Scripts.Weapon.WeaponBody#Collider#get","_Project.Scripts.Weapon.WeaponBody#MainRenderer#get","_Project.Scripts.Weapon.WeaponBody#Hold#get","_Project.Scripts.Weapon.WeaponBody#IsHeld#get","_Project.Scripts.Weapon.WeaponBody#Holder#get","_Project.Scripts.Weapon.WeaponBody#HoldingHand#get","_Project.Scripts.Weapon.WeaponBody#IsGrabbedByPlayer#get","_Project.Scripts.Weapon.WeaponBody#Muzzle#get","_Project.Scripts.Weapon.WeaponBody#Forward#get","_Project.Scripts.Weapon.WeaponBody#DragTarget#get","_Project.Scripts.Weapon.WeaponBody#DragProxyMassScale#get","_Project.Scripts.Weapon.WeaponBody#init","_Project.Scripts.Weapon.WeaponBody#Awake","_Project.Scripts.Weapon.WeaponBody#EnsureInitialized","_Project.Scripts.Weapon.WeaponBody#OnInitialize","_Project.Scripts.Weapon.WeaponBody#OnEnable","_Project.Scripts.Weapon.WeaponBody#OnDisable","_Project.Scripts.Weapon.WeaponBody#OnCollisionEnter2D","_Project.Scripts.Weapon.WeaponBody#OnContact","_Project.Scripts.Weapon.WeaponBody#TryPickup","_Project.Scripts.Weapon.WeaponBody#PickUp","_Project.Scripts.Weapon.WeaponBody#OnPickedUp","_Project.Scripts.Weapon.WeaponBody#Release","_Project.Scripts.Weapon.WeaponBody#OnReleased","_Project.Scripts.Weapon.WeaponBody#Tick","_Project.Scripts.Weapon.WeaponBody#LateTick","_Project.Scripts.Weapon.WeaponBody#BeginGrab","_Project.Scripts.Weapon.WeaponBody#EndGrab","_Project.Scripts.Weapon.WeaponBody#OnDespawning","_Project.Scripts.World.PlacedTileGrid#init","_Project.Scripts.World.PlacedTileGrid#CellOf","_Project.Scripts.World.PlacedTileGrid#CenterOf","_Project.Scripts.World.PlacedTileGrid#Blocked","_Project.Scripts.World.PlacedTileGrid#Count#get","_Project.Scripts.World.PlacedTileGrid#init","_Project.Scripts.World.PlacedTileGrid#Configure","_Project.Scripts.World.PlacedTileGrid#Has","_Project.Scripts.World.PlacedTileGrid#TryPlace","_Project.Scripts.World.PlacedTileGrid#TryErase","_Project.Scripts.World.PlacedTileGrid#DamageCircle","_Project.Scripts.World.PlacedTileGrid#DamageBox","_Project.Scripts.World.PlacedTileGrid#Clear","_Project.Scripts.World.PlacedTileGrid#RemoveScratch","_Project.Scripts.World.PlacedTileGrid#RemoveAt","_Project.Scripts.World.PlacedTileGrid#Prune","_Project.Scripts.World.PlacedTileGrid#Awake","_Project.Scripts.World.PlacedTileGrid#OnDestroy","Sandbox.Character.CharacterImpactSensor#TickOrder#get","Sandbox.Character.CharacterImpactSensor#Cfg#get","Sandbox.Character.CharacterImpactSensor#init","Sandbox.Character.CharacterImpactSensor#Awake","Sandbox.Character.CharacterImpactSensor#OnEnable","Sandbox.Character.CharacterImpactSensor#OnDisable","Sandbox.Character.CharacterImpactSensor#Initialize","Sandbox.Character.CharacterImpactSensor#Tick","Sandbox.Character.CharacterImpactSensor#IsDown","Sandbox.Character.CharacterImpactSensor#EnsureContactFilter","Sandbox.Combat.CharacterLife#init","Sandbox.Combat.CharacterLife#Body#get","Sandbox.Combat.CharacterLife#Awake","Sandbox.Combat.CharacterLife#Initialize","Sandbox.Combat.CharacterLife#Kill","Sandbox.Combat.CharacterLife#OnPartDepleted","Sandbox.Combat.CharacterLife#Update","Sandbox.Combat.CharacterLife#CaptureAlpha","Sandbox.Combat.CharacterLife#RestoreAlpha","Sandbox.Equipment.EquipmentBody#ReleaseAll","Sandbox.Equipment.EquipmentBody#ResetStatics","Sandbox.Equipment.EquipmentBody#Slot#get","Sandbox.Equipment.EquipmentBody#Protection#get","Sandbox.Equipment.EquipmentBody#IsWorn#get","Sandbox.Equipment.EquipmentBody#WornOn#get","Sandbox.Equipment.EquipmentBody#Wearer#get","Sandbox.Equipment.EquipmentBody#IsHeld#get","Sandbox.Equipment.EquipmentBody#AnalyticsId#get","Sandbox.Equipment.EquipmentBody#PickFamily#get","Sandbox.Equipment.EquipmentBody#DragTarget#get","Sandbox.Equipment.EquipmentBody#DragProxyMassScale#get","Sandbox.Equipment.EquipmentBody#init","Sandbox.Equipment.EquipmentBody#Awake","Sandbox.Equipment.EquipmentBody#EnsureInitialized","Sandbox.Equipment.EquipmentBody#OnCollisionEnter2D","Sandbox.Equipment.EquipmentBody#Wear","Sandbox.Equipment.EquipmentBody#Drop","Sandbox.Equipment.EquipmentBody#LateUpdate","Sandbox.Equipment.EquipmentBody#SyncSorting","Sandbox.Equipment.EquipmentBody#OnWearerDied","Sandbox.Equipment.EquipmentBody#OnDestroy","Sandbox.Equipment.EquipmentBody#PlayEquipSound","Sandbox.Equipment.EquipmentBody#BeginGrab","Sandbox.Equipment.EquipmentBody#EndGrab","Sandbox.Equipment.EquipmentBody#OnDespawning","Sandbox.Monster.CatnapKick#init","Sandbox.Monster.CatnapKick#Bowed","Sandbox.Monster.CatnapKick#Crouch#get","Sandbox.Monster.CatnapKick#IsDamaging#get","Sandbox.Monster.CatnapKick#CanKick#get","Sandbox.Monster.CatnapKick#init","Sandbox.Monster.CatnapKick#ctor","Sandbox.Monster.CatnapKick#IsStrikingWith","Sandbox.Monster.CatnapKick#Begin","Sandbox.Monster.CatnapKick#PoseLeg","Sandbox.Monster.CatnapKick#Settle","Sandbox.Monster.CatnapKick#Restore","Sandbox.Monster.CatnapKick#Run","Sandbox.Monster.CatnapKick#Chamber","Sandbox.Monster.CatnapKick#LockedOut","Sandbox.Monster.CatnapKick#PickLeg","Sandbox.Monster.CatnapKick#IsPawDown","Sandbox.Monster.CatnapKick#Swung","Sandbox.Monster.CatnapStance#init","Sandbox.Monster.CatnapStance#CarriedMass","Sandbox.Monster.CatnapStance#Core#get","Sandbox.Monster.CatnapStance#Torso#get","Sandbox.Monster.CatnapStance#Head#get","Sandbox.Monster.CatnapStance#IsDormant#get","Sandbox.Monster.CatnapStance#IsFallen#get","Sandbox.Monster.CatnapStance#IsWalking#get","Sandbox.Monster.CatnapStance#IsAttacking#get","Sandbox.Monster.CatnapStance#IsStriking#get","Sandbox.Monster.CatnapStance#IsActionLost#get","Sandbox.Monster.CatnapStance#CanTurn#get","Sandbox.Monster.CatnapStance#AttackRange#get","Sandbox.Monster.CatnapStance#FacingSign#get","Sandbox.Monster.CatnapStance#KeepsLimbsOnDeath#get","Sandbox.Monster.CatnapStance#IsFlickedOnRelease#get","Sandbox.Monster.CatnapStance#AttackPhase#get","Sandbox.Monster.CatnapStance#AttackHits#get","Sandbox.Monster.CatnapStance#Support#get","Sandbox.Monster.CatnapStance#Legs#get","Sandbox.Monster.CatnapStance#LostLegCount#get","Sandbox.Monster.CatnapStance#IsRearing#get","Sandbox.Monster.CatnapStance#init","Sandbox.Monster.CatnapStance#TryGetTailPose","Sandbox.Monster.CatnapStance#IsStrikingWith","Sandbox.Monster.CatnapStance#Initialize","Sandbox.Monster.CatnapStance#Face","Sandbox.Monster.CatnapStance#SetWalk","Sandbox.Monster.CatnapStance#Attack","Sandbox.Monster.CatnapStance#RoomAhead","Sandbox.Monster.CatnapStance#AttackBehind","Sandbox.Monster.CatnapStance#MeanHindPaw","Sandbox.Monster.CatnapStance#CancelAttack","Sandbox.Monster.CatnapStance#AimAttack","Sandbox.Monster.CatnapStance#ClearAttackAim","Sandbox.Monster.CatnapStance#Knockdown","Sandbox.Monster.CatnapStance#ScaleCarriedVelocity","Sandbox.Monster.CatnapStance#Collapse","Sandbox.Monster.CatnapStance#Start","Sandbox.Monster.CatnapStance#OnDisable","Sandbox.Monster.CatnapStance#FixedUpdate","Sandbox.Monster.CatnapStance#Step","Sandbox.Monster.CatnapStance#RigMomentum","Sandbox.Monster.CatnapStance#KeepMomentum","Sandbox.Monster.CatnapStance#CanAttack","Sandbox.Monster.CatnapStance#UpdateInput","Sandbox.Monster.CatnapStance#CommandAlong","Sandbox.Monster.CatnapStance#WalkSpeed","Sandbox.Monster.CatnapStance#IsChasing","Sandbox.Monster.CatnapStance#Sense","Sandbox.Monster.CatnapStance#MeanHip","Sandbox.Monster.CatnapStance#CarryBody","Sandbox.Monster.CatnapStance#StandLift","Sandbox.Monster.CatnapStance#CancelGravity","Sandbox.Monster.CatnapStance#StepLegs","Sandbox.Monster.CatnapStance#HangLegs","Sandbox.Monster.CatnapStance#CarryRear","Sandbox.Monster.CatnapStance#IsRigAgainstWall","Sandbox.Monster.CatnapStance#DrivePosture","Sandbox.Monster.CatnapStance#Servo","Sandbox.Monster.CatnapStance#RightInAir","Sandbox.Monster.CatnapStance#TurnRig","Sandbox.Monster.CatnapStance#DampHeldSwing","Sandbox.Monster.CatnapStance#AnyGrabbed","Sandbox.Monster.CatnapStance#IsTouchingGround","Sandbox.Monster.CatnapStance#GoDormant","Sandbox.Monster.CatnapStance#ReleaseMotors","Sandbox.Monster.CatnapStance#IsMovingWithRig","Sandbox.Monster.CatnapStance#RefreshPresence","Sandbox.Monster.CatnapStance#Mirror","Sandbox.Monster.CatnapStance#ReseatLimits","Sandbox.Monster.CatnapStance#RigTurn","Sandbox.Monster.CatnapStance#BuildParts","Sandbox.Monster.CatnapStance#OnBlow","Sandbox.Monster.CatnapStance#HasRig","Sandbox.Monster.CatnapStomp#init","Sandbox.Monster.CatnapStomp#IsDamaging#get","Sandbox.Monster.CatnapStomp#LegBoostShare#get","Sandbox.Monster.CatnapStomp#BracesLegs#get","Sandbox.Monster.CatnapStomp#init","Sandbox.Monster.CatnapStomp#ctor","Sandbox.Monster.CatnapStomp#IsStrikingWith","Sandbox.Monster.CatnapStomp#Begin","Sandbox.Monster.CatnapStomp#Blocked","Sandbox.Monster.CatnapStomp#TryGetBodyPose","Sandbox.Monster.CatnapStomp#PoseLeg","Sandbox.Monster.CatnapStomp#StepBack","Sandbox.Monster.CatnapStomp#Settle","Sandbox.Monster.CatnapStomp#OnPhase","Sandbox.Monster.CatnapStomp#Run","Sandbox.Monster.CatnapStomp#MoveHomesByLunge","Sandbox.Monster.CatnapStomp#HasForeLeg","Sandbox.Monster.CatnapStomp#Restore","Sandbox.Monster.CatnapTailWhip#init","Sandbox.Monster.CatnapTailWhip#Crouch#get","Sandbox.Monster.CatnapTailWhip#IsDamaging#get","Sandbox.Monster.CatnapTailWhip#init","Sandbox.Monster.CatnapTailWhip#ctor","Sandbox.Monster.CatnapTailWhip#Begin","Sandbox.Monster.CatnapTailWhip#TryGetTailPose","Sandbox.Monster.CatnapTailWhip#Run","Sandbox.Monster.MonsterHealth#DestroyJoint","Sandbox.Monster.MonsterHealth#Pieces#get","Sandbox.Monster.MonsterHealth#init","Sandbox.Monster.MonsterHealth#Initialize","Sandbox.Monster.MonsterHealth#Awake","Sandbox.Monster.MonsterHealth#OnDespawning","Sandbox.Monster.MonsterHealth#OnPieceDepleted","Sandbox.Monster.MonsterHealth#NotifyDamaged","Sandbox.Monster.MonsterHealth#TryGetNearestHittablePiece","Sandbox.Monster.MonsterHealth#IsStriking","Sandbox.Monster.MonsterHealth#Die","Sandbox.Monster.MonsterHealth#ShedLimbs","Sandbox.Monster.MonsterHealth#Sever","Sandbox.Monster.MonsterHealth#IsVital","Sandbox.Monster.MonsterHealth#IsLimbRoot","Sandbox.Monster.MonsterPart#init","Sandbox.Monster.MonsterPart#RestRotation#get","Sandbox.Monster.MonsterPart#RestRotation#set","Sandbox.Monster.MonsterPart#IsHead#get","Sandbox.Monster.MonsterPart#IsVital#get","Sandbox.Monster.MonsterPart#IsOutOfReach#get","Sandbox.Monster.MonsterPart#Lead#get","Sandbox.Monster.MonsterPart#Body#get","Sandbox.Monster.MonsterPart#Hinge#get","Sandbox.Monster.MonsterPart#Slider#get","Sandbox.Monster.MonsterPart#IsPresent#get","Sandbox.Monster.MonsterPart#DragTarget#get","Sandbox.Monster.MonsterPart#DragProxyMassScale#get","Sandbox.Monster.MonsterPart#init","Sandbox.Monster.MonsterPart#BeginGrab","Sandbox.Monster.MonsterPart#EndGrab","Sandbox.Monster.MonsterPart#MarkDetached","Sandbox.Monster.MonsterPart#ClearGrabs","Sandbox.Monster.MonsterPart#DrivePose","Sandbox.Monster.MonsterStance#init","Sandbox.Monster.MonsterStance#Torso#get","Sandbox.Monster.MonsterStance#Sandbox$Monster$IMonsterBody$Core#get","Sandbox.Monster.MonsterStance#Head#get","Sandbox.Monster.MonsterStance#WalkInput#get","Sandbox.Monster.MonsterStance#KeepsLimbsOnDeath#get","Sandbox.Monster.MonsterStance#IsArmLost#get","Sandbox.Monster.MonsterStance#IsDisarmed#get","Sandbox.Monster.MonsterStance#Sandbox$Monster$IMonsterLocomotion$IsActionLost#get","Sandbox.Monster.MonsterStance#IsIncapacitated#get","Sandbox.Monster.MonsterStance#IsRagdoll#get","Sandbox.Monster.MonsterStance#IsGettingUp#get","Sandbox.Monster.MonsterStance#IsFallen#get","Sandbox.Monster.MonsterStance#IsWalking#get","Sandbox.Monster.MonsterStance#CanTurn#get","Sandbox.Monster.MonsterStance#AttackRange#get","Sandbox.Monster.MonsterStance#AttackPhase#get","Sandbox.Monster.MonsterStance#IsAttacking#get","Sandbox.Monster.MonsterStance#IsStriking#get","Sandbox.Monster.MonsterStance#AttackArm#get","Sandbox.Monster.MonsterStance#AttackHits#get","Sandbox.Monster.MonsterStance#FacingSign#get","Sandbox.Monster.MonsterStance#Legs#get","Sandbox.Monster.MonsterStance#TorsoTargetAngle#get","Sandbox.Monster.MonsterStance#FootTracks#get","Sandbox.Monster.MonsterStance#init","Sandbox.Monster.MonsterStance#IsStrikingWith","Sandbox.Monster.MonsterStance#Initialize","Sandbox.Monster.MonsterStance#Face","Sandbox.Monster.MonsterStance#Knockdown","Sandbox.Monster.MonsterStance#Attack","Sandbox.Monster.MonsterStance#AimAttack","Sandbox.Monster.MonsterStance#ClearAttackAim","Sandbox.Monster.MonsterStance#CancelAttack","Sandbox.Monster.MonsterStance#SetWalk","Sandbox.Monster.MonsterStance#Start","Sandbox.Monster.MonsterStance#OnEnable","Sandbox.Monster.MonsterStance#OnDisable","Sandbox.Monster.MonsterStance#OnDestroy","Sandbox.Monster.MonsterStance#FixedUpdate","Sandbox.Monster.MonsterStance#Step","Sandbox.Monster.MonsterStance#TrackSquat","Sandbox.Monster.MonsterStance#CenterOverFeet","Sandbox.Monster.MonsterStance#HasPelvisSettled","Sandbox.Monster.MonsterStance#WatchForFall","Sandbox.Monster.MonsterStance#CanSwing","Sandbox.Monster.MonsterStance#DrivePoses","Sandbox.Monster.MonsterStance#AnyGrabbed","Sandbox.Monster.MonsterStance#CompensateNeckGravity","Sandbox.Monster.MonsterStance#FollowRigScale","Sandbox.Monster.MonsterStance#UpdateRelaxLimp","Sandbox.Monster.MonsterStance#UpdateClipState","Sandbox.Monster.MonsterStance#Collapse","Sandbox.Monster.MonsterStance#FollowFacing","Sandbox.Monster.MonsterStance#HasEveryLeg","Sandbox.Monster.MonsterStance#Mirror","Sandbox.Monster.MonsterStance#MirrorLimits","Sandbox.Monster.MonsterStance#BuildParts","Sandbox.Monster.PrototypeHingeLeg#init","Sandbox.Monster.PrototypeHingeLeg#HasSegments#get","Sandbox.Monster.PrototypeHingeLeg#HipWorld#get","Sandbox.Monster.PrototypeHingeLeg#StrideRange","Sandbox.Monster.PrototypeHingeLeg#ResetSolution","Sandbox.Monster.PrototypeHingeLeg#Solve","Sandbox.Monster.PrototypeHingeLeg#SolveRest","Sandbox.Monster.PrototypeHingeLeg#Drive","Sandbox.Monster.PrototypeHingeLeg#Release","Sandbox.Monster.PrototypeHingeLeg#BuildChain","Sandbox.Monster.PrototypeHingeLeg#ReachLimit","Sandbox.Monster.PrototypeHingeLeg#Sweep","Sandbox.Monster.PrototypeHingeLeg#AimClaw","Sandbox.Monster.PrototypeHingeLeg#BoundedTurn","Sandbox.Monster.PrototypeHingeLeg#Wind","Sandbox.Monster.PrototypeHingeLeg#Forward","Sandbox.Monster.PrototypeStance#init","Sandbox.Monster.PrototypeStance#IsLegHeld","Sandbox.Monster.PrototypeStance#CarriedMass","Sandbox.Monster.PrototypeStance#Core#get","Sandbox.Monster.PrototypeStance#Torso#get","Sandbox.Monster.PrototypeStance#Head#get","Sandbox.Monster.PrototypeStance#IsDormant#get","Sandbox.Monster.PrototypeStance#IsFallen#get","Sandbox.Monster.PrototypeStance#IsWalking#get","Sandbox.Monster.PrototypeStance#IsAttacking#get","Sandbox.Monster.PrototypeStance#IsStriking#get","Sandbox.Monster.PrototypeStance#IsActionLost#get","Sandbox.Monster.PrototypeStance#CanTurn#get","Sandbox.Monster.PrototypeStance#AttackRange#get","Sandbox.Monster.PrototypeStance#FacingSign#get","Sandbox.Monster.PrototypeStance#AttackPhase#get","Sandbox.Monster.PrototypeStance#AttackHits#get","Sandbox.Monster.PrototypeStance#AttackLegs#get","Sandbox.Monster.PrototypeStance#Legs#get","Sandbox.Monster.PrototypeStance#PushedCharacters#get","Sandbox.Monster.PrototypeStance#Support#get","Sandbox.Monster.PrototypeStance#IntactLegCount#get","Sandbox.Monster.PrototypeStance#IsFlickedOnRelease#get","Sandbox.Monster.PrototypeStance#KeepsLimbsOnDeath#get","Sandbox.Monster.PrototypeStance#init","Sandbox.Monster.PrototypeStance#IsStrikingWith","Sandbox.Monster.PrototypeStance#Initialize","Sandbox.Monster.PrototypeStance#Face","Sandbox.Monster.PrototypeStance#SetWalk","Sandbox.Monster.PrototypeStance#Attack","Sandbox.Monster.PrototypeStance#CancelAttack","Sandbox.Monster.PrototypeStance#AimAttack","Sandbox.Monster.PrototypeStance#ClearAttackAim","Sandbox.Monster.PrototypeStance#Knockdown","Sandbox.Monster.PrototypeStance#ScaleCarriedVelocity","Sandbox.Monster.PrototypeStance#IsMovingWithRig","Sandbox.Monster.PrototypeStance#Collapse","Sandbox.Monster.PrototypeStance#Start","Sandbox.Monster.PrototypeStance#OnDisable","Sandbox.Monster.PrototypeStance#FixedUpdate","Sandbox.Monster.PrototypeStance#Step","Sandbox.Monster.PrototypeStance#UpdateGhosts","Sandbox.Monster.PrototypeStance#PushCharactersClear","Sandbox.Monster.PrototypeStance#DampHeldSwing","Sandbox.Monster.PrototypeStance#CarryBody","Sandbox.Monster.PrototypeStance#LimitCrossing","Sandbox.Monster.PrototypeStance#MarkTakenLegs","Sandbox.Monster.PrototypeStance#StepLegs","Sandbox.Monster.PrototypeStance#UpdateInput","Sandbox.Monster.PrototypeStance#CommandAlong","Sandbox.Monster.PrototypeStance#CancelGravity","Sandbox.Monster.PrototypeStance#MeasurePairs","Sandbox.Monster.PrototypeStance#ArmRate","Sandbox.Monster.PrototypeStance#DrivePosture","Sandbox.Monster.PrototypeStance#DriveTails","Sandbox.Monster.PrototypeStance#CanStrike","Sandbox.Monster.PrototypeStance#AreFrontLegsIntact","Sandbox.Monster.PrototypeStance#AnyGrabbed","Sandbox.Monster.PrototypeStance#IsTouchingGround","Sandbox.Monster.PrototypeStance#GoDormant","Sandbox.Monster.PrototypeStance#ReleaseMotors","Sandbox.Monster.PrototypeStance#ReleaseLegs","Sandbox.Monster.PrototypeStance#RefreshPresence","Sandbox.Monster.PrototypeStance#IsCarried","Sandbox.Monster.PrototypeStance#IsLegPart","Sandbox.Monster.PrototypeStance#Mirror","Sandbox.Monster.PrototypeStance#ReseatLimits","Sandbox.Monster.PrototypeStance#RigTurn","Sandbox.Monster.PrototypeStance#BuildParts","Sandbox.Monster.PrototypeStance#BuildPosture","Sandbox.Monster.PrototypeStance#HasRig","Sandbox.Monster.PrototypeTelescopeLeg#init","Sandbox.Monster.PrototypeTelescopeLeg#HasSegments#get","Sandbox.Monster.PrototypeTelescopeLeg#HipWorld#get","Sandbox.Monster.PrototypeTelescopeLeg#GateReach#get","Sandbox.Monster.PrototypeTelescopeLeg#init","Sandbox.Monster.PrototypeTelescopeLeg#StrideRange","Sandbox.Monster.PrototypeTelescopeLeg#ResetSolution","Sandbox.Monster.PrototypeTelescopeLeg#Solve","Sandbox.Monster.PrototypeTelescopeLeg#Drive","Sandbox.Monster.PrototypeTelescopeLeg#Release","Sandbox.Monster.PrototypeTelescopeLeg#BuildChain","Sandbox.Monster.PrototypeTelescopeLeg#ReachLimit","Sandbox.Monster.PrototypeTelescopeLeg#ReadSlider","Sandbox.Monster.PrototypeTelescopeLeg#Extension","Sandbox.Monster.PrototypeTelescopeLeg#MeasureRockers","Sandbox.Monster.PrototypeTelescopeLeg#LateralAt","Sandbox.Monster.PrototypeTelescopeLeg#Shift","Sandbox.Monster.PrototypeTelescopeLeg#PlaceTargets","Sandbox.Monster.PrototypeTelescopeLeg#ShareSlides","Sandbox.Monster.PrototypeTelescopeLeg#DriveJoints","Sandbox.Monster.VerityBody#Core#get","Sandbox.Monster.VerityBody#KeepsLimbsOnDeath#get","Sandbox.Monster.VerityBody#IsDragged#get","Sandbox.Monster.VerityBody#IsStrikingWith","Sandbox.Monster.VerityBody#Collapse","Sandbox.Ragdoll.Ragdoll#ActiveCount#get","Sandbox.Ragdoll.Ragdoll#init","Sandbox.Ragdoll.Ragdoll#Active","Sandbox.Ragdoll.Ragdoll#ActiveAt","Sandbox.Ragdoll.Ragdoll#Register","Sandbox.Ragdoll.Ragdoll#ResetStatics","Sandbox.Ragdoll.Ragdoll#DestroyJoint","Sandbox.Ragdoll.Ragdoll#AimHand","Sandbox.Ragdoll.Ragdoll#TickOrder#get","Sandbox.Ragdoll.Ragdoll#Cfg#get","Sandbox.Ragdoll.Ragdoll#Head#get","Sandbox.Ragdoll.Ragdoll#HandLeft#get","Sandbox.Ragdoll.Ragdoll#HandRight#get","Sandbox.Ragdoll.Ragdoll#FootLeft#get","Sandbox.Ragdoll.Ragdoll#FootRight#get","Sandbox.Ragdoll.Ragdoll#Parts#get","Sandbox.Ragdoll.Ragdoll#IsRigid#get","Sandbox.Ragdoll.Ragdoll#IsFloating#get","Sandbox.Ragdoll.Ragdoll#IsOffBalance#get","Sandbox.Ragdoll.Ragdoll#IsKnockedDown#get","Sandbox.Ragdoll.Ragdoll#Life#get","Sandbox.Ragdoll.Ragdoll#AnyGrabbed#get","Sandbox.Ragdoll.Ragdoll#Tilt#get","Sandbox.Ragdoll.Ragdoll#init","Sandbox.Ragdoll.Ragdoll#Awake","Sandbox.Ragdoll.Ragdoll#OnEnable","Sandbox.Ragdoll.Ragdoll#OnDisable","Sandbox.Ragdoll.Ragdoll#Initialize","Sandbox.Ragdoll.Ragdoll#ConfigureBodyPart","Sandbox.Ragdoll.Ragdoll#Apply","Sandbox.Ragdoll.Ragdoll#ApplySpawnTorques","Sandbox.Ragdoll.Ragdoll#SetLimp","Sandbox.Ragdoll.Ragdoll#SetRigid","Sandbox.Ragdoll.Ragdoll#SetFloating","Sandbox.Ragdoll.Ragdoll#SetOffBalance","Sandbox.Ragdoll.Ragdoll#KnockDown","Sandbox.Ragdoll.Ragdoll#UnlockHinges","Sandbox.Ragdoll.Ragdoll#DetachPart","Sandbox.Ragdoll.Ragdoll#Tick","Sandbox.Ragdoll.Ragdoll#CountKnockDown","Sandbox.Ragdoll.Ragdoll#IsResting","Sandbox.Ragdoll.RagdollPart#MirrorPaths","Sandbox.Ragdoll.RagdollPart#KindFromName","Sandbox.Ragdoll.RagdollPart#IsLimb#get","Sandbox.Ragdoll.RagdollPart#JointAngle#get","Sandbox.Ragdoll.RagdollPart#ConnectedAnchor#get","Sandbox.Ragdoll.RagdollPart#IsGrabbed#get","Sandbox.Ragdoll.RagdollPart#DragTarget#get","Sandbox.Ragdoll.RagdollPart#DragProxyMassScale#get","Sandbox.Ragdoll.RagdollPart#Touching#get","Sandbox.Ragdoll.RagdollPart#Sprite#get","Sandbox.Ragdoll.RagdollPart#Collider#get","Sandbox.Ragdoll.RagdollPart#EquipmentAnchor#get","Sandbox.Ragdoll.RagdollPart#init","Sandbox.Ragdoll.RagdollPart#BeginGrab","Sandbox.Ragdoll.RagdollPart#EndGrab","Sandbox.Ragdoll.RagdollPart#MirrorColliders","Sandbox.Ragdoll.RagdollPart#LimbTipLocal","Sandbox.Zombie.HumanInfection#Awake","Sandbox.Zombie.HumanInfection#Initialize","Sandbox.Zombie.HumanInfection#MarkInfected","Sandbox.Zombie.HumanInfection#ClearInfected","Sandbox.Zombie.ZombieChaseAgent#AimPointOf","Sandbox.Zombie.ZombieChaseAgent#HandAimAngle","Sandbox.Zombie.ZombieChaseAgent#TickOrder#get","Sandbox.Zombie.ZombieChaseAgent#Attacking#get","Sandbox.Zombie.ZombieChaseAgent#DamageValue#get","Sandbox.Zombie.ZombieChaseAgent#init","Sandbox.Zombie.ZombieChaseAgent#Awake","Sandbox.Zombie.ZombieChaseAgent#OnEnable","Sandbox.Zombie.ZombieChaseAgent#OnDisable","Sandbox.Zombie.ZombieChaseAgent#Initialize","Sandbox.Zombie.ZombieChaseAgent#Tick","Sandbox.Zombie.ZombieChaseAgent#TorsoTouches","Sandbox.Zombie.ZombieInfector#init","Sandbox.Zombie.ZombieInfector#ResetStatics","Sandbox.Zombie.ZombieInfector#TickOrder#get","Sandbox.Zombie.ZombieInfector#CanBite#get","Sandbox.Zombie.ZombieInfector#init","Sandbox.Zombie.ZombieInfector#Awake","Sandbox.Zombie.ZombieInfector#OnEnable","Sandbox.Zombie.ZombieInfector#OnDisable","Sandbox.Zombie.ZombieInfector#Initialize","Sandbox.Zombie.ZombieInfector#OnContact","Sandbox.Zombie.ZombieInfector#Tick","Sandbox.Zombie.ZombieInfector#RegisterBite","Sandbox.Zombie.ZombieInfector#RegisterBite$1","Sandbox.Zombie.ZombieInfector#HitMonster","_Project.Scripts.Weapon.MeleeWeapon#init","_Project.Scripts.Weapon.MeleeWeapon#IsSwinging#get","_Project.Scripts.Weapon.MeleeWeapon#AttackRange#get","_Project.Scripts.Weapon.MeleeWeapon#init","_Project.Scripts.Weapon.MeleeWeapon#OnInitialize","_Project.Scripts.Weapon.MeleeWeapon#OnContact","_Project.Scripts.Weapon.MeleeWeapon#OnTick","_Project.Scripts.Weapon.MeleeWeapon#ScanHeld","_Project.Scripts.Weapon.MeleeWeapon#HitPart","_Project.Scripts.Weapon.MeleeWeapon#HitMonster","_Project.Scripts.Weapon.MeleeWeapon#OnReleased","_Project.Scripts.Weapon.RangedWeapon#init","_Project.Scripts.Weapon.RangedWeapon#Rotate","_Project.Scripts.Weapon.RangedWeapon#PelletsMin#get","_Project.Scripts.Weapon.RangedWeapon#PelletsMax#get","_Project.Scripts.Weapon.RangedWeapon#SpreadDegrees#get","_Project.Scripts.Weapon.RangedWeapon#AutoCooldownMin#get","_Project.Scripts.Weapon.RangedWeapon#AutoCooldownMax#get","_Project.Scripts.Weapon.RangedWeapon#BulletPrefab#get","_Project.Scripts.Weapon.RangedWeapon#Payload#get","_Project.Scripts.Weapon.RangedWeapon#MuzzleTransform#get","_Project.Scripts.Weapon.RangedWeapon#Muzzle#get","_Project.Scripts.Weapon.RangedWeapon#Forward#get","_Project.Scripts.Weapon.RangedWeapon#init","_Project.Scripts.Weapon.RangedWeapon#OnTick","_Project.Scripts.Weapon.RangedWeapon#TickHeld","_Project.Scripts.Weapon.RangedWeapon#Fire","_Project.Scripts.Weapon.RangedWeapon#OnReleased"]' ) ); }
 /**
- * @version 1.0.9839.25089
+ * @version 1.0.9839.29469
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -10077,6 +10077,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Layout#Set", this ); }
             portraitTabRow: 0,
             portraitTopInset: 0,
             portraitTopButtonsDrop: 0,
+            landscapeSideInset: 0,
             cell: 0,
             spacing: 0,
             padding: null,
@@ -10107,6 +10108,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Layout#init", this ); }
                 this.portraitTabRow = 168.0;
                 this.portraitTopInset = 120.0;
                 this.portraitTopButtonsDrop = 90.0;
+                this.landscapeSideInset = 140.0;
                 this.cell = 190.0;
                 this.spacing = 8.0;
                 this.padding = new pc.Vec4( 4.0, 8.0, 20.0, 20.0 );
@@ -10327,6 +10329,16 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Layout#ApplyLandscape", this ); }
                     if (Bridge.is($t, System.IDisposable)) {
                         $t.System$IDisposable$Dispose();
                     }
+                }
+                // clear the notch: palette in from the left edge, top-right buttons and zoom slider in from the right
+                if (UnityEngine.Object.op_Implicit(this.paletteRoot)) {
+                    this.paletteRoot.anchoredPosition = this.paletteRoot.anchoredPosition.$clone().add( new pc.Vec2( this.landscapeSideInset, 0.0 ) );
+                }
+                if (UnityEngine.Object.op_Implicit(this.safeArea)) {
+                    this.safeArea.anchoredPosition = this.safeArea.anchoredPosition.$clone().add( new pc.Vec2( -this.landscapeSideInset, 0.0 ) );
+                }
+                if (UnityEngine.Object.op_Implicit(this.zoomSlider)) {
+                    this.zoomSlider.anchoredPosition = this.zoomSlider.anchoredPosition.$clone().add( new pc.Vec2( -this.landscapeSideInset, 0.0 ) );
                 }
                 N99.Playable.N99Layout.SetLayoutGroups(this.categoryContent, true);
                 N99.Playable.N99Layout.SetLayoutGroups(this.buttonColumn, true);
@@ -11036,6 +11048,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99PaletteTools#Snap", this ); }
             TimeLimit: 0,
             ShowEndgame: false,
             EndgameAutoStore: 0,
+            TutorialEndDelay: 0,
             BGM: null,
             Background: null,
             tutorial: null,
@@ -11054,7 +11067,8 @@ if ( TRACE ) { TRACE( "N99.Playable.N99PaletteTools#Snap", this ); }
             _clicks: 0,
             _startTime: 0,
             _ended: false,
-            _redirected: false
+            _redirected: false,
+            _endAt: 0
         },
         props: {
             HasEnded: {
@@ -11081,8 +11095,10 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#init", this ); }
                 this.TimeLimit = 30.0;
                 this.ShowEndgame = false;
                 this.EndgameAutoStore = 0.0;
+                this.TutorialEndDelay = 2.0;
                 this.clickVolume = 0.6;
                 this.impactVolume = 1.0;
+                this._endAt = -1.0;
             }
         },
         methods: {
@@ -11170,6 +11186,11 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#Update", this ); }
                     return;
                 }
 
+                if (this._endAt >= 0.0 && UnityEngine.Time.unscaledTime >= this._endAt) {
+                    this.EndGame();
+                    return;
+                }
+
                 if (Sandbox.Interaction.LegacyPointer.AnyPressThisFrame()) {
                     this._clicks = (this._clicks + 1) | 0;
                     if (this.EndMode === 1 && this._clicks >= UnityEngine.Mathf.Max(1, this.ClickCount)) {
@@ -11188,7 +11209,13 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#Update", this ); }
             OnTutorialCompleted: function () {
 if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnTutorialCompleted", this ); }
 
-                if (this.EndMode === 0) {
+                if (this.EndMode !== 0) {
+                    return;
+                }
+                // Let the last step's result play out (the tutorial overlay is already gone) before the store.
+                if (this.TutorialEndDelay > 0.0) {
+                    this._endAt = UnityEngine.Time.unscaledTime + this.TutorialEndDelay;
+                } else {
                     this.EndGame();
                 }
             },
@@ -11293,9 +11320,47 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnInertButton", this ); }
     });
     /*N99.Playable.N99Playable end.*/
 
+    /*N99.Playable.N99TutorialMode start.*/
+    /**
+     * Which tutorial the playable runs at scene start.
+     *
+     * @public
+     * @class N99.Playable.N99TutorialMode
+     */
+    Bridge.define("N99.Playable.N99TutorialMode", {
+        $kind: 6,
+        statics: {
+            fields: {
+                /**
+                 * Choose a character, tap to place it, hold-drag it.
+                 *
+                 * @static
+                 * @public
+                 * @memberof N99.Playable.N99TutorialMode
+                 * @constant
+                 * @default 0
+                 * @type N99.Playable.N99TutorialMode
+                 */
+                Onboarding: 0,
+                /**
+                 * Open the Monster tab, choose and spawn each monster in <pre><code>spawnMonsters</code></pre>, then drag it.
+                 *
+                 * @static
+                 * @public
+                 * @memberof N99.Playable.N99TutorialMode
+                 * @constant
+                 * @default 1
+                 * @type N99.Playable.N99TutorialMode
+                 */
+                MonsterSpawn: 1
+            }
+        }
+    });
+    /*N99.Playable.N99TutorialMode end.*/
+
     /*N99.Playable.N99TutorialRunner start.*/
     /**
-     * Playable replacement for the game's TutorialManager (onboarding only). Starts the onboarding tutorial at
+     * Playable replacement for the game's TutorialManager (onboarding or monster spawn). Starts the onboarding tutorial at
      scene start with no delay - like the game, minus the PlayerPrefs "already done" check - and ticks it every
      frame after the camera has moved (the game ticked on CinemachineCore.CameraUpdatedEvent).
      *
@@ -11306,7 +11371,10 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnInertButton", this ); }
     Bridge.define("N99.Playable.N99TutorialRunner", {
         inherits: [UnityEngine.MonoBehaviour],
         fields: {
+            mode: 0,
             onboardingConfig: null,
+            monsterSpawnConfig: null,
+            spawnMonsters: null,
             referenceCanvas: null,
             worldCamera: null,
             palettePanel: null,
@@ -11318,7 +11386,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnInertButton", this ); }
         },
         events: {
             /**
-             * The onboarding tutorial completed (all three steps).
+             * The running tutorial completed (all of its steps).
              *
              * @instance
              * @public
@@ -11329,7 +11397,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnInertButton", this ); }
              * @return  {void}
              */
             /**
-             * The onboarding tutorial completed (all three steps).
+             * The running tutorial completed (all of its steps).
              *
              * @instance
              * @public
@@ -11341,7 +11409,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnInertButton", this ); }
              */
             Completed: null,
             /**
-             * Index of the step just entered (0..2).
+             * Index of the step just entered.
              *
              * @instance
              * @public
@@ -11352,7 +11420,7 @@ if ( TRACE ) { TRACE( "N99.Playable.N99Playable#OnInertButton", this ); }
              * @return  {void}
              */
             /**
-             * Index of the step just entered (0..2).
+             * Index of the step just entered.
              *
              * @instance
              * @public
@@ -11371,6 +11439,21 @@ if ( TRACE ) { TRACE( "N99.Playable.N99TutorialRunner#IsRunning#get", this ); }
 
                     return this._controller != null && this._controller.IsRunning;
                 }
+            },
+            ActiveConfig: {
+                get: function () {
+if ( TRACE ) { TRACE( "N99.Playable.N99TutorialRunner#ActiveConfig#get", this ); }
+
+                    return this.mode === N99.Playable.N99TutorialMode.MonsterSpawn ? this.monsterSpawnConfig : this.onboardingConfig;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "N99.Playable.N99TutorialRunner#init", this ); }
+
+                this.mode = N99.Playable.N99TutorialMode.MonsterSpawn;
+                this.spawnMonsters = System.Array.init(["VerityMonster"], System.String);
             }
         },
         methods: {
@@ -11389,23 +11472,40 @@ if ( TRACE ) { TRACE( "N99.Playable.N99TutorialRunner#Configure", this ); }
             },
             /*N99.Playable.N99TutorialRunner.Configure end.*/
 
+            /*N99.Playable.N99TutorialRunner.ConfigureMonsterSpawn start.*/
+            ConfigureMonsterSpawn: function (tutorialMode, config, monsters) {
+if ( TRACE ) { TRACE( "N99.Playable.N99TutorialRunner#ConfigureMonsterSpawn", this ); }
+
+                this.mode = tutorialMode;
+                this.monsterSpawnConfig = config;
+                if (monsters != null && monsters.length > 0) {
+                    this.spawnMonsters = monsters;
+                }
+            },
+            /*N99.Playable.N99TutorialRunner.ConfigureMonsterSpawn end.*/
+
             /*N99.Playable.N99TutorialRunner.Start start.*/
             Start: function () {
 if ( TRACE ) { TRACE( "N99.Playable.N99TutorialRunner#Start", this ); }
 
-                if (!UnityEngine.Object.op_Implicit(this.onboardingConfig) || !UnityEngine.Object.op_Implicit(this.referenceCanvas) || !UnityEngine.Object.op_Implicit(this.worldCamera) || !UnityEngine.Object.op_Implicit(this.palettePanel) || !UnityEngine.Object.op_Implicit(this.paletteGrid) || !UnityEngine.Object.op_Implicit(this.characterPlacement) || !UnityEngine.Object.op_Implicit(this.pointerGesture) || !UnityEngine.Object.op_Implicit(this.cameraPan)) {
+                var config = this.ActiveConfig;
+                if (!UnityEngine.Object.op_Implicit(config) || !UnityEngine.Object.op_Implicit(this.referenceCanvas) || !UnityEngine.Object.op_Implicit(this.worldCamera) || !UnityEngine.Object.op_Implicit(this.palettePanel) || !UnityEngine.Object.op_Implicit(this.paletteGrid) || !UnityEngine.Object.op_Implicit(this.characterPlacement) || !UnityEngine.Object.op_Implicit(this.pointerGesture) || !UnityEngine.Object.op_Implicit(this.cameraPan)) {
                     UnityEngine.Debug.LogError$2("[N99TutorialRunner] missing references - tutorial will not run.", this);
                     return;
                 }
                 var host = { };
 
-                if (!_Project.Scripts.Tutorial.TutorialOverlayHost.TryCreate(this.onboardingConfig, this.referenceCanvas, host)) {
+                if (!_Project.Scripts.Tutorial.TutorialOverlayHost.TryCreate(config, this.referenceCanvas, host)) {
                     UnityEngine.Debug.LogError$2("[N99TutorialRunner] could not create the tutorial overlay.", this);
                     return;
                 }
 
                 var occlusionProbe = new _Project.Scripts.Tutorial.EventSystemOcclusionProbe(host.v.transform);
-                this._controller = new _Project.Scripts.Tutorial.OnboardingTutorialController(this.onboardingConfig, new _Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore(), host.v, this.worldCamera, this.palettePanel, this.paletteGrid, this.characterPlacement, this.pointerGesture, this.cameraPan, occlusionProbe);
+                if (this.mode === N99.Playable.N99TutorialMode.MonsterSpawn) {
+                    this._controller = new _Project.Scripts.Tutorial.MonsterSpawnTutorialController(config, new _Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore(), host.v, this.worldCamera, this.palettePanel, this.paletteGrid, this.characterPlacement, this.pointerGesture, this.cameraPan, occlusionProbe, this.spawnMonsters);
+                } else {
+                    this._controller = new _Project.Scripts.Tutorial.OnboardingTutorialController(config, new _Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore(), host.v, this.worldCamera, this.palettePanel, this.paletteGrid, this.characterPlacement, this.pointerGesture, this.cameraPan, occlusionProbe);
+                }
                 this._controller.addStepEntered(Bridge.fn.cacheBind(this, this.OnStepEntered));
                 this._controller.addFinished(Bridge.fn.cacheBind(this, this.OnFinished));
                 this._controller.Begin();
@@ -32077,6 +32177,3268 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterWalkInput#Halt", this ); }
     });
     /*Sandbox.Monster.MonsterWalkInput end.*/
 
+    /*Sandbox.Monster.PrototypeAttackPhase start.*/
+    /**
+     * Where The Prototype's leg strike is in its timeline.
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeAttackPhase
+     */
+    Bridge.define("Sandbox.Monster.PrototypeAttackPhase", {
+        $kind: 6,
+        statics: {
+            fields: {
+                Idle: 0,
+                Windup: 1,
+                Strike: 2,
+                Hold: 3
+            }
+        }
+    });
+    /*Sandbox.Monster.PrototypeAttackPhase end.*/
+
+    /*Sandbox.Monster.PrototypeBodySettings start.*/
+    /**
+     * How The Prototype's body is carried: ride height, the per-pair suspension, the alignment to the surface and
+     the traction toward the commanded speed. The suspension and traction gains are the reference's
+     (<pre><code>SpiderLocomotion</code></pre> on its Prototype prefab); they are accelerations, so they hold at this project's 60 Hz.
+     The alignment is a PD on the rig's rotational inertia, retuned for 60 Hz. Move Speed is GDD Config → Monster.
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeBodySettings
+     */
+    Bridge.define("Sandbox.Monster.PrototypeBodySettings", {
+        fields: {
+            moveSpeed: 0,
+            gaitTopSpeed: 0,
+            inputRate: 0,
+            rideHeight: 0,
+            probeRangeFactor: 0,
+            liftReleaseFactor: 0,
+            stations: null,
+            suspensionStiffness: 0,
+            suspensionDamping: 0,
+            suspensionIntegral: 0,
+            maxSuspensionIntegral: 0,
+            maxSuspensionAccel: 0,
+            suspensionLead: 0,
+            alignStiffness: 0,
+            alignDamping: 0,
+            maxAlignAccel: 0,
+            tractionGain: 0,
+            maxTraction: 0,
+            standGain: 0,
+            standRecapture: 0,
+            yieldSpeed: 0,
+            yieldFadeEnd: 0,
+            normalFollow: 0,
+            normalTurnSpeed: 0,
+            forgetDelay: 0,
+            wallProbeLength: 0,
+            wallWeight: 0,
+            wallProbeDepth: 0,
+            cornerSeekAngle: 0,
+            dropLook: 0,
+            dropFaceDepth: 0,
+            dropWeight: 0,
+            stanceNormalWeight: 0,
+            steepCatchNormalY: 0,
+            wallCatchSpeed: 0,
+            invertedCatchDot: 0,
+            speedMemoryFade: 0,
+            crossoverSpeed: 0,
+            crossoverRecovery: 0,
+            slipLimit: 0,
+            heldSwingDamping: 0,
+            clearPushSpeed: 0,
+            clearPushAcceleration: 0
+        },
+        props: {
+            MoveSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#MoveSpeed#get", this ); }
+
+                    return this.moveSpeed;
+                }
+            },
+            GaitTopSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#GaitTopSpeed#get", this ); }
+
+                    return this.gaitTopSpeed;
+                }
+            },
+            InputRate: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#InputRate#get", this ); }
+
+                    return this.inputRate;
+                }
+            },
+            RideHeight: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#RideHeight#get", this ); }
+
+                    return this.rideHeight;
+                }
+            },
+            ProbeRangeFactor: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#ProbeRangeFactor#get", this ); }
+
+                    return this.probeRangeFactor;
+                }
+            },
+            LiftReleaseFactor: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#LiftReleaseFactor#get", this ); }
+
+                    return this.liftReleaseFactor;
+                }
+            },
+            Stations: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#Stations#get", this ); }
+
+                    return this.stations;
+                }
+            },
+            SuspensionStiffness: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SuspensionStiffness#get", this ); }
+
+                    return this.suspensionStiffness;
+                }
+            },
+            SuspensionDamping: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SuspensionDamping#get", this ); }
+
+                    return this.suspensionDamping;
+                }
+            },
+            SuspensionIntegral: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SuspensionIntegral#get", this ); }
+
+                    return this.suspensionIntegral;
+                }
+            },
+            MaxSuspensionIntegral: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#MaxSuspensionIntegral#get", this ); }
+
+                    return this.maxSuspensionIntegral;
+                }
+            },
+            MaxSuspensionAccel: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#MaxSuspensionAccel#get", this ); }
+
+                    return this.maxSuspensionAccel;
+                }
+            },
+            SuspensionLead: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SuspensionLead#get", this ); }
+
+                    return this.suspensionLead;
+                }
+            },
+            AlignStiffness: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#AlignStiffness#get", this ); }
+
+                    return this.alignStiffness;
+                }
+            },
+            AlignDamping: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#AlignDamping#get", this ); }
+
+                    return this.alignDamping;
+                }
+            },
+            MaxAlignAccel: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#MaxAlignAccel#get", this ); }
+
+                    return this.maxAlignAccel;
+                }
+            },
+            TractionGain: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#TractionGain#get", this ); }
+
+                    return this.tractionGain;
+                }
+            },
+            MaxTraction: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#MaxTraction#get", this ); }
+
+                    return this.maxTraction;
+                }
+            },
+            StandGain: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#StandGain#get", this ); }
+
+                    return this.standGain;
+                }
+            },
+            StandRecapture: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#StandRecapture#get", this ); }
+
+                    return this.standRecapture;
+                }
+            },
+            YieldSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#YieldSpeed#get", this ); }
+
+                    return this.yieldSpeed;
+                }
+            },
+            YieldFadeEnd: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#YieldFadeEnd#get", this ); }
+
+                    return this.yieldFadeEnd;
+                }
+            },
+            NormalFollow: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#NormalFollow#get", this ); }
+
+                    return this.normalFollow;
+                }
+            },
+            NormalTurnSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#NormalTurnSpeed#get", this ); }
+
+                    return this.normalTurnSpeed;
+                }
+            },
+            ForgetDelay: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#ForgetDelay#get", this ); }
+
+                    return this.forgetDelay;
+                }
+            },
+            WallProbeLength: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#WallProbeLength#get", this ); }
+
+                    return this.wallProbeLength;
+                }
+            },
+            WallWeight: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#WallWeight#get", this ); }
+
+                    return this.wallWeight;
+                }
+            },
+            WallProbeDepth: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#WallProbeDepth#get", this ); }
+
+                    return this.wallProbeDepth;
+                }
+            },
+            CornerSeekAngle: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#CornerSeekAngle#get", this ); }
+
+                    return this.cornerSeekAngle;
+                }
+            },
+            DropLook: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#DropLook#get", this ); }
+
+                    return this.dropLook;
+                }
+            },
+            DropFaceDepth: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#DropFaceDepth#get", this ); }
+
+                    return this.dropFaceDepth;
+                }
+            },
+            DropWeight: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#DropWeight#get", this ); }
+
+                    return this.dropWeight;
+                }
+            },
+            StanceNormalWeight: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#StanceNormalWeight#get", this ); }
+
+                    return this.stanceNormalWeight;
+                }
+            },
+            SteepCatchNormalY: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SteepCatchNormalY#get", this ); }
+
+                    return this.steepCatchNormalY;
+                }
+            },
+            WallCatchSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#WallCatchSpeed#get", this ); }
+
+                    return this.wallCatchSpeed;
+                }
+            },
+            InvertedCatchDot: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#InvertedCatchDot#get", this ); }
+
+                    return this.invertedCatchDot;
+                }
+            },
+            SpeedMemoryFade: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SpeedMemoryFade#get", this ); }
+
+                    return this.speedMemoryFade;
+                }
+            },
+            CrossoverSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#CrossoverSpeed#get", this ); }
+
+                    return this.crossoverSpeed;
+                }
+            },
+            CrossoverRecovery: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#CrossoverRecovery#get", this ); }
+
+                    return this.crossoverRecovery;
+                }
+            },
+            SlipLimit: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#SlipLimit#get", this ); }
+
+                    return this.slipLimit;
+                }
+            },
+            HeldSwingDamping: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#HeldSwingDamping#get", this ); }
+
+                    return this.heldSwingDamping;
+                }
+            },
+            ClearPushSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#ClearPushSpeed#get", this ); }
+
+                    return this.clearPushSpeed;
+                }
+            },
+            ClearPushAcceleration: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#ClearPushAcceleration#get", this ); }
+
+                    return this.clearPushAcceleration;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeBodySettings#init", this ); }
+
+                this.moveSpeed = 4.0;
+                this.gaitTopSpeed = 5.0;
+                this.inputRate = 5.0;
+                this.rideHeight = 1.92;
+                this.probeRangeFactor = 2.4;
+                this.liftReleaseFactor = 2.0;
+                this.stations = System.Array.init([
+                    -0.9, 
+                    0.0, 
+                    0.9
+                ], System.Single);
+                this.suspensionStiffness = 80.0;
+                this.suspensionDamping = 14.0;
+                this.suspensionIntegral = 8.0;
+                this.maxSuspensionIntegral = 12.0;
+                this.maxSuspensionAccel = 30.0;
+                this.suspensionLead = 0.08;
+                this.alignStiffness = 60.0;
+                this.alignDamping = 14.0;
+                this.maxAlignAccel = 120.0;
+                this.tractionGain = 10.0;
+                this.maxTraction = 20.0;
+                this.standGain = 20.0;
+                this.standRecapture = 2.0;
+                this.yieldSpeed = 3.0;
+                this.yieldFadeEnd = 2.0;
+                this.normalFollow = 5.0;
+                this.normalTurnSpeed = 260.0;
+                this.forgetDelay = 0.2;
+                this.wallProbeLength = 2.6;
+                this.wallWeight = 5.0;
+                this.wallProbeDepth = 0.5;
+                this.cornerSeekAngle = 60.0;
+                this.dropLook = 1.0;
+                this.dropFaceDepth = 1.0;
+                this.dropWeight = 0.6;
+                this.stanceNormalWeight = 2.0;
+                this.steepCatchNormalY = 0.5;
+                this.wallCatchSpeed = 2.5;
+                this.invertedCatchDot = -0.1;
+                this.speedMemoryFade = 8.0;
+                this.crossoverSpeed = 2.8;
+                this.crossoverRecovery = 6.0;
+                this.slipLimit = 0.25;
+                this.heldSwingDamping = 3.0;
+                this.clearPushSpeed = 1.5;
+                this.clearPushAcceleration = 15.0;
+            }
+        }
+    });
+    /*Sandbox.Monster.PrototypeBodySettings end.*/
+
+    /*Sandbox.Monster.PrototypeCharacterPush start.*/
+    /**
+     * Moves humans and zombies out from where The Prototype stands on them (GD 2026-11-27): a character inside a leg
+     that passes through it ({@link }), or one the body rests on, is slid sideways away from
+     the core until it is clear, so the legs can collide with it again and the body can sink to its ride height.
+     Every part of the character is brought up to {@link } away from the
+     core at no more than {@link }; a part already moving away
+     faster is left alone. The floor's friction holds the feet back, so a pushed character staggers (dropped on, its
+     torso leaned 39-64° and stood straight again within about a second; spawned among the legs and pushed, 46-86°,
+     so a spawn among the legs is no longer pushed, while one under the body still is; headless 2026-11-27); pushing only its lower
+     half leaned it less but left one under the body stuck for 5 s, and a gentler push did not beat the friction.
+     A character right under the core goes the way the rig faces. Severed pieces have no owner and are not pushed.
+     <p>Luna port: <pre><code>Rigidbody2D.Overlap(filter)</code></pre> and <pre><code>Rigidbody2D.GetContacts(filter)</code></pre> are not in Luna. The
+     overlaps go through {@link }; a contact under a body piece is read from each character
+     collider within the contact skin of the piece: its point nearest the piece's centre of mass
+     ({@link }) and the direction from there to that centre as the normal.</p>
+     *
+     * @class Sandbox.Monster.PrototypeCharacterPush
+     */
+    Bridge.define("Sandbox.Monster.PrototypeCharacterPush", {
+        statics: {
+            fields: {
+                CenteredGap: 0,
+                LevelNormal: 0,
+                ContactSkin: 0,
+                s_contacts: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#init", this ); }
+
+                    this.CenteredGap = 0.05;
+                    this.LevelNormal = 0.7;
+                    this.ContactSkin = 0.02;
+                    this.s_contacts = new (System.Collections.Generic.List$1(UnityEngine.Collider2D)).ctor();
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeCharacterPush.PushAway:static start.*/
+                PushAway: function (character, coreX, facingSign, speed, step) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#PushAway", this ); }
+
+                    var torso = character.TorsoRigidbody2D;
+                    var gap = UnityEngine.Object.op_Implicit(torso) ? (torso.position.x - coreX) : 0.0;
+                    var sign = (Math.abs(gap) > Sandbox.Monster.PrototypeCharacterPush.CenteredGap) ? (gap === 0 ? 1 : Math.sign(gap)) : facingSign;
+                    var parts = character.Parts;
+                    for (var i = 0; i < System.Array.getCount(parts, Sandbox.Ragdoll.RagdollPart); i = (i + 1) | 0) {
+                        var body = UnityEngine.Object.op_Implicit(System.Array.getItem(parts, i, Sandbox.Ragdoll.RagdollPart)) ? System.Array.getItem(parts, i, Sandbox.Ragdoll.RagdollPart).Rigidbody : null;
+                        if (!UnityEngine.Object.op_Implicit(body) || (body.bodyType !== UnityEngine.RigidbodyType2D.Dynamic)) {
+                            continue;
+                        }
+
+                        var along = body.linearVelocity.x * sign;
+                        if (along >= speed) {
+                            continue;
+                        }
+
+                        var change = UnityEngine.Mathf.Min(speed - along, step);
+                        body.AddForce(new pc.Vec2( sign * change * body.mass, 0.0 ), UnityEngine.ForceMode2D.Impulse);
+                    }
+                },
+                /*Sandbox.Monster.PrototypeCharacterPush.PushAway:static end.*/
+
+                /*Sandbox.Monster.PrototypeCharacterPush.OwnerOf:static start.*/
+                OwnerOf: function (contact) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#OwnerOf", this ); }
+
+                    var body = UnityEngine.Object.op_Implicit(contact) ? contact.attachedRigidbody : null;
+                    var part = UnityEngine.Object.op_Implicit(body) ? body.GetComponent(Sandbox.Ragdoll.RagdollPart) : null;
+                    return UnityEngine.Object.op_Implicit(part) ? part.Owner : null;
+                },
+                /*Sandbox.Monster.PrototypeCharacterPush.OwnerOf:static end.*/
+
+
+            }
+        },
+        fields: {
+            _characters: null,
+            _lastPushed: null,
+            _mask: 0
+        },
+        props: {
+            /**
+             * Characters pushed by the last {@link } since the last {@link }.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeCharacterPush
+             * @function PushedCount
+             * @type number
+             */
+            PushedCount: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#PushedCount#get", this ); }
+
+                    return this._characters.Count;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#init", this ); }
+
+                this._characters = new (System.Collections.Generic.List$1(Sandbox.Ragdoll.Ragdoll)).$ctor2(4);
+                this._lastPushed = new (System.Collections.Generic.List$1(Sandbox.Ragdoll.Ragdoll)).$ctor2(4);
+            },
+            ctor: function (characterMask) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#ctor", this ); }
+
+                this.$initialize();
+                this._mask = characterMask;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeCharacterPush.Forget start.*/
+            /**
+             * Starts a step: the characters pushed so far become the last step's.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeCharacterPush
+             * @memberof Sandbox.Monster.PrototypeCharacterPush
+             * @return  {void}
+             */
+            Forget: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#Forget", this ); }
+
+                this._lastPushed.clear();
+                this._lastPushed.AddRange(this._characters);
+                this._characters.clear();
+            },
+            /*Sandbox.Monster.PrototypeCharacterPush.Forget end.*/
+
+            /*Sandbox.Monster.PrototypeCharacterPush.ForgetAll start.*/
+            /**
+             * Drops every record: a spawn or the rig leaving play.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeCharacterPush
+             * @memberof Sandbox.Monster.PrototypeCharacterPush
+             * @return  {void}
+             */
+            ForgetAll: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#ForgetAll", this ); }
+
+                this._lastPushed.clear();
+                this._characters.clear();
+            },
+            /*Sandbox.Monster.PrototypeCharacterPush.ForgetAll end.*/
+
+            /*Sandbox.Monster.PrototypeCharacterPush.Push start.*/
+            /**
+             * One step, after {@link }: collects the characters a ghosted leg not in <b />
+             or <b /> overlaps, or a body piece in <b /> rests on, then pushes
+             each once. A leg spawned into pushes only a character already being pushed, this step or the last: one pushed out
+             from under the body into such a leg is pushed on through it, or it stayed inside the leg (headless, 2026-11-27),
+             while one spawned among the legs alone is never pushed (GD 2026-11-27). O(legs × segments + pieces) queries plus
+             O(characters × parts).
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeCharacterPush
+             * @memberof Sandbox.Monster.PrototypeCharacterPush
+             * @param   {Sandbox.Monster.PrototypeBodySettings}    settings        
+             * @param   {UnityEngine.Rigidbody2D}                  core            
+             * @param   {number}                                   facingSign      
+             * @param   {Array.<Sandbox.Monster.PrototypeLeg>}     legs            
+             * @param   {Sandbox.Monster.PrototypeLegGhost}        ghost           
+             * @param   {Array.<boolean>}                          isSkipped       
+             * @param   {Array.<boolean>}                          isSpawnGhost    
+             * @param   {Array.<UnityEngine.Rigidbody2D>}          bodyPieces      
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            Push: function (settings, core, facingSign, legs, ghost, isSkipped, isSpawnGhost, bodyPieces, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#Push", this ); }
+
+                var $t, $t1;
+                this._characters.clear();
+                for (var i = 0; i < legs.length; i = (i + 1) | 0) {
+                    if (ghost.IsGhosted(i) && !isSkipped[i] && !isSpawnGhost[i]) {
+                        this.CollectInside(legs[i], false);
+                    }
+                }
+                $t = Bridge.getEnumerator(bodyPieces);
+                try {
+                    while ($t.moveNext()) {
+                        var piece = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(piece)) {
+                            this.CollectUnder(piece);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                for (var i1 = 0; i1 < legs.length; i1 = (i1 + 1) | 0) {
+                    if (ghost.IsGhosted(i1) && !isSkipped[i1] && isSpawnGhost[i1]) {
+                        this.CollectInside(legs[i1], true);
+                    }
+                }
+
+                var speed = settings.ClearPushSpeed;
+                var step = settings.ClearPushAcceleration * dt;
+                if ((speed <= 0.0) || (step <= 0.0)) {
+                    return;
+                }
+
+                $t1 = Bridge.getEnumerator(this._characters);
+                try {
+                    while ($t1.moveNext()) {
+                        var character = $t1.Current;
+                        Sandbox.Monster.PrototypeCharacterPush.PushAway(character, core.position.x, facingSign, speed, step);
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeCharacterPush.Push end.*/
+
+            /*Sandbox.Monster.PrototypeCharacterPush.CollectInside start.*/
+            CollectInside: function (leg, isPushedOnly) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#CollectInside", this ); }
+
+                var $t, $t1;
+                if (!UnityEngine.Object.op_Implicit(leg)) {
+                    return;
+                }
+
+                $t = Bridge.getEnumerator(leg.Segments);
+                try {
+                    while ($t.moveNext()) {
+                        var segment = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(segment) || !segment.IsPresent) {
+                            continue;
+                        }
+
+                        Sandbox.Monster.PrototypeProbe.Overlap(segment.Body, this._mask, 0.0, Sandbox.Monster.PrototypeCharacterPush.s_contacts);
+                        $t1 = Bridge.getEnumerator(Sandbox.Monster.PrototypeCharacterPush.s_contacts);
+                        try {
+                            while ($t1.moveNext()) {
+                                var contact = $t1.Current;
+                                var owner = Sandbox.Monster.PrototypeCharacterPush.OwnerOf(contact);
+                                if (UnityEngine.Object.op_Implicit(owner) && (!isPushedOnly || this._characters.contains(owner) || this._lastPushed.contains(owner))) {
+                                    this.Add(owner);
+                                }
+                            }
+                        } finally {
+                            if (Bridge.is($t1, System.IDisposable)) {
+                                $t1.System$IDisposable$Dispose();
+                            }
+                        }
+                        Sandbox.Monster.PrototypeCharacterPush.s_contacts.clear();
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeCharacterPush.CollectInside end.*/
+
+            /*Sandbox.Monster.PrototypeCharacterPush.CollectUnder start.*/
+            CollectUnder: function (piece) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#CollectUnder", this ); }
+
+                var $t;
+                Sandbox.Monster.PrototypeProbe.Overlap(piece, this._mask, Sandbox.Monster.PrototypeCharacterPush.ContactSkin, Sandbox.Monster.PrototypeCharacterPush.s_contacts);
+                var center = Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(piece);
+                $t = Bridge.getEnumerator(Sandbox.Monster.PrototypeCharacterPush.s_contacts);
+                try {
+                    while ($t.moveNext()) {
+                        var contact = $t.Current;
+                        var point = Sandbox.Monster.MonsterGeometry.ClosestPoint(contact, center.$clone());
+                        var normal = center.$clone().sub( point );
+                        if (normal.lengthSq() < 1E-08) {
+                            continue;
+                        }
+                        normal.normalize();
+                        if ((point.y < center.y) && (Math.abs(normal.y) > Sandbox.Monster.PrototypeCharacterPush.LevelNormal)) {
+                            this.Add(Sandbox.Monster.PrototypeCharacterPush.OwnerOf(contact));
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                Sandbox.Monster.PrototypeCharacterPush.s_contacts.clear();
+            },
+            /*Sandbox.Monster.PrototypeCharacterPush.CollectUnder end.*/
+
+            /*Sandbox.Monster.PrototypeCharacterPush.Add start.*/
+            Add: function (owner) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeCharacterPush#Add", this ); }
+
+                if (UnityEngine.Object.op_Implicit(owner) && !this._characters.contains(owner)) {
+                    this._characters.add(owner);
+                }
+            },
+            /*Sandbox.Monster.PrototypeCharacterPush.Add end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeCharacterPush end.*/
+
+    /*Sandbox.Monster.PrototypeGait start.*/
+    /**
+     * The Prototype's step scheduling and foot placement, the reference's <pre><code>SpiderLocomotion</code></pre> gait:
+ 
+     Writes one claw target per leg; {@link } solves and drives the legs. O(legs²) per step (the
+     crossing checks); no allocation.
+     *
+     * @class Sandbox.Monster.PrototypeGait
+     */
+    Bridge.define("Sandbox.Monster.PrototypeGait", {
+        statics: {
+            fields: {
+                StrideShare: 0,
+                LeadCap: 0,
+                MovingSpeed: 0,
+                CrawlStrideShare: 0,
+                CrawlDuty: 0,
+                RunDuty: 0,
+                CrawlLiftShare: 0,
+                StanceCover: 0,
+                PlanBlend: 0,
+                PlantNarrowing: 0,
+                ReplantLeadShare: 0,
+                SwingTouchdown: 0,
+                LiftEdge: 0,
+                PressFollow: 0,
+                BlockedShare: 0,
+                MinHipHeight: 0,
+                FootingProbe: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#init", this ); }
+
+                    this.StrideShare = 0.95;
+                    this.LeadCap = 1.2;
+                    this.MovingSpeed = 0.2;
+                    this.CrawlStrideShare = 0.45;
+                    this.CrawlDuty = 0.66;
+                    this.RunDuty = 0.44;
+                    this.CrawlLiftShare = 0.5;
+                    this.StanceCover = 0.7;
+                    this.PlanBlend = 0.5;
+                    this.PlantNarrowing = 0.9;
+                    this.ReplantLeadShare = 0.5;
+                    this.SwingTouchdown = 0.95;
+                    this.LiftEdge = 0.5;
+                    this.PressFollow = 0.85;
+                    this.BlockedShare = 0.95;
+                    this.MinHipHeight = 0.1;
+                    this.FootingProbe = 0.2;
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeGait.PairMask:static start.*/
+                PairMask: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#PairMask", this ); }
+
+                    return 1 << Math.max(0, Math.min(leg.PairIndex, 30));
+                },
+                /*Sandbox.Monster.PrototypeGait.PairMask:static end.*/
+
+                /*Sandbox.Monster.PrototypeGait.Square:static start.*/
+                Square: function (value) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Square", this ); }
+
+                    return value * value;
+                },
+                /*Sandbox.Monster.PrototypeGait.Square:static end.*/
+
+
+            }
+        },
+        fields: {
+            _legs: null,
+            _sensor: null,
+            _isSwinging: null,
+            _hasAnchor: null,
+            _isTransfer: null,
+            _isLandingOnGround: null,
+            _swing: null,
+            _forcedLeft: null,
+            _forcedTotal: null,
+            _anchor: null,
+            _liftoff: null,
+            _landing: null,
+            _target: null,
+            _footNormal: null,
+            _liftoffNormal: null,
+            _phase: 0,
+            _trackedSpeed: 0,
+            _roughness: 0,
+            _frequency: 0,
+            _swingShare: 0,
+            _lead: 0,
+            _stepHeight: 0,
+            /**
+             * Held up by a drag, a hanging leg keeps its authored pose against the body instead of reaching for the
+             ground below (the reference's legs stay tucked; reaching down, ours splayed and tumbled the rig on release).
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @function HangsWithBody
+             * @type boolean
+             */
+            HangsWithBody: false,
+            /**
+             * The rhythm's speed as a share of the walk speed, 0..1.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @function SpeedRatio
+             * @type number
+             */
+            SpeedRatio: 0,
+            /**
+             * The fastest walk the legs can step for, units/s, as of the last step (the reference's
+             <pre><code>gaitSpeedLimit</code></pre>): the walk command is held to it. Unbounded before the first step.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @function SpeedLimit
+             * @type number
+             */
+            SpeedLimit: 0,
+            /**
+             * The claws stand on, or swing between, two surfaces (a wall's foot, a ledge's edge).
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @function IsCrossing
+             * @type boolean
+             */
+            IsCrossing: false
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#init", this ); }
+
+                this.SpeedLimit = Number.POSITIVE_INFINITY;
+            },
+            ctor: function (legs, sensor) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#ctor", this ); }
+
+                this.$initialize();
+                this._legs = legs;
+                this._sensor = sensor;
+                var count = legs.length;
+                this._isSwinging = System.Array.init(count, false, System.Boolean);
+                this._hasAnchor = System.Array.init(count, false, System.Boolean);
+                this._isTransfer = System.Array.init(count, false, System.Boolean);
+                this._isLandingOnGround = System.Array.init(count, false, System.Boolean);
+                this._swing = System.Array.init(count, 0, System.Single);
+                this._forcedLeft = System.Array.init(count, 0, System.Single);
+                this._forcedTotal = System.Array.init(count, 0, System.Single);
+                this._anchor = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._liftoff = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._landing = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._target = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._footNormal = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._liftoffNormal = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                for (var i = 0; i < count; i = (i + 1) | 0) {
+                    this._footNormal[i] = pc.Vec2.UP.clone();
+                    this._liftoffNormal[i] = pc.Vec2.UP.clone();
+                }
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeGait.Target start.*/
+            Target: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Target", this ); }
+
+                return this._target[leg].$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.Target end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Anchor start.*/
+            /**
+             * Where a planted leg's claw is anchored; meaningful only while {@link }.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}                 leg
+             * @return  {UnityEngine.Vector2}
+             */
+            Anchor: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Anchor", this ); }
+
+                return this._anchor[leg].$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.Anchor end.*/
+
+            /*Sandbox.Monster.PrototypeGait.FootNormal start.*/
+            /**
+             * The normal of the surface a leg's claw stands on, or of the one it is swinging to.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}                 leg
+             * @return  {UnityEngine.Vector2}
+             */
+            FootNormal: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#FootNormal", this ); }
+
+                return this._footNormal[leg].$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.FootNormal end.*/
+
+            /*Sandbox.Monster.PrototypeGait.IsChangingSurface start.*/
+            /**
+             * This leg's swing leaves one surface for another.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}                                   leg         
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings
+             * @return  {boolean}
+             */
+            IsChangingSurface: function (leg, settings) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#IsChangingSurface", this ); }
+
+                return this._isSwinging[leg] && (this._liftoffNormal[leg].dot( this._footNormal[leg] ) < settings.SurfaceDot);
+            },
+            /*Sandbox.Monster.PrototypeGait.IsChangingSurface end.*/
+
+            /*Sandbox.Monster.PrototypeGait.IsSwinging start.*/
+            IsSwinging: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#IsSwinging", this ); }
+
+                return this._isSwinging[leg];
+            },
+            /*Sandbox.Monster.PrototypeGait.IsSwinging end.*/
+
+            /*Sandbox.Monster.PrototypeGait.IsTransferring start.*/
+            /**
+             * This leg has let go of its surface to step over to another and has not lifted off yet.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}     leg
+             * @return  {boolean}
+             */
+            IsTransferring: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#IsTransferring", this ); }
+
+                return this._isTransfer[leg] && !this._isSwinging[leg];
+            },
+            /*Sandbox.Monster.PrototypeGait.IsTransferring end.*/
+
+            /*Sandbox.Monster.PrototypeGait.IsStanding start.*/
+            /**
+             * Planted and bearing its share of the stance.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}     leg
+             * @return  {boolean}
+             */
+            IsStanding: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#IsStanding", this ); }
+
+                return this._hasAnchor[leg] && !this._isSwinging[leg];
+            },
+            /*Sandbox.Monster.PrototypeGait.IsStanding end.*/
+
+            /*Sandbox.Monster.PrototypeGait.SwingProgress start.*/
+            /**
+             * A swinging leg's progress 0..1; 0 while it stands.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}    leg
+             * @return  {number}
+             */
+            SwingProgress: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#SwingProgress", this ); }
+
+                return this._isSwinging[leg] ? this._swing[leg] : 0.0;
+            },
+            /*Sandbox.Monster.PrototypeGait.SwingProgress end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Forget start.*/
+            Forget: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Forget", this ); }
+
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    this.Release(i);
+                    this._swing[i] = 0.0;
+                }
+                this.IsCrossing = false;
+                this._trackedSpeed = 0.0;
+                this._roughness = 0.0;
+            },
+            /*Sandbox.Monster.PrototypeGait.Forget end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Release start.*/
+            /**
+             * Drops one leg out of the gait (the strike takes it); it re-plants when given back.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}    leg
+             * @return  {void}
+             */
+            Release: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Release", this ); }
+
+                this._isSwinging[leg] = false;
+                this._hasAnchor[leg] = false;
+                this._isTransfer[leg] = false;
+                this._forcedLeft[leg] = 0.0;
+                this._footNormal[leg] = this._sensor.Normal.$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.Release end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Dangle start.*/
+            /**
+             * Lifted off its support (picked up, afloat, or falling), the reference's: a standing claw whose anchor the
+             leg still reaches keeps its hold, so a small lift leaves the feet planted; one that no longer reaches it takes
+             hold of ground still within reach under its plant spot, as the reference's re-plant does; any other claw
+             lets go and hangs at its rest pose. Carried by a drag ({@link }) that pose is laid in the body's own
+             frame, so the legs stay tucked against the body however it hangs; falling or afloat it is laid in the
+             surface's frame, which is the world's once the surface is forgotten, so the legs reach down for the
+             ground whichever way the body is turned. Without <b /> (afloat) every claw lets go.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {Array.<boolean>}                          taken       
+             * @param   {boolean}                                  canHold
+             * @return  {void}
+             */
+            Dangle: function (settings, taken, canHold) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Dangle", this ); }
+
+                this.SpeedRatio = 0.0;
+                this.IsCrossing = false;
+                // Re-planted with no lead: the body is not walking.
+                this._lead = 0.0;
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    var leg = this._legs[i];
+                    if (taken[i] || !leg.IsIntact) {
+                        this.Release(i);
+                        continue;
+                    }
+
+                    if (canHold && !this._isSwinging[i] && !this._isTransfer[i] && this.HoldAnchor(settings, i)) {
+                        this._target[i] = this._anchor[i].$clone();
+                        continue;
+                    }
+
+                    this.Release(i);
+                    this._swing[i] = 0.0;
+                    this._target[i] = this.HangsWithBody ? this.BodyRestTarget(i) : this.RestTarget(i);
+                }
+            },
+            /*Sandbox.Monster.PrototypeGait.Dangle end.*/
+
+            /*Sandbox.Monster.PrototypeGait.ClawDirection start.*/
+            /**
+             * Where a leg's claw is pointed: against its surface's normal. A leg hanging with a held body points it along
+             the body's own down instead, the frame its rest spot is laid in: aimed at the world's down while the spot
+             turned with the body, the solver wound a held rig's legs up to 85° off their pose (Play Mode, core held,
+             2026-11-27).
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}                 leg
+             * @return  {UnityEngine.Vector2}
+             */
+            ClawDirection: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#ClawDirection", this ); }
+
+                if (this.IsHangingWithBody(leg)) {
+                    return this._sensor.Up().scale( -1 );
+                }
+                return this._footNormal[leg].$clone().scale( -1 );
+            },
+            /*Sandbox.Monster.PrototypeGait.ClawDirection end.*/
+
+            /*Sandbox.Monster.PrototypeGait.IsHangingWithBody start.*/
+            /**
+             * This leg hangs at its authored pose against a held body ({@link }), holding
+             nothing.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}     leg
+             * @return  {boolean}
+             */
+            IsHangingWithBody: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#IsHangingWithBody", this ); }
+
+                return this.HangsWithBody && !this._hasAnchor[leg] && !this._isSwinging[leg];
+            },
+            /*Sandbox.Monster.PrototypeGait.IsHangingWithBody end.*/
+
+            /*Sandbox.Monster.PrototypeGait.RestTarget start.*/
+            /**
+             * A claw's rest spot off the ground, the reference's: the authored offset from the hip laid along the
+             surface's tangent and the alignment normal.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}                 leg
+             * @return  {UnityEngine.Vector2}
+             */
+            RestTarget: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#RestTarget", this ); }
+
+                var offset = this._legs[leg].RestOffset.$clone();
+                return this._legs[leg].HipWorld.$clone().add( (this._sensor.Tangent.$clone().scale( offset.x )) ).add( (this._sensor.AlignNormal.$clone().scale( offset.y )) );
+            },
+            /*Sandbox.Monster.PrototypeGait.RestTarget end.*/
+
+            /*Sandbox.Monster.PrototypeGait.BodyRestTarget start.*/
+            /**
+             * A claw's rest spot in the body's own frame: the authored pose, however the body is turned.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {number}                 leg
+             * @return  {UnityEngine.Vector2}
+             */
+            BodyRestTarget: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#BodyRestTarget", this ); }
+
+                var offset = this._legs[leg].RestOffset.$clone();
+                return this._legs[leg].HipWorld.$clone().add( (this._sensor.Forward().scale( offset.x )) ).add( (this._sensor.Up().scale( offset.y )) );
+            },
+            /*Sandbox.Monster.PrototypeGait.BodyRestTarget end.*/
+
+            /*Sandbox.Monster.PrototypeGait.StandingNormalSum start.*/
+            /**
+             * The sum of the standing claws' surface normals; zero with none standing.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @return  {UnityEngine.Vector2}
+             */
+            StandingNormalSum: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#StandingNormalSum", this ); }
+
+                var sum = pc.Vec2.ZERO.clone();
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if (this.IsStanding(i)) {
+                        sum = sum.$clone().add( this._footNormal[i].$clone() );
+                    }
+                }
+                return sum.$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.StandingNormalSum end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Step start.*/
+            /**
+             * One step of the gait. <b /> and <b /> are the commanded and the
+             body's actual speed along {@link } (the actual one is filtered here);
+             <b /> marks legs the gait must leave alone. <b /> is the body's height
+             error (units, positive above the ride height) and <b /> its alignment error (radians,
+             positive for a counter-clockwise correction) about <b />; the planted claws follow both,
+             as the reference's do. Unsupported, see {@link }.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   maxSpeed    
+             * @param   {number}                                   command     
+             * @param   {number}                                   along       
+             * @param   {number}                                   pace        
+             * @param   {Array.<boolean>}                          taken       
+             * @param   {number}                                   sag         
+             * @param   {number}                                   tilt        
+             * @param   {UnityEngine.Vector2}                      center      
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            Step: function (settings, maxSpeed, command, along, pace, taken, sag, tilt, center, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Step", this ); }
+
+                var $t;
+                this._trackedSpeed = pc.math.lerp(this._trackedSpeed, along, Math.max(0, Math.min(1, settings.SpeedFollow * dt)));
+                if (this._sensor.Support <= 0.0) {
+                    this.Dangle(settings, taken, true);
+                    return;
+                }
+
+                var isMoving = Math.abs(command) > Sandbox.Monster.PrototypeGait.MovingSpeed;
+                this.UpdateRhythm(settings, maxSpeed, command, pace, taken, dt);
+                var isAnySwinging = { };
+                var needsRegroom = { };
+                var swingingPairs = { };
+                this.Scan(settings, taken, isMoving, isAnySwinging, needsRegroom, swingingPairs);
+                var isStepping = isMoving || needsRegroom.v;
+                if (isStepping || isAnySwinging.v) {
+                    var cadence = isMoving ? this._frequency : (settings.CadenceFloor * pace);
+                    this._phase = ($t = this._phase + (cadence * dt), $t - Math.floor($t / 1.0) * 1.0);
+                }
+
+                this.IsCrossing = this.FindCrossing(settings);
+                this.StartTransfer(settings, taken);
+                var isScrambling = this._sensor.HeightSpread > settings.ScrambleSpread;
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if (taken[i] || !this._legs[i].IsIntact) {
+                        this.Release(i);
+                        continue;
+                    }
+
+                    this.StepLeg(settings, i, isStepping, isScrambling, swingingPairs, sag, tilt, center, dt);
+                }
+            },
+            /*Sandbox.Monster.PrototypeGait.Step end.*/
+
+            /*Sandbox.Monster.PrototypeGait.UpdateRhythm start.*/
+            /**
+             * The reference's rhythm. The speed the rhythm follows is the command, or the filtered actual speed up to the
+             headroom over it; roughness eases toward the stations' height spread over the scramble spread. The half
+             stride is the shortest working range of the legs in the gait, cut by the speed and the roughness; the step
+             height grows with the roughness.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   maxSpeed    
+             * @param   {number}                                   command     
+             * @param   {number}                                   pace        
+             * @param   {Array.<boolean>}                          taken       
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            UpdateRhythm: function (settings, maxSpeed, command, pace, taken, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#UpdateRhythm", this ); }
+
+                var speed = UnityEngine.Mathf.Max(Math.abs(command), UnityEngine.Mathf.Min(Math.abs(this._trackedSpeed), Math.abs(command) * settings.SpeedHeadroom));
+                var ratio = (maxSpeed > 0.0) ? Math.max(0, Math.min(1, speed / maxSpeed)) : 0.0;
+                this.SpeedRatio = ratio;
+                var rough = Math.max(0, Math.min(1, this._sensor.HeightSpread / UnityEngine.Mathf.Max(settings.ScrambleSpread, 0.01)));
+                this._roughness = pc.math.lerp(this._roughness, rough, Math.max(0, Math.min(1, settings.RoughFollow * dt)));
+
+                var longest = this.ShortestWorkingRange(settings, taken);
+                // The fastest walk the legs can step for, at the longest stride, the run's duty and the top cadence.
+                this.SpeedLimit = 2.0 * longest * Sandbox.Monster.PrototypeGait.StanceCover * settings.MaxCadence / Sandbox.Monster.PrototypeGait.RunDuty;
+                var halfStride = UnityEngine.Mathf.Max(settings.MinStride, longest * pc.math.lerp(Sandbox.Monster.PrototypeGait.CrawlStrideShare, 1.0, ratio) * pc.math.lerp(1.0, settings.RoughStride, this._roughness));
+                var duty = pc.math.lerp(Sandbox.Monster.PrototypeGait.CrawlDuty, Sandbox.Monster.PrototypeGait.RunDuty, ratio);
+                this._frequency = Math.max(settings.CadenceFloor, Math.min(speed * duty / (2.0 * halfStride * Sandbox.Monster.PrototypeGait.StanceCover), settings.MaxCadence)) * pace;
+                this._swingShare = 1.0 - duty;
+                var plan = pc.math.lerp(this._trackedSpeed, command, Sandbox.Monster.PrototypeGait.PlanBlend);
+                this._lead = (plan === 0 ? 1 : Math.sign(plan)) * UnityEngine.Mathf.Min(Math.abs(plan) * duty / UnityEngine.Mathf.Max(this._frequency, 0.1), Sandbox.Monster.PrototypeGait.LeadCap * halfStride);
+                this._stepHeight = settings.StepHeight * pc.math.lerp(Sandbox.Monster.PrototypeGait.CrawlLiftShare, 1.0, ratio) * pc.math.lerp(1.0, settings.RoughLift, this._roughness);
+            },
+            /*Sandbox.Monster.PrototypeGait.UpdateRhythm end.*/
+
+            /*Sandbox.Monster.PrototypeGait.ShortestWorkingRange start.*/
+            ShortestWorkingRange: function (settings, taken) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#ShortestWorkingRange", this ); }
+
+                var shortest = Number.POSITIVE_INFINITY;
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if (taken[i] || !this._legs[i].IsIntact) {
+                        continue;
+                    }
+                    shortest = UnityEngine.Mathf.Min(shortest, this.WorkingRange(settings, this._legs[i]));
+                }
+                return (shortest === Number.POSITIVE_INFINITY) ? settings.MinStride : shortest;
+            },
+            /*Sandbox.Monster.PrototypeGait.ShortestWorkingRange end.*/
+
+            /*Sandbox.Monster.PrototypeGait.WorkingRange start.*/
+            /**
+             * The reference's working range: the half stride the leg allows with its hip at its live height over
+             the surface, × 0.95.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {Sandbox.Monster.PrototypeLeg}             leg
+             * @return  {number}
+             */
+            WorkingRange: function (settings, leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#WorkingRange", this ); }
+
+                var hipHeight = leg.HipWorld.$clone().sub( this._sensor.SurfacePoint ).dot( this._sensor.Normal );
+                return UnityEngine.Mathf.Max(settings.MinStride, leg.StrideRange(hipHeight) * Sandbox.Monster.PrototypeGait.StrideShare);
+            },
+            /*Sandbox.Monster.PrototypeGait.WorkingRange end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Scan start.*/
+            /**
+             * Which legs swing (and of which pairs), and whether the standing rig needs to re-groom: a claw
+             stepping over to a new surface, or, standing, any claw drifted from its plant spot.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings         
+             * @param   {Array.<boolean>}                          taken            
+             * @param   {boolean}                                  isMoving         
+             * @param   {System.Boolean}                           isAnySwinging    
+             * @param   {System.Boolean}                           needsRegroom     
+             * @param   {System.Int32}                             swingingPairs
+             * @return  {void}
+             */
+            Scan: function (settings, taken, isMoving, isAnySwinging, needsRegroom, swingingPairs) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Scan", this ); }
+
+                isAnySwinging.v = false;
+                needsRegroom.v = false;
+                swingingPairs.v = 0;
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if (taken[i] || !this._legs[i].IsIntact) {
+                        continue;
+                    }
+
+                    if (this._isSwinging[i]) {
+                        isAnySwinging.v = true;
+                        swingingPairs.v = swingingPairs.v | (Sandbox.Monster.PrototypeGait.PairMask(this._legs[i]));
+                    } else if (this._isTransfer[i]) {
+                        needsRegroom.v = true;
+                    } else if (!isMoving && this._hasAnchor[i] && (Math.abs(this.Drift(i)) > settings.RegroomDrift)) {
+                        needsRegroom.v = true;
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeGait.Scan end.*/
+
+            /*Sandbox.Monster.PrototypeGait.StepLeg start.*/
+            /**
+             * One leg's step, the reference's <pre><code>DriveLeg</code></pre>. A standing leg starts its swing anywhere in its window
+             unless a leg of its pair swings (any leg, scrambling); past the window it starts only out of turn, which
+             runs on its own timer. A swing lands when the leg's phase leaves the window, or when its timer runs out.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings         
+             * @param   {number}                                   i                
+             * @param   {boolean}                                  isStepping       
+             * @param   {boolean}                                  isScrambling     
+             * @param   {System.Int32}                             swingingPairs    
+             * @param   {number}                                   sag              
+             * @param   {number}                                   tilt             
+             * @param   {UnityEngine.Vector2}                      center           
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            StepLeg: function (settings, i, isStepping, isScrambling, swingingPairs, sag, tilt, center, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#StepLeg", this ); }
+
+                var $t;
+                var leg = this._legs[i];
+                var legPhase = ($t = this._phase + leg.PhaseOffset + (settings.PairStagger * leg.PairIndex), $t - Math.floor($t / 1.0) * 1.0);
+                var isInWindow = legPhase < this._swingShare;
+                var mask = Sandbox.Monster.PrototypeGait.PairMask(leg);
+                var isBlocked = !this._isSwinging[i] && (isScrambling ? (swingingPairs.v !== 0) : ((swingingPairs.v & mask) !== 0));
+                var isForced = isStepping && !isInWindow && !this._isSwinging[i] && (this._isTransfer[i] || (this._hasAnchor[i] && this.IsLeftBehind(settings, i)));
+
+                if (isStepping && !this._isSwinging[i] && (isInWindow || isForced) && !isBlocked) {
+                    if (this.TryStartSwing(settings, i, isForced)) {
+                        swingingPairs.v = swingingPairs.v | mask;
+                    }
+                } else if (!isInWindow && this._isSwinging[i] && (this._forcedLeft[i] <= 0.0)) {
+                    this.Land(i);
+                }
+
+                var t = this._isSwinging[i] ? Math.max(0, Math.min(1, legPhase / UnityEngine.Mathf.Max(this._swingShare, 0.001))) : 0.0;
+                if (this._forcedLeft[i] > 0.0) {
+                    this._forcedLeft[i] -= dt;
+                    t = Math.max(0, Math.min(1, 1.0 - (this._forcedLeft[i] / UnityEngine.Mathf.Max(this._forcedTotal[i], 0.01))));
+                    if ((this._forcedLeft[i] <= 0.0) && this._isSwinging[i]) {
+                        this.Land(i);
+                    }
+                }
+
+                this._swing[i] = t;
+                this._target[i] = this._isSwinging[i] ? this.SwingTarget(settings, i, t) : this.StanceTarget(settings, i, sag, tilt, center);
+            },
+            /*Sandbox.Monster.PrototypeGait.StepLeg end.*/
+
+            /*Sandbox.Monster.PrototypeGait.IsLeftBehind start.*/
+            IsLeftBehind: function (settings, i) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#IsLeftBehind", this ); }
+
+                var range = this.WorkingRange(settings, this._legs[i]);
+                return Math.abs(this.Drift(i)) > (settings.OutOfTurnStretch * range);
+            },
+            /*Sandbox.Monster.PrototypeGait.IsLeftBehind end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Drift start.*/
+            Drift: function (i) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Drift", this ); }
+
+                var leg = this._legs[i];
+                return this._anchor[i].$clone().sub( leg.HipWorld ).dot( this._sensor.Tangent ) - this.PlantAlong(leg);
+            },
+            /*Sandbox.Monster.PrototypeGait.Drift end.*/
+
+            /*Sandbox.Monster.PrototypeGait.PlantAlong start.*/
+            PlantAlong: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#PlantAlong", this ); }
+
+                return leg.RestOffset.x * Sandbox.Monster.PrototypeGait.PlantNarrowing;
+            },
+            /*Sandbox.Monster.PrototypeGait.PlantAlong end.*/
+
+            /*Sandbox.Monster.PrototypeGait.TryStartSwing start.*/
+            /**
+             * The reference's swing start: refused while the landing's surface lies further below the hip than
+             the leg reaches (the leg stays planted); otherwise the claw lifts off from where it actually is, and an
+             out-of-turn step gets one swing's time on its own timer.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   i           
+             * @param   {boolean}                                  isForced
+             * @return  {boolean}
+             */
+            TryStartSwing: function (settings, i, isForced) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#TryStartSwing", this ); }
+
+                var leg = this._legs[i];
+                var standing = this._footNormal[i].$clone();
+                var _discard1 = { };
+                var landing = this.PlantPoint(settings, i, this._lead, true, _discard1);
+                if (leg.HipWorld.$clone().sub( landing ).dot( this._footNormal[i] ) > (leg.MaxReach * settings.SwingReachLimit)) {
+                    this._footNormal[i] = standing.$clone();
+                    return false;
+                }
+
+                this._isSwinging[i] = true;
+                this._liftoff[i] = leg.ClawWorld.$clone();
+                this._liftoffNormal[i] = standing.$clone();
+                var forced = isForced ? (this._swingShare / UnityEngine.Mathf.Max(settings.CadenceFloor, this._frequency)) : 0.0;
+                this._forcedLeft[i] = forced;
+                this._forcedTotal[i] = forced;
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeGait.TryStartSwing end.*/
+
+            /*Sandbox.Monster.PrototypeGait.Land start.*/
+            Land: function (i) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#Land", this ); }
+
+                this._isSwinging[i] = false;
+                this._isTransfer[i] = false;
+                this._forcedLeft[i] = 0.0;
+                this._hasAnchor[i] = this._isLandingOnGround[i];
+                if (this._hasAnchor[i]) {
+                    this._anchor[i] = this._landing[i].$clone();
+                }
+            },
+            /*Sandbox.Monster.PrototypeGait.Land end.*/
+
+            /*Sandbox.Monster.PrototypeGait.SwingTarget start.*/
+            SwingTarget: function (settings, i, t) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#SwingTarget", this ); }
+
+                this._landing[i] = this.PlantPoint(settings, i, this._lead, true, Bridge.ref(this._isLandingOnGround, i));
+                var normal = this._footNormal[i].$clone().add( this._liftoffNormal[i] );
+                normal = (normal.lengthSq() > 1E-06) ? normal.clone().normalize().$clone() : this._sensor.Normal.$clone();
+                var u = Math.max(0, Math.min(1, t / Sandbox.Monster.PrototypeGait.SwingTouchdown));
+                var lift = Sandbox.Monster.PrototypeRig.Smooth(u / Sandbox.Monster.PrototypeGait.LiftEdge) * (1.0 - Sandbox.Monster.PrototypeRig.Smooth((u - 1.0 + Sandbox.Monster.PrototypeGait.LiftEdge) / Sandbox.Monster.PrototypeGait.LiftEdge));
+                return new pc.Vec2().lerp( this._liftoff[i], this._landing[i], Sandbox.Monster.PrototypeRig.Smooth(t) ).add( (normal.$clone().scale( (this._stepHeight * this._legs[i].LiftScale * lift) )) );
+            },
+            /*Sandbox.Monster.PrototypeGait.SwingTarget end.*/
+
+            /*Sandbox.Monster.PrototypeGait.StanceTarget start.*/
+            /**
+             * A planted claw's target, the reference's: its anchor, moved along the normal by the body's height error
+             (so the leg keeps its bend while the suspension works), pressed into the ground (no deeper than it already
+             sits over its anchor allows) and moved by the tilt error times its distance across the body (the claws on
+             the side to be raised reach down). A claw that holds no anchor (stepping over to a new surface, or nothing
+             in reach) is tucked at its rest spot.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   i           
+             * @param   {number}                                   sag         
+             * @param   {number}                                   tilt        
+             * @param   {UnityEngine.Vector2}                      center
+             * @return  {UnityEngine.Vector2}
+             */
+            StanceTarget: function (settings, i, sag, tilt, center) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#StanceTarget", this ); }
+
+                if (this._isTransfer[i] || !this.HoldAnchor(settings, i)) {
+                    return this.RestTarget(i);
+                }
+
+                var anchor = this._anchor[i].$clone();
+                var normal = this._footNormal[i].$clone();
+                var stance = this._sensor.StanceNormal.$clone();
+                var height = this._legs[i].ClawWorld.$clone().sub( anchor ).dot( normal );
+                var press = UnityEngine.Mathf.Min(height * Sandbox.Monster.PrototypeGait.PressFollow, -settings.Press * Math.max(0, Math.min(1, normal.dot( stance ))));
+                var across = new pc.Vec2( stance.y, -stance.x );
+                var lean = -tilt * anchor.$clone().sub( center ).dot( across ) * settings.TiltCompensation;
+                return anchor.$clone().add( (normal.$clone().scale( (sag + press + lean) )) );
+            },
+            /*Sandbox.Monster.PrototypeGait.StanceTarget end.*/
+
+            /*Sandbox.Monster.PrototypeGait.HoldAnchor start.*/
+            /**
+             * The reference's hold: an anchor the leg still reaches (within the re-plant trigger of its reach) is kept,
+             as long as there is still something under it. Otherwise the claw is re-planted at once, half a lead ahead; a
+             plant with no ground, or one whose surface lies deeper below the hip than the leg reaches, leaves it
+             unplanted. Letting go and taking hold again use two depths (0.97 and 0.95 of the reach) so a claw at the edge
+             of its reach does not chatter.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   i
+             * @return  {boolean}
+             */
+            HoldAnchor: function (settings, i) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#HoldAnchor", this ); }
+
+                var leg = this._legs[i];
+                var hip = leg.HipWorld.$clone();
+                var isInReach = (this._anchor[i].$clone().sub( hip )).lengthSq() <= Sandbox.Monster.PrototypeGait.Square(leg.GateReach * settings.ReplantTrigger);
+                if (this._hasAnchor[i] && isInReach && this.HasFooting(i)) {
+                    return true;
+                }
+
+                var lead = this._hasAnchor[i] ? (this._lead * Sandbox.Monster.PrototypeGait.ReplantLeadShare) : 0.0;
+                var isOnGround = { };
+                var plant = this.PlantPoint(settings, i, lead, false, isOnGround);
+                var depth = this._hasAnchor[i] ? settings.UnreachEnter : settings.UnreachExit;
+                if (!isOnGround.v || (hip.$clone().sub( plant ).dot( this._footNormal[i] ) > (leg.MaxReach * depth))) {
+                    this._hasAnchor[i] = false;
+                    return false;
+                }
+
+                this._anchor[i] = plant.$clone();
+                this._hasAnchor[i] = true;
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeGait.HoldAnchor end.*/
+
+            /*Sandbox.Monster.PrototypeGait.HasFooting start.*/
+            HasFooting: function (i) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#HasFooting", this ); }
+
+                var normal = this._footNormal[i].$clone();
+                var _discard2 = { v : new UnityEngine.RaycastHit2D() };
+                return this._sensor.Cast(this._anchor[i].$clone().add( (normal.$clone().scale( Sandbox.Monster.PrototypeGait.FootingProbe )) ), normal.$clone().scale( -1 ), 0.4, _discard2);
+            },
+            /*Sandbox.Monster.PrototypeGait.HasFooting end.*/
+
+            /*Sandbox.Monster.PrototypeGait.FindCrossing start.*/
+            FindCrossing: function (settings) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#FindCrossing", this ); }
+
+                var hasFirst = false;
+                var first = pc.Vec2.ZERO.clone();
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if (this._isSwinging[i]) {
+                        if (this._liftoffNormal[i].dot( this._footNormal[i] ) < settings.SurfaceDot) {
+                            return true;
+                        }
+                        continue;
+                    }
+                    if (!this._hasAnchor[i]) {
+                        continue;
+                    }
+
+                    if (hasFirst && (first.dot( this._footNormal[i] ) < settings.SurfaceDot)) {
+                        return true;
+                    }
+                    if (!hasFirst) {
+                        first = this._footNormal[i].$clone();
+                        hasFirst = true;
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeGait.FindCrossing end.*/
+
+            /*Sandbox.Monster.PrototypeGait.StartTransfer start.*/
+            /**
+             * With claws on two surfaces, the standing claw furthest behind the walk and stretched past the transfer share
+             of its reach lets go and steps over: it bears no stance until it lands, and steps on its next chance, out of
+             turn if need be. One at a time. O(legs²).
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {Array.<boolean>}                          taken
+             * @return  {void}
+             */
+            StartTransfer: function (settings, taken) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#StartTransfer", this ); }
+
+                if (this.AnyTransferring()) {
+                    return;
+                }
+
+                var motion = this._sensor.Tangent.$clone().scale( this._sensor.MoveSign );
+                var chosen = -1;
+                var furthest = 0.0;
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if (taken[i] || !this.IsStanding(i) || !this._legs[i].IsIntact || !this.HasUnlikeNeighbour(settings, i)) {
+                        continue;
+                    }
+
+                    var reach = this._anchor[i].$clone().sub( this._legs[i].HipWorld );
+                    var behind = -reach.dot( motion );
+                    if ((reach.length() < settings.TransferStretch * this._legs[i].GateReach) || (behind <= furthest)) {
+                        continue;
+                    }
+
+                    chosen = i;
+                    furthest = behind;
+                }
+
+                if (chosen < 0) {
+                    return;
+                }
+                this._isTransfer[chosen] = true;
+                this._hasAnchor[chosen] = false;
+            },
+            /*Sandbox.Monster.PrototypeGait.StartTransfer end.*/
+
+            /*Sandbox.Monster.PrototypeGait.HasUnlikeNeighbour start.*/
+            HasUnlikeNeighbour: function (settings, leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#HasUnlikeNeighbour", this ); }
+
+                for (var i = 0; i < this._legs.length; i = (i + 1) | 0) {
+                    if ((i !== leg) && this.IsStanding(i) && (this._footNormal[leg].dot( this._footNormal[i] ) < settings.SurfaceDot)) {
+                        return true;
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeGait.HasUnlikeNeighbour end.*/
+
+            /*Sandbox.Monster.PrototypeGait.AnyTransferring start.*/
+            AnyTransferring: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#AnyTransferring", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this._isTransfer);
+                try {
+                    while ($t.moveNext()) {
+                        var transfer = $t.Current;
+                        if (transfer) {
+                            return true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeGait.AnyTransferring end.*/
+
+            /*Sandbox.Monster.PrototypeGait.PlantPoint start.*/
+            /**
+             * The reference's plant point. The claw's plant spot along the surface plus <b /> is
+             bounded first: the lead to the leg's working range, the whole offset to the hip span of it, and then to the
+             horizontal the leg reaches at its hip's height (no closer to the hip than the plant spot itself), so a
+             landing never asks for a straightened leg. With <b />, a leg stepping toward the walk
+             (or over to a new surface, or while the feet cross between two) first looks for a surface ahead to grab.
+             Then a ray down the surface normal from the hip's level; with none found the point is laid at the hip's
+             depth and <b /> is false. A plant whose line from the hip is blocked lands on what
+             blocks it. Sets the leg's foot normal.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings      
+             * @param   {number}                                   i             
+             * @param   {number}                                   lead          
+             * @param   {boolean}                                  canGrab       
+             * @param   {System.Boolean}                           isOnGround
+             * @return  {UnityEngine.Vector2}
+             */
+            PlantPoint: function (settings, i, lead, canGrab, isOnGround) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#PlantPoint", this ); }
+
+                isOnGround.v = true;
+                var leg = this._legs[i];
+                var normal = this._sensor.Normal.$clone();
+                var tangent = this._sensor.Tangent.$clone();
+                var hip = leg.HipWorld.$clone();
+                var range = this.WorkingRange(settings, leg);
+                var along = this.PlantAlong(leg);
+                var span = range * settings.HipSpan;
+                var offset = Math.max(-span, Math.min(along + Math.max(-range, Math.min(lead, range)), span));
+                var hipHeight = UnityEngine.Mathf.Max(Sandbox.Monster.PrototypeGait.MinHipHeight, hip.$clone().sub( this._sensor.SurfacePoint ).dot( normal ));
+                var reach = leg.MaxReach * settings.PlantReach;
+                var horizontal = Math.sqrt(UnityEngine.Mathf.Max(0.0, (reach * reach) - (hipHeight * hipHeight)));
+                offset = Math.max(UnityEngine.Mathf.Min(along, -horizontal), Math.min(offset, UnityEngine.Mathf.Max(along, horizontal)));
+
+                var isHeadingOn = (offset * this._sensor.MoveSign) > 0.0;
+                var grabbed = { v : new UnityEngine.Vector2() };
+                if (canGrab && (this._isTransfer[i] || this.IsCrossing || isHeadingOn) && this.TryGrab(settings, i, grabbed)) {
+                    return grabbed.v.$clone();
+                }
+
+                var origin = hip.$clone().add( (tangent.$clone().scale( offset )) );
+                var plant = new UnityEngine.Vector2();
+                var hit = { v : new UnityEngine.RaycastHit2D() };
+                if (this._sensor.Cast(origin, normal.$clone().scale( -1 ), range + hipHeight, hit)) {
+                    this._footNormal[i] = hit.v.normal.$clone();
+                    plant = hit.v.point.$clone();
+                } else {
+                    this._footNormal[i] = normal.$clone();
+                    isOnGround.v = false;
+                    plant = origin.$clone().sub( (normal.$clone().scale( hipHeight )) );
+                }
+
+                var line = plant.$clone().sub( hip );
+                var length = line.length();
+                var blocked = { v : new UnityEngine.RaycastHit2D() };
+                if ((length > 0.0001) && this._sensor.Cast(hip, line.$clone().scale( 1.0 / ( length ) ), length * Sandbox.Monster.PrototypeGait.BlockedShare, blocked)) {
+                    plant = this.PlantOn(settings, i, blocked.v);
+                }
+                return plant.$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.PlantPoint end.*/
+
+            /*Sandbox.Monster.PrototypeGait.TryGrab start.*/
+            /**
+             * A surface ahead of the hip, along the claws' surface toward the walk, unlike the one they stand on
+             and near enough to reach: the claw is planted on it.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   i           
+             * @param   {UnityEngine.Vector2}                      plant
+             * @return  {boolean}
+             */
+            TryGrab: function (settings, i, plant) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#TryGrab", this ); }
+
+                plant.v = Bridge.getDefaultValue(UnityEngine.Vector2);
+                var leg = this._legs[i];
+                var stance = this._sensor.FootNormal.$clone();
+                var ahead = new pc.Vec2( stance.y, -stance.x );
+                if (ahead.dot( this._sensor.Tangent.$clone().scale( this._sensor.MoveSign ) ) < 0.0) {
+                    ahead = ahead.$clone().scale( -1 );
+                }
+
+                var hip = leg.HipWorld.$clone();
+                var reach = leg.GateReach;
+                var hit = { v : new UnityEngine.RaycastHit2D() };
+                if (!this._sensor.Cast(hip, ahead, reach * settings.GrabLook, hit)) {
+                    return false;
+                }
+                if (hit.v.normal.dot( stance ) >= settings.SurfaceDot) {
+                    return false;
+                }
+                if (Math.abs(hip.$clone().sub( hit.v.point ).dot( hit.v.normal )) > reach * settings.GrabReach) {
+                    return false;
+                }
+
+                plant.v = this.PlantOn(settings, i, hit.v);
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeGait.TryGrab end.*/
+
+            /*Sandbox.Monster.PrototypeGait.PlantOn start.*/
+            /**
+             * A claw put on the surface <b />: along that surface, away from the one the claws stand on
+             (up a wall from the floor), as far as the grab reach allows at the hip's distance from it and no higher
+             above the hip, along the body's up, than the climb share of the reach, then a ray onto it. Sets the leg's
+             foot normal.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeGait
+             * @memberof Sandbox.Monster.PrototypeGait
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings    
+             * @param   {number}                                   i           
+             * @param   {UnityEngine.RaycastHit2D}                 met
+             * @return  {UnityEngine.Vector2}
+             */
+            PlantOn: function (settings, i, met) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGait#PlantOn", this ); }
+
+                var leg = this._legs[i];
+                var face = met.normal.$clone();
+                var along = new pc.Vec2( -face.y, face.x );
+                var away = (this._sensor.Tangent.$clone().scale( this._sensor.MoveSign )).add( this._sensor.FootNormal );
+                if (along.dot( away ) < 0.0) {
+                    along = along.$clone().scale( -1 );
+                }
+
+                var hip = leg.HipWorld.$clone();
+                var reach = leg.GateReach;
+                var distance = hip.$clone().sub( met.point ).dot( face );
+                var grab = reach * settings.GrabReach;
+                var span = Math.sqrt(UnityEngine.Mathf.Max(0.0, (grab * grab) - (distance * distance)));
+                // Measured along the body's own up, as the reference's is: a body pitching onto a wall lets its first claws
+                // climb higher up it.
+                var rise = along.dot( this._sensor.Up() );
+                if (rise > 0.0) {
+                    span = UnityEngine.Mathf.Min(span, reach * settings.ClawRise / rise);
+                }
+                var hit = { v : new UnityEngine.RaycastHit2D() };
+
+                if (this._sensor.Cast(hip.$clone().add( (along.$clone().scale( span )) ), face.$clone().scale( -1 ), reach, hit)) {
+                    this._footNormal[i] = hit.v.normal.$clone();
+                    return hit.v.point.$clone();
+                }
+
+                this._footNormal[i] = face.$clone();
+                return met.point.$clone();
+            },
+            /*Sandbox.Monster.PrototypeGait.PlantOn end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeGait end.*/
+
+    /*Sandbox.Monster.PrototypeGaitSettings start.*/
+    /**
+     * The six-leg gait and the leg drive. The step rhythm (duty, cadence, stride, pair stagger), the stance target
+     (sag, press, tilt) and the servo gain and speed ceiling are the reference's <pre><code>SpiderLocomotion</code></pre> and Prototype
+     prefab's; the body is the reference's length, so its lengths carry over 1:1. The outer legs are driven by
+     velocity (see {@link }); their give is the reference motors' angular acceleration
+     ceiling, torque over the inertia each joint moves.
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeGaitSettings
+     */
+    Bridge.define("Sandbox.Monster.PrototypeGaitSettings", {
+        statics: {
+            fields: {
+                HipAcceleration: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#init", this ); }
+
+                    this.HipAcceleration = 48400.0;
+                }
+            }
+        },
+        fields: {
+            stepHeight: 0,
+            press: 0,
+            maxLegSag: 0,
+            tiltCompensation: 0,
+            minStride: 0,
+            regroomDrift: 0,
+            outOfTurnStretch: 0,
+            speedFollow: 0,
+            scrambleSpread: 0,
+            roughFollow: 0,
+            roughStride: 0,
+            roughLift: 0,
+            plantReach: 0,
+            hipSpan: 0,
+            swingReachLimit: 0,
+            unreachEnter: 0,
+            unreachExit: 0,
+            speedHeadroom: 0,
+            cadenceFloor: 0,
+            maxCadence: 0,
+            pairStagger: 0,
+            surfaceDot: 0,
+            grabLook: 0,
+            grabReach: 0,
+            clawRise: 0,
+            transferStretch: 0,
+            crossingSwingScale: 0,
+            replantTrigger: 0,
+            legGain: 0,
+            legMaxSpeed: 0,
+            swingBoost: 0,
+            swingBoostAtRest: 0,
+            legAcceleration: null,
+            postureGain: 0,
+            postureMaxSpeed: 0,
+            armMaxSpeed: 0,
+            armBrakeAcceleration: 0,
+            armDeadzone: 0,
+            seatTorquePerKilogram: 0,
+            neckTorquePerKilogram: 0,
+            armTorquePerKilogram: 0,
+            tailSlideGain: 0,
+            tailSlideMaxSpeed: 0,
+            tailSlideDeadzone: 0,
+            tailSlideAcceleration: 0
+        },
+        props: {
+            StepHeight: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#StepHeight#get", this ); }
+
+                    return this.stepHeight;
+                }
+            },
+            Press: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#Press#get", this ); }
+
+                    return this.press;
+                }
+            },
+            MaxLegSag: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#MaxLegSag#get", this ); }
+
+                    return this.maxLegSag;
+                }
+            },
+            TiltCompensation: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#TiltCompensation#get", this ); }
+
+                    return this.tiltCompensation;
+                }
+            },
+            SpeedHeadroom: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SpeedHeadroom#get", this ); }
+
+                    return this.speedHeadroom;
+                }
+            },
+            SwingBoostAtRest: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SwingBoostAtRest#get", this ); }
+
+                    return this.swingBoostAtRest;
+                }
+            },
+            MinStride: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#MinStride#get", this ); }
+
+                    return this.minStride;
+                }
+            },
+            RegroomDrift: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#RegroomDrift#get", this ); }
+
+                    return this.regroomDrift;
+                }
+            },
+            OutOfTurnStretch: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#OutOfTurnStretch#get", this ); }
+
+                    return this.outOfTurnStretch;
+                }
+            },
+            SpeedFollow: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SpeedFollow#get", this ); }
+
+                    return this.speedFollow;
+                }
+            },
+            ScrambleSpread: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ScrambleSpread#get", this ); }
+
+                    return this.scrambleSpread;
+                }
+            },
+            RoughFollow: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#RoughFollow#get", this ); }
+
+                    return this.roughFollow;
+                }
+            },
+            RoughStride: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#RoughStride#get", this ); }
+
+                    return this.roughStride;
+                }
+            },
+            RoughLift: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#RoughLift#get", this ); }
+
+                    return this.roughLift;
+                }
+            },
+            PlantReach: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#PlantReach#get", this ); }
+
+                    return this.plantReach;
+                }
+            },
+            HipSpan: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#HipSpan#get", this ); }
+
+                    return this.hipSpan;
+                }
+            },
+            SwingReachLimit: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SwingReachLimit#get", this ); }
+
+                    return this.swingReachLimit;
+                }
+            },
+            UnreachEnter: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#UnreachEnter#get", this ); }
+
+                    return this.unreachEnter;
+                }
+            },
+            UnreachExit: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#UnreachExit#get", this ); }
+
+                    return this.unreachExit;
+                }
+            },
+            CadenceFloor: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#CadenceFloor#get", this ); }
+
+                    return this.cadenceFloor;
+                }
+            },
+            MaxCadence: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#MaxCadence#get", this ); }
+
+                    return this.maxCadence;
+                }
+            },
+            PairStagger: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#PairStagger#get", this ); }
+
+                    return this.pairStagger;
+                }
+            },
+            SurfaceDot: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SurfaceDot#get", this ); }
+
+                    return this.surfaceDot;
+                }
+            },
+            GrabLook: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#GrabLook#get", this ); }
+
+                    return this.grabLook;
+                }
+            },
+            GrabReach: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#GrabReach#get", this ); }
+
+                    return this.grabReach;
+                }
+            },
+            ClawRise: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ClawRise#get", this ); }
+
+                    return this.clawRise;
+                }
+            },
+            TransferStretch: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#TransferStretch#get", this ); }
+
+                    return this.transferStretch;
+                }
+            },
+            CrossingSwingScale: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#CrossingSwingScale#get", this ); }
+
+                    return this.crossingSwingScale;
+                }
+            },
+            ReplantTrigger: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ReplantTrigger#get", this ); }
+
+                    return this.replantTrigger;
+                }
+            },
+            LegGain: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#LegGain#get", this ); }
+
+                    return this.legGain;
+                }
+            },
+            LegMaxSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#LegMaxSpeed#get", this ); }
+
+                    return this.legMaxSpeed;
+                }
+            },
+            SwingBoost: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SwingBoost#get", this ); }
+
+                    return this.swingBoost;
+                }
+            },
+            PostureGain: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#PostureGain#get", this ); }
+
+                    return this.postureGain;
+                }
+            },
+            PostureMaxSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#PostureMaxSpeed#get", this ); }
+
+                    return this.postureMaxSpeed;
+                }
+            },
+            ArmMaxSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ArmMaxSpeed#get", this ); }
+
+                    return this.armMaxSpeed;
+                }
+            },
+            ArmBrakeAcceleration: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ArmBrakeAcceleration#get", this ); }
+
+                    return this.armBrakeAcceleration;
+                }
+            },
+            ArmDeadzone: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ArmDeadzone#get", this ); }
+
+                    return this.armDeadzone;
+                }
+            },
+            SeatTorquePerKilogram: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#SeatTorquePerKilogram#get", this ); }
+
+                    return this.seatTorquePerKilogram;
+                }
+            },
+            NeckTorquePerKilogram: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#NeckTorquePerKilogram#get", this ); }
+
+                    return this.neckTorquePerKilogram;
+                }
+            },
+            ArmTorquePerKilogram: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#ArmTorquePerKilogram#get", this ); }
+
+                    return this.armTorquePerKilogram;
+                }
+            },
+            TailSlideGain: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#TailSlideGain#get", this ); }
+
+                    return this.tailSlideGain;
+                }
+            },
+            TailSlideMaxSpeed: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#TailSlideMaxSpeed#get", this ); }
+
+                    return this.tailSlideMaxSpeed;
+                }
+            },
+            TailSlideDeadzone: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#TailSlideDeadzone#get", this ); }
+
+                    return this.tailSlideDeadzone;
+                }
+            },
+            TailSlideAcceleration: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#TailSlideAcceleration#get", this ); }
+
+                    return this.tailSlideAcceleration;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#init", this ); }
+
+                this.stepHeight = 0.6;
+                this.press = 0.15;
+                this.maxLegSag = 0.35;
+                this.tiltCompensation = 0.8;
+                this.minStride = 0.15;
+                this.regroomDrift = 0.3;
+                this.outOfTurnStretch = 1.2;
+                this.speedFollow = 6.0;
+                this.scrambleSpread = 0.25;
+                this.roughFollow = 4.0;
+                this.roughStride = 0.3;
+                this.roughLift = 1.8;
+                this.plantReach = 0.9;
+                this.hipSpan = 1.5;
+                this.swingReachLimit = 1.0;
+                this.unreachEnter = 0.97;
+                this.unreachExit = 0.95;
+                this.speedHeadroom = 1.6;
+                this.cadenceFloor = 0.7;
+                this.maxCadence = 3.5;
+                this.pairStagger = 0.1;
+                this.surfaceDot = 0.7;
+                this.grabLook = 1.25;
+                this.grabReach = 0.8;
+                this.clawRise = 0.9;
+                this.transferStretch = 0.82;
+                this.crossingSwingScale = 1.5;
+                this.replantTrigger = 1.05;
+                this.legGain = 30.0;
+                this.legMaxSpeed = 600.0;
+                this.swingBoost = 3.0;
+                this.swingBoostAtRest = 0.5;
+                this.legAcceleration = System.Array.init([
+                    Sandbox.Monster.PrototypeGaitSettings.HipAcceleration, 
+                    31300.0, 
+                    51100.0, 
+                    50700.0, 
+                    31300.0
+                ], System.Single);
+                this.postureGain = 20.0;
+                this.postureMaxSpeed = 600.0;
+                this.armMaxSpeed = 200.0;
+                this.armBrakeAcceleration = 90.0;
+                this.armDeadzone = 2.0;
+                this.seatTorquePerKilogram = 27.8;
+                this.neckTorquePerKilogram = 3333.0;
+                this.armTorquePerKilogram = 50.0;
+                this.tailSlideGain = 12.0;
+                this.tailSlideMaxSpeed = 6.0;
+                this.tailSlideDeadzone = 0.01;
+                this.tailSlideAcceleration = 50.0;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeGaitSettings.LegAcceleration start.*/
+            /**
+             * The acceleration ceiling of an outer leg's joint <b /> (0 at the hip),
+             degrees/s²; the last entry serves any joint past the list, and a list emptied in the Inspector falls back
+             to the hip's authored ceiling rather than throwing every step.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGaitSettings
+             * @memberof Sandbox.Monster.PrototypeGaitSettings
+             * @param   {number}    joint
+             * @return  {number}
+             */
+            LegAcceleration: function (joint) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGaitSettings#LegAcceleration", this ); }
+
+                if (this.legAcceleration.length === 0) {
+                    return Sandbox.Monster.PrototypeGaitSettings.HipAcceleration;
+                }
+                return UnityEngine.Mathf.Max(0.0, this.legAcceleration[UnityEngine.Mathf.Min(joint, ((this.legAcceleration.length - 1) | 0))]);
+            },
+            /*Sandbox.Monster.PrototypeGaitSettings.LegAcceleration end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeGaitSettings end.*/
+
+    /*Sandbox.Monster.PrototypeGroundSensor start.*/
+    /**
+     * What The Prototype stands on, and which way is up for it, the reference's <pre><code>SpiderLocomotion</code></pre> sensing:
+ 
+     Also casts the single rays the gait and the suspension need, through the same ground mask. No allocation.
+     <p>Luna port: the source's <pre><code>ContactFilter2D</code></pre> ray becomes a layer-mask <pre><code>Physics2D.RaycastNonAlloc</code></pre> (64-entry
+     buffer) that skips triggers, as the filter did, besides the rig's own colliders; it also skips any other
+     monster's piece, which a ghost ({@link }, {@link }) may have moved onto
+     the Debris layer the mask includes. <pre><code>Vector2.SignedAngle</code></pre> goes through {@link }.</p>
+     *
+     * @class Sandbox.Monster.PrototypeGroundSensor
+     */
+    Bridge.define("Sandbox.Monster.PrototypeGroundSensor", {
+        statics: {
+            fields: {
+                WallRows: 0,
+                s_hits: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#init", this ); }
+
+                    this.WallRows = 3;
+                    this.s_hits = System.Array.init(64, function (){
+                        return new UnityEngine.RaycastHit2D();
+                    }, UnityEngine.RaycastHit2D);
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeGroundSensor.TurnToward:static start.*/
+                TurnToward: function (settings, current, target, raw, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#TurnToward", this ); }
+
+                    target.v = new pc.Vec2().lerp( target.v, raw, Math.max(0, Math.min(1, settings.NormalFollow * dt)) ).clone().normalize().$clone();
+                    if (target.v.lengthSq() < 1E-06) {
+                        target.v = raw.$clone();
+                    }
+                    var turn = Sandbox.Monster.MonsterGeometry.SignedAngle(current, target.v);
+                    var step = Math.max(-settings.NormalTurnSpeed * dt, Math.min(turn, settings.NormalTurnSpeed * dt));
+                    return Sandbox.Monster.PrototypeRig.Rotate(current, step).clone().normalize().$clone();
+                },
+                /*Sandbox.Monster.PrototypeGroundSensor.TurnToward:static end.*/
+
+
+            }
+        },
+        fields: {
+            _rig: null,
+            _core: null,
+            _mask: 0,
+            _normalTarget: null,
+            _stanceTarget: null,
+            _surfacePoint: null,
+            _unsupportedSeconds: 0,
+            _moveSign: 0,
+            _recentSpeed: 0,
+            /**
+             * The filtered surface normal under and ahead of the body: the plant rays are cast against it.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function Normal
+             * @type UnityEngine.Vector2
+             */
+            Normal: null,
+            /**
+             * The filtered mean normal of the planted claws: the suspension pushes along it and the body walks
+             across it.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function StanceNormal
+             * @type UnityEngine.Vector2
+             */
+            StanceNormal: null,
+            /**
+             * The planted claws' mean normal this step, unfiltered (the surface normal with none planted): a
+             surface whose normal differs from it is a new one to grab.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function FootNormal
+             * @type UnityEngine.Vector2
+             */
+            FootNormal: null,
+            /**
+             * The body's up axis is turned toward this: the stance normal, weighted, plus the surface normal.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function AlignNormal
+             * @type UnityEngine.Vector2
+             */
+            AlignNormal: null,
+            /**
+             * Along the surface, toward the rig's forward (its facing).
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function Tangent
+             * @type UnityEngine.Vector2
+             */
+            Tangent: null,
+            /**
+             * 0 with no ground within reach, 1 with the body at or below ride height, linear in between.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function Support
+             * @type number
+             */
+            Support: 0,
+            /**
+             * Any probe touched ground this step.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function HasGround
+             * @type boolean
+             */
+            HasGround: false,
+            /**
+             * Lowest station height over the surface along its normal, units; +infinity without ground.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function Clearance
+             * @type number
+             */
+            Clearance: 0,
+            /**
+             * How far the stations' mean height stands over the lowest, units; 0 with fewer than two stations on
+             ground. The gait reads it as how rough the ground is (the reference's <pre><code>heightSpread</code></pre>).
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function HeightSpread
+             * @type number
+             */
+            HeightSpread: 0
+        },
+        props: {
+            /**
+             * The mean point the stations last found ground at: the surface the hips' heights are measured from.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function SurfacePoint
+             * @type UnityEngine.Vector2
+             */
+            SurfacePoint: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#SurfacePoint#get", this ); }
+
+                    return this._surfacePoint.$clone();
+                }
+            },
+            /**
+             * +1 walking (or last walking) toward the facing, -1 away from it, 0 before the first walk since the
+             spawn, as the reference's starts: a rig that has not walked has no way ahead, so a claw stepping under it
+             reaches for no wall. Starting at +1, a fresh rig thrown or shoved toward its facing at a wall grabbed it
+             and hung half up it (Play Mode, 2026-11-25); the reference's stepped back and stood. A turn keeps it.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function MoveSign
+             * @type number
+             */
+            MoveSign: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#MoveSign#get", this ); }
+
+                    return this._moveSign;
+                }
+            },
+            /**
+             * The layers the probes and the claws stand on.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @function Mask
+             * @type number
+             */
+            Mask: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Mask#get", this ); }
+
+                    return this._mask;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#init", this ); }
+
+                this._normalTarget = new UnityEngine.Vector2();
+                this._stanceTarget = new UnityEngine.Vector2();
+                this._surfacePoint = new UnityEngine.Vector2();
+                this.Normal = new UnityEngine.Vector2();
+                this.StanceNormal = new UnityEngine.Vector2();
+                this.FootNormal = new UnityEngine.Vector2();
+                this.AlignNormal = new UnityEngine.Vector2();
+                this.Tangent = new UnityEngine.Vector2();
+                this._normalTarget = pc.Vec2.UP.clone();
+                this._stanceTarget = pc.Vec2.UP.clone();
+                this.Normal = pc.Vec2.UP.clone();
+                this.StanceNormal = pc.Vec2.UP.clone();
+                this.FootNormal = pc.Vec2.UP.clone();
+                this.AlignNormal = pc.Vec2.UP.clone();
+                this.Tangent = pc.Vec2.RIGHT.clone();
+                this.Clearance = Number.POSITIVE_INFINITY;
+            },
+            ctor: function (rig, core, groundMask) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#ctor", this ); }
+
+                this.$initialize();
+                this._rig = rig;
+                this._core = core;
+                this._mask = groundMask.value;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeGroundSensor.Forget start.*/
+            Forget: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Forget", this ); }
+
+                this.Normal = pc.Vec2.UP.clone();
+                this.StanceNormal = pc.Vec2.UP.clone();
+                this.FootNormal = pc.Vec2.UP.clone();
+                this.AlignNormal = pc.Vec2.UP.clone();
+                this._normalTarget = pc.Vec2.UP.clone();
+                this._stanceTarget = pc.Vec2.UP.clone();
+                this.Support = 0.0;
+                this.HasGround = false;
+                this.Clearance = Number.POSITIVE_INFINITY;
+                this.HeightSpread = 0.0;
+                this._unsupportedSeconds = 0.0;
+                this._recentSpeed = 0.0;
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.Forget end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.ForgetWalk start.*/
+            /**
+             * A spawn: no walk is remembered ({@link } 0).
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGroundSensor
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @return  {void}
+             */
+            ForgetWalk: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#ForgetWalk", this ); }
+
+                this._moveSign = 0.0;
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.ForgetWalk end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.Sense start.*/
+            /**
+             * One step of sensing. <b /> is the walk's direction along the rig's forward (+1, -1,
+             or 0 standing); only a walk looks for a wall or a ledge.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGroundSensor
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @param   {Sandbox.Monster.PrototypeBodySettings}    settings    
+             * @param   {number}                                   moveSign    
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            Sense: function (settings, moveSign, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Sense", this ); }
+
+                var isMoving = Math.abs(moveSign) > 0.0;
+                if (isMoving) {
+                    this._moveSign = (moveSign === 0 ? 1 : Math.sign(moveSign));
+                }
+                var speed = this._core.linearVelocity.length();
+                this._recentSpeed = UnityEngine.Mathf.Max(speed, UnityEngine.Mathf.MoveTowards(this._recentSpeed, 0.0, settings.SpeedMemoryFade * dt));
+
+                var up = UnityEngine.Vector2.FromVector3(this._core.transform.TransformVector(pc.Vec3.UP.clone())).clone().normalize().$clone();
+                var motion = this.Forward().scale( this._moveSign );
+                var ride = settings.RideHeight;
+                var pointSum = { v : new UnityEngine.Vector2() };
+                var lowest = { };
+                var heightSum = { };
+                var count = { };
+                var stationSum = this.ProbeStations(settings, up, motion, pointSum, lowest, heightSum, count);
+                var lean = isMoving ? this.WallAhead(settings, up, motion).add( this.DropAhead(settings) ) : pc.Vec2.ZERO.clone();
+
+                var wasSupported = this.Support > 0.0;
+                this.HasGround = count.v > 0;
+                this.Clearance = lowest.v;
+                this.HeightSpread = (count.v > 1) ? (heightSum.v / count.v) - lowest.v : 0.0;
+                var release = ride * settings.LiftReleaseFactor;
+                this.Support = this.HasGround ? Math.max(0, Math.min(1, (release - lowest.v) / (release - ride))) : 0.0;
+                if ((this.Support > 0.0) && !wasSupported && !this.IsCatchable(settings, stationSum.clone().normalize(), up)) {
+                    this.Support = 0.0;
+                }
+
+                this._unsupportedSeconds = (this.Support > 0.0) ? 0.0 : this._unsupportedSeconds + dt;
+                if (count.v > 0) {
+                    this._surfacePoint = pointSum.v.$clone().scale( 1.0 / ( count.v ) );
+                }
+                if (this._unsupportedSeconds > settings.ForgetDelay) {
+                    this._normalTarget = pc.Vec2.UP.clone();
+                    this.Normal = pc.Vec2.UP.clone();
+                } else if (count.v > 0) {
+                    var sum = stationSum.$clone().add( lean );
+                    if (sum.lengthSq() > 1E-06) {
+                        this.Normal = Sandbox.Monster.PrototypeGroundSensor.TurnToward(settings, this.Normal, Bridge.ref(this, "_normalTarget"), sum.clone().normalize(), dt);
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.Sense end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.Settle start.*/
+            /**
+             * Follows the planted claws: <b /> is the sum of their surface normals (zero with
+             none planted). Sets the stance normal, the alignment normal and the tangent.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGroundSensor
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @param   {Sandbox.Monster.PrototypeBodySettings}    settings         
+             * @param   {UnityEngine.Vector2}                      footNormalSum    
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            Settle: function (settings, footNormalSum, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Settle", this ); }
+
+                if (footNormalSum.lengthSq() < 1E-06) {
+                    this.FootNormal = this.Normal.$clone();
+                    this.StanceNormal = this.Normal.$clone();
+                    this._stanceTarget = this.Normal.$clone();
+                    this.AlignNormal = this.Normal.$clone();
+                } else {
+                    this.FootNormal = footNormalSum.clone().normalize().$clone();
+                    this.StanceNormal = Sandbox.Monster.PrototypeGroundSensor.TurnToward(settings, this.StanceNormal, Bridge.ref(this, "_stanceTarget"), this.FootNormal, dt);
+                    this.AlignNormal = ((this.StanceNormal.$clone().scale( settings.StanceNormalWeight )).add( this.Normal )).clone().normalize().$clone();
+                }
+
+                // A fixed handedness: toward the facing on a floor, up a wall the body faces, along a ceiling back the way
+                // it came. Never flips with how the body happens to be turned (held, or rolling). The reference's flips to
+                // agree with the body's right; the two only differ while the body is turned past 90° from its surface.
+                this.Tangent = new pc.Vec2( this.StanceNormal.y, -this.StanceNormal.x ).scale( Sandbox.Monster.PrototypeRig.Mirror(this._rig) );
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.Settle end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.Cast start.*/
+            /**
+             * A ray through the ground filter, ignoring the monster's own colliders.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGroundSensor
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @param   {UnityEngine.Vector2}         origin       
+             * @param   {UnityEngine.Vector2}         direction    
+             * @param   {number}                      length       
+             * @param   {UnityEngine.RaycastHit2D}    hit
+             * @return  {boolean}
+             */
+            Cast: function (origin, direction, length, hit) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Cast", this ); }
+
+                var count = UnityEngine.Physics2D.RaycastNonAlloc(origin, direction, Sandbox.Monster.PrototypeGroundSensor.s_hits, length, this._mask);
+                var best = Number.POSITIVE_INFINITY;
+                hit.v = Bridge.getDefaultValue(UnityEngine.RaycastHit2D);
+                for (var i = 0; i < count; i = (i + 1) | 0) {
+                    var candidate = Sandbox.Monster.PrototypeGroundSensor.s_hits[i].$clone();
+                    var collider = candidate.collider;
+                    if (!UnityEngine.Object.op_Implicit(collider) || collider.isTrigger || (candidate.distance >= best) || collider.transform.IsChildOf(this._rig)) {
+                        continue;
+                    }
+                    var body = collider.attachedRigidbody;
+                    if (UnityEngine.Object.op_Implicit(body) && UnityEngine.Object.op_Implicit(body.GetComponent(Sandbox.Monster.MonsterPart))) {
+                        continue;
+                    }
+
+                    best = candidate.distance;
+                    hit.v = candidate.$clone();
+                }
+
+                return best < Number.POSITIVE_INFINITY;
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.Cast end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.Up start.*/
+            /**
+             * The body's up in the world: the core's y axis.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGroundSensor
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @return  {UnityEngine.Vector2}
+             */
+            Up: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Up", this ); }
+
+                return UnityEngine.Vector2.FromVector3(this._core.transform.TransformVector(pc.Vec3.UP.clone())).clone().normalize().$clone();
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.Up end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.Forward start.*/
+            /**
+             * The body's forward in the world: the core's x axis, which turns with it up a wall and points left
+             on a mirrored rig. (The rig root's axis stays level, so on a wall it says nothing about up or down.)
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeGroundSensor
+             * @memberof Sandbox.Monster.PrototypeGroundSensor
+             * @return  {UnityEngine.Vector2}
+             */
+            Forward: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#Forward", this ); }
+
+                return UnityEngine.Vector2.FromVector3(this._core.transform.TransformVector(pc.Vec3.RIGHT.clone())).clone().normalize().$clone();
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.Forward end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.ProbeStations start.*/
+            ProbeStations: function (settings, up, motion, pointSum, lowest, heightSum, count) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#ProbeStations", this ); }
+
+                var $t;
+                heightSum.v = 0.0;
+                var down = up.$clone().scale( -1 );
+                var seek = settings.CornerSeekAngle * UnityEngine.Mathf.Deg2Rad;
+                var seekDown = (down.$clone().scale( Math.cos(seek) )).sub( (motion.$clone().scale( Math.sin(seek) )) );
+                var length = settings.RideHeight * settings.ProbeRangeFactor;
+                var normals = pc.Vec2.ZERO.clone();
+                pointSum.v = pc.Vec2.ZERO.clone();
+                lowest.v = Number.POSITIVE_INFINITY;
+                count.v = 0;
+                $t = Bridge.getEnumerator(settings.Stations);
+                try {
+                    while ($t.moveNext()) {
+                        var station = $t.Current;
+                        var origin = UnityEngine.Vector2.FromVector3(this._core.transform.TransformPoint$1(new pc.Vec3( station, 0.0, 0.0 )));
+                        var hit = { v : new UnityEngine.RaycastHit2D() };
+                        if (!this.Cast(origin, down, length, hit) && !this.Cast(origin, seekDown, length, hit)) {
+                            continue;
+                        }
+
+                        normals = normals.$clone().add( hit.v.normal.$clone() );
+                        pointSum.v = pointSum.v.$clone().add( hit.v.point.$clone() );
+                        var height = origin.$clone().sub( hit.v.point ).dot( this.Normal );
+                        lowest.v = UnityEngine.Mathf.Min(lowest.v, height);
+                        heightSum.v += height;
+                        count.v = (count.v + 1) | 0;
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return normals.$clone();
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.ProbeStations end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.WallAhead start.*/
+            WallAhead: function (settings, up, motion) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#WallAhead", this ); }
+
+                var $t;
+                var front = 0.0;
+                $t = Bridge.getEnumerator(settings.Stations);
+                try {
+                    while ($t.moveNext()) {
+                        var station = $t.Current;
+                        front = UnityEngine.Mathf.Max(front, Math.abs(station));
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+
+                var origin = UnityEngine.Vector2.FromVector3(this._core.transform.position).add( (motion.$clone().scale( front )) );
+                var length = settings.WallProbeLength;
+                var best = Bridge.getDefaultValue(UnityEngine.RaycastHit2D);
+                var nearest = Number.POSITIVE_INFINITY;
+                for (var row = 0; row < Sandbox.Monster.PrototypeGroundSensor.WallRows; row = (row + 1) | 0) {
+                    var depth = settings.WallProbeDepth * row / (2);
+                    var hit = { v : new UnityEngine.RaycastHit2D() };
+                    if (this.Cast(origin.$clone().sub( (up.$clone().scale( depth )) ), motion, length, hit) && (hit.v.distance < nearest)) {
+                        nearest = hit.v.distance;
+                        best = hit.v.$clone();
+                    }
+                }
+
+                if (nearest === Number.POSITIVE_INFINITY) {
+                    return pc.Vec2.ZERO.clone();
+                }
+                return best.normal.$clone().scale( (settings.WallWeight * (1.0 - (nearest / length))) );
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.WallAhead end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.DropAhead start.*/
+            DropAhead: function (settings) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#DropAhead", this ); }
+
+                var $t;
+                var ride = settings.RideHeight;
+                var front = 0.0;
+                $t = Bridge.getEnumerator(settings.Stations);
+                try {
+                    while ($t.moveNext()) {
+                        var station = $t.Current;
+                        front = UnityEngine.Mathf.Max(front, Math.abs(station));
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+
+                var direction = this.Tangent.$clone().scale( this._moveSign );
+                var look = front + (ride * settings.DropLook);
+                var ahead = this._surfacePoint.$clone().add( (direction.$clone().scale( look )) );
+                var _discard1 = { v : new UnityEngine.RaycastHit2D() };
+                if (this.Cast(ahead.$clone().add( (this.Normal.$clone().scale( ride )) ), this.Normal.$clone().scale( -1 ), ride * settings.ProbeRangeFactor, _discard1)) {
+                    return pc.Vec2.ZERO.clone();
+                }
+                var face = { v : new UnityEngine.RaycastHit2D() };
+                if (!this.Cast(ahead.$clone().sub( (this.Normal.$clone().scale( (ride * settings.DropFaceDepth) )) ), direction.$clone().scale( -1 ), look, face)) {
+                    return pc.Vec2.ZERO.clone();
+                }
+
+                return face.v.normal.$clone().scale( (settings.WallWeight * settings.DropWeight) );
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.DropAhead end.*/
+
+            /*Sandbox.Monster.PrototypeGroundSensor.IsCatchable start.*/
+            IsCatchable: function (settings, normal, up) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeGroundSensor#IsCatchable", this ); }
+
+                var isSteepAtSpeed = (normal.y < settings.SteepCatchNormalY) && (this._recentSpeed > settings.WallCatchSpeed);
+                var isAgainst = normal.dot( up ) < settings.InvertedCatchDot;
+                return !isSteepAtSpeed && !isAgainst;
+            },
+            /*Sandbox.Monster.PrototypeGroundSensor.IsCatchable end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeGroundSensor end.*/
+
+    /*Sandbox.Monster.PrototypeLeg start.*/
+    /**
+     * One of The Prototype's six legs: five segments from a hip on the core to the claw at the tip of the last (GDD
+     Mechanic XIX §5.1). Sits on the first segment, so a leg cut at its hip takes this with it. The gait asks every
+     leg the same things: where its hip and its rest claw are, how far it reaches, how long a stride it allows, and
+     to put its claw on a target. How a leg does that is its kind's own, as in the reference's
+     <pre><code>SpiderLegBase</code></pre>: {@link } (the outer legs, five hinges) and
+     {@link } (the middle legs, a tilting, telescoping column).
+     Everything is measured in the rig frame ({@link }), so a mirrored rig behaves the same.
+     *
+     * @abstract
+     * @public
+     * @class Sandbox.Monster.PrototypeLeg
+     * @augments UnityEngine.MonoBehaviour
+     */
+    Bridge.define("Sandbox.Monster.PrototypeLeg", {
+        inherits: [UnityEngine.MonoBehaviour],
+        fields: {
+            segments: null,
+            footTip: null,
+            pairIndex: 0,
+            phaseOffset: 0,
+            liftScale: 0,
+            _restFootInBase: null,
+            /**
+             * Hip to claw in the authored pose, units.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function RestReach
+             * @type number
+             */
+            RestReach: 0,
+            /**
+             * The furthest the claw is asked to reach from the hip, units.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function MaxReach
+             * @type number
+             */
+            MaxReach: 0,
+            Rig: null,
+            BaseTransform: null
+        },
+        props: {
+            PairIndex: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#PairIndex#get", this ); }
+
+                    return this.pairIndex;
+                }
+            },
+            PhaseOffset: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#PhaseOffset#get", this ); }
+
+                    return this.phaseOffset;
+                }
+            },
+            LiftScale: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#LiftScale#get", this ); }
+
+                    return this.liftScale;
+                }
+            },
+            /**
+             * The reach a grab onto a new surface is planned with (the reference's <pre><code>GateReach</code></pre>): the rest
+             reach, unless the kind reaches further as a matter of course.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function GateReach
+             * @type number
+             */
+            GateReach: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#GateReach#get", this ); }
+
+                    return this.RestReach;
+                }
+            },
+            /**
+             * All five segments are still on the rig (GDD §5.1: a leg counts only while whole).
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function IsIntact
+             * @type boolean
+             */
+            IsIntact: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#IsIntact#get", this ); }
+
+                    var $t;
+                    if (!UnityEngine.Object.op_Implicit(this)) {
+                        return false;
+                    }
+                    $t = Bridge.getEnumerator(this.segments);
+                    try {
+                        while ($t.moveNext()) {
+                            var segment = $t.Current;
+                            if (!UnityEngine.Object.op_Implicit(segment) || !segment.IsPresent) {
+                                return false;
+                            }
+                        }
+                    } finally {
+                        if (Bridge.is($t, System.IDisposable)) {
+                            $t.System$IDisposable$Dispose();
+                        }
+                    }
+                    return true;
+                }
+            },
+            /**
+             * Where the claw is now, world.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function ClawWorld
+             * @type UnityEngine.Vector2
+             */
+            ClawWorld: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#ClawWorld#get", this ); }
+
+                    return UnityEngine.Vector2.FromVector3(this.segments[((this.segments.length - 1) | 0)].transform.TransformPoint$1(UnityEngine.Vector3.FromVector2(this.footTip)));
+                }
+            },
+            /**
+             * The authored claw's offset from the hip in the hip body's frame, rig units: x forward, y up.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function RestOffset
+             * @type UnityEngine.Vector2
+             */
+            RestOffset: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#RestOffset#get", this ); }
+
+                    return this._restFootInBase.$clone();
+                }
+            },
+            /**
+             * Where the claw rests in the authored pose relative to the hip's body as it is now, world.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function RestClawWorld
+             * @type UnityEngine.Vector2
+             */
+            RestClawWorld: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#RestClawWorld#get", this ); }
+
+                    var hip = Sandbox.Monster.PrototypeRig.ToRig(this.Rig, this.HipWorld);
+                    var baseAngle = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.BaseTransform);
+                    return Sandbox.Monster.PrototypeRig.ToWorld(this.Rig, hip.$clone().add( Sandbox.Monster.PrototypeRig.Rotate(this._restFootInBase, baseAngle) ));
+                }
+            },
+            /**
+             * The body the hip hangs from (the core): where the suspension pushes this leg's pair.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function BaseBody
+             * @type UnityEngine.Rigidbody2D
+             */
+            BaseBody: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#BaseBody#get", this ); }
+
+                    return this.segments[0].Hinge.connectedBody;
+                }
+            },
+            /**
+             * The leg's segment bodies, hip first, for contact checks.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @function Segments
+             * @type Array.<Sandbox.Monster.MonsterPart>
+             */
+            Segments: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#Segments#get", this ); }
+
+                    return this.segments;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#init", this ); }
+
+                this.footTip = new UnityEngine.Vector2();
+                this._restFootInBase = new UnityEngine.Vector2();
+                this.liftScale = 1.0;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeLeg.Contains start.*/
+            Contains: function (body) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#Contains", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this.segments);
+                try {
+                    while ($t.moveNext()) {
+                        var segment = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(segment) && (UnityEngine.Component.op_Equality(segment.Body, body))) {
+                            return true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeLeg.Contains end.*/
+
+            /*Sandbox.Monster.PrototypeLeg.Build start.*/
+            /**
+             * Reads the authored chain once. Must run while the rig is in its authored pose, which a freshly
+             instantiated prefab is.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLeg
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @param   {UnityEngine.Transform}    rig
+             * @return  {void}
+             */
+            Build: function (rig) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#Build", this ); }
+
+                if (UnityEngine.Object.op_Implicit(this.Rig)) {
+                    return;
+                }
+
+                this.Rig = rig;
+                this.BaseTransform = this.segments[0].Hinge.connectedBody.transform;
+                this.BuildChain(rig);
+
+                var reach = Sandbox.Monster.PrototypeRig.ToRig(rig, this.ClawWorld).sub( Sandbox.Monster.PrototypeRig.ToRig(rig, this.HipWorld) );
+                this._restFootInBase = Sandbox.Monster.PrototypeRig.Rotate(reach, -Sandbox.Monster.PrototypeRig.RigAngle(rig, this.BaseTransform));
+                this.RestReach = reach.length();
+                this.MaxReach = this.ReachLimit();
+            },
+            /*Sandbox.Monster.PrototypeLeg.Build end.*/
+
+            /*Sandbox.Monster.PrototypeLeg.SolveRest start.*/
+            /**
+             * Asks for the authored pose against the body, where a leg hanging with a held body keeps its claw
+             ({@link }). By default that spot is solved for like any other.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLeg
+             * @memberof Sandbox.Monster.PrototypeLeg
+             * @param   {UnityEngine.Vector2}    targetWorld           
+             * @param   {UnityEngine.Vector2}    clawDirectionWorld    
+             * @param   {number}                 dt
+             * @return  {void}
+             */
+            SolveRest: function (targetWorld, clawDirectionWorld, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLeg#SolveRest", this ); }
+
+                this.Solve(targetWorld.$clone(), clawDirectionWorld.$clone(), false, dt);
+            },
+            /*Sandbox.Monster.PrototypeLeg.SolveRest end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeLeg end.*/
+
     /*Sandbox.Monster.PrototypeJointGuard start.*/
     /**
      * Keeps the rig's joints sane however hard the player spins or drags it, the reference's <pre><code>PrototypeJointGuard</code></pre>:
@@ -32130,8 +35492,7 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeJointGuard#ctor", this ); }
                 try {
                     while ($t.moveNext()) {
                         var joint = $t.Current;
-                        // Catnap has hinges only; the source's slider hold (The Prototype's telescope legs) is not ported.
-                        if (UnityEngine.Object.op_Implicit(joint.connectedBody) && (Bridge.is(joint, UnityEngine.HingeJoint2D))) {
+                        if (UnityEngine.Object.op_Implicit(joint.connectedBody) && ((Bridge.is(joint, UnityEngine.HingeJoint2D)) || (Bridge.is(joint, UnityEngine.SliderJoint2D)))) {
                             this._joints.add(joint);
                         }
                     }
@@ -32159,6 +35520,11 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeJointGuard#Tick", this ); }
                         var hinge = Bridge.as(joint, UnityEngine.HingeJoint2D);
                         if (UnityEngine.Object.op_Implicit(hinge)) {
                             this.Unwind(hinge);
+                            continue;
+                        }
+                        var slider = Bridge.as(joint, UnityEngine.SliderJoint2D);
+                        if (UnityEngine.Object.op_Implicit(slider)) {
+                            this.HoldSlide(slider, slipLimit);
                         }
                     }
                 } finally {
@@ -32198,6 +35564,38 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeJointGuard#Unwind", this ); }
                 }
             },
             /*Sandbox.Monster.PrototypeJointGuard.Unwind end.*/
+
+            /*Sandbox.Monster.PrototypeJointGuard.HoldSlide start.*/
+            HoldSlide: function (slider, slipLimit) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeJointGuard#HoldSlide", this ); }
+
+                var $t;
+                if (!slider.useLimits) {
+                    return;
+                }
+
+                var translation = slider.jointTranslation;
+                var allowed = Math.max(slider.limits.min, Math.min(translation, slider.limits.max));
+                if (Math.abs(allowed - translation) <= slipLimit) {
+                    return;
+                }
+
+                var axis = UnityEngine.Vector2.FromVector3(slider.transform.TransformVector(UnityEngine.Vector3.FromVector2(Sandbox.Monster.PrototypeRig.Direction(slider.angle)))).clone().normalize().$clone();
+                var shift = axis.$clone().scale( -1 ).scale( (allowed - translation) );
+                this.CollectHanging(slider.attachedRigidbody, slider.connectedBody);
+                $t = Bridge.getEnumerator(this._piece);
+                try {
+                    while ($t.moveNext()) {
+                        var body = $t.Current;
+                        body.position = body.position.$clone().add( shift.$clone() );
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeJointGuard.HoldSlide end.*/
 
             /*Sandbox.Monster.PrototypeJointGuard.CollectHanging start.*/
             /**
@@ -32246,6 +35644,1279 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeJointGuard#CollectHanging", this
         }
     });
     /*Sandbox.Monster.PrototypeJointGuard end.*/
+
+    /*Sandbox.Monster.PrototypeLegGhost start.*/
+    /**
+     * Lets The Prototype's legs pass through humans and zombies while the stance asks it to, and gives each leg its
+     collisions back only once none of its segments overlaps one any more, so a leg never pops out of a body (source
+     PrototypeLegGhost). Legs are addressed by their index in the stance's leg list; each leg's segments are kept as
+     their own array, so a leg cut at its hip (the component goes with the first segment) still has its segments
+     restored.
+     <p>Luna port: Luna has no <pre><code>Rigidbody2D.excludeLayers</code></pre>, so a ghosted leg's segments move to the Debris layer
+     (collides with tiles, never with humans, zombies or monsters), as {@link } does for the other
+     monsters; the stance's own ground rays skip the rig's colliders, so a ghosted leg is never ground under it. The
+     overlap and depth queries (<pre><code>Rigidbody2D.Overlap(filter)</code></pre>, <pre><code>Rigidbody2D.Distance</code></pre>) go through
+     {@link }: "sunk deeper than <pre><code>depth</code></pre>" is an overlap with each segment's box shrunk by
+     that depth.</p>
+     *
+     * @class Sandbox.Monster.PrototypeLegGhost
+     */
+    Bridge.define("Sandbox.Monster.PrototypeLegGhost", {
+        statics: {
+            fields: {
+                GhostLayerName: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#init", this ); }
+
+                    this.GhostLayerName = "Debris";
+                }
+            }
+        },
+        fields: {
+            _segments: null,
+            _layers: null,
+            _isGhosted: null,
+            _mask: 0,
+            _ghostLayer: 0
+        },
+        ctors: {
+            ctor: function (legs, characterMask) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#ctor", this ); }
+
+                this.$initialize();
+                this._segments = System.Array.init(legs.length, null, System.Array.type(Sandbox.Monster.MonsterPart));
+                this._layers = System.Array.init(legs.length, null, System.Array.type(System.Int32));
+                for (var i = 0; i < legs.length; i = (i + 1) | 0) {
+                    this._segments[i] = legs[i].Segments;
+                    this._layers[i] = System.Array.init(this._segments[i].length, 0, System.Int32);
+                }
+                this._isGhosted = System.Array.init(legs.length, false, System.Boolean);
+                this._mask = characterMask;
+                this._ghostLayer = UnityEngine.LayerMask.NameToLayer(Sandbox.Monster.PrototypeLegGhost.GhostLayerName);
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeLegGhost.IsGhosted start.*/
+            IsGhosted: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#IsGhosted", this ); }
+
+                return this._isGhosted[leg];
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.IsGhosted end.*/
+
+            /*Sandbox.Monster.PrototypeLegGhost.Ghost start.*/
+            Ghost: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#Ghost", this ); }
+
+                var $t;
+                if (this._isGhosted[leg] || (this._ghostLayer < 0)) {
+                    return;
+                }
+
+                this._isGhosted[leg] = true;
+                var segments = this._segments[leg];
+                for (var s = 0; s < segments.length; s = (s + 1) | 0) {
+                    var segment = segments[s];
+                    if (!UnityEngine.Object.op_Implicit(segment)) {
+                        continue;
+                    }
+                    ($t = this._layers[leg])[s] = segment.gameObject.layer;
+                    segment.gameObject.layer = this._ghostLayer;
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.Ghost end.*/
+
+            /*Sandbox.Monster.PrototypeLegGhost.UpdateClearance start.*/
+            /**
+             * Gives every ghosted leg not <b /> its collisions back once none of its segments
+             overlaps a character. O(ghosted legs × segments) overlap queries, and nothing once every leg collides.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegGhost
+             * @memberof Sandbox.Monster.PrototypeLegGhost
+             * @param   {Array.<boolean>}    isKept
+             * @return  {void}
+             */
+            UpdateClearance: function (isKept) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#UpdateClearance", this ); }
+
+                for (var i = 0; i < this._isGhosted.length; i = (i + 1) | 0) {
+                    if (!this._isGhosted[i] || isKept[i] || this.OverlapsCharacter(i)) {
+                        continue;
+                    }
+
+                    this.Unghost(i);
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.UpdateClearance end.*/
+
+            /*Sandbox.Monster.PrototypeLegGhost.IsSunkIntoCharacter start.*/
+            /**
+             * A segment of <b /> is sunk more than <b /> units into a character: its box
+             shrunk by that depth still overlaps one. The solver keeps a colliding leg out of a body to within a few
+             millimetres, so only a character spawned or moved straight into the leg gets this deep. O(segments) overlap
+             queries.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegGhost
+             * @memberof Sandbox.Monster.PrototypeLegGhost
+             * @param   {number}     leg      
+             * @param   {number}     depth
+             * @return  {boolean}
+             */
+            IsSunkIntoCharacter: function (leg, depth) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#IsSunkIntoCharacter", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this._segments[leg]);
+                try {
+                    while ($t.moveNext()) {
+                        var segment = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(segment) || !segment.IsPresent) {
+                            continue;
+                        }
+                        if (Sandbox.Monster.PrototypeProbe.Overlaps(segment.Body, this._mask, -depth)) {
+                            return true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.IsSunkIntoCharacter end.*/
+
+            /*Sandbox.Monster.PrototypeLegGhost.RestoreAll start.*/
+            /**
+             * Every leg collides again at once: a spawn, or the rig leaving play.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegGhost
+             * @memberof Sandbox.Monster.PrototypeLegGhost
+             * @return  {void}
+             */
+            RestoreAll: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#RestoreAll", this ); }
+
+                for (var i = 0; i < this._isGhosted.length; i = (i + 1) | 0) {
+                    if (this._isGhosted[i]) {
+                        this.Unghost(i);
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.RestoreAll end.*/
+
+            /*Sandbox.Monster.PrototypeLegGhost.Unghost start.*/
+            Unghost: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#Unghost", this ); }
+
+                var $t;
+                this._isGhosted[leg] = false;
+                var segments = this._segments[leg];
+                for (var s = 0; s < segments.length; s = (s + 1) | 0) {
+                    var segment = segments[s];
+                    if (UnityEngine.Object.op_Implicit(segment) && (segment.gameObject.layer === this._ghostLayer)) {
+                        segment.gameObject.layer = ($t = this._layers[leg])[s];
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.Unghost end.*/
+
+            /*Sandbox.Monster.PrototypeLegGhost.OverlapsCharacter start.*/
+            OverlapsCharacter: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegGhost#OverlapsCharacter", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this._segments[leg]);
+                try {
+                    while ($t.moveNext()) {
+                        var segment = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(segment) && segment.IsPresent && Sandbox.Monster.PrototypeProbe.Overlaps(segment.Body, this._mask, 0.0)) {
+                            return true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeLegGhost.OverlapsCharacter end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeLegGhost end.*/
+
+    /*Sandbox.Monster.PrototypeLegStrike start.*/
+    /**
+     * The Prototype's attack (GDD Mechanic XIX §5.2), the reference's <pre><code>SpiderAttack</code></pre> (GD 2026-11-26: "theo ref
+     hoàn toàn"): one front leg picked at random, or both front legs at {@link },
+     the second starting its strike {@link } later. Each leg lifts its claw to a
+     raised point ahead of its hip, then whips it down to a fixed strike point ahead and below, claw along the blow
+     (see {@link } for the raised claw's direction). Both points are in the body's own frame (it pitches nose-up through the windup),
+     measured in the leg's rest reach; nothing is aimed at the target.
+     <p>From the start of a leg's strike to the end of its hold, a human or zombie part its segments overlap takes the
+     damage on the weapon channel ({@link }), once per character per attack whichever leg
+     lands, and a push along the claw's motion; the character is also knocked straight away from the core. It raises {@link } for the sounds.</p><p>From the windup on, the striking legs do not collide with humans or zombies (GD request 2026-11-26): a claw the
+     solver pushes back catches on the body it stabs and drags the leg. The stance ghosts every leg this
+     {@link } ({@link }), so hits are read by overlap, a geometric query the
+     exclusion does not affect.</p><p>Luna port: <pre><code>Rigidbody2D.Overlap(filter)</code></pre> and <pre><code>Collider2D.ClosestPoint</code></pre> go through
+     {@link } / {@link }; the source's BodyPartHealth hit becomes
+     {@link } ({@link }),
+     refused as the source's was on gear, a dead character or a part with no hp left (as <pre><code>CatnapStrike</code></pre>).</p>
+     *
+     * @class Sandbox.Monster.PrototypeLegStrike
+     */
+    Bridge.define("Sandbox.Monster.PrototypeLegStrike", {
+        statics: {
+            fields: {
+                StrikeMargin: 0,
+                s_contacts: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#init", this ); }
+
+                    this.StrikeMargin = 0.02;
+                    this.s_contacts = new (System.Collections.Generic.List$1(UnityEngine.Collider2D)).ctor();
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeLegStrike.SmoothSlope:static start.*/
+                SmoothSlope: function (share) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#SmoothSlope", this ); }
+
+                    return 6.0 * share * (1.0 - share);
+                },
+                /*Sandbox.Monster.PrototypeLegStrike.SmoothSlope:static end.*/
+
+                /*Sandbox.Monster.PrototypeLegStrike.CanBeHit:static start.*/
+                CanBeHit: function (part) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#CanBeHit", this ); }
+
+                    var owner = part.Owner;
+                    if (!UnityEngine.Object.op_Implicit(owner) || !UnityEngine.Object.op_Implicit(owner.Torso)) {
+                        return false;
+                    }
+                    var life = owner.GetComponent(Sandbox.Combat.CharacterLife);
+                    if (UnityEngine.Object.op_Implicit(life) && life.IsDead) {
+                        return false;
+                    }
+                    var health = part.GetComponent(Sandbox.Combat.PartHealth);
+                    return !UnityEngine.Object.op_Implicit(health) || (health.Hp > 0.0);
+                },
+                /*Sandbox.Monster.PrototypeLegStrike.CanBeHit:static end.*/
+
+
+            }
+        },
+        fields: {
+            _owner: null,
+            _body: null,
+            _front: null,
+            _settings: null,
+            _struck: null,
+            _attackers: null,
+            _time: 0,
+            _cooldown: 0,
+            /**
+             * The layers the strike hits on: human and zombie body parts unless the settings name others.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @function VictimMask
+             * @type number
+             */
+            VictimMask: 0,
+            /**
+             * The attack's phase on its first leg's timeline; Hold until the last leg's hold ends.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @function Current
+             * @type Sandbox.Monster.PrototypeAttackPhase
+             */
+            Current: 0,
+            /**
+             * Characters damaged since the last spawn. Diagnostics and tests.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @function HitCount
+             * @type number
+             */
+            HitCount: 0
+        },
+        props: {
+            IsActive: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#IsActive#get", this ); }
+
+                    return this.Current !== Sandbox.Monster.PrototypeAttackPhase.Idle;
+                }
+            },
+            /**
+             * A leg is coming down or holding down: it deals damage now.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @function IsDamaging
+             * @type boolean
+             */
+            IsDamaging: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#IsDamaging#get", this ); }
+
+                    for (var i = 0; i < this._attackers.Count; i = (i + 1) | 0) {
+                        if (this.IsLegDamaging(i)) {
+                            return true;
+                        }
+                    }
+                    return false;
+                }
+            },
+            /**
+             * The striking legs, first to strike first; empty while idle.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @function Legs
+             * @type System.Collections.Generic.IReadOnlyList$1
+             */
+            Legs: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Legs#get", this ); }
+
+                    return this._attackers;
+                }
+            },
+            /**
+             * Nose-up pitch, degrees in the rig frame: up over the windup, back down over the strike.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @function Pitch
+             * @type number
+             */
+            Pitch: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Pitch#get", this ); }
+
+                    var rate = { };
+                    return this.PitchMotion(rate);
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#init", this ); }
+
+                this._struck = new (System.Collections.Generic.HashSet$1(Sandbox.Ragdoll.Ragdoll)).ctor();
+                this._attackers = new (System.Collections.Generic.List$1(Sandbox.Monster.PrototypeLeg)).$ctor2(2);
+            },
+            /**
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @param   {UnityEngine.Component}                      owner        
+             * @param   {UnityEngine.Transform}                      body         The body the legs hang from (the core): the strike's points live in its frame, as the
+             reference's live in its locomotion body's.
+             * @param   {Array.<Sandbox.Monster.PrototypeLeg>}       frontLegs    
+             * @param   {Sandbox.Monster.PrototypeStrikeSettings}    settings
+             * @return  {void}
+             */
+            ctor: function (owner, body, frontLegs, settings) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#ctor", this ); }
+
+                this.$initialize();
+                this._owner = owner;
+                this._body = body;
+                this._front = frontLegs;
+                this._settings = settings;
+                var mask = settings.VictimMask.value;
+                if (mask === 0) {
+                    mask = Sandbox.Monster.PrototypeRig.CharacterMask();
+                }
+                this.VictimMask = mask;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeLegStrike.PitchMotion start.*/
+            /**
+             * {@link } with its rate, degrees per second, so the body can be turned along the curve rather than
+             chase it: a smoothstep from 0 to the rear pitch over the windup, then back to 0 over the strike, as the
+             reference's <pre><code>PitchBias</code></pre>.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @param   {System.Single}    rate
+             * @return  {number}
+             */
+            PitchMotion: function (rate) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#PitchMotion", this ); }
+
+                var rear = this._settings.RearPitch;
+                var windup = this._settings.WindupSeconds;
+                var strike = this._settings.StrikeSeconds;
+                switch (this.Current) {
+                    case Sandbox.Monster.PrototypeAttackPhase.Windup: 
+                        {
+                            var share = Math.max(0, Math.min(1, this._time / windup));
+                            rate.v = rear * Sandbox.Monster.PrototypeLegStrike.SmoothSlope(share) / windup;
+                            return rear * Sandbox.Monster.PrototypeRig.Smooth(share);
+                        }
+                    case Sandbox.Monster.PrototypeAttackPhase.Strike: 
+                        {
+                            var share1 = Math.max(0, Math.min(1, (this._time - windup) / strike));
+                            rate.v = -rear * Sandbox.Monster.PrototypeLegStrike.SmoothSlope(share1) / strike;
+                            return rear * (1.0 - Sandbox.Monster.PrototypeRig.Smooth(share1));
+                        }
+                    default: 
+                        rate.v = 0.0;
+                        return 0.0;
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.PitchMotion end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Takes start.*/
+            Takes: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Takes", this ); }
+
+                return this.IsActive && this._attackers.contains(leg);
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Takes end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.IsStrikingWith start.*/
+            IsStrikingWith: function (body) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#IsStrikingWith", this ); }
+
+                for (var i = 0; i < this._attackers.Count; i = (i + 1) | 0) {
+                    if (this.IsLegDamaging(i) && this._attackers.getItem(i).Contains(body)) {
+                        return true;
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.IsStrikingWith end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Boost start.*/
+            /**
+             * Gain and speed multiplier for <b />'s servo: the strike's while it comes down, the
+             windup's while it rises and holds (the reference's).
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @param   {Sandbox.Monster.PrototypeLeg}    leg
+             * @return  {number}
+             */
+            Boost: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Boost", this ); }
+
+                var i = this._attackers.indexOf(leg);
+                var isComingDown = (this._time >= this.WindupEnd(i)) && (this._time < this.StrikeEnd(i));
+                return isComingDown ? this._settings.StrikeScale : this._settings.WindupScale;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Boost end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Begin start.*/
+            /**
+             * Starts an attack with one front leg or both, picked as the reference does. False during the
+             cooldown, while one runs, or with no intact front leg.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @return  {boolean}
+             */
+            Begin: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Begin", this ); }
+
+                if (this.IsActive || (this._cooldown > 0.0)) {
+                    return false;
+                }
+
+                this.SelectAttackers();
+                if (this._attackers.Count === 0) {
+                    return false;
+                }
+
+                this.Current = Sandbox.Monster.PrototypeAttackPhase.Windup;
+                this._time = 0.0;
+                this._struck.clear();
+                Sandbox.Monster.MonsterAttackEvents.RaiseStarted(this, this._owner, this._attackers.getItem(0).HipWorld);
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Begin end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Cancel start.*/
+            /**
+             * Cuts a running attack short, the way a miss ends: the switch going OFF, or the body no longer able
+             to strike (a fall, a drag, a freeze, a lost front leg). The cooldown starts, so a strike that already
+             landed cannot repeat at once.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @return  {void}
+             */
+            Cancel: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Cancel", this ); }
+
+                if (!this.IsActive) {
+                    return;
+                }
+
+                this.Finish();
+                Sandbox.Monster.MonsterAttackEvents.RaiseCancelled(this);
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Cancel end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Reset start.*/
+            /**
+             * A spawn: no attack, no cooldown.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @return  {void}
+             */
+            Reset: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Reset", this ); }
+
+                this.Cancel();
+                this._cooldown = 0.0;
+                this.HitCount = 0;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Reset end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Tick start.*/
+            /**
+             * Advances the timeline by <b /> (the cooldown by <b />, slowed while
+             chilled) and resolves the hits. A striking leg no longer whole ends the attack, as the reference's does.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @param   {number}    dt            
+             * @param   {number}    cooldownDt
+             * @return  {void}
+             */
+            Tick: function (dt, cooldownDt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Tick", this ); }
+
+                var $t;
+                if (!this.IsActive) {
+                    this._cooldown = UnityEngine.Mathf.Max(0.0, this._cooldown - cooldownDt);
+                    return;
+                }
+
+                $t = Bridge.getEnumerator(this._attackers);
+                try {
+                    while ($t.moveNext()) {
+                        var leg = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(leg) || !leg.IsIntact) {
+                            this.Cancel();
+                            return;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+
+                this._time += dt;
+                if (this._time >= this.HoldEnd(((this._attackers.Count - 1) | 0))) {
+                    this.Finish();
+                    return;
+                }
+
+                var windup = this._settings.WindupSeconds;
+                var strikeEnd = windup + this._settings.StrikeSeconds;
+                this.Current = (this._time < windup) ? Sandbox.Monster.PrototypeAttackPhase.Windup : ((this._time < strikeEnd) ? Sandbox.Monster.PrototypeAttackPhase.Strike : Sandbox.Monster.PrototypeAttackPhase.Hold);
+                for (var i = 0; i < this._attackers.Count; i = (i + 1) | 0) {
+                    if (this.IsLegDamaging(i)) {
+                        this.ResolveHits(this._attackers.getItem(i));
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Tick end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.ClawTarget start.*/
+            /**
+             * <b />'s claw target now, world, and the direction its claw should point (zero: none): the
+             raised point until its strike starts, then the strike point, claw along the blow from the raised point. The
+             leg's reach clamps a point beyond it.
+             <p>The reference also points the claw down at the raised point. Ours does not: the claw joint stands at its
+             70° limit there either way (the claw 174° from straight down without the aim, 175° with it), and the aim
+             pass then left the hip and knee short, the claw at (0.36, 0.54) rest reaches of the (0.40, 0.65) asked;
+             without it, (0.43, 0.69) (headless probe 2026-11-26).</p>
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @param   {Sandbox.Monster.PrototypeLeg}    leg              
+             * @param   {UnityEngine.Vector2}             clawDirection
+             * @return  {UnityEngine.Vector2}
+             */
+            ClawTarget: function (leg, clawDirection) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#ClawTarget", this ); }
+
+                var forward = UnityEngine.Vector2.FromVector3(this._body.TransformVector(pc.Vec3.RIGHT.clone()).clone().normalize().$clone());
+                var up = UnityEngine.Vector2.FromVector3(this._body.TransformVector(pc.Vec3.UP.clone()).clone().normalize().$clone());
+                var hip = leg.HipWorld.$clone();
+                var reach = leg.RestReach;
+                var raised = hip.$clone().add( (forward.$clone().scale( (reach * this._settings.WindupReach.x) )) ).add( (up.$clone().scale( (reach * this._settings.WindupReach.y) )) );
+                if (this._time < this.WindupEnd(this._attackers.indexOf(leg))) {
+                    clawDirection.v = pc.Vec2.ZERO.clone();
+                    return raised.$clone();
+                }
+
+                var struck = hip.$clone().add( (forward.$clone().scale( (reach * this._settings.StrikeReach.x) )) ).add( (up.$clone().scale( (reach * this._settings.StrikeReach.y) )) );
+                clawDirection.v = (struck.$clone().sub( raised )).clone().normalize().$clone();
+                return struck.$clone();
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.ClawTarget end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.WindupEnd start.*/
+            WindupEnd: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#WindupEnd", this ); }
+
+                return this._settings.WindupSeconds + (leg * this._settings.LegStagger);
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.WindupEnd end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.StrikeEnd start.*/
+            StrikeEnd: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#StrikeEnd", this ); }
+
+                return this.WindupEnd(leg) + this._settings.StrikeSeconds;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.StrikeEnd end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.HoldEnd start.*/
+            HoldEnd: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#HoldEnd", this ); }
+
+                return this.StrikeEnd(leg) + this._settings.HoldSeconds;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.HoldEnd end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.IsLegDamaging start.*/
+            IsLegDamaging: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#IsLegDamaging", this ); }
+
+                return this.IsActive && (this._time >= this.WindupEnd(leg)) && (this._time < this.HoldEnd(leg));
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.IsLegDamaging end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.SelectAttackers start.*/
+            SelectAttackers: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#SelectAttackers", this ); }
+
+                var $t;
+                this._attackers.clear();
+                $t = Bridge.getEnumerator(this._front);
+                try {
+                    while ($t.moveNext()) {
+                        var leg = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(leg) && leg.IsIntact) {
+                            this._attackers.add(leg);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if ((this._attackers.Count <= 1) || (UnityEngine.Random.value < this._settings.BothLegsChance)) {
+                    return;
+                }
+
+                var chosen = this._attackers.getItem(UnityEngine.Random.Range(0, this._attackers.Count));
+                this._attackers.clear();
+                this._attackers.add(chosen);
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.SelectAttackers end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Finish start.*/
+            Finish: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Finish", this ); }
+
+                this.Current = Sandbox.Monster.PrototypeAttackPhase.Idle;
+                this._attackers.clear();
+                this._time = 0.0;
+                this._cooldown = this._settings.CooldownSeconds;
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Finish end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.ResolveHits start.*/
+            ResolveHits: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#ResolveHits", this ); }
+
+                var $t, $t1;
+                $t = Bridge.getEnumerator(leg.Segments);
+                try {
+                    while ($t.moveNext()) {
+                        var segment = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(segment) || !segment.IsPresent) {
+                            continue;
+                        }
+
+                        var body = segment.Body;
+                        Sandbox.Monster.PrototypeProbe.Overlap(body, this.VictimMask, Sandbox.Monster.PrototypeLegStrike.StrikeMargin, Sandbox.Monster.PrototypeLegStrike.s_contacts);
+                        $t1 = Bridge.getEnumerator(Sandbox.Monster.PrototypeLegStrike.s_contacts);
+                        try {
+                            while ($t1.moveNext()) {
+                                var contact = $t1.Current;
+                                this.TryStrike(body, contact);
+                            }
+                        } finally {
+                            if (Bridge.is($t1, System.IDisposable)) {
+                                $t1.System$IDisposable$Dispose();
+                            }
+                        }
+                        Sandbox.Monster.PrototypeLegStrike.s_contacts.clear();
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.ResolveHits end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.TryStrike start.*/
+            TryStrike: function (segment, contact) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#TryStrike", this ); }
+
+                var victimBody = UnityEngine.Object.op_Implicit(contact) ? contact.attachedRigidbody : null;
+                var part = UnityEngine.Object.op_Implicit(victimBody) ? victimBody.GetComponent(Sandbox.Ragdoll.RagdollPart) : null;
+                if (!UnityEngine.Object.op_Implicit(part) || (part.Kind === Sandbox.Ragdoll.PartKind.Gear)) {
+                    return;
+                }
+
+                var owner = part.Owner;
+                if (!UnityEngine.Object.op_Implicit(owner) || this._struck.contains(owner)) {
+                    return;
+                }
+                // A part that refuses the hit leaves the character open to another of its parts this attack.
+                if (!Sandbox.Monster.PrototypeLegStrike.CanBeHit(part)) {
+                    return;
+                }
+
+                var origin = segment.position.$clone();
+                var point = Sandbox.Monster.MonsterGeometry.ClosestPoint(contact, origin.$clone());
+                Sandbox.Combat.Damage.Hit$1(part, this._settings.Damage, point, pc.Vec2.ZERO.clone(), Sandbox.Combat.DamageKind.Monster);
+                this._struck.add(owner);
+                this.HitCount = (this.HitCount + 1) | 0;
+                Sandbox.Monster.MonsterAttackEvents.RaiseLanded(this._owner, point);
+                var motion = segment.linearVelocity.$clone();
+                var direction = (motion.lengthSq() > 0.0) ? motion.clone().normalize().$clone() : new pc.Vec2( pc.Vec2.UP.x, -pc.Vec2.UP.y );
+                victimBody.AddForce(direction.$clone().scale( (this._settings.HitImpulse * Sandbox.Ragdoll.ReferenceScale.Impulse) ), UnityEngine.ForceMode2D.Impulse);
+                this.Knock(owner, victimBody);
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.TryStrike end.*/
+
+            /*Sandbox.Monster.PrototypeLegStrike.Knock start.*/
+            /**
+             * Shoves a struck character, human or zombie, off the monster (GD 2026-11-26): an impulse straight away from the
+             core on its torso. The claw's own push follows the blow, mostly down, and lands on the struck part, which a
+             killing blow can cut loose, taking that push with it.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeLegStrike
+             * @memberof Sandbox.Monster.PrototypeLegStrike
+             * @param   {Sandbox.Ragdoll.Ragdoll}    ragdoll       
+             * @param   {UnityEngine.Rigidbody2D}    victimBody
+             * @return  {void}
+             */
+            Knock: function (ragdoll, victimBody) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeLegStrike#Knock", this ); }
+
+                var torso = (UnityEngine.Object.op_Implicit(ragdoll) && UnityEngine.Object.op_Implicit(ragdoll.TorsoRigidbody2D)) ? ragdoll.TorsoRigidbody2D : victimBody;
+                var away = new pc.Vec2( (torso.position.x < this._body.position.x) ? -1.0 : 1.0, 0.0 );
+                torso.AddForce(away.$clone().scale( (this._settings.KnockImpulse * Sandbox.Ragdoll.ReferenceScale.Impulse) ), UnityEngine.ForceMode2D.Impulse);
+            },
+            /*Sandbox.Monster.PrototypeLegStrike.Knock end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeLegStrike end.*/
+
+    /*Sandbox.Monster.PrototypeProbe start.*/
+    /**
+     * The Prototype's overlap queries, without allocating (playable port). Luna has no <pre><code>Rigidbody2D.Overlap(filter)</code></pre>,
+     <pre><code>Rigidbody2D.Distance</code></pre> or <pre><code>Rigidbody2D.GetContacts(filter)</code></pre>, which the source's ghost, push and strike
+     read; these stand in with layer-mask <pre><code>Physics2D.OverlapBoxNonAlloc</code></pre> queries (64-entry buffer, triggers
+     skipped). A box or capsule is taken as its box ({@link }); a polygon (every leg segment) as the
+     box around its points in its own frame, cached per collider, which hugs a long thin segment where its world bounds
+     would not.
+     *
+     * @static
+     * @abstract
+     * @class Sandbox.Monster.PrototypeProbe
+     */
+    Bridge.define("Sandbox.Monster.PrototypeProbe", {
+        statics: {
+            fields: {
+                s_overlaps: null,
+                s_attached: null,
+                s_polygonBoxes: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeProbe#init", this ); }
+
+                    this.s_overlaps = System.Array.init(64, null, UnityEngine.Collider2D);
+                    this.s_attached = System.Array.init(16, null, UnityEngine.Collider2D);
+                    this.s_polygonBoxes = new (System.Collections.Generic.Dictionary$2(UnityEngine.PolygonCollider2D,UnityEngine.Rect)).ctor();
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeProbe.Overlap:static start.*/
+                /**
+                 * The solid colliders on <b /> overlapping any solid collider of
+                 <b />, each grown by <b /> (negative shrinks it), into
+                 <b /> (cleared first). O(colliders) box queries.
+                 *
+                 * @static
+                 * @public
+                 * @this Sandbox.Monster.PrototypeProbe
+                 * @memberof Sandbox.Monster.PrototypeProbe
+                 * @param   {UnityEngine.Rigidbody2D}              body       
+                 * @param   {number}                               mask       
+                 * @param   {number}                               margin     
+                 * @param   {System.Collections.Generic.List$1}    results
+                 * @return  {void}
+                 */
+                Overlap: function (body, mask, margin, results) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeProbe#Overlap", this ); }
+
+                    results.clear();
+                    if (!UnityEngine.Object.op_Implicit(body)) {
+                        return;
+                    }
+
+                    var count = body.GetAttachedColliders(Sandbox.Monster.PrototypeProbe.s_attached);
+                    for (var c = 0; c < count; c = (c + 1) | 0) {
+                        var collider = Sandbox.Monster.PrototypeProbe.s_attached[c];
+                        if (!UnityEngine.Object.op_Implicit(collider) || !collider.enabled || collider.isTrigger) {
+                            continue;
+                        }
+
+                        var found = Sandbox.Monster.PrototypeProbe.OverlapNonAlloc(collider, mask, margin, Sandbox.Monster.PrototypeProbe.s_overlaps);
+                        for (var i = 0; i < found; i = (i + 1) | 0) {
+                            var other = Sandbox.Monster.PrototypeProbe.s_overlaps[i];
+                            if (UnityEngine.Object.op_Implicit(other) && !other.isTrigger && (UnityEngine.Component.op_Inequality(other.attachedRigidbody, body)) && !results.contains(other)) {
+                                results.add(other);
+                            }
+                        }
+                    }
+                },
+                /*Sandbox.Monster.PrototypeProbe.Overlap:static end.*/
+
+                /*Sandbox.Monster.PrototypeProbe.Overlaps:static start.*/
+                /**
+                 * Whether any solid collider of <b /> overlaps a solid collider on
+                 <b /> other than its own.
+                 *
+                 * @static
+                 * @public
+                 * @this Sandbox.Monster.PrototypeProbe
+                 * @memberof Sandbox.Monster.PrototypeProbe
+                 * @param   {UnityEngine.Rigidbody2D}    body      
+                 * @param   {number}                     mask      
+                 * @param   {number}                     margin
+                 * @return  {boolean}
+                 */
+                Overlaps: function (body, mask, margin) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeProbe#Overlaps", this ); }
+
+                    if (!UnityEngine.Object.op_Implicit(body)) {
+                        return false;
+                    }
+
+                    var count = body.GetAttachedColliders(Sandbox.Monster.PrototypeProbe.s_attached);
+                    for (var c = 0; c < count; c = (c + 1) | 0) {
+                        var collider = Sandbox.Monster.PrototypeProbe.s_attached[c];
+                        if (!UnityEngine.Object.op_Implicit(collider) || !collider.enabled || collider.isTrigger) {
+                            continue;
+                        }
+
+                        var found = Sandbox.Monster.PrototypeProbe.OverlapNonAlloc(collider, mask, margin, Sandbox.Monster.PrototypeProbe.s_overlaps);
+                        for (var i = 0; i < found; i = (i + 1) | 0) {
+                            var other = Sandbox.Monster.PrototypeProbe.s_overlaps[i];
+                            if (UnityEngine.Object.op_Implicit(other) && !other.isTrigger && (UnityEngine.Component.op_Inequality(other.attachedRigidbody, body))) {
+                                return true;
+                            }
+                        }
+                    }
+                    return false;
+                },
+                /*Sandbox.Monster.PrototypeProbe.Overlaps:static end.*/
+
+                /*Sandbox.Monster.PrototypeProbe.OverlapNonAlloc:static start.*/
+                OverlapNonAlloc: function (collider, mask, margin, buffer) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeProbe#OverlapNonAlloc", this ); }
+
+                    var polygon = Bridge.as(collider, UnityEngine.PolygonCollider2D);
+                    if (!UnityEngine.Object.op_Implicit(polygon)) {
+                        return Sandbox.Monster.MonsterGeometry.OverlapShapeNonAlloc(collider, mask, margin, buffer);
+                    }
+
+                    var local = Sandbox.Monster.PrototypeProbe.LocalBox(polygon);
+                    var frame = polygon.transform;
+                    var scale = frame.lossyScale.$clone();
+                    var size = new pc.Vec2( Math.abs(local.width * scale.x), Math.abs(local.height * scale.y) );
+                    size = size.$clone().add( new pc.Vec2( margin * 2.0, margin * 2.0 ) );
+                    if ((size.x <= 0.0) || (size.y <= 0.0)) {
+                        return 0;
+                    }
+
+                    var centre = UnityEngine.Vector2.FromVector3(frame.TransformPoint$1(UnityEngine.Vector3.FromVector2(local.center.$clone().add( polygon.offset ))));
+                    return UnityEngine.Physics2D.OverlapBoxNonAlloc(centre, size, frame.eulerAngles.z, buffer, mask);
+                },
+                /*Sandbox.Monster.PrototypeProbe.OverlapNonAlloc:static end.*/
+
+                /*Sandbox.Monster.PrototypeProbe.LocalBox:static start.*/
+                LocalBox: function (polygon) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeProbe#LocalBox", this ); }
+
+                    var $t, $t1;
+                    var box = { v : new UnityEngine.Rect() };
+                    if (Sandbox.Monster.PrototypeProbe.s_polygonBoxes.tryGetValue(polygon, box)) {
+                        return box.v.$clone();
+                    }
+
+                    var points = polygon.points;
+                    if ((points == null) || (points.length === 0)) {
+                        box.v = new UnityEngine.Rect.$ctor1(0.0, 0.0, 0.0, 0.0);
+                    } else {
+                        var min = points[0].$clone();
+                        var max = points[0].$clone();
+                        for (var i = 1; i < points.length; i = (i + 1) | 0) {
+                            min = ($t = points[i], new pc.Vec2( Math.min( min.x, $t.x ), Math.min( min.y, $t.y ) ));
+                            max = ($t1 = points[i], new pc.Vec2( Math.max( max.x, $t1.x ), Math.max( max.y, $t1.y ) ));
+                        }
+                        box.v = UnityEngine.Rect.MinMaxRect(min.x, min.y, max.x, max.y);
+                    }
+
+                    if (Sandbox.Monster.PrototypeProbe.s_polygonBoxes.Count > 512) {
+                        Sandbox.Monster.PrototypeProbe.s_polygonBoxes.clear();
+                    }
+                    Sandbox.Monster.PrototypeProbe.s_polygonBoxes.setItem(polygon, box.v.$clone());
+                    return box.v.$clone();
+                },
+                /*Sandbox.Monster.PrototypeProbe.LocalBox:static end.*/
+
+
+            }
+        }
+    });
+    /*Sandbox.Monster.PrototypeProbe end.*/
+
+    /*Sandbox.Monster.PrototypeRecovery start.*/
+    /**
+     * Rolls The Prototype back onto its legs, the reference's <pre><code>SpiderLocomotion.UpdateRollOver</code></pre> (GD ruling
+     2026-11-25, plan §1.6):
+     *
+     * @class Sandbox.Monster.PrototypeRecovery
+     */
+    Bridge.define("Sandbox.Monster.PrototypeRecovery", {
+        statics: {
+            fields: {
+                SteadyTilt: 0,
+                SteadySpin: 0,
+                SteadySeconds: 0,
+                LandedUp: 0,
+                InvertedDelayFactor: 0,
+                MinInvertedSeconds: 0,
+                s_attached: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#init", this ); }
+
+                    this.SteadyTilt = 8.0;
+                    this.SteadySpin = 30.0;
+                    this.SteadySeconds = 0.5;
+                    this.LandedUp = 0.7;
+                    this.InvertedDelayFactor = 2.0;
+                    this.MinInvertedSeconds = 0.8;
+                    this.s_attached = System.Array.init(8, null, UnityEngine.Collider2D);
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeRecovery.CenterOfMass:static start.*/
+                CenterOfMass: function (bodies, bodyCount, core) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#CenterOfMass", this ); }
+
+                    var sum = pc.Vec2.ZERO.clone();
+                    var mass = 0.0;
+                    for (var i = 0; i < bodyCount; i = (i + 1) | 0) {
+                        sum = sum.$clone().add( Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(bodies[i]).scale( bodies[i].mass ) );
+                        mass += bodies[i].mass;
+                    }
+                    return (mass > 0.0) ? sum.$clone().scale( 1.0 / ( mass ) ) : Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(core);
+                },
+                /*Sandbox.Monster.PrototypeRecovery.CenterOfMass:static end.*/
+
+                /*Sandbox.Monster.PrototypeRecovery.Radius:static start.*/
+                Radius: function (body, pivot) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#Radius", this ); }
+
+                    var radius = 0.0;
+                    var count = body.GetAttachedColliders(Sandbox.Monster.PrototypeRecovery.s_attached);
+                    for (var i = 0; i < count; i = (i + 1) | 0) {
+                        var collider = Sandbox.Monster.PrototypeRecovery.s_attached[i];
+                        if (!collider.enabled || collider.isTrigger) {
+                            continue;
+                        }
+
+                        var bounds = collider.bounds;
+                        radius = UnityEngine.Mathf.Max(radius, pivot.$clone().sub( UnityEngine.Vector2.FromVector3(bounds.center) ).length() + UnityEngine.Vector2.FromVector3(bounds.halfExtents).length());
+                    }
+                    return radius;
+                },
+                /*Sandbox.Monster.PrototypeRecovery.Radius:static end.*/
+
+
+            }
+        },
+        fields: {
+            _restSeconds: 0,
+            _invertedSeconds: 0,
+            _steadySeconds: 0,
+            _cooldown: 0,
+            _isAssisting: false,
+            _isLanded: false,
+            /**
+             * Tilted past the overturn angle with no support at the last step.
+             *
+             * @instance
+             * @public
+             * @memberof Sandbox.Monster.PrototypeRecovery
+             * @function IsOverturned
+             * @type boolean
+             */
+            IsOverturned: false
+        },
+        props: {
+            /**
+             * The roll has fired and the body is still turning over, not yet back on its claws.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeRecovery
+             * @function IsRolling
+             * @type boolean
+             */
+            IsRolling: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#IsRolling#get", this ); }
+
+                    return this._isAssisting && !this._isLanded;
+                }
+            },
+            /**
+             * The roll has put the body back on its claws and it is not steady yet: the reference then adds the
+             alignment torque that partial footing does not give, so the stance aligns at full strength meanwhile.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeRecovery
+             * @function IsLanding
+             * @type boolean
+             */
+            IsLanding: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#IsLanding#get", this ); }
+
+                    return this._isAssisting && this._isLanded;
+                }
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeRecovery.Forget start.*/
+            Forget: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#Forget", this ); }
+
+                this._restSeconds = 0.0;
+                this._invertedSeconds = 0.0;
+                this._steadySeconds = 0.0;
+                this._cooldown = 0.0;
+                this._isAssisting = false;
+                this._isLanded = false;
+                this.IsOverturned = false;
+            },
+            /*Sandbox.Monster.PrototypeRecovery.Forget end.*/
+
+            /*Sandbox.Monster.PrototypeRecovery.Tick start.*/
+            /**
+             * One step. <b />: the first <b /> are the bodies still on
+             the rig, the only ones the roll turns. <b />: some rig body touches the ground.
+             <b />: the stance's alignment error, degrees.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeRecovery
+             * @memberof Sandbox.Monster.PrototypeRecovery
+             * @param   {Sandbox.Monster.PrototypeRecoverySettings}    settings       
+             * @param   {UnityEngine.Rigidbody2D}                      core           
+             * @param   {Array.<UnityEngine.Rigidbody2D>}              bodies         
+             * @param   {number}                                       bodyCount      
+             * @param   {number}                                       inertia        
+             * @param   {boolean}                                      isSupported    
+             * @param   {boolean}                                      isTouching     
+             * @param   {boolean}                                      isDragged      
+             * @param   {number}                                       alignError     
+             * @param   {number}                                       dt
+             * @return  {void}
+             */
+            Tick: function (settings, core, bodies, bodyCount, inertia, isSupported, isTouching, isDragged, alignError, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#Tick", this ); }
+
+                var up = UnityEngine.Vector2.FromVector3(core.transform.TransformVector(pc.Vec3.UP.clone())).clone().normalize().$clone();
+                var tilt = Sandbox.Monster.MonsterGeometry.SignedAngle(up, pc.Vec2.UP.clone());
+                // Tilted on a wall or a ceiling the claws hold it; only an unsupported body is overturned (the reference's).
+                this.IsOverturned = (Math.abs(tilt) > settings.OverturnedAngle) && !isSupported;
+                this._isLanded = isSupported && (up.y > Sandbox.Monster.PrototypeRecovery.LandedUp);
+                this._cooldown = UnityEngine.Mathf.Max(0.0, this._cooldown - dt);
+                var isInverted = up.y < 0.0;
+                this._invertedSeconds = (isInverted && !isSupported && !isDragged) ? this._invertedSeconds + dt : 0.0;
+
+                if (isDragged) {
+                    this._isAssisting = false;
+                    this._cooldown = 0.0;
+                    this._restSeconds = 0.0;
+                    return;
+                }
+
+                if (this._isAssisting) {
+                    this.Assist(settings, core, inertia, tilt, alignError, dt);
+                }
+
+                var persistent = UnityEngine.Mathf.Max(settings.RollOverDelay * Sandbox.Monster.PrototypeRecovery.InvertedDelayFactor, Sandbox.Monster.PrototypeRecovery.MinInvertedSeconds);
+                if ((this._invertedSeconds >= persistent) && (this._cooldown <= 0.0) && isTouching) {
+                    this.Roll(settings, core, bodies, bodyCount, tilt, true);
+                    return;
+                }
+
+                var isResting = this.IsOverturned && isTouching && (core.linearVelocity.length() < settings.RestSpeed) && (Math.abs(core.angularVelocity) < settings.RestSpin);
+                this._restSeconds = isResting ? this._restSeconds + dt : 0.0;
+                if ((this._restSeconds >= settings.RollOverDelay) && (this._cooldown <= 0.0)) {
+                    this.Roll(settings, core, bodies, bodyCount, tilt, false);
+                }
+            },
+            /*Sandbox.Monster.PrototypeRecovery.Tick end.*/
+
+            /*Sandbox.Monster.PrototypeRecovery.Assist start.*/
+            Assist: function (settings, core, inertia, tilt, alignError, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#Assist", this ); }
+
+                var isSteady = this._isLanded && (Math.abs(alignError) < Sandbox.Monster.PrototypeRecovery.SteadyTilt) && (Math.abs(core.angularVelocity) < Sandbox.Monster.PrototypeRecovery.SteadySpin);
+                this._steadySeconds = isSteady ? this._steadySeconds + dt : 0.0;
+                if (this._steadySeconds >= Sandbox.Monster.PrototypeRecovery.SteadySeconds) {
+                    this._isAssisting = false;
+                    return;
+                }
+                if (this._isLanded) {
+                    return;
+                }
+
+                var error = tilt * UnityEngine.Mathf.Deg2Rad;
+                var turnRate = core.angularVelocity * UnityEngine.Mathf.Deg2Rad;
+                var accel = Math.max(-settings.MaxAssistAccel, Math.min((error * settings.AssistStiffness) - (turnRate * settings.AssistDamping), settings.MaxAssistAccel));
+                core.AddTorque(accel * inertia);
+            },
+            /*Sandbox.Monster.PrototypeRecovery.Assist end.*/
+
+            /*Sandbox.Monster.PrototypeRecovery.Roll start.*/
+            /**
+             * Spins every rig body toward upright about the rig's centre of mass, with the tangential speed of that turn,
+             and hops them. A roll from rest hops the reference's hop; one for a rig stuck upside down (<b />) hops at least the speed that lifts the rig's radius clear and keeps it up for the turn's
+             duration (the reference's). O(bodies × colliders).
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeRecovery
+             * @memberof Sandbox.Monster.PrototypeRecovery
+             * @param   {Sandbox.Monster.PrototypeRecoverySettings}    settings     
+             * @param   {UnityEngine.Rigidbody2D}                      core         
+             * @param   {Array.<UnityEngine.Rigidbody2D>}              bodies       
+             * @param   {number}                                       bodyCount    
+             * @param   {number}                                       tilt         
+             * @param   {boolean}                                      isForced
+             * @return  {void}
+             */
+            Roll: function (settings, core, bodies, bodyCount, tilt, isForced) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRecovery#Roll", this ); }
+
+                var spin = (tilt === 0 ? 1 : Math.sign(tilt)) * settings.RollSpin;
+                var pivot = Sandbox.Monster.PrototypeRecovery.CenterOfMass(bodies, bodyCount, core);
+                var gravity = UnityEngine.Physics2D.gravity.length() * Math.abs(core.gravityScale);
+                var hop = settings.RollHop;
+                if (isForced) {
+                    var radius = 0.0;
+                    for (var i = 0; i < bodyCount; i = (i + 1) | 0) {
+                        radius = UnityEngine.Mathf.Max(radius, Sandbox.Monster.PrototypeRecovery.Radius(bodies[i], pivot));
+                    }
+                    var flight = Math.abs(tilt) / UnityEngine.Mathf.Max(settings.RollSpin, 1.0);
+                    // Nested: the three-value overload takes a params array and would allocate inside the physics step.
+                    hop = UnityEngine.Mathf.Max(hop, UnityEngine.Mathf.Max(Math.sqrt(2.0 * gravity * radius), gravity * flight * 0.5));
+                }
+                for (var i1 = 0; i1 < bodyCount; i1 = (i1 + 1) | 0) {
+                    var body = bodies[i1];
+                    var arm = Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(body).sub( pivot );
+                    body.angularVelocity += spin;
+                    body.linearVelocity = body.linearVelocity.$clone().add( (pc.Vec2.UP.clone().scale( hop )).add( (new pc.Vec2( -arm.y, arm.x ).scale( (spin * UnityEngine.Mathf.Deg2Rad) )) ) );
+                }
+
+                this._isAssisting = true;
+                this._steadySeconds = 0.0;
+                this._restSeconds = 0.0;
+                this._invertedSeconds = 0.0;
+                this._cooldown = UnityEngine.Mathf.Max(settings.RollOverDelay, 2.0 * hop / UnityEngine.Mathf.Max(gravity, 0.01));
+            },
+            /*Sandbox.Monster.PrototypeRecovery.Roll end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeRecovery end.*/
 
     /*Sandbox.Monster.PrototypeRecoverySettings start.*/
     /**
@@ -32660,6 +37331,672 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeRig#CharacterMask", this ); }
         }
     });
     /*Sandbox.Monster.PrototypeRig end.*/
+
+    /*Sandbox.Monster.PrototypeStrikeSettings start.*/
+    /**
+     * The front-leg strike (GDD Mechanic XIX §5.2, Config → Monster, The Prototype). Range and damage are the GDD's;
+     the timing (windup, strike, hold, cooldown), the choice of legs, the leg targets and the body's pitch are the reference's
+     <pre><code>SpiderAttack</code></pre> on its Prototype prefab (GD 2026-11-26: as fast as the reference, over the GDD's 0.8 s
+     windup and 1.5 s cooldown).
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeStrikeSettings
+     */
+    Bridge.define("Sandbox.Monster.PrototypeStrikeSettings", {
+        fields: {
+            attackRange: 0,
+            damage: 0,
+            windupSeconds: 0,
+            strikeSeconds: 0,
+            holdSeconds: 0,
+            cooldownSeconds: 0,
+            bothLegsChance: 0,
+            legStagger: 0,
+            windupReach: null,
+            strikeReach: null,
+            rearPitch: 0,
+            windupScale: 0,
+            strikeScale: 0,
+            hitImpulse: 0,
+            knockImpulse: 0,
+            victimMask: null
+        },
+        props: {
+            AttackRange: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#AttackRange#get", this ); }
+
+                    return this.attackRange;
+                }
+            },
+            Damage: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#Damage#get", this ); }
+
+                    return this.damage;
+                }
+            },
+            WindupSeconds: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#WindupSeconds#get", this ); }
+
+                    return this.windupSeconds;
+                }
+            },
+            StrikeSeconds: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#StrikeSeconds#get", this ); }
+
+                    return this.strikeSeconds;
+                }
+            },
+            HoldSeconds: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#HoldSeconds#get", this ); }
+
+                    return this.holdSeconds;
+                }
+            },
+            CooldownSeconds: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#CooldownSeconds#get", this ); }
+
+                    return this.cooldownSeconds;
+                }
+            },
+            BothLegsChance: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#BothLegsChance#get", this ); }
+
+                    return this.bothLegsChance;
+                }
+            },
+            LegStagger: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#LegStagger#get", this ); }
+
+                    return this.legStagger;
+                }
+            },
+            WindupReach: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#WindupReach#get", this ); }
+
+                    return this.windupReach.$clone();
+                }
+            },
+            StrikeReach: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#StrikeReach#get", this ); }
+
+                    return this.strikeReach.$clone();
+                }
+            },
+            RearPitch: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#RearPitch#get", this ); }
+
+                    return this.rearPitch;
+                }
+            },
+            WindupScale: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#WindupScale#get", this ); }
+
+                    return this.windupScale;
+                }
+            },
+            StrikeScale: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#StrikeScale#get", this ); }
+
+                    return this.strikeScale;
+                }
+            },
+            HitImpulse: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#HitImpulse#get", this ); }
+
+                    return this.hitImpulse;
+                }
+            },
+            KnockImpulse: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#KnockImpulse#get", this ); }
+
+                    return this.knockImpulse;
+                }
+            },
+            VictimMask: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#VictimMask#get", this ); }
+
+                    return this.victimMask.$clone();
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStrikeSettings#init", this ); }
+
+                this.windupReach = new UnityEngine.Vector2();
+                this.strikeReach = new UnityEngine.Vector2();
+                this.victimMask = new UnityEngine.LayerMask();
+                this.attackRange = 3.0;
+                this.damage = 2.0;
+                this.windupSeconds = 0.2;
+                this.strikeSeconds = 0.12;
+                this.holdSeconds = 0.08;
+                this.cooldownSeconds = 0.8;
+                this.bothLegsChance = 0.2;
+                this.legStagger = 0.04;
+                this.windupReach = new pc.Vec2( 0.4, 0.65 );
+                this.strikeReach = new pc.Vec2( 1.05, -1.35 );
+                this.rearPitch = 3.0;
+                this.windupScale = 3.0;
+                this.strikeScale = 4.0;
+                this.hitImpulse = 3.0;
+                this.knockImpulse = 6.0;
+            }
+        }
+    });
+    /*Sandbox.Monster.PrototypeStrikeSettings end.*/
+
+    /*Sandbox.Monster.PrototypeSuspension start.*/
+    /**
+     * Holds The Prototype's body at ride height and square to the surface. As in the reference's
+     <pre><code>SpiderLocomotion.DriveBody</code></pre>, the legs carry no load: the body is pushed directly.
+ 
+     Both scale with the support share, so a body lifted off the ground is let go of gradually. Gravity is cancelled
+     by {@link } per carried body, not here.
+     *
+     * @class Sandbox.Monster.PrototypeSuspension
+     */
+    Bridge.define("Sandbox.Monster.PrototypeSuspension", {
+        statics: {
+            fields: {
+                PairCount: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#init", this ); }
+
+                    this.PairCount = 3;
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeSuspension.AlignError:static start.*/
+                /**
+                 * The angle, radians, that turns the core's up axis onto <b /> rotated by
+                 <b /> degrees; positive counter-clockwise.
+                 *
+                 * @static
+                 * @public
+                 * @this Sandbox.Monster.PrototypeSuspension
+                 * @memberof Sandbox.Monster.PrototypeSuspension
+                 * @param   {UnityEngine.Rigidbody2D}    core      
+                 * @param   {UnityEngine.Vector2}        normal    
+                 * @param   {number}                     pitch
+                 * @return  {number}
+                 */
+                AlignError: function (core, normal, pitch) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#AlignError", this ); }
+
+                    var up = UnityEngine.Vector2.FromVector3(core.transform.TransformVector(pc.Vec3.UP.clone()));
+                    return Sandbox.Monster.MonsterGeometry.SignedAngle(up, Sandbox.Monster.PrototypeRig.Rotate(normal, pitch)) * UnityEngine.Mathf.Deg2Rad;
+                },
+                /*Sandbox.Monster.PrototypeSuspension.AlignError:static end.*/
+
+                /*Sandbox.Monster.PrototypeSuspension.Align:static start.*/
+                /**
+                 * Turns the core's up axis toward <b /> rotated by <b /> degrees in the
+                 world: a PD on the angle (rad/s² per radian) times the rig's inertia about the core. The damping acts on
+                 the spin relative to <b /> (°/s), so a pitch that moves (the strike's) is followed
+                 rather than braked against: the reference's far stiffer alignment keeps its body on the bias, while this
+                 one, soft enough not to ring at 60 Hz, reached 1.3° of the 3° chasing it (2.6° following it; adding the
+                 bias's acceleration as well overshot to −1.5° on the way down, headless probe 2026-11-26).
+                 *
+                 * @static
+                 * @public
+                 * @this Sandbox.Monster.PrototypeSuspension
+                 * @memberof Sandbox.Monster.PrototypeSuspension
+                 * @param   {Sandbox.Monster.PrototypeBodySettings}    settings     
+                 * @param   {UnityEngine.Rigidbody2D}                  core         
+                 * @param   {UnityEngine.Vector2}                      normal       
+                 * @param   {number}                                   pitch        
+                 * @param   {number}                                   pitchRate    
+                 * @param   {number}                                   inertia      
+                 * @param   {number}                                   support
+                 * @return  {void}
+                 */
+                Align: function (settings, core, normal, pitch, pitchRate, inertia, support) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#Align", this ); }
+
+                    var error = Sandbox.Monster.PrototypeSuspension.AlignError(core, normal, pitch);
+                    var spin = (core.angularVelocity - pitchRate) * UnityEngine.Mathf.Deg2Rad;
+                    var accel = Math.max(-settings.MaxAlignAccel, Math.min((error * settings.AlignStiffness) - (spin * settings.AlignDamping), settings.MaxAlignAccel));
+                    // Rigidbody2D torque is inertia (kg·u²) × rad/s².
+                    core.AddTorque(accel * inertia * support);
+                },
+                /*Sandbox.Monster.PrototypeSuspension.Align:static end.*/
+
+
+            }
+        },
+        fields: {
+            _weights: null,
+            _heights: null,
+            _points: null,
+            _bodies: null,
+            _integral: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#init", this ); }
+
+                this._weights = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, 0, System.Single);
+                this._heights = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, 0, System.Single);
+                this._points = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._bodies = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, null, UnityEngine.Rigidbody2D);
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeSuspension.Reset start.*/
+            Reset: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#Reset", this ); }
+
+                this._integral = 0.0;
+                for (var i = 0; i < Sandbox.Monster.PrototypeSuspension.PairCount; i = (i + 1) | 0) {
+                    this._weights[i] = 0.0;
+                    this._bodies[i] = null;
+                }
+            },
+            /*Sandbox.Monster.PrototypeSuspension.Reset end.*/
+
+            /*Sandbox.Monster.PrototypeSuspension.Hold start.*/
+            /**
+             * Pushes every pair toward ride height. <b /> holds the core's origin height over each
+             pair's planted claws, or a negative value where none of the pair stands; <b /> its
+             share of whole legs planted (0..1). <b /> is the carried mass the push accelerates;
+             <b /> the probes' height, used on <b /> while no pair stands.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeSuspension
+             * @memberof Sandbox.Monster.PrototypeSuspension
+             * @param   {Sandbox.Monster.PrototypeBodySettings}    settings     
+             * @param   {UnityEngine.Vector2}                      normal       
+             * @param   {number}                                   support      
+             * @param   {number}                                   mass         
+             * @param   {Array.<UnityEngine.Vector2>}              points       
+             * @param   {Array.<number>}                           heights      
+             * @param   {Array.<number>}                           standing     
+             * @param   {Array.<UnityEngine.Rigidbody2D>}          bodies       
+             * @param   {UnityEngine.Rigidbody2D}                  core         
+             * @param   {number}                                   clearance    
+             * @param   {number}                                   dt
+             * @return  {void}
+             */
+            Hold: function (settings, normal, support, mass, points, heights, standing, bodies, core, clearance, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#Hold", this ); }
+
+                var follow = dt / UnityEngine.Mathf.Max(settings.SuspensionLead, 0.0001);
+                var total = 0.0;
+                var isAnyStanding = false;
+                for (var i = 0; i < Sandbox.Monster.PrototypeSuspension.PairCount; i = (i + 1) | 0) {
+                    var isStanding = heights[i] >= 0.0;
+                    this._weights[i] = UnityEngine.Mathf.MoveTowards(this._weights[i], isStanding ? standing[i] : 0.0, follow);
+                    if (isStanding) {
+                        this._heights[i] = heights[i];
+                        this._points[i] = points[i].$clone();
+                        this._bodies[i] = bodies[i];
+                        isAnyStanding = true;
+                    }
+                    total += this._weights[i];
+                }
+
+                // Every pair lifted: a fading weight must not keep pushing off stale claws (the reference's guard).
+                if (!isAnyStanding) {
+                    System.Array.fill(this._weights, 0, 0, Sandbox.Monster.PrototypeSuspension.PairCount);
+                    total = 0.0;
+                }
+
+                if (support <= 0.0) {
+                    this._integral = 0.0;
+                    return;
+                }
+
+                var ride = settings.RideHeight;
+                var limit = settings.MaxSuspensionAccel;
+                if (total <= 0.0001) {
+                    this.HoldOnProbes(settings, normal, support, mass, core, ride - clearance, dt);
+                    return;
+                }
+
+                var weightedError = 0.0;
+                var isAnyFree = false;
+                for (var i1 = 0; i1 < Sandbox.Monster.PrototypeSuspension.PairCount; i1 = (i1 + 1) | 0) {
+                    var weight = this._weights[i1];
+                    var body = this._bodies[i1];
+                    if ((weight <= 0.0) || !UnityEngine.Object.op_Implicit(body)) {
+                        continue;
+                    }
+
+                    // A pair that just lifted keeps pushing at its last height while its weight fades (the reference's).
+                    var error = ride - this._heights[i1];
+                    var rise = Sandbox.Monster.MonsterGeometry.PointVelocity(body, this._points[i1]).dot( normal );
+                    var raw = (error * settings.SuspensionStiffness) + this._integral - (rise * settings.SuspensionDamping);
+                    var accel = Math.max(-limit, Math.min(raw, limit));
+                    isAnyFree = !!(isAnyFree | Math.abs(raw) < limit);
+                    weightedError += error * weight;
+                    body.AddForceAtPosition(normal.$clone().scale( (accel * mass * support * (weight / total)) ), this._points[i1]);
+                }
+
+                if (isAnyFree) {
+                    this.Integrate(settings, weightedError / total, dt);
+                }
+            },
+            /*Sandbox.Monster.PrototypeSuspension.Hold end.*/
+
+            /*Sandbox.Monster.PrototypeSuspension.HoldOnProbes start.*/
+            HoldOnProbes: function (settings, normal, support, mass, core, error, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#HoldOnProbes", this ); }
+
+                var limit = settings.MaxSuspensionAccel;
+                var rise = core.linearVelocity.dot( normal );
+                var raw = (error * settings.SuspensionStiffness) + this._integral - (rise * settings.SuspensionDamping);
+                core.AddForce(normal.$clone().scale( (Math.max(-limit, Math.min(raw, limit)) * mass * support) ));
+                if (Math.abs(raw) < limit) {
+                    this.Integrate(settings, error, dt);
+                }
+            },
+            /*Sandbox.Monster.PrototypeSuspension.HoldOnProbes end.*/
+
+            /*Sandbox.Monster.PrototypeSuspension.Integrate start.*/
+            Integrate: function (settings, error, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeSuspension#Integrate", this ); }
+
+                var max = settings.MaxSuspensionIntegral;
+                this._integral = Math.max(-max, Math.min(this._integral + (error * settings.SuspensionIntegral * dt), max));
+            },
+            /*Sandbox.Monster.PrototypeSuspension.Integrate end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeSuspension end.*/
+
+    /*Sandbox.Monster.PrototypeTraction start.*/
+    /**
+     * Drives The Prototype's body along the surface toward the commanded speed, the reference's traction law:
+     <pre><code>accel = clamp(hold + (command − speed) × gain, ±max) × fade</code></pre>, pushed on the core as carried mass ×
+     support. Standing, <pre><code>hold</code></pre> pulls the body back over the spot it stopped at, re-captured after a long
+     shove or a loss of support. <pre><code>fade</code></pre> lets a large outside push (a blast, a drag) win instead of being fought:
+     full traction up to the yield speed of error, none at {@link } times it,
+     except while the command opposes the motion, where the body always brakes.
+     *
+     * @class Sandbox.Monster.PrototypeTraction
+     */
+    Bridge.define("Sandbox.Monster.PrototypeTraction", {
+        statics: {
+            fields: {
+                MinYieldSpeed: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTraction#init", this ); }
+
+                    this.MinYieldSpeed = 0.5;
+                }
+            }
+        },
+        fields: {
+            _anchor: null,
+            _hasAnchor: false
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTraction#init", this ); }
+
+                this._anchor = new UnityEngine.Vector2();
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeTraction.Forget start.*/
+            Forget: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTraction#Forget", this ); }
+
+                this._hasAnchor = false;
+            },
+            /*Sandbox.Monster.PrototypeTraction.Forget end.*/
+
+            /*Sandbox.Monster.PrototypeTraction.Drive start.*/
+            Drive: function (settings, core, tangent, command, mass, support) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTraction#Drive", this ); }
+
+                if (support <= 0.0) {
+                    this._hasAnchor = false;
+                    return;
+                }
+
+                var position = Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(core);
+                var speed = core.linearVelocity.dot( tangent );
+                var hold = 0.0;
+                if (UnityEngine.Mathf.Approximately(command, 0.0)) {
+                    // Re-captured once the body is that far from the spot in any direction (the reference's), so a body
+                    // carried or knocked off along the normal does not haul itself back to a spot it was moved away from.
+                    var recapture = settings.StandRecapture;
+                    if (!this._hasAnchor || ((this._anchor.$clone().sub( position )).lengthSq() > (recapture * recapture))) {
+                        this._anchor = position.$clone();
+                        this._hasAnchor = true;
+                    }
+                    hold = this._anchor.$clone().sub( position ).dot( tangent ) * settings.StandGain;
+                } else {
+                    this._hasAnchor = false;
+                }
+
+                var error = command - speed;
+                var isBraking = (Math.abs(command) > 0.0) && ((command === 0 ? 1 : Math.sign(command)) !== (speed === 0 ? 1 : Math.sign(speed)));
+                var fade = isBraking ? 1.0 : Math.max(0, Math.min(1, settings.YieldFadeEnd - (Math.abs(error) / UnityEngine.Mathf.Max(Sandbox.Monster.PrototypeTraction.MinYieldSpeed, settings.YieldSpeed))));
+                var accel = Math.max(-settings.MaxTraction, Math.min(hold + (error * settings.TractionGain), settings.MaxTraction)) * fade;
+                core.AddForce(tangent.$clone().scale( (accel * mass * support) ));
+            },
+            /*Sandbox.Monster.PrototypeTraction.Drive end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeTraction end.*/
+
+    /*Sandbox.Monster.VerityFace start.*/
+    /**
+     * Verity's expression by the share of HP left (source VerityFace, GDD Mechanic XIX §2, Config → Monster Face 2/3/4
+     HP Threshold): above the first threshold the first face, then one face per band below it, the last one down to
+     0 HP. With the 75 / 50 / 25 % thresholds the face changes at three quarters, half and a quarter of the sphere's
+     HP. The face is a child of the sphere, so it turns with the body. A dead Verity keeps the last one.
+     *
+     * @public
+     * @class Sandbox.Monster.VerityFace
+     * @augments UnityEngine.MonoBehaviour
+     */
+    Bridge.define("Sandbox.Monster.VerityFace", {
+        inherits: [UnityEngine.MonoBehaviour],
+        statics: {
+            methods: {
+                /*Sandbox.Monster.VerityFace.BandOf:static start.*/
+                /**
+                 * The band of <b /> (0 to 1): how many of <b />, highest
+                 first, it has fallen to or below. A share exactly on a threshold is already in the band below it.
+                 *
+                 * @static
+                 * @public
+                 * @this Sandbox.Monster.VerityFace
+                 * @memberof Sandbox.Monster.VerityFace
+                 * @param   {number}            healthShare          
+                 * @param   {Array.<number>}    thresholdPercents
+                 * @return  {number}
+                 */
+                BandOf: function (healthShare, thresholdPercents) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#BandOf", this ); }
+
+                    var percent = healthShare * 100.0;
+                    var band = 0;
+                    while ((band < thresholdPercents.length) && (percent <= thresholdPercents[band])) {
+                        band = (band + 1) | 0;
+                    }
+
+                    return band;
+                },
+                /*Sandbox.Monster.VerityFace.BandOf:static end.*/
+
+
+            }
+        },
+        fields: {
+            face: null,
+            faces: null,
+            thresholdPercents: null,
+            _health: null,
+            _piece: null,
+            _isSubscribed: false,
+            _band: 0
+        },
+        props: {
+            /**
+             * The band shown: 0 at full health, one more for each threshold the HP has fallen to.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.VerityFace
+             * @function Band
+             * @type number
+             */
+            Band: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#Band#get", this ); }
+
+                    return this._band;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#init", this ); }
+
+                this.faces = System.Array.init(4, null, UnityEngine.Sprite);
+                this.thresholdPercents = System.Array.init([
+                    75.0, 
+                    50.0, 
+                    25.0
+                ], System.Single);
+                this._band = -1;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.VerityFace.Initialize start.*/
+            /**
+             * A fresh placement: full HP, so the first face. Also subscribes, since editor tests build Verity with
+             Instantiate, which runs no OnEnable.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.VerityFace
+             * @memberof Sandbox.Monster.VerityFace
+             * @return  {void}
+             */
+            Initialize: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#Initialize", this ); }
+
+                this.Subscribe();
+                this.Show(0);
+            },
+            /*Sandbox.Monster.VerityFace.Initialize end.*/
+
+            /*Sandbox.Monster.VerityFace.OnEnable start.*/
+            OnEnable: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#OnEnable", this ); }
+
+                this.Subscribe();
+            },
+            /*Sandbox.Monster.VerityFace.OnEnable end.*/
+
+            /*Sandbox.Monster.VerityFace.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#Start", this ); }
+
+                if (this._band < 0) {
+                    this.Show(0);
+                }
+            },
+            /*Sandbox.Monster.VerityFace.Start end.*/
+
+            /*Sandbox.Monster.VerityFace.OnDisable start.*/
+            OnDisable: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#OnDisable", this ); }
+
+                if (!this._isSubscribed) {
+                    return;
+                }
+
+                if (UnityEngine.Object.op_Implicit(this._health)) {
+                    this._health.removeDamaged(Bridge.fn.cacheBind(this, this.OnDamaged));
+                }
+                this._isSubscribed = false;
+            },
+            /*Sandbox.Monster.VerityFace.OnDisable end.*/
+
+            /*Sandbox.Monster.VerityFace.Subscribe start.*/
+            Subscribe: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#Subscribe", this ); }
+
+                if (this._isSubscribed) {
+                    return;
+                }
+
+                this._health = this.GetComponent(Sandbox.Monster.MonsterHealth);
+                this._piece = UnityEngine.Object.op_Implicit(this.face) ? this.face.GetComponentInParent(Sandbox.Monster.MonsterPartHealth) : null;
+                if (!UnityEngine.Object.op_Implicit(this._health)) {
+                    return;
+                }
+                this._health.addDamaged(Bridge.fn.cacheBind(this, this.OnDamaged));
+                this._isSubscribed = true;
+            },
+            /*Sandbox.Monster.VerityFace.Subscribe end.*/
+
+            /*Sandbox.Monster.VerityFace.OnDamaged start.*/
+            OnDamaged: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#OnDamaged", this ); }
+
+                if (!UnityEngine.Object.op_Implicit(this._piece) || (this._piece.MaxHealth <= 0.0)) {
+                    return;
+                }
+
+                this.Show(Sandbox.Monster.VerityFace.BandOf(this._piece.Health / this._piece.MaxHealth, this.thresholdPercents));
+            },
+            /*Sandbox.Monster.VerityFace.OnDamaged end.*/
+
+            /*Sandbox.Monster.VerityFace.Show start.*/
+            Show: function (band) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityFace#Show", this ); }
+
+                if (band === this._band) {
+                    return;
+                }
+
+                this._band = band;
+                if (UnityEngine.Object.op_Implicit(this.face) && (band < this.faces.length) && UnityEngine.Object.op_Implicit(this.faces[band])) {
+                    this.face.sprite = this.faces[band];
+                }
+            },
+            /*Sandbox.Monster.VerityFace.Show end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.VerityFace end.*/
 
     /*Sandbox.Ragdoll.LunaPhysicsCompat start.*/
     /** @namespace Sandbox.Ragdoll */
@@ -36280,6 +41617,440 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore
     });
     /*_Project.Scripts.Tutorial.InMemoryTutorialCheckpointStore end.*/
 
+    /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController start.*/
+    /**
+     * Monster-spawn tutorial, in the onboarding tutorial's style: open the Monster tab, then for each monster in
+     turn choose its cell and tap the scene to spawn it, then hold-drag the last one spawned (Verity Monster by
+     default). Step layout: 0 = Monster tab; per monster m, 1 + 2m = choose its cell, 2 + 2m = tap the scene;
+     last, 1 + 2 * monsterCount = drag. The config must therefore hold 2 + 2 * monsterCount steps.
+     *
+     * @public
+     * @class _Project.Scripts.Tutorial.MonsterSpawnTutorialController
+     * @augments _Project.Scripts.Tutorial.TutorialControllerBase
+     */
+    Bridge.define("_Project.Scripts.Tutorial.MonsterSpawnTutorialController", {
+        inherits: [_Project.Scripts.Tutorial.TutorialControllerBase],
+        statics: {
+            fields: {
+                MonsterCategoryId: null,
+                TabStep: 0,
+                SpawnRowFraction: 0,
+                SettledFallSpeed: 0,
+                SettleConfirmSeconds: 0,
+                MaxSettleWaitSeconds: 0,
+                s_columns: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#init", this ); }
+
+                    this.MonsterCategoryId = "Monster";
+                    this.TabStep = 0;
+                    this.SpawnRowFraction = 0.45;
+                    this.SettledFallSpeed = 1.0;
+                    this.SettleConfirmSeconds = 0.2;
+                    this.MaxSettleWaitSeconds = 1.5;
+                    this.s_columns = System.Array.init([
+                        0.5, 
+                        0.3, 
+                        0.65, 
+                        0.2, 
+                        0.75, 
+                        0.4, 
+                        0.6
+                    ], System.Single);
+                }
+            },
+            methods: {
+                /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.MonsterOf:static start.*/
+                MonsterOf: function (step) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#MonsterOf", this ); }
+
+                    return ((Bridge.Int.div((((step - 1) | 0)), 2)) | 0);
+                },
+                /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.MonsterOf:static end.*/
+
+
+            }
+        },
+        fields: {
+            _palette: null,
+            _paletteGrid: null,
+            _placement: null,
+            _gesture: null,
+            _panController: null,
+            _monsterNames: null,
+            _placedConditions: null,
+            _dragCondition: null,
+            _dragBody: null,
+            _dragEnteredAt: 0,
+            _calmSince: 0,
+            _hasSettled: false,
+            _monsterTabIndex: 0,
+            _cellIndex: 0,
+            _placementPoint: null
+        },
+        props: {
+            DragStep: {
+                get: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#DragStep#get", this ); }
+
+                    return ((1 + Bridge.Int.mul(2, this._monsterNames.length)) | 0);
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#init", this ); }
+
+                this._placementPoint = new UnityEngine.Vector2();
+                this._calmSince = -1.0;
+                this._monsterTabIndex = -1;
+                this._cellIndex = -1;
+            },
+            ctor: function (config, store, presenter, camera, palette, paletteGrid, placement, gesture, panController, occlusionProbe, monsterNames) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#ctor", this ); }
+
+                this.$initialize();
+                _Project.Scripts.Tutorial.TutorialControllerBase.ctor.call(this, config, store, presenter, camera, occlusionProbe);
+                this._palette = palette;
+                this._paletteGrid = paletteGrid;
+                this._placement = placement;
+                this._gesture = gesture;
+                this._panController = panController;
+                this._monsterNames = monsterNames || System.Array.init(0, null, System.String);
+            }
+        },
+        methods: {
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.IsCellStep start.*/
+            IsCellStep: function (step) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#IsCellStep", this ); }
+
+                return step > _Project.Scripts.Tutorial.MonsterSpawnTutorialController.TabStep && step < this.DragStep && (step % 2) === 1;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.IsCellStep end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.BuildConditions start.*/
+            BuildConditions: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#BuildConditions", this ); }
+
+                this._monsterTabIndex = this.FindMonsterTab();
+                if (this._monsterTabIndex < 0) {
+                    UnityEngine.Debug.LogError$2("[MonsterSpawnTutorial] the palette has no 'Monster' tab.");
+                    return null;
+                }
+
+                var conditions = Bridge.fn.bind(this, function (_o1) {
+                        _o1.add(new _Project.Scripts.Tutorial.Steps.PaletteTabShownCondition(this._palette, this._monsterTabIndex));
+                        return _o1;
+                    })(new (System.Collections.Generic.List$1(_Project.Scripts.Tutorial.Core.ITutorialStepCondition)).ctor());
+                this._placedConditions = System.Array.init(this._monsterNames.length, null, _Project.Scripts.Tutorial.Steps.MonsterPlacedCondition);
+                for (var m = 0; m < this._monsterNames.length; m = (m + 1) | 0) {
+                    var cell = this.FindCell(this._monsterNames[m]);
+                    if (cell < 0) {
+                        UnityEngine.Debug.LogError$2("[MonsterSpawnTutorial] no Monster cell named '" + (this._monsterNames[m] || "") + "'.");
+                        return null;
+                    }
+
+                    this._placedConditions[m] = new _Project.Scripts.Tutorial.Steps.MonsterPlacedCondition(this._placement);
+                    conditions.add(new _Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition(this._palette, _Project.Scripts.Tutorial.MonsterSpawnTutorialController.MonsterCategoryId, cell));
+                    conditions.add(this._placedConditions[m]);
+                }
+
+                this._dragCondition = new _Project.Scripts.Tutorial.Steps.MonsterDraggedCondition(this._gesture, this.Camera);
+                conditions.add(this._dragCondition);
+                return conditions;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.BuildConditions end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveTarget start.*/
+            TryResolveTarget: function (stepIndex, target) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveTarget", this ); }
+
+                if (stepIndex === _Project.Scripts.Tutorial.MonsterSpawnTutorialController.TabStep) {
+                    return this.TryResolveTabTarget(target);
+                }
+
+                if (this.IsCellStep(stepIndex)) {
+                    return this.TryResolveCellTarget(target);
+                }
+
+                if (stepIndex === this.DragStep) {
+                    return this.TryResolveDragTarget(target);
+                }
+
+                // Placement: lost while a body (e.g. a monster that walked over) covers the point, since a tap there
+                // would place nothing - RecoverLostTarget then moves the point to a free column.
+                if (UnityEngine.Object.op_Implicit(Sandbox.Interaction.BodyPicker.Pick(this._placementPoint))) {
+                    target.v = Bridge.getDefaultValue(_Project.Scripts.Tutorial.TutorialTarget);
+                    return false;
+                }
+
+                target.v = _Project.Scripts.Tutorial.TutorialTarget.World(this._placementPoint);
+                return true;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveTarget end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.OnStepEntered start.*/
+            OnStepEntered: function (stepIndex) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#OnStepEntered", this ); }
+
+                if (stepIndex === _Project.Scripts.Tutorial.MonsterSpawnTutorialController.TabStep) {
+                    return;
+                }
+
+                if (stepIndex === this.DragStep) {
+                    this.EnterDragStep();
+                    return;
+                }
+
+                var monster = _Project.Scripts.Tutorial.MonsterSpawnTutorialController.MonsterOf(stepIndex);
+                if (this.IsCellStep(stepIndex)) {
+                    // A cell tap toggles arming: start every choose step from a clean selection so one tap arms.
+                    this._palette.ClearSelection();
+                    this._cellIndex = this.FindCell(this._monsterNames[monster]);
+                    if (this._paletteGrid.IsInitialized && this._cellIndex >= 0) {
+                        this._paletteGrid.ScrollTo(this._cellIndex);
+                    }
+
+                    return;
+                }
+
+                this._placedConditions[monster].RequiredName = this.PrefabNameOf(this._monsterNames[monster]);
+                this._placementPoint = this.PickPlacementPoint(monster);
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.OnStepEntered end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.RecoverLostTarget start.*/
+            RecoverLostTarget: function (stepIndex) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#RecoverLostTarget", this ); }
+
+                if (stepIndex === _Project.Scripts.Tutorial.MonsterSpawnTutorialController.TabStep) {
+                    return;
+                }
+
+                if (stepIndex === this.DragStep) {
+                    this.RecoverDragTarget();
+                    return;
+                }
+
+                if (this.IsCellStep(stepIndex)) {
+                    if (this._paletteGrid.IsInitialized && !this._paletteGrid.IsDragging && this._cellIndex >= 0) {
+                        this._paletteGrid.ScrollTo(this._cellIndex);
+                    }
+
+                    return;
+                }
+
+                if (!this._gesture.HasActivePointer) {
+                    this._placementPoint = this.PickPlacementPoint(_Project.Scripts.Tutorial.MonsterSpawnTutorialController.MonsterOf(stepIndex));
+                }
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.RecoverLostTarget end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.EnterDragStep start.*/
+            EnterDragStep: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#EnterDragStep", this ); }
+
+                this._dragBody = null;
+                this._calmSince = -1.0;
+                this._hasSettled = false;
+                this._dragEnteredAt = UnityEngine.Time.unscaledTime;
+
+                var placed = this._monsterNames.length > 0 ? this._placedConditions[((this._monsterNames.length - 1) | 0)].PlacedMonster : null;
+                this._dragCondition.Target = UnityEngine.Object.op_Implicit(placed) ? placed.transform : null;
+                if (!UnityEngine.Object.op_Implicit(placed)) {
+                    return;
+                }
+
+                var body = placed.GetComponent(Sandbox.Monster.IMonsterBody);
+                this._dragBody = body != null ? body.Sandbox$Monster$IMonsterBody$Core : null;
+                if (!UnityEngine.Object.op_Implicit(this._dragBody)) {
+                    this._dragBody = placed.GetComponentInChildren(UnityEngine.Rigidbody2D);
+                }
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.EnterDragStep end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.IsDragBodyAlive start.*/
+            IsDragBodyAlive: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#IsDragBodyAlive", this ); }
+
+                return UnityEngine.Object.op_Implicit(this._dragBody) && this._dragBody.gameObject.activeInHierarchy;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.IsDragBodyAlive end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveDragTarget start.*/
+            TryResolveDragTarget: function (target) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveDragTarget", this ); }
+
+                if (!this.IsDragBodyAlive() || !this.HasSettled()) {
+                    target.v = Bridge.getDefaultValue(_Project.Scripts.Tutorial.TutorialTarget);
+                    return false;
+                }
+
+                target.v = _Project.Scripts.Tutorial.TutorialTarget.World(UnityEngine.Vector2.FromVector3(this._dragBody.transform.position));
+                return true;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveDragTarget end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.HasSettled start.*/
+            HasSettled: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#HasSettled", this ); }
+
+                if (this._hasSettled) {
+                    return true;
+                }
+
+                var now = UnityEngine.Time.unscaledTime;
+                if (Math.abs(this._dragBody.linearVelocity.y) > _Project.Scripts.Tutorial.MonsterSpawnTutorialController.SettledFallSpeed) {
+                    this._calmSince = -1.0;
+                } else if (this._calmSince < 0.0) {
+                    this._calmSince = now;
+                }
+
+                this._hasSettled = (this._calmSince >= 0.0 && now - this._calmSince >= _Project.Scripts.Tutorial.MonsterSpawnTutorialController.SettleConfirmSeconds) || now - this._dragEnteredAt >= _Project.Scripts.Tutorial.MonsterSpawnTutorialController.MaxSettleWaitSeconds;
+                return this._hasSettled;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.HasSettled end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.RecoverDragTarget start.*/
+            RecoverDragTarget: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#RecoverDragTarget", this ); }
+
+                if (!this.IsDragBodyAlive()) {
+                    this.RewindTo(((this.DragStep - 2) | 0));
+                    return;
+                }
+
+                if (this._hasSettled && UnityEngine.Object.op_Implicit(this._panController) && !this._gesture.HasActivePointer) {
+                    this._panController.ResetTo(UnityEngine.Vector2.FromVector3(this._dragBody.transform.position));
+                }
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.RecoverDragTarget end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveTabTarget start.*/
+            TryResolveTabTarget: function (target) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveTabTarget", this ); }
+
+                var tabs = this._palette.Tabs;
+                var tabButton = (this._monsterTabIndex >= 0 && this._monsterTabIndex < System.Array.getCount(tabs, _Project.Scripts.Palette.UI.PaletteTab)) ? System.Array.getItem(tabs, this._monsterTabIndex, _Project.Scripts.Palette.UI.PaletteTab).tabButton : null;
+                if (!UnityEngine.Object.op_Implicit(tabButton) || !tabButton.gameObject.activeInHierarchy) {
+                    target.v = Bridge.getDefaultValue(_Project.Scripts.Tutorial.TutorialTarget);
+                    return false;
+                }
+
+                target.v = _Project.Scripts.Tutorial.TutorialTarget.Ui(Bridge.cast(tabButton.transform, UnityEngine.RectTransform));
+                return true;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveTabTarget end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveCellTarget start.*/
+            TryResolveCellTarget: function (target) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#TryResolveCellTarget", this ); }
+
+                var rect = { };
+                if (this._cellIndex < 0 || !this._paletteGrid.IsInitialized || !this._paletteGrid.TryGetCellRect(this._cellIndex, rect)) {
+                    target.v = Bridge.getDefaultValue(_Project.Scripts.Tutorial.TutorialTarget);
+                    return false;
+                }
+
+                target.v = _Project.Scripts.Tutorial.TutorialTarget.Ui(rect.v);
+                return true;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.TryResolveCellTarget end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.PickPlacementPoint start.*/
+            PickPlacementPoint: function (monster) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#PickPlacementPoint", this ); }
+
+                var cam = this.Camera;
+                if (!UnityEngine.Object.op_Implicit(cam)) {
+                    return this._placementPoint.$clone();
+                }
+
+                var view = Sandbox.Interaction.CameraMath.PixelRect(cam);
+                // Landscape: the palette covers the left of a full-screen camera (portrait reports nothing here, the
+                // camera already renders above the panel). Columns are taken across the open part only, otherwise the
+                // point lands under the palette and the step never shows its hole.
+                var left = Math.max(0.0, Math.min(_Project.Scripts.Interaction.CameraViewObstruction.LeftPixels - view.xMin, view.width * 0.8));
+                var right = Math.max(0.0, Math.min(view.xMax - (UnityEngine.Screen.width - _Project.Scripts.Interaction.CameraViewObstruction.RightPixels), view.width * 0.8 - left));
+                view = new UnityEngine.Rect.$ctor1(view.xMin + left, view.yMin, view.width - left - right, view.height);
+                var first = monster % _Project.Scripts.Tutorial.MonsterSpawnTutorialController.s_columns.length;
+                var fallback = Bridge.getDefaultValue(UnityEngine.Vector2);
+                for (var i = 0; i < _Project.Scripts.Tutorial.MonsterSpawnTutorialController.s_columns.length; i = (i + 1) | 0) {
+                    var column = _Project.Scripts.Tutorial.MonsterSpawnTutorialController.s_columns[(((first + i) | 0)) % _Project.Scripts.Tutorial.MonsterSpawnTutorialController.s_columns.length];
+                    var screen = new pc.Vec2( view.xMin + view.width * column, view.yMin + view.height * _Project.Scripts.Tutorial.MonsterSpawnTutorialController.SpawnRowFraction );
+                    var world = UnityEngine.Vector2.FromVector3(Sandbox.Interaction.CameraMath.ScreenToWorld(cam, screen));
+                    if (i === 0) {
+                        fallback = world.$clone();
+                    }
+
+                    if (!UnityEngine.Object.op_Implicit(Sandbox.Interaction.BodyPicker.Pick(world))) {
+                        return world.$clone();
+                    }
+                }
+
+                return fallback.$clone();
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.PickPlacementPoint end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.FindMonsterTab start.*/
+            FindMonsterTab: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#FindMonsterTab", this ); }
+
+                var tabs = this._palette.Tabs;
+                for (var t = 0; t < System.Array.getCount(tabs, _Project.Scripts.Palette.UI.PaletteTab); t = (t + 1) | 0) {
+                    if (System.Array.getItem(tabs, t, _Project.Scripts.Palette.UI.PaletteTab) != null && System.String.compare(System.Array.getItem(tabs, t, _Project.Scripts.Palette.UI.PaletteTab).categoryId, _Project.Scripts.Tutorial.MonsterSpawnTutorialController.MonsterCategoryId, System.StringComparison.Ordinal) === 0) {
+                        return t;
+                    }
+                }
+
+                return -1;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.FindMonsterTab end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.FindCell start.*/
+            FindCell: function (name) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#FindCell", this ); }
+
+                if (this._monsterTabIndex < 0 || System.String.isNullOrEmpty(name)) {
+                    return -1;
+                }
+
+                var cells = System.Array.getItem(this._palette.Tabs, this._monsterTabIndex, _Project.Scripts.Palette.UI.PaletteTab).cells;
+                if (cells == null) {
+                    return -1;
+                }
+
+                for (var i = 0; i < cells.Count; i = (i + 1) | 0) {
+                    var cell = cells.getItem(i);
+                    if (cell == null || !UnityEngine.Object.op_Implicit(cell.prefab)) {
+                        continue;
+                    }
+
+                    if (System.String.compare(cell.displayName, name, System.StringComparison.Ordinal) === 0 || System.String.compare(cell.prefab.name, name, System.StringComparison.Ordinal) === 0) {
+                        return i;
+                    }
+                }
+
+                return -1;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.FindCell end.*/
+
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.PrefabNameOf start.*/
+            PrefabNameOf: function (name) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.MonsterSpawnTutorialController#PrefabNameOf", this ); }
+
+                var cell = this.FindCell(name);
+                return cell >= 0 ? System.Array.getItem(this._palette.Tabs, this._monsterTabIndex, _Project.Scripts.Palette.UI.PaletteTab).cells.getItem(cell).prefab.name : name;
+            },
+            /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController.PrefabNameOf end.*/
+
+
+        }
+    });
+    /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController end.*/
+
     /*_Project.Scripts.Tutorial.OnboardingTutorialController start.*/
     /**
      * The 3-step onboarding tutorial: choose a Character item, tap to place it, then hold-drag to
@@ -36771,6 +42542,213 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition#
     });
     /*_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition end.*/
 
+    /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition start.*/
+    /**
+     * Satisfied by a drag that starts on the target monster's body (any of its parts) and ends without being
+     cancelled. Which body counts is decided once, on the press edge. A monster has no CharacterHandle, so
+     CharacterDraggedCondition cannot be used here.
+     *
+     * @public
+     * @class _Project.Scripts.Tutorial.Steps.MonsterDraggedCondition
+     * @implements  _Project.Scripts.Tutorial.Core.ITutorialStepCondition
+     */
+    Bridge.define("_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition", {
+        inherits: [_Project.Scripts.Tutorial.Core.ITutorialStepCondition],
+        fields: {
+            _gesture: null,
+            _camera: null,
+            _onSatisfied: null,
+            _isArmed: false,
+            _startedOnMonster: false,
+            /**
+             * Root of the monster to drag; set on step entry, before Arm.
+             *
+             * @instance
+             * @public
+             * @memberof _Project.Scripts.Tutorial.Steps.MonsterDraggedCondition
+             * @function Target
+             * @type UnityEngine.Transform
+             */
+            Target: null
+        },
+        alias: [
+            "Arm", "_Project$Scripts$Tutorial$Core$ITutorialStepCondition$Arm",
+            "Disarm", "_Project$Scripts$Tutorial$Core$ITutorialStepCondition$Disarm"
+        ],
+        ctors: {
+            ctor: function (gesture, camera) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#ctor", this ); }
+
+                this.$initialize();
+                this._gesture = gesture;
+                this._camera = camera;
+            }
+        },
+        methods: {
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.Arm start.*/
+            Arm: function (onSatisfied) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#Arm", this ); }
+
+                this._onSatisfied = onSatisfied;
+
+                if (this._isArmed) {
+                    return;
+                }
+
+                this._isArmed = true;
+                this._gesture.addPressed(Bridge.fn.cacheBind(this, this.OnPressed));
+                this._gesture.addEnded(Bridge.fn.cacheBind(this, this.OnEnded));
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.Arm end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.Disarm start.*/
+            Disarm: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#Disarm", this ); }
+
+                this._onSatisfied = null;
+
+                if (!this._isArmed) {
+                    return;
+                }
+
+                this._isArmed = false;
+                this._gesture.removePressed(Bridge.fn.cacheBind(this, this.OnPressed));
+                this._gesture.removeEnded(Bridge.fn.cacheBind(this, this.OnEnded));
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.Disarm end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.OnPressed start.*/
+            OnPressed: function (info) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#OnPressed", this ); }
+
+                if (!UnityEngine.Object.op_Implicit(this._camera) || !UnityEngine.Object.op_Implicit(this.Target)) {
+                    this._startedOnMonster = false;
+                    return;
+                }
+
+                var body = Sandbox.Interaction.BodyPicker.Pick(UnityEngine.Vector2.FromVector3(Sandbox.Interaction.CameraMath.ScreenToWorld(this._camera, info.Position)));
+                this._startedOnMonster = UnityEngine.Object.op_Implicit(body) && body.transform.IsChildOf(this.Target);
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.OnPressed end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.OnEnded start.*/
+            OnEnded: function (info) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition#OnEnded", this ); }
+
+                var satisfied = this._startedOnMonster && info.Kind === _Project.Scripts.Interaction.PointerGestureKind.Drag && !info.IsCanceled;
+                this._startedOnMonster = false;
+
+                if (!satisfied) {
+                    return;
+                }
+
+                var callback = this._onSatisfied;
+                this.Disarm();
+                !Bridge.staticEquals(callback, null) ? callback() : null;
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition.OnEnded end.*/
+
+
+        }
+    });
+    /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition end.*/
+
+    /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition start.*/
+    /**
+     * Satisfied the first time CharacterPlacementController.ItemPlaced reports a Monster whose name matches the
+     required prefab name (PlaceItem names the instance after its prefab). An empty name accepts any monster.
+     A placed monster never raises CharacterPlaced, so CharacterPlacedCondition cannot be used here.
+     *
+     * @public
+     * @class _Project.Scripts.Tutorial.Steps.MonsterPlacedCondition
+     * @implements  _Project.Scripts.Tutorial.Core.ITutorialStepCondition
+     */
+    Bridge.define("_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition", {
+        inherits: [_Project.Scripts.Tutorial.Core.ITutorialStepCondition],
+        fields: {
+            _placement: null,
+            _onSatisfied: null,
+            _isArmed: false,
+            /**
+             * Prefab name the next placement must match; set on step entry, before Arm.
+             *
+             * @instance
+             * @public
+             * @memberof _Project.Scripts.Tutorial.Steps.MonsterPlacedCondition
+             * @function RequiredName
+             * @type string
+             */
+            RequiredName: null,
+            PlacedMonster: null
+        },
+        alias: [
+            "Arm", "_Project$Scripts$Tutorial$Core$ITutorialStepCondition$Arm",
+            "Disarm", "_Project$Scripts$Tutorial$Core$ITutorialStepCondition$Disarm"
+        ],
+        ctors: {
+            ctor: function (placement) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#ctor", this ); }
+
+                this.$initialize();
+                this._placement = placement;
+            }
+        },
+        methods: {
+            /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition.Arm start.*/
+            Arm: function (onSatisfied) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#Arm", this ); }
+
+                this._onSatisfied = onSatisfied;
+
+                if (this._isArmed) {
+                    return;
+                }
+
+                this._isArmed = true;
+                this._placement.addItemPlaced(Bridge.fn.cacheBind(this, this.OnItemPlaced));
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition.Arm end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition.Disarm start.*/
+            Disarm: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#Disarm", this ); }
+
+                this._onSatisfied = null;
+
+                if (!this._isArmed) {
+                    return;
+                }
+
+                this._isArmed = false;
+                this._placement.removeItemPlaced(Bridge.fn.cacheBind(this, this.OnItemPlaced));
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition.Disarm end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition.OnItemPlaced start.*/
+            OnItemPlaced: function (placed, kind) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition#OnItemPlaced", this ); }
+
+                if (!UnityEngine.Object.op_Implicit(placed) || kind !== _Project.Scripts.Palette.PaletteItemKind.Monster) {
+                    return;
+                }
+
+                if (!System.String.isNullOrEmpty(this.RequiredName) && System.String.compare(placed.name, this.RequiredName, System.StringComparison.Ordinal) !== 0) {
+                    return;
+                }
+
+                this.PlacedMonster = placed;
+
+                var callback = this._onSatisfied;
+                this.Disarm();
+                !Bridge.staticEquals(callback, null) ? callback() : null;
+            },
+            /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition.OnItemPlaced end.*/
+
+
+        }
+    });
+    /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition end.*/
+
     /*_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition start.*/
     /**
      * Satisfied the first time PalettePanelController.ItemSelected reports a matching category and
@@ -36869,6 +42847,104 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteItemTappedConditio
         }
     });
     /*_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition end.*/
+
+    /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition start.*/
+    /**
+     * Satisfied the first time PalettePanelController.TabChanged reports the required tab, or at once on arm
+     when that tab is already the active one (a tap on the active tab raises no TabChanged).
+     *
+     * @public
+     * @class _Project.Scripts.Tutorial.Steps.PaletteTabShownCondition
+     * @implements  _Project.Scripts.Tutorial.Core.ITutorialStepCondition
+     */
+    Bridge.define("_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition", {
+        inherits: [_Project.Scripts.Tutorial.Core.ITutorialStepCondition],
+        fields: {
+            _palette: null,
+            _requiredTabIndex: 0,
+            _onSatisfied: null,
+            _isArmed: false
+        },
+        alias: [
+            "Arm", "_Project$Scripts$Tutorial$Core$ITutorialStepCondition$Arm",
+            "Disarm", "_Project$Scripts$Tutorial$Core$ITutorialStepCondition$Disarm"
+        ],
+        ctors: {
+            ctor: function (palette, requiredTabIndex) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#ctor", this ); }
+
+                this.$initialize();
+                this._palette = palette;
+                this._requiredTabIndex = requiredTabIndex;
+            }
+        },
+        methods: {
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.Arm start.*/
+            Arm: function (onSatisfied) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#Arm", this ); }
+
+                this._onSatisfied = onSatisfied;
+
+                if (this._isArmed) {
+                    return;
+                }
+
+                this._isArmed = true;
+                this._palette.addTabChanged(Bridge.fn.cacheBind(this, this.OnTabChanged));
+                this._palette.addButtonClicked(Bridge.fn.cacheBind(this, this.OnButtonClicked));
+            },
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.Arm end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.Disarm start.*/
+            Disarm: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#Disarm", this ); }
+
+                this._onSatisfied = null;
+
+                if (!this._isArmed) {
+                    return;
+                }
+
+                this._isArmed = false;
+                this._palette.removeTabChanged(Bridge.fn.cacheBind(this, this.OnTabChanged));
+                this._palette.removeButtonClicked(Bridge.fn.cacheBind(this, this.OnButtonClicked));
+            },
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.Disarm end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.OnTabChanged start.*/
+            OnTabChanged: function (index) {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#OnTabChanged", this ); }
+
+                if (index === this._requiredTabIndex) {
+                    this.Satisfy();
+                }
+            },
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.OnTabChanged end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.OnButtonClicked start.*/
+            OnButtonClicked: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#OnButtonClicked", this ); }
+
+                if (this._palette.ActiveTab === this._requiredTabIndex) {
+                    this.Satisfy();
+                }
+            },
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.OnButtonClicked end.*/
+
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.Satisfy start.*/
+            Satisfy: function () {
+if ( TRACE ) { TRACE( "_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition#Satisfy", this ); }
+
+                var callback = this._onSatisfied;
+                this.Disarm();
+                !Bridge.staticEquals(callback, null) ? callback() : null;
+            },
+            /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition.Satisfy end.*/
+
+
+        }
+    });
+    /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition end.*/
 
     /*_Project.Scripts.Tutorial.TutorialOverlayHost start.*/
     /**
@@ -42585,6 +48661,10 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterHealth#Sever", this ); }
                         if (UnityEngine.Object.op_Implicit(hinge)) {
                             hinge.useMotor = false;
                         }
+                        var slider = outer.Part.Slider;
+                        if (UnityEngine.Object.op_Implicit(slider)) {
+                            slider.useMotor = false;
+                        }
                     }
                 } finally {
                     if (Bridge.is($t, System.IDisposable)) {
@@ -42594,6 +48674,7 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterHealth#Sever", this ); }
                 this._severed.clear();
 
                 Sandbox.Monster.MonsterHealth.DestroyJoint(piece.Part.Hinge);
+                Sandbox.Monster.MonsterHealth.DestroyJoint(piece.Part.Slider);
                 piece.transform.SetParent(null, true);
                 // Registered so Erase / Reset reach it; the fade leaves through PlacedObjects.Despawn.
                 _Project.Scripts.World.PlacedObjects.Register(piece.gameObject);
@@ -42692,6 +48773,7 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterPart#init", this ); }
             isOutOfReach: false,
             _body: null,
             _hinge: null,
+            _slider: null,
             /**
              * The pose drive is off (the reference's isForceRelax): the torso always, every part while limp.
              *
@@ -42807,6 +48889,24 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterPart#Body#get", this ); }
 if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterPart#Hinge#get", this ); }
 
                     return UnityEngine.Object.op_Implicit(this._hinge) ? this._hinge : (this._hinge = this.GetComponent(UnityEngine.HingeJoint2D));
+                }
+            },
+            /**
+             * The joint holding a part that slides on its lead instead of turning (The Prototype's claw arms and
+             its middle legs' telescope sections, source); null on a hinged part.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.MonsterPart
+             * @function Slider
+             * @type UnityEngine.SliderJoint2D
+             */
+            Slider: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterPart#Slider#get", this ); }
+
+                    return UnityEngine.Object.op_Implicit(this._slider) ? this._slider : (this._slider = this.GetComponent(UnityEngine.SliderJoint2D));
                 }
             },
             /**
@@ -44181,6 +50281,2946 @@ if ( TRACE ) { TRACE( "Sandbox.Monster.MonsterStance#BuildParts", this ); }
         }
     });
     /*Sandbox.Monster.MonsterStance end.*/
+
+    /*Sandbox.Monster.PrototypeHingeLeg start.*/
+    /**
+     * An outer leg (the front and back pairs): five segments, each on a HingeJoint2D to the one before it, the first
+     to the core, as the reference's <pre><code>SpiderHingeLeg</code></pre>.
+     <p>{@link } turns a claw target into joint deflections from the authored pose by cyclic coordinate
+     descent, the reference's method: sweeps from the tip to the hip, each joint turning a share of the angle that
+     brings the claw onto the target (half as much per joint further out, so the hip bends most), within the
+     authored limits; then the last segment is pointed along the requested claw direction and the rest re-aimed. A
+     target the chain cannot reach keeps the closest pose found. (The reference instead refuses such a target and
+     unwinds toward the authored pose; our longer bones stall at their limits when a swing passes close under the
+     hip, and the unwind then flung the claw 1.7 u up when the next solve caught on — headless probe 2026-11-25.)
+     {@link } then turns each segment toward its solved deflection by velocity.</p>
+     Cost: O(sweeps × segments²) trig per solve, about 750 sin/cos for a five-segment leg; no allocation.
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeHingeLeg
+     * @augments Sandbox.Monster.PrototypeLeg
+     */
+    Bridge.define("Sandbox.Monster.PrototypeHingeLeg", {
+        inherits: [Sandbox.Monster.PrototypeLeg],
+        statics: {
+            fields: {
+                SolverSweeps: 0,
+                ClawPasses: 0,
+                ProximalBias: 0,
+                SolveTolerance: 0,
+                ReachScale: 0,
+                ChainReachShare: 0,
+                WindLimit: 0,
+                WarmStart: 0,
+                WarmStartStep: 0,
+                StableGainStep: 0,
+                MinHeightShare: 0,
+                MaxHeightShare: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#init", this ); }
+
+                    this.SolverSweeps = 10;
+                    this.ClawPasses = 2;
+                    this.ProximalBias = 0.5;
+                    this.SolveTolerance = 0.05;
+                    this.ReachScale = 1.1;
+                    this.ChainReachShare = 0.98;
+                    this.WindLimit = 180.0;
+                    this.WarmStart = 0.9;
+                    this.WarmStartStep = 0.005;
+                    this.StableGainStep = 0.6;
+                    this.MinHeightShare = 0.05;
+                    this.MaxHeightShare = 0.95;
+                }
+            }
+        },
+        fields: {
+            _hinges: null,
+            _lengths: null,
+            _offsets: null,
+            _restRelative: null,
+            _lower: null,
+            _upper: null,
+            _bias: null,
+            _solution: null,
+            _absolute: null,
+            _command: null,
+            _commandRate: null,
+            _points: null,
+            _chain: 0
+        },
+        props: {
+            HasSegments: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#HasSegments#get", this ); }
+
+                    var $t;
+                    if ((this.segments == null) || (this.segments.length === 0)) {
+                        return false;
+                    }
+                    $t = Bridge.getEnumerator(this.segments);
+                    try {
+                        while ($t.moveNext()) {
+                            var segment = $t.Current;
+                            if (!UnityEngine.Object.op_Implicit(segment) || !UnityEngine.Object.op_Implicit(segment.Hinge)) {
+                                return false;
+                            }
+                        }
+                    } finally {
+                        if (Bridge.is($t, System.IDisposable)) {
+                            $t.System$IDisposable$Dispose();
+                        }
+                    }
+                    return UnityEngine.Object.op_Implicit(this.segments[0].Hinge.connectedBody);
+                }
+            },
+            HipWorld: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#HipWorld#get", this ); }
+
+                    return Sandbox.Monster.PrototypeRig.JointPoint(this._hinges[0]);
+                }
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeHingeLeg.StrideRange start.*/
+            StrideRange: function (hipHeight) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#StrideRange", this ); }
+
+                var rest = this.RestReach;
+                var height = Math.max(Sandbox.Monster.PrototypeHingeLeg.MinHeightShare * rest, Math.min(hipHeight, Sandbox.Monster.PrototypeHingeLeg.MaxHeightShare * rest));
+                return Math.sqrt((rest * rest) - (height * height));
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.StrideRange end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.ResetSolution start.*/
+            ResetSolution: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#ResetSolution", this ); }
+
+                for (var i = 0; i < this._solution.length; i = (i + 1) | 0) {
+                    this._solution[i] = 0.0;
+                    this._command[i] = 0.0;
+                    this._commandRate[i] = 0.0;
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.ResetSolution end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.Solve start.*/
+            /**
+             * Solves the chain for the claw at <b />, with its last segment pointed along
+             <b /> when that is not zero. The solution is warm-started from the last
+             one, eased toward the authored pose the way the reference's is.
+             *
+             * @instance
+             * @public
+             * @override
+             * @this Sandbox.Monster.PrototypeHingeLeg
+             * @memberof Sandbox.Monster.PrototypeHingeLeg
+             * @param   {UnityEngine.Vector2}    targetWorld           
+             * @param   {UnityEngine.Vector2}    clawDirectionWorld    
+             * @param   {boolean}                isPlanted             
+             * @param   {number}                 dt
+             * @return  {void}
+             */
+            Solve: function (targetWorld, clawDirectionWorld, isPlanted, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#Solve", this ); }
+
+                var count = this.segments.length;
+                var keep = Math.pow(Sandbox.Monster.PrototypeHingeLeg.WarmStart, dt / Sandbox.Monster.PrototypeHingeLeg.WarmStartStep);
+                for (var i = 0; i < count; i = (i + 1) | 0) {
+                    this._solution[i] *= keep;
+                }
+
+                var hip = Sandbox.Monster.PrototypeRig.ToRig(this.Rig, this.HipWorld);
+                var baseAngle = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.BaseTransform);
+                var target = Sandbox.Monster.PrototypeRig.ToRig(this.Rig, targetWorld);
+                var reach = target.$clone().sub( hip );
+                if (reach.lengthSq() > this.MaxReach * this.MaxReach) {
+                    target = hip.$clone().add( (reach.clone().normalize().$clone().scale( this.MaxReach )) );
+                }
+
+                this.Sweep(hip, baseAngle, target, count);
+                if (clawDirectionWorld.lengthSq() > 0.0) {
+                    var claw = UnityEngine.Vector2.FromVector3(this.Rig.InverseTransformVector(UnityEngine.Vector3.FromVector2(clawDirectionWorld)));
+                    var clawAngle = Math.atan2(claw.y, claw.x) * UnityEngine.Mathf.Rad2Deg;
+                    for (var pass = 0; pass < Sandbox.Monster.PrototypeHingeLeg.ClawPasses; pass = (pass + 1) | 0) {
+                        this.AimClaw(hip, baseAngle, clawAngle);
+                        this.Sweep(hip, baseAngle, target, ((count - 1) | 0));
+                    }
+                    // The reference ends on one more claw aim. Ours does only for a planted claw: there it sets the claw
+                    // square on its surface, which is also what lets a dead rig's limp legs fold and the body sink, as the
+                    // reference's does. Swinging or hanging, ending on the aim left a held front leg's claw 1.7 u off its
+                    // hanging pose and the rig stuck at a ledge's edge (batchmode PrototypeTests, 2026-11-26).
+                    if (isPlanted) {
+                        this.AimClaw(hip, baseAngle, clawAngle);
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.Solve end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.SolveRest start.*/
+            /**
+             * The authored pose is every deflection at zero, so it is eased to directly, at the warm start's own rate,
+             rather than solved for: five joints reach one claw spot in many poses, and the sweep, warm-started from
+             wherever a held leg had been swung, settled in another one, a joint up to 72° off the standing pose (a trial
+             preview-shaped leg pose, Editor PrototypeTests "Held legs hang", 2026-11-27).
+             *
+             * @instance
+             * @public
+             * @override
+             * @this Sandbox.Monster.PrototypeHingeLeg
+             * @memberof Sandbox.Monster.PrototypeHingeLeg
+             * @param   {UnityEngine.Vector2}    targetWorld           
+             * @param   {UnityEngine.Vector2}    clawDirectionWorld    
+             * @param   {number}                 dt
+             * @return  {void}
+             */
+            SolveRest: function (targetWorld, clawDirectionWorld, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#SolveRest", this ); }
+
+                var keep = Math.pow(Sandbox.Monster.PrototypeHingeLeg.WarmStart, dt / Sandbox.Monster.PrototypeHingeLeg.WarmStartStep);
+                for (var i = 0; i < this._solution.length; i = (i + 1) | 0) {
+                    this._solution[i] *= keep;
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.SolveRest end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.Drive start.*/
+            /**
+             * Moves each segment toward its solved deflection. The turn rate per joint is the reference's servo: gain ×
+             error (scaled by <b /> and the pace) plus the solution's own rate of change, under
+             the speed ceiling, which only the pace scales: the reference's motor keeps its 600 °/s however the gait
+             boosts it. The rates are applied as velocities, hip to claw: each segment turns at its parent's
+             angular velocity plus its joint's rate, and moves with its parent's velocity at the joint plus that turn
+             about the joint, so the chain's velocities already satisfy every hinge.
+             <p>The give: a joint's rate moves from the one the solver left it with toward the servo's by at most its
+             acceleration ceiling × <b /> per step (the reference motor's torque over the inertia it
+             moves, its torque scaled by the same boost). A claw stopped by the ground or knocked by a hit bends its
+             joints, and the drive brings them back as fast as the reference's motors would.</p><p>Why not the hinge motors, as the reference does: five chained motors on segments this light do not
+             converge in the 2D solver at this project's 60 Hz. Each motor's reaction undoes its neighbour's, the joints
+             drift up to 35° from a held pose, and more torque makes it worse (headless probe 2026-11-25). Driven this
+             way, a claw following a 2.5 Hz target stays within 0.1 u of it. The legs carry no load, so a drive with no
+             reaction on the body is what the reference's design asks for anyway.</p>
+             *
+             * @instance
+             * @public
+             * @override
+             * @this Sandbox.Monster.PrototypeHingeLeg
+             * @memberof Sandbox.Monster.PrototypeHingeLeg
+             * @param   {number}                                   dt            
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings      
+             * @param   {number}                                   boost         
+             * @param   {number}                                   speedBoost    
+             * @param   {number}                                   pace
+             * @return  {void}
+             */
+            Drive: function (dt, settings, boost, speedBoost, pace) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#Drive", this ); }
+
+                if (dt <= 0.0) {
+                    return;
+                }
+
+                var mirror = Sandbox.Monster.PrototypeRig.Mirror(this.Rig);
+                var previous = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.BaseTransform);
+                var maxSpeed = settings.LegMaxSpeed * pace;
+                // A step closing more than StableGainStep of the error overshoots and the leg rings at 60 Hz, so the
+                // boosted gain is capped (the reference boosts it freely at 200 Hz).
+                var gain = UnityEngine.Mathf.Min(settings.LegGain * speedBoost * pace, Sandbox.Monster.PrototypeHingeLeg.StableGainStep / dt);
+                var parent = this._hinges[0].connectedBody;
+                var parentSpin = parent.angularVelocity;
+                // The parent's spin as the solver left it, before this drive overwrote it: the joint's actual rate is
+                // measured against it.
+                var parentSolved = parentSpin;
+                for (var i = 0; i < this.segments.length; i = (i + 1) | 0) {
+                    var angle = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.segments[i].transform);
+                    var measured = UnityEngine.Mathf.DeltaAngle(this._restRelative[i], UnityEngine.Mathf.DeltaAngle(previous, angle));
+                    previous = angle;
+
+                    var target = this._solution[i];
+                    var rate = (target - this._command[i]) / dt;
+                    var feedforward = 0.5 * (rate + this._commandRate[i]);
+                    this._commandRate[i] = rate;
+                    this._command[i] = target;
+                    // A joint that can only gain speed at its ceiling must also shed it at that rate: the servo asks for no
+                    // more than it can still stop from within the error left, or it would overshoot and swing the claw.
+                    var acceleration = settings.LegAcceleration(i) * boost * pace;
+                    var error = target - measured;
+                    var braking = Math.sqrt(2.0 * acceleration * Math.abs(error));
+                    var servo = Math.max(-braking, Math.min(Sandbox.Monster.PrototypeRig.ServoRate(error, gain, 3.40282347E+38), braking));
+                    var speed = Math.max(-maxSpeed, Math.min(servo + feedforward, maxSpeed));
+
+                    var hinge = this._hinges[i];
+                    if (hinge.useMotor) {
+                        hinge.useMotor = false;
+                    }
+                    var body = this.segments[i].Body;
+                    var solved = body.angularVelocity;
+                    var give = acceleration * dt;
+                    var turn = UnityEngine.Mathf.MoveTowards(solved - parentSolved, mirror * speed, give);
+                    var spin = parentSpin + turn;
+                    Sandbox.Monster.PrototypeRig.SetTurn(parent, body, Sandbox.Monster.PrototypeRig.JointPoint(hinge), spin);
+                    parent = body;
+                    parentSpin = spin;
+                    parentSolved = solved;
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.Drive end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.Release start.*/
+            Release: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#Release", this ); }
+
+                var $t;
+                if (this._hinges == null) {
+                    return;
+                }
+
+                $t = Bridge.getEnumerator(this._hinges);
+                try {
+                    while ($t.moveNext()) {
+                        var hinge = $t.Current;
+                        Sandbox.Monster.PrototypeRig.Release(hinge);
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.Release end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.BuildChain start.*/
+            /**
+             * Segment lengths, how each segment's hip-to-next-joint vector sits on its body, the rest angles
+             between neighbours and the limits as deflection ranges.
+             *
+             * @instance
+             * @protected
+             * @override
+             * @this Sandbox.Monster.PrototypeHingeLeg
+             * @memberof Sandbox.Monster.PrototypeHingeLeg
+             * @param   {UnityEngine.Transform}    rig
+             * @return  {void}
+             */
+            BuildChain: function (rig) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#BuildChain", this ); }
+
+                var count = this.segments.length;
+                this._hinges = System.Array.init(count, null, UnityEngine.HingeJoint2D);
+                this._lengths = System.Array.init(count, 0, System.Single);
+                this._offsets = System.Array.init(count, 0, System.Single);
+                this._restRelative = System.Array.init(count, 0, System.Single);
+                this._lower = System.Array.init(count, 0, System.Single);
+                this._upper = System.Array.init(count, 0, System.Single);
+                this._bias = System.Array.init(count, 0, System.Single);
+                this._solution = System.Array.init(count, 0, System.Single);
+                this._absolute = System.Array.init(count, 0, System.Single);
+                this._command = System.Array.init(count, 0, System.Single);
+                this._commandRate = System.Array.init(count, 0, System.Single);
+                this._points = System.Array.init(((count + 1) | 0), function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+
+                for (var i = 0; i < count; i = (i + 1) | 0) {
+                    this._hinges[i] = this.segments[i].Hinge;
+                    this._points[i] = Sandbox.Monster.PrototypeRig.ToRig(rig, Sandbox.Monster.PrototypeRig.JointPoint(this._hinges[i]));
+                    this._bias[i] = Math.pow(Sandbox.Monster.PrototypeHingeLeg.ProximalBias, i);
+                    var range = Sandbox.Monster.PrototypeRig.DeflectionRange(this._hinges[i]);
+                    this._lower[i] = range.x;
+                    this._upper[i] = range.y;
+                }
+                this._points[count] = Sandbox.Monster.PrototypeRig.ToRig(rig, this.ClawWorld);
+
+                var previous = Sandbox.Monster.PrototypeRig.RigAngle(rig, this.BaseTransform);
+                this._chain = 0.0;
+                for (var i1 = 0; i1 < count; i1 = (i1 + 1) | 0) {
+                    var angle = Sandbox.Monster.PrototypeRig.RigAngle(rig, this.segments[i1].transform);
+                    var bone = this._points[((i1 + 1) | 0)].$clone().sub( this._points[i1] );
+                    this._lengths[i1] = bone.length();
+                    this._offsets[i1] = UnityEngine.Mathf.DeltaAngle(angle, Math.atan2(bone.y, bone.x) * UnityEngine.Mathf.Rad2Deg);
+                    this._restRelative[i1] = UnityEngine.Mathf.DeltaAngle(previous, angle);
+                    previous = angle;
+                    this._chain += this._lengths[i1];
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.BuildChain end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.ReachLimit start.*/
+            ReachLimit: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#ReachLimit", this ); }
+
+                return UnityEngine.Mathf.Min(Sandbox.Monster.PrototypeHingeLeg.ReachScale * this.RestReach, Sandbox.Monster.PrototypeHingeLeg.ChainReachShare * this._chain);
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.ReachLimit end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.Sweep start.*/
+            Sweep: function (hip, baseAngle, target, joints) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#Sweep", this ); }
+
+                var count = this.segments.length;
+                var wind = this.Wind();
+                for (var sweep = 0; sweep < Sandbox.Monster.PrototypeHingeLeg.SolverSweeps; sweep = (sweep + 1) | 0) {
+                    var largest = 0.0;
+                    for (var j = (joints - 1) | 0; j >= 0; j = (j - 1) | 0) {
+                        this.Forward(hip, baseAngle);
+                        var toClaw = this._points[count].$clone().sub( this._points[j] );
+                        var toTarget = target.$clone().sub( this._points[j] );
+                        if ((toClaw.lengthSq() < 1E-06) || (toTarget.lengthSq() < 1E-06)) {
+                            continue;
+                        }
+
+                        var turn = this.BoundedTurn(j, Sandbox.Monster.MonsterGeometry.SignedAngle(toClaw, toTarget) * this._bias[j], wind);
+                        this._solution[j] += turn;
+                        wind += turn;
+                        largest = UnityEngine.Mathf.Max(largest, Math.abs(turn));
+                    }
+
+                    if (largest < Sandbox.Monster.PrototypeHingeLeg.SolveTolerance) {
+                        return;
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.Sweep end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.AimClaw start.*/
+            AimClaw: function (hip, baseAngle, clawAngle) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#AimClaw", this ); }
+
+                var last = (this.segments.length - 1) | 0;
+                this.Forward(hip, baseAngle);
+                var without = this._absolute[last] - this._solution[last];
+                var wanted = UnityEngine.Mathf.DeltaAngle(without + this._offsets[last], clawAngle);
+                this._solution[last] += this.BoundedTurn(last, wanted - this._solution[last], this.Wind());
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.AimClaw end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.BoundedTurn start.*/
+            BoundedTurn: function (joint, turn, wind) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#BoundedTurn", this ); }
+
+                var value = this._solution[joint];
+                var change = Math.max(this._lower[joint], Math.min(value + turn, this._upper[joint])) - value;
+                return Math.max(-180.0 - wind, Math.min(change, Sandbox.Monster.PrototypeHingeLeg.WindLimit - wind));
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.BoundedTurn end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.Wind start.*/
+            Wind: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#Wind", this ); }
+
+                var $t;
+                var wind = 0.0;
+                $t = Bridge.getEnumerator(this._solution);
+                try {
+                    while ($t.moveNext()) {
+                        var deflection = $t.Current;
+                        wind += deflection;
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return wind;
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.Wind end.*/
+
+            /*Sandbox.Monster.PrototypeHingeLeg.Forward start.*/
+            Forward: function (hip, baseAngle) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeHingeLeg#Forward", this ); }
+
+                var angle = baseAngle;
+                this._points[0] = hip.$clone();
+                for (var i = 0; i < this.segments.length; i = (i + 1) | 0) {
+                    angle += this._restRelative[i] + this._solution[i];
+                    this._absolute[i] = angle;
+                    this._points[((i + 1) | 0)] = this._points[i].$clone().add( (Sandbox.Monster.PrototypeRig.Direction(angle + this._offsets[i]).scale( this._lengths[i] )) );
+                }
+            },
+            /*Sandbox.Monster.PrototypeHingeLeg.Forward end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeHingeLeg end.*/
+
+    /*Sandbox.Monster.PrototypeStance start.*/
+    /**
+     * The Prototype's body (GDD Mechanic XIX §5): a two-piece body with a head, six five-segment legs, two spear
+     arms and three tails (the claw arms, held forward on sliders as the reference's arm2–4), held up and walked
+     the way the reference's <pre><code>SpiderLocomotion</code></pre> does it. The body is
+     carried by forces ({@link }, {@link }) while the legs only
+     step ({@link }, {@link }), which keeps 30 light leg joints stable at
+     this project's 60 Hz. This component owns the order of each physics step and the body's states; each concern
+     lives in its own class.
+     <p>Playable port: the Ice Gun freeze, the balloon float, the chill pace and the vortex drift are not ported (spec
+     non-goals), nor the spear arms and the head lamp (the source prefab has neither, GD 2026-11-25); a monster is
+     instantiated on placement, so it initializes in Start. Luna: <pre><code>worldCenterOfMass</code></pre> goes through
+     {@link }; the ground touch (<pre><code>Rigidbody2D.IsTouching(filter)</code></pre>) through the
+     layer-mask overlap of <pre><code>CatnapProbe</code></pre>; Luna has no <pre><code>Physics2D.SyncTransforms</code></pre>, so a turn re-seats the
+     hinge limits on the next step (see {@link }), as <pre><code>CatnapStance</code></pre> does.</p>
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeStance
+     * @augments UnityEngine.MonoBehaviour
+     * @implements  Sandbox.Monster.IMonsterBody
+     * @implements  Sandbox.Monster.IMonsterLocomotion
+     * @implements  Sandbox.Interaction.IDragCarriedRig
+     */
+    Bridge.define("Sandbox.Monster.PrototypeStance", {
+        inherits: [UnityEngine.MonoBehaviour,Sandbox.Monster.IMonsterBody,Sandbox.Monster.IMonsterLocomotion,Sandbox.Interaction.IDragCarriedRig],
+        statics: {
+            fields: {
+                LegsToStand: 0,
+                AirborneFallSeconds: 0,
+                SwingBoostRamp: 0,
+                InputDeadzone: 0,
+                ArmPostureStart: 0,
+                TurnUpright: 0,
+                SupportedShare: 0,
+                SettledSupport: 0,
+                SunkDepth: 0,
+                LandingGhostSeconds: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#init", this ); }
+
+                    this.LegsToStand = 4;
+                    this.AirborneFallSeconds = 0.3;
+                    this.SwingBoostRamp = 0.12;
+                    this.InputDeadzone = 0.05;
+                    this.ArmPostureStart = 2;
+                    this.TurnUpright = 0.7;
+                    this.SupportedShare = 0.5;
+                    this.SettledSupport = 0.95;
+                    this.SunkDepth = 0.1;
+                    this.LandingGhostSeconds = 3.0;
+                }
+            },
+            methods: {
+                /*Sandbox.Monster.PrototypeStance.IsLegHeld:static start.*/
+                IsLegHeld: function (leg) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsLegHeld", this ); }
+
+                    var $t;
+                    $t = Bridge.getEnumerator(leg.Segments);
+                    try {
+                        while ($t.moveNext()) {
+                            var segment = $t.Current;
+                            if (UnityEngine.Object.op_Implicit(segment) && segment.IsPresent && (segment.GrabCount > 0)) {
+                                return true;
+                            }
+                        }
+                    } finally {
+                        if (Bridge.is($t, System.IDisposable)) {
+                            $t.System$IDisposable$Dispose();
+                        }
+                    }
+                    return false;
+                },
+                /*Sandbox.Monster.PrototypeStance.IsLegHeld:static end.*/
+
+                /*Sandbox.Monster.PrototypeStance.CarriedMass:static start.*/
+                CarriedMass: function (piece) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CarriedMass", this ); }
+
+                    var $t;
+                    var mass = 0.0;
+                    $t = Bridge.getEnumerator(piece.GetComponentsInChildren$1(UnityEngine.Rigidbody2D, true));
+                    try {
+                        while ($t.moveNext()) {
+                            var body = $t.Current;
+                            mass += body.mass;
+                        }
+                    } finally {
+                        if (Bridge.is($t, System.IDisposable)) {
+                            $t.System$IDisposable$Dispose();
+                        }
+                    }
+                    return mass;
+                },
+                /*Sandbox.Monster.PrototypeStance.CarriedMass:static end.*/
+
+
+            }
+        },
+        fields: {
+            core: null,
+            riderBody: null,
+            head: null,
+            riderArms: null,
+            legs: null,
+            groundMask: null,
+            bodySettings: null,
+            gaitSettings: null,
+            strikeSettings: null,
+            recoverySettings: null,
+            _reseatHinges: null,
+            _reseatLimits: null,
+            _reseatBefore: null,
+            _reseatRigTurn: null,
+            _reseatAfter: 0,
+            _pairPoints: null,
+            _pairHeights: null,
+            _pairStanding: null,
+            _pairBodies: null,
+            _parts: null,
+            _rigBodies: null,
+            _rigBodyCount: 0,
+            _carried: null,
+            _carriedCount: 0,
+            _presentCount: 0,
+            _taken: null,
+            _frontLegs: null,
+            _postureHinges: null,
+            _postureRest: null,
+            _postureTorque: null,
+            _tailSliders: null,
+            _sensor: null,
+            _suspension: null,
+            _traction: null,
+            _gait: null,
+            _strike: null,
+            _ghost: null,
+            _isGhostKept: null,
+            _isLanding: null,
+            _isSpawnGhost: null,
+            _push: null,
+            _bodyPieces: null,
+            _isPushSkipped: null,
+            _recovery: null,
+            _jointGuard: null,
+            _isInitialized: false,
+            _isDormant: false,
+            _isWalkControlled: false,
+            _moveInput: 0,
+            _input: 0,
+            _pace: 0,
+            _limpLeft: 0,
+            _airborneSeconds: 0,
+            _landedSeconds: 0,
+            _speedCeiling: 0,
+            _carriedMass: 0,
+            _inertia: 0,
+            IsCollapsed: false,
+            IsDragged: false
+        },
+        props: {
+            Core: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Core#get", this ); }
+
+                    return this.core;
+                }
+            },
+            Torso: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Torso#get", this ); }
+
+                    return this.core;
+                }
+            },
+            Head: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Head#get", this ); }
+
+                    return (UnityEngine.Object.op_Implicit(this.head) && this.head.IsPresent) ? this.head.Body : null;
+                }
+            },
+            /**
+             * Fewer than 4 intact legs: limp for good (plan §1.5).
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function IsDormant
+             * @type boolean
+             */
+            IsDormant: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsDormant#get", this ); }
+
+                    return this._isDormant;
+                }
+            },
+            IsFallen: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsFallen#get", this ); }
+
+                    return this.IsCollapsed || this._isDormant || (this._limpLeft > 0.0) || ((this._recovery != null) && (this._recovery.IsRolling || this._recovery.IsOverturned)) || (this._airborneSeconds > Sandbox.Monster.PrototypeStance.AirborneFallSeconds);
+                }
+            },
+            IsWalking: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsWalking#get", this ); }
+
+                    return this._isInitialized && !this.IsFallen && !this.IsDragged && (Math.abs(this._input) > Sandbox.Monster.PrototypeStance.InputDeadzone);
+                }
+            },
+            IsAttacking: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsAttacking#get", this ); }
+
+                    return (this._strike != null) && this._strike.IsActive;
+                }
+            },
+            IsStriking: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsStriking#get", this ); }
+
+                    return (this._strike != null) && this._strike.IsDamaging;
+                }
+            },
+            /**
+             * A front leg is not whole: no walking and no attack (GDD §5.2). Losing an arm never counts.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function IsActionLost
+             * @type boolean
+             */
+            IsActionLost: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsActionLost#get", this ); }
+
+                    return this._isInitialized && !this.AreFrontLegsIntact();
+                }
+            },
+            CanTurn: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CanTurn#get", this ); }
+
+                    return this._isInitialized && !this.IsFallen && !this.IsDragged && !this.IsAttacking && !this.IsActionLost && (this.core.transform.TransformVector(pc.Vec3.UP.clone()).clone().normalize().y > Sandbox.Monster.PrototypeStance.TurnUpright);
+                }
+            },
+            AttackRange: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AttackRange#get", this ); }
+
+                    return this.strikeSettings.AttackRange;
+                }
+            },
+            FacingSign: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#FacingSign#get", this ); }
+
+                    return (this.transform.lossyScale.x < 0.0) ? -1.0 : 1.0;
+                }
+            },
+            /**
+             * The striking leg's attack state, for diagnostics and tests.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function AttackPhase
+             * @type Sandbox.Monster.PrototypeAttackPhase
+             */
+            AttackPhase: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AttackPhase#get", this ); }
+
+                    return (this._strike != null) ? this._strike.Current : Sandbox.Monster.PrototypeAttackPhase.Idle;
+                }
+            },
+            /**
+             * Characters the leg strikes have damaged since the last spawn. Diagnostics and tests.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function AttackHits
+             * @type number
+             */
+            AttackHits: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AttackHits#get", this ); }
+
+                    return (this._strike != null) ? this._strike.HitCount : 0;
+                }
+            },
+            /**
+             * The legs striking now, first to strike first; empty while idle.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function AttackLegs
+             * @type System.Collections.Generic.IReadOnlyList$1
+             */
+            AttackLegs: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AttackLegs#get", this ); }
+
+                    return (this._strike != null) ? this._strike.Legs : Bridge.cast(System.Array.init(0, null, Sandbox.Monster.PrototypeLeg), System.Collections.Generic.IReadOnlyList$1(Sandbox.Monster.PrototypeLeg));
+                }
+            },
+            Legs: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Legs#get", this ); }
+
+                    return this.legs;
+                }
+            },
+            /**
+             * Humans and zombies pushed clear of a leg or the body on the last step. Diagnostics and tests.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function PushedCharacters
+             * @type number
+             */
+            PushedCharacters: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#PushedCharacters#get", this ); }
+
+                    return (this._push != null) ? this._push.PushedCount : 0;
+                }
+            },
+            /**
+             * The filtered support share under the body, 0..1. Diagnostics and tests.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function Support
+             * @type number
+             */
+            Support: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Support#get", this ); }
+
+                    return (this._sensor != null) ? this._sensor.Support : 0.0;
+                }
+            },
+            IntactLegCount: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IntactLegCount#get", this ); }
+
+                    var $t;
+                    // An incomplete prefab never built its parts (it logged and disabled the stance): nothing to count.
+                    if (this._parts == null) {
+                        return 0;
+                    }
+
+                    var count = 0;
+                    $t = Bridge.getEnumerator(this.legs);
+                    try {
+                        while ($t.moveNext()) {
+                            var leg = $t.Current;
+                            if (UnityEngine.Object.op_Implicit(leg) && leg.IsIntact) {
+                                count = (count + 1) | 0;
+                            }
+                        }
+                    } finally {
+                        if (Bridge.is($t, System.IDisposable)) {
+                            $t.System$IDisposable$Dispose();
+                        }
+                    }
+                    return count;
+                }
+            },
+            /**
+             * Let go, the rig takes no flick: the reference's drag has none, and the game's lands on the grabbed
+             piece alone (DragController.Throw).
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function IsFlickedOnRelease
+             * @type boolean
+             */
+            IsFlickedOnRelease: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsFlickedOnRelease#get", this ); }
+
+                    return false;
+                }
+            },
+            /**
+             * Dead, the rig stays in one piece, as the reference's (the GD's play-test brief: death as the
+             reference's). Limp on its joints, the telescope legs bottom out on their sliders and prop the body a moment
+             before it sinks: shed at death, as a character's limbs are, nothing propped it and it dropped in half the
+             time.
+             *
+             * @instance
+             * @public
+             * @readonly
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @function KeepsLimbsOnDeath
+             * @type boolean
+             */
+            KeepsLimbsOnDeath: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#KeepsLimbsOnDeath#get", this ); }
+
+                    return true;
+                }
+            }
+        },
+        alias: [
+            "Core", "Sandbox$Monster$IMonsterBody$Core",
+            "Torso", "Sandbox$Monster$IMonsterLocomotion$Torso",
+            "Head", "Sandbox$Monster$IMonsterLocomotion$Head",
+            "IsCollapsed", "Sandbox$Monster$IMonsterLocomotion$IsCollapsed",
+            "IsCollapsed", "Sandbox$Monster$IMonsterBody$IsCollapsed",
+            "IsDragged", "Sandbox$Monster$IMonsterLocomotion$IsDragged",
+            "IsDragged", "Sandbox$Monster$IMonsterBody$IsDragged",
+            "IsFallen", "Sandbox$Monster$IMonsterLocomotion$IsFallen",
+            "IsWalking", "Sandbox$Monster$IMonsterLocomotion$IsWalking",
+            "IsAttacking", "Sandbox$Monster$IMonsterLocomotion$IsAttacking",
+            "IsStriking", "Sandbox$Monster$IMonsterLocomotion$IsStriking",
+            "IsActionLost", "Sandbox$Monster$IMonsterLocomotion$IsActionLost",
+            "CanTurn", "Sandbox$Monster$IMonsterLocomotion$CanTurn",
+            "AttackRange", "Sandbox$Monster$IMonsterLocomotion$AttackRange",
+            "FacingSign", "Sandbox$Monster$IMonsterLocomotion$FacingSign",
+            "IsStrikingWith", "Sandbox$Monster$IMonsterBody$IsStrikingWith",
+            "Face", "Sandbox$Monster$IMonsterLocomotion$Face",
+            "SetWalk", "Sandbox$Monster$IMonsterLocomotion$SetWalk",
+            "Attack", "Sandbox$Monster$IMonsterLocomotion$Attack",
+            "CancelAttack", "Sandbox$Monster$IMonsterLocomotion$CancelAttack",
+            "AimAttack", "Sandbox$Monster$IMonsterLocomotion$AimAttack",
+            "ClearAttackAim", "Sandbox$Monster$IMonsterLocomotion$ClearAttackAim",
+            "Knockdown", "Sandbox$Monster$IMonsterLocomotion$Knockdown",
+            "IsFlickedOnRelease", "Sandbox$Interaction$IDragCarriedRig$IsFlickedOnRelease",
+            "ScaleCarriedVelocity", "Sandbox$Interaction$IDragCarriedRig$ScaleCarriedVelocity",
+            "KeepsLimbsOnDeath", "Sandbox$Monster$IMonsterBody$KeepsLimbsOnDeath",
+            "Collapse", "Sandbox$Monster$IMonsterBody$Collapse"
+        ],
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#init", this ); }
+
+                this.groundMask = new UnityEngine.LayerMask();
+                this.groundMask = UnityEngine.LayerMask.op_Implicit$1(-1);
+                this.bodySettings = new Sandbox.Monster.PrototypeBodySettings();
+                this.gaitSettings = new Sandbox.Monster.PrototypeGaitSettings();
+                this.strikeSettings = new Sandbox.Monster.PrototypeStrikeSettings();
+                this.recoverySettings = new Sandbox.Monster.PrototypeRecoverySettings();
+                this._reseatHinges = new (System.Collections.Generic.List$1(UnityEngine.HingeJoint2D)).ctor();
+                this._reseatLimits = new (System.Collections.Generic.List$1(UnityEngine.JointAngleLimits2D)).ctor();
+                this._reseatBefore = new (System.Collections.Generic.List$1(System.Single)).ctor();
+                this._reseatRigTurn = new (System.Collections.Generic.List$1(System.Single)).ctor();
+                this._reseatAfter = Number.NEGATIVE_INFINITY;
+                this._pairPoints = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._pairHeights = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, 0, System.Single);
+                this._pairStanding = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, 0, System.Single);
+                this._pairBodies = System.Array.init(Sandbox.Monster.PrototypeSuspension.PairCount, null, UnityEngine.Rigidbody2D);
+                this._presentCount = -1;
+                this._pace = 1.0;
+                this._speedCeiling = 3.40282347E+38;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeStance.IsStrikingWith start.*/
+            IsStrikingWith: function (body) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsStrikingWith", this ); }
+
+                if (this._parts == null) {
+                    return false;
+                }
+                return (this._strike != null) && this._strike.IsStrikingWith(body);
+            },
+            /*Sandbox.Monster.PrototypeStance.IsStrikingWith end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Initialize start.*/
+            /**
+             * Builds the runtime parts once and puts the body into a freshly placed monster's state: standing, facing
+             right, nothing grabbed. Runs from Start (a placed monster is a fresh instance); editor tests call it directly.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            Initialize: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Initialize", this ); }
+
+                var $t, $t1;
+                if (!this.BuildParts()) {
+                    return;
+                }
+
+                this.IsCollapsed = false;
+                this.IsDragged = false;
+                this._isDormant = false;
+                this._isWalkControlled = false;
+                this._moveInput = 0.0;
+                this._input = 0.0;
+                this._limpLeft = 0.0;
+                this._airborneSeconds = 0.0;
+                this._landedSeconds = 0.0;
+                this._speedCeiling = 3.40282347E+38;
+                this._strike.Reset();
+                System.Array.fill(this._isLanding, false, 0, this._isLanding.length);
+                System.Array.fill(this._isSpawnGhost, false, 0, this._isSpawnGhost.length);
+                this._push.ForgetAll();
+                this._ghost.RestoreAll();
+                this._sensor.Forget();
+                this._sensor.ForgetWalk();
+                this._suspension.Reset();
+                this._traction.Forget();
+                this._gait.Forget();
+                this._recovery.Forget();
+                $t = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t.moveNext()) {
+                        var part = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(part)) {
+                            part.ClearGrabs();
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                $t1 = Bridge.getEnumerator(this.legs);
+                try {
+                    while ($t1.moveNext()) {
+                        var leg = $t1.Current;
+                        leg.ResetSolution();
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+
+                if (this.FacingSign < 0.0) {
+                    this.Mirror();
+                }
+                this._presentCount = -1;
+                this._isInitialized = true;
+            },
+            /*Sandbox.Monster.PrototypeStance.Initialize end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Face start.*/
+            Face: function (sign) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Face", this ); }
+
+                if (!this.BuildParts()) {
+                    return;
+                }
+
+                if (UnityEngine.Mathf.Approximately((sign === 0 ? 1 : Math.sign(sign)), this.FacingSign)) {
+                    return;
+                }
+                this.Mirror();
+            },
+            /*Sandbox.Monster.PrototypeStance.Face end.*/
+
+            /*Sandbox.Monster.PrototypeStance.SetWalk start.*/
+            SetWalk: function (isControlled, moveInput) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#SetWalk", this ); }
+
+                this._isWalkControlled = isControlled;
+                this._moveInput = isControlled ? Math.max(-1.0, Math.min(moveInput, 1.0)) : 0.0;
+            },
+            /*Sandbox.Monster.PrototypeStance.SetWalk end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Attack start.*/
+            Attack: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Attack", this ); }
+
+                if (!this._isInitialized || !this.CanStrike() || !this._strike.Begin()) {
+                    return false;
+                }
+
+                // The brain may run after this step's UpdateGhosts: the striking leg passes through from the windup on.
+                for (var i = 0; i < this.legs.length; i = (i + 1) | 0) {
+                    if (this._strike.Takes(this.legs[i])) {
+                        this._ghost.Ghost(i);
+                    }
+                }
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeStance.Attack end.*/
+
+            /*Sandbox.Monster.PrototypeStance.CancelAttack start.*/
+            CancelAttack: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CancelAttack", this ); }
+
+                if (this._strike != null) {
+                    this._strike.Cancel();
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.CancelAttack end.*/
+
+            /*Sandbox.Monster.PrototypeStance.AimAttack start.*/
+            /**
+             * Ignored: The Prototype strikes its fixed point, as the reference does (GD 2026-11-26).
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {UnityEngine.Vector2}    point
+             * @return  {void}
+             */
+            AimAttack: function (point) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AimAttack", this ); }
+ },
+            /*Sandbox.Monster.PrototypeStance.AimAttack end.*/
+
+            /*Sandbox.Monster.PrototypeStance.ClearAttackAim start.*/
+            /**
+             * Ignored, as {@link } is.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            ClearAttackAim: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#ClearAttackAim", this ); }
+ },
+            /*Sandbox.Monster.PrototypeStance.ClearAttackAim end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Knockdown start.*/
+            /**
+             * Goes limp now for the knockdown time, then stands back up (rolling over if it landed on its
+             back). False when it is already down or not set up.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {boolean}
+             */
+            Knockdown: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Knockdown", this ); }
+
+                if (!this._isInitialized || this.IsCollapsed || this._isDormant || (this._limpLeft > 0.0)) {
+                    return false;
+                }
+
+                this._limpLeft = this.recoverySettings.KnockdownSeconds;
+                this._strike.Cancel();
+                this.ReleaseMotors();
+                this._gait.Forget();
+                // Otherwise the stand hold pulls it back to where it was knocked from once it stands.
+                this._traction.Forget();
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeStance.Knockdown end.*/
+
+            /*Sandbox.Monster.PrototypeStance.ScaleCarriedVelocity start.*/
+            /**
+             * A drag letting go: the rig's travel (its centre of mass) keeps <b /> of its
+             velocity, so it leaves the hand in one piece and at the speed a ragdoll would
+             (DragController.ScaleCarriedMomentum). Every dynamic piece loses the same velocity rather than its own
+             share: the rig keeps the turn the sweep gave it, as the reference's does, where scaling each piece cut the
+             turn too and the thrown rig landed short of going over (Play Mode, 2026-11-26). A severed piece has left
+             the rig's hierarchy and is not reached; a dead rig keeps its pieces and still slows as one. O(pieces).
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {number}    scale
+             * @return  {void}
+             */
+            ScaleCarriedVelocity: function (scale) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#ScaleCarriedVelocity", this ); }
+
+                var $t, $t1;
+                if (!this.BuildParts()) {
+                    return;
+                }
+
+                var momentum = pc.Vec2.ZERO.clone();
+                var mass = 0.0;
+                $t = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t.moveNext()) {
+                        var part = $t.Current;
+                        if (!this.IsMovingWithRig(part)) {
+                            continue;
+                        }
+
+                        momentum = momentum.$clone().add( part.Body.linearVelocity.$clone().scale( part.Body.mass ) );
+                        mass += part.Body.mass;
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if (mass <= 0.0) {
+                    return;
+                }
+
+                var lost = (momentum.$clone().scale( 1.0 / ( mass ) )).scale( (1.0 - scale) );
+                $t1 = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t1.moveNext()) {
+                        var part1 = $t1.Current;
+                        if (this.IsMovingWithRig(part1)) {
+                            part1.Body.linearVelocity = part1.Body.linearVelocity.$clone().sub( lost.$clone() );
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.ScaleCarriedVelocity end.*/
+
+            /*Sandbox.Monster.PrototypeStance.IsMovingWithRig start.*/
+            IsMovingWithRig: function (part) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsMovingWithRig", this ); }
+
+                return UnityEngine.Object.op_Implicit(part) && part.transform.IsChildOf(this.transform) && (part.Body.bodyType === UnityEngine.RigidbodyType2D.Dynamic);
+            },
+            /*Sandbox.Monster.PrototypeStance.IsMovingWithRig end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Collapse start.*/
+            /**
+             * Lets the rig go for good, on death: limp, no attack.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            Collapse: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Collapse", this ); }
+
+                if (this.IsCollapsed || !this.BuildParts()) {
+                    return;
+                }
+
+                this.IsCollapsed = true;
+                this._strike.Cancel();
+                // A death right after a turn must not leave the hinges without limits.
+                this.ReseatLimits();
+                this.ReleaseMotors();
+            },
+            /*Sandbox.Monster.PrototypeStance.Collapse end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Start", this ); }
+
+                if (!this._isInitialized) {
+                    this.Initialize();
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.Start end.*/
+
+            /*Sandbox.Monster.PrototypeStance.OnDisable start.*/
+            OnDisable: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#OnDisable", this ); }
+
+                // Delete and Reset disable the body: no attack may stay running, nor a leg left on the Debris layer.
+                if (this._strike != null) {
+                    this._strike.Cancel();
+                }
+                if (this._ghost != null) {
+                    this._ghost.RestoreAll();
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.OnDisable end.*/
+
+            /*Sandbox.Monster.PrototypeStance.FixedUpdate start.*/
+            FixedUpdate: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#FixedUpdate", this ); }
+
+                if (this._isInitialized) {
+                    this.Step(UnityEngine.Time.fixedDeltaTime);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.FixedUpdate end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Step start.*/
+            /**
+             * One physics step. Public so the editor harness can step the rig with Physics2D.Simulate.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {number}    dt
+             * @return  {void}
+             */
+            Step: function (dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Step", this ); }
+
+                this.UpdateGhosts();
+                if (this.IsCollapsed) {
+                    return;
+                }
+                if (!UnityEngine.Object.op_Implicit(this.core) || !UnityEngine.Object.op_Implicit(this.head) || !this.head.IsPresent) {
+                    this.Collapse();
+                    return;
+                }
+
+                if (UnityEngine.Time.fixedTime > this._reseatAfter) {
+                    this.ReseatLimits();
+                }
+                this.RefreshPresence();
+                this.IsDragged = this.AnyGrabbed();
+                this._jointGuard.Tick(this.bodySettings.SlipLimit);
+                if (this.IntactLegCount < Sandbox.Monster.PrototypeStance.LegsToStand) {
+                    this.GoDormant();
+                }
+                if (this._isDormant) {
+                    return;
+                }
+
+                if (!this.CanStrike()) {
+                    this._strike.Cancel();
+                }
+                // Chilled: the cooldown runs slower, while a strike under way keeps its timeline (its legs move slower).
+                this._strike.Tick(dt, dt * this._pace);
+
+                if (this._limpLeft > 0.0) {
+                    this._limpLeft -= dt;
+                    return;
+                }
+
+                this.DriveTails();
+                this.UpdateInput(dt);
+                // Held, it does not walk; the rest runs as on the ground (the reference's), so lifted a little the claws
+                // keep their hold and the suspension pushes back; lifted clear, a claw takes hold of ground still within
+                // reach, or hangs.
+                var command = this.IsDragged ? 0.0 : this.CommandAlong();
+                this._sensor.Sense(this.bodySettings, (command === 0 ? 1 : Math.sign(command)) * ((Math.abs(command) > 0.0) ? 1.0 : 0.0), dt);
+                this._sensor.Settle(this.bodySettings, this._gait.StandingNormalSum(), dt);
+                command = Math.max(-this._gait.SpeedLimit, Math.min(command, this._gait.SpeedLimit));
+                command = this.LimitCrossing(command, dt);
+                var support = this._sensor.Support;
+                this._airborneSeconds = (support > 0.0) ? 0.0 : this._airborneSeconds + dt;
+                this._landedSeconds = (support > 0.0) ? this._landedSeconds + dt : 0.0;
+                // Falling or lifted clear, a leg just passes through; standing on something, whoever is in its way moves.
+                if (support > 0.0) {
+                    this.PushCharactersClear(dt);
+                }
+
+                var alignError = Sandbox.Monster.PrototypeSuspension.AlignError(this.core, this._sensor.AlignNormal, this._strike.Pitch * this.FacingSign) * UnityEngine.Mathf.Rad2Deg;
+                this._recovery.Tick(this.recoverySettings, this.core, this._rigBodies, this._rigBodyCount, this._inertia, support > Sandbox.Monster.PrototypeStance.SupportedShare, this.IsTouchingGround(), this.IsDragged, alignError, dt);
+                this.DampHeldSwing(support);
+
+                this.MarkTakenLegs();
+                this.CarryBody(command, support, dt);
+                this.StepLegs(command, dt);
+                this.DrivePosture(dt);
+            },
+            /*Sandbox.Monster.PrototypeStance.Step end.*/
+
+            /*Sandbox.Monster.PrototypeStance.UpdateGhosts start.*/
+            /**
+             * Which legs pass through humans and zombies ({@link }), decided at the top of each
+             step from the last one's state, before the physics step it applies to:
+ 
+             A leg let go keeps passing through until no segment overlaps a character, so it never pops out of a body.
+             Runs dead or dormant too, since a leg left ghosted there must still get its collisions back; neither stands
+             again, so their legs stop counting as landing.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            UpdateGhosts: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#UpdateGhosts", this ); }
+
+                var isUnsupported = this._airborneSeconds > 0.0;
+                var isSettled = this._sensor.Support >= Sandbox.Monster.PrototypeStance.SettledSupport;
+                var isLandingOver = this._landedSeconds >= Sandbox.Monster.PrototypeStance.LandingGhostSeconds;
+                var canStand = !this.IsCollapsed && !this._isDormant;
+                // A step that does not reach the push (fallen, frozen, limp) pushes no one.
+                this._push.Forget();
+                for (var i = 0; i < this.legs.length; i = (i + 1) | 0) {
+                    // A leg losing a segment drops out: its cut pieces leave the rig and must collide as loose debris.
+                    var isIntact = UnityEngine.Object.op_Implicit(this.legs[i]) && this.legs[i].IsIntact;
+                    if (!canStand || !isIntact || isLandingOver || (isSettled && this._gait.IsStanding(i))) {
+                        this._isLanding[i] = false;
+                    }
+                    if (canStand && isIntact && isUnsupported) {
+                        this._isLanding[i] = true;
+                    }
+                    this._isGhostKept[i] = this._isLanding[i] || this._strike.Takes(this.legs[i]);
+                }
+
+                this._ghost.UpdateClearance(this._isGhostKept);
+                for (var i1 = 0; i1 < this.legs.length; i1 = (i1 + 1) | 0) {
+                    var isSunk = canStand && !this._ghost.IsGhosted(i1) && UnityEngine.Object.op_Implicit(this.legs[i1]) && this.legs[i1].IsIntact && this._ghost.IsSunkIntoCharacter(i1, Sandbox.Monster.PrototypeStance.SunkDepth);
+                    if (this._isGhostKept[i1] || isSunk) {
+                        this._ghost.Ghost(i1);
+                    }
+                    // A spawn ghost stays one until the leg collides again, through a strike too; only a landing (a drop onto
+                    // the character, which the push is for) makes it an ordinary ghost.
+                    this._isSpawnGhost[i1] = this._ghost.IsGhosted(i1) && !this._isLanding[i1] && (isSunk || this._isSpawnGhost[i1]);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.UpdateGhosts end.*/
+
+            /*Sandbox.Monster.PrototypeStance.PushCharactersClear start.*/
+            /**
+             * Slides a human or zombie out from inside a passing-through leg or from under the body
+             ({@link }), ON or OFF (GD 2026-11-27). Left out: a striking leg,
+             whose strike knocks its victim itself, and a character spawned into a standing rig, which is only passed
+             through and walks out on its own (GD 2026-11-27: pushed, it staggered past 75°). One the body rests on is
+             pushed out however it got there, spawned too (GD 2026-11-27: left there, the core stayed on its head), and on
+             through any leg it was spawned into, or it stayed inside that leg once clear of the body (headless, 2026-11-27).
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {number}    dt
+             * @return  {void}
+             */
+            PushCharactersClear: function (dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#PushCharactersClear", this ); }
+
+                for (var i = 0; i < this.legs.length; i = (i + 1) | 0) {
+                    this._isPushSkipped[i] = this._strike.Takes(this.legs[i]);
+                }
+                this._push.Push(this.bodySettings, this.core, this.FacingSign, this.legs, this._ghost, this._isPushSkipped, this._isSpawnGhost, this._bodyPieces, dt);
+            },
+            /*Sandbox.Monster.PrototypeStance.PushCharactersClear end.*/
+
+            /*Sandbox.Monster.PrototypeStance.DampHeldSwing start.*/
+            /**
+             * Held by a drag clear of the ground, the rig hangs from the grip as one stiff pendulum: its legs keep their
+             pose against the body and nothing in it loses energy, so a lift swung it through upside down and on round
+             (Play Mode, 2026-11-25; the reference settles nose-down within a couple of swings). This slows the rig's
+             turn by {@link } per second as a pure couple about its centre of
+             mass (every body its share of one angular deceleration), which leaves the grip's pull alone. O(bodies).
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {number}    support
+             * @return  {void}
+             */
+            DampHeldSwing: function (support) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#DampHeldSwing", this ); }
+
+                var damping = this.bodySettings.HeldSwingDamping;
+                if (!this.IsDragged || (support > 0.0) || (damping <= 0.0)) {
+                    return;
+                }
+
+                var pivot = pc.Vec2.ZERO.clone();
+                var mass = 0.0;
+                for (var i = 0; i < this._rigBodyCount; i = (i + 1) | 0) {
+                    var body = this._rigBodies[i];
+                    pivot = pivot.$clone().add( Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(body).scale( body.mass ) );
+                    mass += body.mass;
+                }
+                if (mass <= 0.0) {
+                    return;
+                }
+
+                pivot = pivot.$clone().scale( 1.0 / ( mass ) );
+                var deceleration = -this.core.angularVelocity * UnityEngine.Mathf.Deg2Rad * damping;
+                for (var i1 = 0; i1 < this._rigBodyCount; i1 = (i1 + 1) | 0) {
+                    var body1 = this._rigBodies[i1];
+                    var arm = Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(body1).sub( pivot );
+                    body1.AddTorque(deceleration * body1.inertia);
+                    body1.AddForce(new pc.Vec2( -arm.y, arm.x ).scale( (deceleration * body1.mass) ));
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.DampHeldSwing end.*/
+
+            /*Sandbox.Monster.PrototypeStance.CarryBody start.*/
+            CarryBody: function (command, support, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CarryBody", this ); }
+
+                var normal = this._sensor.StanceNormal.$clone();
+                var tangent = this._sensor.Tangent.$clone();
+                this._traction.Drive(this.bodySettings, this.core, tangent, command, this._carriedMass, support);
+                this.CancelGravity(support);
+                this.MeasurePairs(normal);
+                this._suspension.Hold(this.bodySettings, normal, support, this._carriedMass, this._pairPoints, this._pairHeights, this._pairStanding, this._pairBodies, this.core, this._sensor.Clearance, dt);
+                var pitchRate = { };
+                var pitch = this._strike.PitchMotion(pitchRate) * this.FacingSign;
+                // Landing from a roll, the reference adds the alignment torque partial footing withholds (× (1 − support)):
+                // the stance aligns at full strength until it is steady.
+                var alignShare = this._recovery.IsLanding ? 1.0 : support;
+                Sandbox.Monster.PrototypeSuspension.Align(this.bodySettings, this.core, this._sensor.AlignNormal, pitch, pitchRate.v * this.FacingSign, this._inertia, alignShare);
+            },
+            /*Sandbox.Monster.PrototypeStance.CarryBody end.*/
+
+            /*Sandbox.Monster.PrototypeStance.LimitCrossing start.*/
+            /**
+             * While the claws stand on two surfaces the walk is held to the crossing speed; the ceiling then
+             recovers at a bounded rate (the reference's).
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {number}    command    
+             * @param   {number}    dt
+             * @return  {number}
+             */
+            LimitCrossing: function (command, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#LimitCrossing", this ); }
+
+                var top = this.bodySettings.MoveSpeed * this._pace;
+                var ceiling = this._gait.IsCrossing ? UnityEngine.Mathf.Min(top, this.bodySettings.CrossoverSpeed) : top;
+                this._speedCeiling = (ceiling < this._speedCeiling) ? ceiling : UnityEngine.Mathf.MoveTowards(this._speedCeiling, ceiling, this.bodySettings.CrossoverRecovery * dt);
+                return (command === 0 ? 1 : Math.sign(command)) * UnityEngine.Mathf.Min(Math.abs(command), this._speedCeiling);
+            },
+            /*Sandbox.Monster.PrototypeStance.LimitCrossing end.*/
+
+            /*Sandbox.Monster.PrototypeStance.MarkTakenLegs start.*/
+            MarkTakenLegs: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#MarkTakenLegs", this ); }
+
+                for (var i = 0; i < this.legs.length; i = (i + 1) | 0) {
+                    this._taken[i] = this._strike.Takes(this.legs[i]) || Sandbox.Monster.PrototypeStance.IsLegHeld(this.legs[i]);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.MarkTakenLegs end.*/
+
+            /*Sandbox.Monster.PrototypeStance.StepLegs start.*/
+            StepLegs: function (command, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#StepLegs", this ); }
+
+                var along = this.core.linearVelocity.dot( this._sensor.Tangent );
+                var sag = Math.max(-this.gaitSettings.MaxLegSag, Math.min(this._sensor.Clearance - this.bodySettings.RideHeight, this.gaitSettings.MaxLegSag));
+                var tilt = Sandbox.Monster.PrototypeSuspension.AlignError(this.core, this._sensor.AlignNormal, this._strike.Pitch * this.FacingSign);
+                this._gait.HangsWithBody = this.IsDragged;
+                this._gait.Step(this.gaitSettings, this.bodySettings.GaitTopSpeed, command, along, this._pace, this._taken, sag, tilt, this.core.position, dt);
+                var boostShare = pc.math.lerp(this.gaitSettings.SwingBoostAtRest, 1.0, this._gait.SpeedRatio);
+
+                for (var i = 0; i < this.legs.length; i = (i + 1) | 0) {
+                    var leg = this.legs[i];
+                    if (!leg.IsIntact || Sandbox.Monster.PrototypeStance.IsLegHeld(leg)) {
+                        leg.Release();
+                        continue;
+                    }
+
+                    if (this._taken[i]) {
+                        var clawDirection = { v : new UnityEngine.Vector2() };
+                        var target = this._strike.ClawTarget(leg, clawDirection);
+                        leg.Solve(target.$clone(), clawDirection.v.$clone(), false, dt);
+                        // Chilled, the striking leg's servo slows with the rest while the timeline keeps its pace (the
+                        // reference's MotionScale scales the motors, not SpiderAttack's timer).
+                        // SpiderAttack scales its motors' speed and torque alike.
+                        var strike = this._strike.Boost(leg);
+                        leg.Drive(dt, this.gaitSettings, strike, strike, this._pace);
+                        continue;
+                    }
+
+                    var boost = 1.0 + ((this.gaitSettings.SwingBoost - 1.0) * boostShare * Sandbox.Monster.PrototypeRig.Smooth(this._gait.SwingProgress(i) / Sandbox.Monster.PrototypeStance.SwingBoostRamp));
+                    if (!this._gait.IsSwinging(i)) {
+                        boost = 1.0;
+                    }
+                    // A swing from one surface onto another (a wall's foot, a ledge's edge), or a claw letting go to step
+                    // over to one, runs faster (the reference's crossing scale). The reference scales the speed alone; ours
+                    // scales the torque (the give) as well: speed alone, the wall climb stopped short of its top (core at
+                    // 12.8 u against 13.0) and the ceiling crossing took longer (Editor PrototypeTests, 2026-11-26).
+                    var isCrossingLeg = this._gait.IsChangingSurface(i, this.gaitSettings) || (this._gait.IsSwinging(i) && this._gait.IsCrossing) || this._gait.IsTransferring(i);
+                    if (isCrossingLeg) {
+                        boost *= this.gaitSettings.CrossingSwingScale;
+                    }
+                    var speedBoost = boost;
+                    // A standing claw is squared on its surface last, except while the claws cross between two surfaces:
+                    // squared onto a wall's foot or a ledge's face it held the rig back (batchmode PrototypeTests,
+                    // 2026-11-26).
+                    var isSquared = this._gait.IsStanding(i) && !this._gait.IsCrossing;
+                    if (this._gait.IsHangingWithBody(i)) {
+                        leg.SolveRest(this._gait.Target(i), this._gait.ClawDirection(i), dt);
+                    } else {
+                        leg.Solve(this._gait.Target(i), this._gait.ClawDirection(i), isSquared, dt);
+                    }
+                    leg.Drive(dt, this.gaitSettings, boost, speedBoost, this._pace);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.StepLegs end.*/
+
+            /*Sandbox.Monster.PrototypeStance.UpdateInput start.*/
+            UpdateInput: function (dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#UpdateInput", this ); }
+
+                var wanted = (this._isWalkControlled && !this.IsActionLost && !this.IsFallen) ? this._moveInput : 0.0;
+                this._input = UnityEngine.Mathf.MoveTowards(this._input, wanted, this.bodySettings.InputRate * dt);
+                // Told to stop for a strike, the body stops at once rather than easing out of the walk: coasting carries
+                // its front arms and the rising leg into the target and shoves it out of the strike's reach.
+                if (this.IsAttacking && (wanted === 0.0)) {
+                    this._input = 0.0;
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.UpdateInput end.*/
+
+            /*Sandbox.Monster.PrototypeStance.CommandAlong start.*/
+            CommandAlong: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CommandAlong", this ); }
+
+                if (Math.abs(this._input) <= Sandbox.Monster.PrototypeStance.InputDeadzone) {
+                    return 0.0;
+                }
+
+                // Toward the facing, whichever way the surface runs: up a wall, along a ceiling.
+                return this._input * this.bodySettings.MoveSpeed * this._pace * this.FacingSign;
+            },
+            /*Sandbox.Monster.PrototypeStance.CommandAlong end.*/
+
+            /*Sandbox.Monster.PrototypeStance.CancelGravity start.*/
+            CancelGravity: function (support) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CancelGravity", this ); }
+
+                var gravity = UnityEngine.Physics2D.gravity.$clone();
+                for (var i = 0; i < this._carriedCount; i = (i + 1) | 0) {
+                    var body = this._carried[i];
+                    body.AddForce(gravity.$clone().scale( -1 ).scale( (body.gravityScale * body.mass * support) ));
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.CancelGravity end.*/
+
+            /*Sandbox.Monster.PrototypeStance.MeasurePairs start.*/
+            /**
+             * Each pair as the reference measures it: over its standing legs, the mean hip (where its spring pushes),
+             the core origin's height over their mean claw anchor along the normal (each hip's height plus how far
+             below the core's origin it sits), its share of whole legs standing and the body the hips hang from. A
+             pair with no leg standing has no height.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @param   {UnityEngine.Vector2}    normal
+             * @return  {void}
+             */
+            MeasurePairs: function (normal) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#MeasurePairs", this ); }
+
+                var frame = this.core.transform;
+                for (var pair = 0; pair < Sandbox.Monster.PrototypeSuspension.PairCount; pair = (pair + 1) | 0) {
+                    var hips = pc.Vec2.ZERO.clone();
+                    var anchors = pc.Vec2.ZERO.clone();
+                    var below = 0.0;
+                    var whole = 0;
+                    var standing = 0;
+                    var body = null;
+                    for (var i = 0; i < this.legs.length; i = (i + 1) | 0) {
+                        var leg = this.legs[i];
+                        if ((leg.PairIndex !== pair) || !leg.IsIntact || this._taken[i]) {
+                            continue;
+                        }
+
+                        whole = (whole + 1) | 0;
+                        body = leg.BaseBody;
+                        if (!this._gait.IsStanding(i)) {
+                            continue;
+                        }
+
+                        var hip = leg.HipWorld.$clone();
+                        hips = hips.$clone().add( hip.$clone() );
+                        anchors = anchors.$clone().add( this._gait.Anchor(i) );
+                        below -= frame.InverseTransformPoint(UnityEngine.Vector3.FromVector2(hip)).y;
+                        standing = (standing + 1) | 0;
+                    }
+
+                    this._pairHeights[pair] = -1.0;
+                    this._pairStanding[pair] = (whole > 0) ? (standing / whole) : 0.0;
+                    if (standing === 0) {
+                        continue;
+                    }
+
+                    var point = hips.$clone().scale( 1.0 / ( standing ) );
+                    this._pairPoints[pair] = point.$clone();
+                    this._pairBodies[pair] = body;
+                    this._pairHeights[pair] = point.$clone().sub( (anchors.$clone().scale( 1.0 / ( standing ) )) ).dot( normal ) + (below / standing);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.MeasurePairs end.*/
+
+            /*Sandbox.Monster.PrototypeStance.ArmRate start.*/
+            ArmRate: function (error) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#ArmRate", this ); }
+
+                var braking = Math.sqrt(2.0 * this.gaitSettings.ArmBrakeAcceleration * Math.abs(error));
+                var ceiling = UnityEngine.Mathf.Min(this.gaitSettings.ArmMaxSpeed, braking) * this._pace;
+                return Sandbox.Monster.PrototypeRig.ServoRate$1(error, this.gaitSettings.PostureGain * this._pace, ceiling, this.gaitSettings.ArmDeadzone);
+            },
+            /*Sandbox.Monster.PrototypeStance.ArmRate end.*/
+
+            /*Sandbox.Monster.PrototypeStance.DrivePosture start.*/
+            DrivePosture: function (dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#DrivePosture", this ); }
+
+                var mirror = Sandbox.Monster.PrototypeRig.Mirror(this.transform);
+                for (var i = 0; i < this._postureHinges.length; i = (i + 1) | 0) {
+                    var hinge = this._postureHinges[i];
+                    if (!UnityEngine.Object.op_Implicit(hinge) || !hinge.enabled || !UnityEngine.Object.op_Implicit(hinge.connectedBody)) {
+                        continue;
+                    }
+
+                    var relative = UnityEngine.Mathf.DeltaAngle(Sandbox.Monster.PrototypeRig.RigAngle(this.transform, hinge.connectedBody.transform), Sandbox.Monster.PrototypeRig.RigAngle(this.transform, hinge.transform));
+                    var error = UnityEngine.Mathf.DeltaAngle(relative, this._postureRest[i]);
+                    var rate = (i >= Sandbox.Monster.PrototypeStance.ArmPostureStart) ? this.ArmRate(error) : Sandbox.Monster.PrototypeRig.ServoRate(error, this.gaitSettings.PostureGain * this._pace, this.gaitSettings.PostureMaxSpeed * this._pace);
+                    Sandbox.Monster.PrototypeRig.Drive(hinge, rate, this._postureTorque[i], mirror);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.DrivePosture end.*/
+
+            /*Sandbox.Monster.PrototypeStance.DriveTails start.*/
+            DriveTails: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#DriveTails", this ); }
+
+                var $t;
+                var ceiling = this.gaitSettings.TailSlideMaxSpeed * this._pace;
+                $t = Bridge.getEnumerator(this._tailSliders);
+                try {
+                    while ($t.moveNext()) {
+                        var slider = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(slider) || !slider.enabled || !UnityEngine.Object.op_Implicit(slider.connectedBody)) {
+                            continue;
+                        }
+
+                        var error = slider.jointTranslation;
+                        if (Math.abs(error) < this.gaitSettings.TailSlideDeadzone) {
+                            error = 0.0;
+                        }
+                        var motor = slider.motor.$clone();
+                        motor.motorSpeed = Math.max(-ceiling, Math.min(-error * this.gaitSettings.TailSlideGain * this._pace, ceiling));
+                        motor.maxMotorTorque = this.gaitSettings.TailSlideAcceleration * slider.attachedRigidbody.mass;
+                        slider.motor = motor.$clone();
+                        slider.useMotor = true;
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.DriveTails end.*/
+
+            /*Sandbox.Monster.PrototypeStance.CanStrike start.*/
+            CanStrike: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#CanStrike", this ); }
+
+                return !this.IsFallen && !this.IsDragged && !this.IsActionLost && (this._sensor.Support > Sandbox.Monster.PrototypeStance.SupportedShare);
+            },
+            /*Sandbox.Monster.PrototypeStance.CanStrike end.*/
+
+            /*Sandbox.Monster.PrototypeStance.AreFrontLegsIntact start.*/
+            AreFrontLegsIntact: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AreFrontLegsIntact", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this._frontLegs);
+                try {
+                    while ($t.moveNext()) {
+                        var leg = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(leg) || !leg.IsIntact) {
+                            return false;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeStance.AreFrontLegsIntact end.*/
+
+            /*Sandbox.Monster.PrototypeStance.AnyGrabbed start.*/
+            AnyGrabbed: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#AnyGrabbed", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t.moveNext()) {
+                        var part = $t.Current;
+                        if (part.IsPresent && (part.GrabCount > 0)) {
+                            return true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeStance.AnyGrabbed end.*/
+
+            /*Sandbox.Monster.PrototypeStance.IsTouchingGround start.*/
+            IsTouchingGround: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsTouchingGround", this ); }
+
+                var mask = this._sensor.Mask;
+                for (var i = 0; i < this._carriedCount; i = (i + 1) | 0) {
+                    if (Sandbox.Monster.CatnapProbe.IsTouching$1(this._carried[i], mask)) {
+                        return true;
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeStance.IsTouchingGround end.*/
+
+            /*Sandbox.Monster.PrototypeStance.GoDormant start.*/
+            GoDormant: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#GoDormant", this ); }
+
+                if (this._isDormant) {
+                    return;
+                }
+
+                this._isDormant = true;
+                this._strike.Cancel();
+                this.ReleaseMotors();
+            },
+            /*Sandbox.Monster.PrototypeStance.GoDormant end.*/
+
+            /*Sandbox.Monster.PrototypeStance.ReleaseMotors start.*/
+            ReleaseMotors: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#ReleaseMotors", this ); }
+
+                var $t, $t1;
+                this.ReleaseLegs();
+                if (this._postureHinges != null) {
+                    $t = Bridge.getEnumerator(this._postureHinges);
+                    try {
+                        while ($t.moveNext()) {
+                            var hinge = $t.Current;
+                            Sandbox.Monster.PrototypeRig.Release(hinge);
+                        }
+                    } finally {
+                        if (Bridge.is($t, System.IDisposable)) {
+                            $t.System$IDisposable$Dispose();
+                        }
+                    }
+                }
+                if (this._tailSliders != null) {
+                    $t1 = Bridge.getEnumerator(this._tailSliders);
+                    try {
+                        while ($t1.moveNext()) {
+                            var slider = $t1.Current;
+                            if (UnityEngine.Object.op_Implicit(slider)) {
+                                slider.useMotor = false;
+                            }
+                        }
+                    } finally {
+                        if (Bridge.is($t1, System.IDisposable)) {
+                            $t1.System$IDisposable$Dispose();
+                        }
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.ReleaseMotors end.*/
+
+            /*Sandbox.Monster.PrototypeStance.ReleaseLegs start.*/
+            ReleaseLegs: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#ReleaseLegs", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this.legs);
+                try {
+                    while ($t.moveNext()) {
+                        var leg = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(leg)) {
+                            leg.Release();
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.ReleaseLegs end.*/
+
+            /*Sandbox.Monster.PrototypeStance.RefreshPresence start.*/
+            /**
+             * Re-reads which bodies are still on the rig when a piece came off: the bodies the roll-over turns,
+             the carried mass and the rig's rotational inertia about the core (Σ I + m r²). O(parts), only on a change.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            RefreshPresence: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#RefreshPresence", this ); }
+
+                var $t, $t1;
+                var present = 0;
+                $t = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t.moveNext()) {
+                        var part = $t.Current;
+                        if (part.IsPresent) {
+                            present = (present + 1) | 0;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if (present === this._presentCount) {
+                    return;
+                }
+
+                this._presentCount = present;
+                this._rigBodyCount = 0;
+                this._carriedCount = 0;
+                this._carriedMass = 0.0;
+                this._inertia = 0.0;
+                var pivot = Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(this.core);
+                $t1 = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t1.moveNext()) {
+                        var part1 = $t1.Current;
+                        if (!part1.IsPresent) {
+                            continue;
+                        }
+
+                        var body = part1.Body;
+                        this._rigBodies[Bridge.identity(this._rigBodyCount, ((this._rigBodyCount = (this._rigBodyCount + 1) | 0)))] = body;
+                        if (!this.IsMovingWithRig(part1)) {
+                            continue;
+                        }
+
+                        this._carried[Bridge.identity(this._carriedCount, ((this._carriedCount = (this._carriedCount + 1) | 0)))] = body;
+                        this._carriedMass += body.mass;
+                        this._inertia += body.inertia + (body.mass * (Sandbox.Ragdoll.LunaPhysicsCompat.WorldCenterOfMass(body).sub( pivot )).lengthSq());
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.RefreshPresence end.*/
+
+            /*Sandbox.Monster.PrototypeStance.IsCarried start.*/
+            IsCarried: function (part) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsCarried", this ); }
+
+                return (UnityEngine.Component.op_Equality(part.Body, this.core)) || (UnityEngine.MonoBehaviour.op_Equality(part, this.riderBody)) || (UnityEngine.MonoBehaviour.op_Equality(part, this.head)) || this.IsLegPart(part);
+            },
+            /*Sandbox.Monster.PrototypeStance.IsCarried end.*/
+
+            /*Sandbox.Monster.PrototypeStance.IsLegPart start.*/
+            IsLegPart: function (part) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#IsLegPart", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this.legs);
+                try {
+                    while ($t.moveNext()) {
+                        var leg = $t.Current;
+                        if (UnityEngine.Object.op_Implicit(leg) && leg.Contains(part.Body)) {
+                            return true;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return false;
+            },
+            /*Sandbox.Monster.PrototypeStance.IsLegPart end.*/
+
+            /*Sandbox.Monster.PrototypeStance.Mirror start.*/
+            /**
+             * Flips the root's x scale around a pivot under the core, mirroring the velocity of every piece still on the
+             rig with it. A severed piece is left alone: the root's flip no longer moves it, and it may already be
+             destroyed.
+             <p>The limits: the mirrored pose must sit as far from each limit as the pose did, on the other side, so each
+             hinge's limits are re-seated around the angle it reads once physics has taken the mirrored transforms (source:
+             negating them is right only for a hinge whose two bodies were authored at the same rotation, and the outer
+             legs are posed bone by bone). The source read that angle right after <pre><code>Physics2D.SyncTransforms</code></pre>; Luna has
+             none, so the limits are switched off for the step the flip is synced in and re-seated at the start of the next
+             one ({@link }), as <pre><code>CatnapStance</code></pre> does.</p>
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            Mirror: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#Mirror", this ); }
+
+                // A turn on the step after another: the earlier one's limits come back first (that step's physics is synced).
+                this.ReseatLimits();
+                this._reseatAfter = UnityEngine.Time.fixedTime;
+                for (var i = 0; i < this._parts.length; i = (i + 1) | 0) {
+                    var part = this._parts[i];
+                    var hinge = (UnityEngine.Object.op_Implicit(part) && part.IsPresent) ? part.Hinge : null;
+                    if (!UnityEngine.Object.op_Implicit(hinge) || !hinge.useLimits || !UnityEngine.Object.op_Implicit(hinge.connectedBody)) {
+                        continue;
+                    }
+
+                    this._reseatHinges.add(hinge);
+                    this._reseatLimits.add(hinge.limits.$clone());
+                    this._reseatBefore.add(hinge.jointAngle);
+                    this._reseatRigTurn.add(this.RigTurn(hinge));
+                    hinge.useLimits = false;
+                }
+
+                var root = this.transform;
+                var pivot = new pc.Vec3( this.core.position.x, root.position.y, root.position.z );
+                var shift = pivot.$clone().sub( root.position );
+                root.position = pivot.$clone();
+                for (var i1 = 0; i1 < root.childCount; i1 = (i1 + 1) | 0) {
+                    root.GetChild(i1).position = root.GetChild(i1).position.$clone().sub( shift.$clone() );
+                }
+
+                var scale = root.localScale.$clone();
+                scale.x = -scale.x;
+                root.localScale = scale.$clone();
+
+                for (var i2 = 0; i2 < this._parts.length; i2 = (i2 + 1) | 0) {
+                    var part1 = this._parts[i2];
+                    if (!UnityEngine.Object.op_Implicit(part1) || !part1.IsPresent || !part1.transform.IsChildOf(root)) {
+                        continue;
+                    }
+
+                    var body = part1.Body;
+                    var velocity = body.linearVelocity.$clone();
+                    velocity.x = -velocity.x;
+                    body.linearVelocity = velocity.$clone();
+                    body.angularVelocity = -body.angularVelocity;
+                }
+                this._gait.Forget();
+                this._traction.Forget();
+                this._sensor.Forget();
+            },
+            /*Sandbox.Monster.PrototypeStance.Mirror end.*/
+
+            /*Sandbox.Monster.PrototypeStance.ReseatLimits start.*/
+            /**
+             * Gives the hinges a turn switched off their limits back, re-seated about the angle each read at the flip:
+             <pre><code>min = after - (max - before)</code></pre>, <pre><code>max = after + (before - min)</code></pre> (source Mirror). That angle is the one
+             read now less what the joint turned meanwhile (see <pre><code>CatnapStance.ReseatLimits</code></pre>). O(hinges), only on the
+             step after a turn.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            ReseatLimits: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#ReseatLimits", this ); }
+
+                var $t;
+                var mirror = Sandbox.Monster.PrototypeRig.Mirror(this.transform);
+                for (var i = 0; i < this._reseatHinges.Count; i = (i + 1) | 0) {
+                    var hinge = this._reseatHinges.getItem(i);
+                    if (!UnityEngine.Object.op_Implicit(hinge) || !UnityEngine.Object.op_Implicit(hinge.connectedBody)) {
+                        continue;
+                    }
+
+                    var limits = this._reseatLimits.getItem(i).$clone();
+                    var before = this._reseatBefore.getItem(i);
+                    var moved = UnityEngine.Mathf.DeltaAngle(this._reseatRigTurn.getItem(i), this.RigTurn(hinge));
+                    var after = hinge.jointAngle + (mirror * moved);
+                    hinge.limits = ($t = new UnityEngine.JointAngleLimits2D(), $t.min = after - (limits.max - before), $t.max = after + (before - limits.min), $t);
+                    hinge.useLimits = true;
+                }
+                this._reseatHinges.clear();
+                this._reseatLimits.clear();
+                this._reseatBefore.clear();
+                this._reseatRigTurn.clear();
+            },
+            /*Sandbox.Monster.PrototypeStance.ReseatLimits end.*/
+
+            /*Sandbox.Monster.PrototypeStance.RigTurn start.*/
+            RigTurn: function (hinge) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#RigTurn", this ); }
+
+                return UnityEngine.Mathf.DeltaAngle(Sandbox.Monster.PrototypeRig.RigAngle(this.transform, hinge.connectedBody.transform), Sandbox.Monster.PrototypeRig.RigAngle(this.transform, hinge.transform));
+            },
+            /*Sandbox.Monster.PrototypeStance.RigTurn end.*/
+
+            /*Sandbox.Monster.PrototypeStance.BuildParts start.*/
+            /**
+             * Builds the runtime parts once. False, with the component disabled, when the prefab's rig is
+             incomplete.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {boolean}
+             */
+            BuildParts: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#BuildParts", this ); }
+
+                var $t, $t1, $t2;
+                if (this._parts != null) {
+                    return true;
+                }
+
+                if (!this.HasRig()) {
+                    UnityEngine.Debug.LogError$2("[PrototypeStance] '" + (this.name || "") + "' is missing its core, head, rider's body or a leg; rebuild the prefab.", this);
+                    this.enabled = false;
+                    return false;
+                }
+
+                this._parts = this.GetComponentsInChildren$1(Sandbox.Monster.MonsterPart, true);
+                this._rigBodies = System.Array.init(this._parts.length, null, UnityEngine.Rigidbody2D);
+                this._carried = System.Array.init(this._parts.length, null, UnityEngine.Rigidbody2D);
+                this._taken = System.Array.init(this.legs.length, false, System.Boolean);
+
+                var front = 0;
+                $t = Bridge.getEnumerator(this.legs);
+                try {
+                    while ($t.moveNext()) {
+                        var leg = $t.Current;
+                        leg.Build(this.transform);
+                        if (leg.PairIndex === 0) {
+                            front = (front + 1) | 0;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                this._frontLegs = System.Array.init(front, null, Sandbox.Monster.PrototypeLeg);
+                front = 0;
+                $t1 = Bridge.getEnumerator(this.legs);
+                try {
+                    while ($t1.moveNext()) {
+                        var leg1 = $t1.Current;
+                        if (leg1.PairIndex === 0) {
+                            this._frontLegs[Bridge.identity(front, ((front = (front + 1) | 0)))] = leg1;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+
+                this.BuildPosture();
+
+                // The claw arms' sliders; the middle legs' sliders are their legs' own.
+                var sliders = new (System.Collections.Generic.List$1(UnityEngine.SliderJoint2D)).ctor();
+                $t2 = Bridge.getEnumerator(this._parts);
+                try {
+                    while ($t2.moveNext()) {
+                        var part = $t2.Current;
+                        var slider = part.Slider;
+                        if (UnityEngine.Object.op_Implicit(slider) && !this.IsLegPart(part)) {
+                            sliders.add(slider);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t2, System.IDisposable)) {
+                        $t2.System$IDisposable$Dispose();
+                    }
+                }
+                this._tailSliders = sliders.ToArray();
+
+                this._sensor = new Sandbox.Monster.PrototypeGroundSensor(this.transform, this.core, this.groundMask.$clone());
+                this._suspension = new Sandbox.Monster.PrototypeSuspension();
+                this._traction = new Sandbox.Monster.PrototypeTraction();
+                this._gait = new Sandbox.Monster.PrototypeGait(this.legs, this._sensor);
+                this._strike = new Sandbox.Monster.PrototypeLegStrike(this, this.core.transform, this._frontLegs, this.strikeSettings);
+                this._ghost = new Sandbox.Monster.PrototypeLegGhost(this.legs, this._strike.VictimMask);
+                this._isGhostKept = System.Array.init(this.legs.length, false, System.Boolean);
+                this._isLanding = System.Array.init(this.legs.length, false, System.Boolean);
+                this._isSpawnGhost = System.Array.init(this.legs.length, false, System.Boolean);
+                this._push = new Sandbox.Monster.PrototypeCharacterPush(this._strike.VictimMask);
+                this._bodyPieces = System.Array.init([this.core, this.riderBody.Body], UnityEngine.Rigidbody2D);
+                this._isPushSkipped = System.Array.init(this.legs.length, false, System.Boolean);
+                this._recovery = new Sandbox.Monster.PrototypeRecovery();
+                this._jointGuard = new Sandbox.Monster.PrototypeJointGuard(this.transform);
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeStance.BuildParts end.*/
+
+            /*Sandbox.Monster.PrototypeStance.BuildPosture start.*/
+            /**
+             * The posture servos (the reference's PostureJoints): the seat, the neck and the rider's arms, each
+             held at its authored angle with a torque ceiling scaled by the mass it carries, so the light auto-mass rig
+             feels as the reference's does.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeStance
+             * @memberof Sandbox.Monster.PrototypeStance
+             * @return  {void}
+             */
+            BuildPosture: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#BuildPosture", this ); }
+
+                var count = (Sandbox.Monster.PrototypeStance.ArmPostureStart + this.riderArms.length) | 0;
+                this._postureHinges = System.Array.init(count, null, UnityEngine.HingeJoint2D);
+                this._postureRest = System.Array.init(count, 0, System.Single);
+                this._postureTorque = System.Array.init(count, 0, System.Single);
+                this._postureHinges[0] = this.riderBody.Hinge;
+                this._postureTorque[0] = this.gaitSettings.SeatTorquePerKilogram;
+                this._postureHinges[1] = this.head.Hinge;
+                this._postureTorque[1] = this.gaitSettings.NeckTorquePerKilogram;
+                for (var i = 0; i < this.riderArms.length; i = (i + 1) | 0) {
+                    this._postureHinges[((Sandbox.Monster.PrototypeStance.ArmPostureStart + i) | 0)] = this.riderArms[i].Hinge;
+                    this._postureTorque[((Sandbox.Monster.PrototypeStance.ArmPostureStart + i) | 0)] = this.gaitSettings.ArmTorquePerKilogram;
+                }
+
+                for (var i1 = 0; i1 < count; i1 = (i1 + 1) | 0) {
+                    var hinge = this._postureHinges[i1];
+                    if (!UnityEngine.Object.op_Implicit(hinge) || !UnityEngine.Object.op_Implicit(hinge.connectedBody)) {
+                        continue;
+                    }
+                    this._postureRest[i1] = UnityEngine.Mathf.DeltaAngle(Sandbox.Monster.PrototypeRig.RigAngle(this.transform, hinge.connectedBody.transform), Sandbox.Monster.PrototypeRig.RigAngle(this.transform, hinge.transform));
+                    this._postureTorque[i1] *= Sandbox.Monster.PrototypeStance.CarriedMass(hinge.transform);
+                }
+            },
+            /*Sandbox.Monster.PrototypeStance.BuildPosture end.*/
+
+            /*Sandbox.Monster.PrototypeStance.HasRig start.*/
+            HasRig: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeStance#HasRig", this ); }
+
+                var $t, $t1;
+                if (!UnityEngine.Object.op_Implicit(this.core) || !UnityEngine.Object.op_Implicit(this.head) || !UnityEngine.Object.op_Implicit(this.riderBody) || (this.legs == null) || (this.legs.length === 0) || (this.riderArms == null)) {
+                    return false;
+                }
+
+                $t = Bridge.getEnumerator(this.riderArms);
+                try {
+                    while ($t.moveNext()) {
+                        var arm = $t.Current;
+                        if (!UnityEngine.Object.op_Implicit(arm) || !UnityEngine.Object.op_Implicit(arm.Hinge)) {
+                            return false;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+
+                $t1 = Bridge.getEnumerator(this.legs);
+                try {
+                    while ($t1.moveNext()) {
+                        var leg = $t1.Current;
+                        if (!UnityEngine.Object.op_Implicit(leg) || !leg.HasSegments) {
+                            return false;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+                return true;
+            },
+            /*Sandbox.Monster.PrototypeStance.HasRig end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeStance end.*/
+
+    /*Sandbox.Monster.PrototypeTelescopeLeg start.*/
+    /**
+     * A middle leg, built as the reference's <pre><code>SpiderTelescopeLeg</code></pre>: a column hanging straight down from a hip on
+     the core, made of a pivot (hinge to the core), sliding sections (SliderJoint2D) and rockers (hinges), with the
+     claw at the bottom.
+     <p>It does not swing like the outer legs. A claw target is split into four motions, each one bounded:
+ 
+     The shifts move at a bounded speed toward their share; the joints are then driven by velocity, hip to claw, as
+     {@link }'s are (no motor reaction on the body).</p>
+     Cost: O(segments) per step, a few trig calls; no allocation.
+     *
+     * @public
+     * @class Sandbox.Monster.PrototypeTelescopeLeg
+     * @augments Sandbox.Monster.PrototypeLeg
+     */
+    Bridge.define("Sandbox.Monster.PrototypeTelescopeLeg", {
+        inherits: [Sandbox.Monster.PrototypeLeg],
+        statics: {
+            fields: {
+                StableGainStep: 0,
+                MinReachFloor: 0,
+                UnlimitedRockerAngle: 0
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#init", this ); }
+
+                    this.StableGainStep = 0.6;
+                    this.MinReachFloor = 0.05;
+                    this.UnlimitedRockerAngle = 45.0;
+                }
+            }
+        },
+        fields: {
+            tiltLimit: 0,
+            hipShiftRange: 0,
+            footShiftRange: 0,
+            tiltShare: 0,
+            footShiftShare: 0,
+            hipShiftSpeed: 0,
+            footShiftSpeed: 0,
+            hipShiftFollow: 0,
+            rockerCounterShare: 0,
+            pivotGain: 0,
+            maxPivotSpeed: 0,
+            rockerGain: 0,
+            maxRockerSpeed: 0,
+            slideGain: 0,
+            maxSlideSpeed: 0,
+            slideDeadzone: 0,
+            _pivot: null,
+            _restAnchor: null,
+            _isSlider: null,
+            _hinges: null,
+            _sliders: null,
+            _slideAxis: null,
+            _restExtension: null,
+            _maxRetract: null,
+            _maxExtend: null,
+            _restRelative: null,
+            _lower: null,
+            _upper: null,
+            _targets: null,
+            _command: null,
+            _commandRate: null,
+            _slideCount: 0,
+            _firstRocker: 0,
+            _secondRocker: 0,
+            _rockerReach: 0,
+            _lateralRange: 0,
+            _restHeading: 0,
+            _minReach: 0,
+            _target: null,
+            _hasTarget: false,
+            _hipShift: 0,
+            _hipGoal: 0,
+            _footShift: 0
+        },
+        props: {
+            HasSegments: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#HasSegments#get", this ); }
+
+                    if ((this.segments == null) || (this.segments.length < 2)) {
+                        return false;
+                    }
+                    if (!UnityEngine.Object.op_Implicit(this.segments[0]) || !UnityEngine.Object.op_Implicit(this.segments[0].Hinge) || !UnityEngine.Object.op_Implicit(this.segments[0].Hinge.connectedBody)) {
+                        return false;
+                    }
+                    for (var i = 1; i < this.segments.length; i = (i + 1) | 0) {
+                        var segment = this.segments[i];
+                        if (!UnityEngine.Object.op_Implicit(segment)) {
+                            return false;
+                        }
+
+                        var isHinged = UnityEngine.Object.op_Implicit(segment.Hinge) && UnityEngine.Object.op_Implicit(segment.Hinge.connectedBody);
+                        var isSliding = UnityEngine.Object.op_Implicit(segment.Slider) && UnityEngine.Object.op_Implicit(segment.Slider.connectedBody);
+                        if (!isHinged && !isSliding) {
+                            return false;
+                        }
+                    }
+                    return true;
+                }
+            },
+            HipWorld: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#HipWorld#get", this ); }
+
+                    return UnityEngine.Vector2.FromVector3(this.BaseTransform.TransformPoint$1(UnityEngine.Vector3.FromVector2(this._restAnchor)));
+                }
+            },
+            GateReach: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#GateReach#get", this ); }
+
+                    return this.MaxReach;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#init", this ); }
+
+                this._restAnchor = new UnityEngine.Vector2();
+                this._target = new UnityEngine.Vector2();
+                this.tiltLimit = 24.0;
+                this.hipShiftRange = 0.3;
+                this.footShiftRange = 0.6;
+                this.tiltShare = 0.35;
+                this.footShiftShare = 0.7;
+                this.hipShiftSpeed = 4.0;
+                this.footShiftSpeed = 6.0;
+                this.hipShiftFollow = 8.0;
+                this.rockerCounterShare = 1.3;
+                this.pivotGain = 20.0;
+                this.maxPivotSpeed = 360.0;
+                this.rockerGain = 12.0;
+                this.maxRockerSpeed = 400.0;
+                this.slideGain = 30.0;
+                this.maxSlideSpeed = 5.0;
+                this.slideDeadzone = 0.004;
+                this._firstRocker = -1;
+                this._secondRocker = -1;
+            }
+        },
+        methods: {
+            /*Sandbox.Monster.PrototypeTelescopeLeg.StrideRange start.*/
+            StrideRange: function (hipHeight) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#StrideRange", this ); }
+
+                return this.hipShiftRange + this._lateralRange;
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.StrideRange end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ResetSolution start.*/
+            ResetSolution: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#ResetSolution", this ); }
+
+                for (var i = 0; i < this._targets.length; i = (i + 1) | 0) {
+                    this._targets[i] = 0.0;
+                    this._command[i] = 0.0;
+                    this._commandRate[i] = 0.0;
+                }
+                this._hipShift = 0.0;
+                this._hipGoal = 0.0;
+                this._footShift = 0.0;
+                this._hasTarget = false;
+                if (UnityEngine.Object.op_Implicit(this._pivot)) {
+                    this._pivot.connectedAnchor = this._restAnchor.$clone();
+                }
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ResetSolution end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Solve start.*/
+            Solve: function (targetWorld, clawDirectionWorld, isPlanted, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#Solve", this ); }
+
+                this._target = targetWorld.$clone();
+                this._hasTarget = true;
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Solve end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Drive start.*/
+            /**
+             * Splits the target into the four motions (see the class summary), moves the hip's anchor, then drives each
+             joint by velocity toward its share, hip to claw. As the reference's speed scale does, <b />
+             scales the servo gains, the shifts' speeds and the slide's and rockers' speed ceilings, all with
+             <b />. <b />, the torque scale, has nothing to act on in a velocity
+             drive and is not read.
+             *
+             * @instance
+             * @public
+             * @override
+             * @this Sandbox.Monster.PrototypeTelescopeLeg
+             * @memberof Sandbox.Monster.PrototypeTelescopeLeg
+             * @param   {number}                                   dt            
+             * @param   {Sandbox.Monster.PrototypeGaitSettings}    settings      
+             * @param   {number}                                   boost         
+             * @param   {number}                                   speedBoost    
+             * @param   {number}                                   pace
+             * @return  {void}
+             */
+            Drive: function (dt, settings, boost, speedBoost, pace) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#Drive", this ); }
+
+                if ((dt <= 0.0) || !this._hasTarget) {
+                    return;
+                }
+
+                var motion = speedBoost * pace;
+                var bodyAngle = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.BaseTransform);
+                var right = Sandbox.Monster.PrototypeRig.Direction(bodyAngle);
+                var up = Sandbox.Monster.PrototypeRig.Direction(bodyAngle + 90.0);
+                var hip = Sandbox.Monster.PrototypeRig.ToRig(this.Rig, this.HipWorld);
+                var target = Sandbox.Monster.PrototypeRig.ToRig(this.Rig, this._target);
+                var hipRate = this.Shift(target.$clone().sub( hip ), right, up, motion, dt);
+
+                this._pivot.connectedAnchor = this._restAnchor.$clone().add( (pc.Vec2.RIGHT.clone().scale( (this._hipShift / UnityEngine.Mathf.Max(Math.abs(this.BaseTransform.lossyScale.x), 0.0001)) )) );
+                var offset = target.$clone().sub( (right.$clone().scale( this._footShift )) ).sub( (hip.$clone().add( (right.$clone().scale( this._hipShift )) )) );
+                if (offset.lengthSq() < 1E-08) {
+                    return;
+                }
+
+                this.PlaceTargets(offset, bodyAngle);
+                this.DriveJoints(hipRate, motion, pace, dt);
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Drive end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Release start.*/
+            Release: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#Release", this ); }
+
+                if (UnityEngine.Object.op_Implicit(this._pivot)) {
+                    Sandbox.Monster.PrototypeRig.Release(this._pivot);
+                }
+                if (this._hinges == null) {
+                    return;
+                }
+
+                for (var i = 1; i < this.segments.length; i = (i + 1) | 0) {
+                    if (UnityEngine.Object.op_Implicit(this._hinges[i])) {
+                        Sandbox.Monster.PrototypeRig.Release(this._hinges[i]);
+                    }
+                    if (UnityEngine.Object.op_Implicit(this._sliders[i]) && this._sliders[i].useMotor) {
+                        this._sliders[i].useMotor = false;
+                    }
+                }
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Release end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.BuildChain start.*/
+            /**
+             * Reads each joint's kind, rest pose and range: a slider's travel as retraction and extension along the
+             column (out toward the claw), a hinge's as a deflection range. Measures how far sideways the rockers carry
+             the claw at their limit, which caps the foot shift.
+             *
+             * @instance
+             * @protected
+             * @override
+             * @this Sandbox.Monster.PrototypeTelescopeLeg
+             * @memberof Sandbox.Monster.PrototypeTelescopeLeg
+             * @param   {UnityEngine.Transform}    rig
+             * @return  {void}
+             */
+            BuildChain: function (rig) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#BuildChain", this ); }
+
+                var count = this.segments.length;
+                this._pivot = this.segments[0].Hinge;
+                this._pivot.autoConfigureConnectedAnchor = false;
+                this._restAnchor = this._pivot.connectedAnchor.$clone();
+                this._isSlider = System.Array.init(count, false, System.Boolean);
+                this._hinges = System.Array.init(count, null, UnityEngine.HingeJoint2D);
+                this._sliders = System.Array.init(count, null, UnityEngine.SliderJoint2D);
+                this._slideAxis = System.Array.init(count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this._restExtension = System.Array.init(count, 0, System.Single);
+                this._maxRetract = System.Array.init(count, 0, System.Single);
+                this._maxExtend = System.Array.init(count, 0, System.Single);
+                this._restRelative = System.Array.init(count, 0, System.Single);
+                this._lower = System.Array.init(count, 0, System.Single);
+                this._upper = System.Array.init(count, 0, System.Single);
+                this._targets = System.Array.init(count, 0, System.Single);
+                this._command = System.Array.init(count, 0, System.Single);
+                this._commandRate = System.Array.init(count, 0, System.Single);
+
+                var claw = this.ClawWorld.$clone();
+                var previous = Sandbox.Monster.PrototypeRig.RigAngle(rig, this.BaseTransform);
+                this._slideCount = 0;
+                this._firstRocker = -1;
+                this._secondRocker = -1;
+                for (var i = 0; i < count; i = (i + 1) | 0) {
+                    var segment = this.segments[i].transform;
+                    var angle = Sandbox.Monster.PrototypeRig.RigAngle(rig, segment);
+                    this._restRelative[i] = UnityEngine.Mathf.DeltaAngle(previous, angle);
+                    previous = angle;
+
+                    var slider = (i > 0) ? this.segments[i].Slider : null;
+                    if (UnityEngine.Object.op_Implicit(slider)) {
+                        this._isSlider[i] = true;
+                        this._sliders[i] = slider;
+                        this.ReadSlider(i, slider, claw);
+                        this._slideCount = (this._slideCount + 1) | 0;
+                        continue;
+                    }
+
+                    var hinge = this.segments[i].Hinge;
+                    this._hinges[i] = hinge;
+                    var range = Sandbox.Monster.PrototypeRig.DeflectionRange(hinge);
+                    this._lower[i] = range.x;
+                    this._upper[i] = range.y;
+                    if (i === 0) {
+                        continue;
+                    }
+                    if (this._firstRocker < 0) {
+                        this._firstRocker = i;
+                    } else {
+                        if (this._secondRocker < 0) {
+                            this._secondRocker = i;
+                        }
+                    }
+                }
+
+                var reach = Sandbox.Monster.PrototypeRig.ToRig(rig, claw).sub( Sandbox.Monster.PrototypeRig.ToRig(rig, this.HipWorld) );
+                this._restHeading = UnityEngine.Mathf.DeltaAngle(Sandbox.Monster.PrototypeRig.RigAngle(rig, this.BaseTransform), Math.atan2(reach.y, reach.x) * UnityEngine.Mathf.Rad2Deg);
+                this.MeasureRockers(rig, claw);
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.BuildChain end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ReachLimit start.*/
+            ReachLimit: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#ReachLimit", this ); }
+
+                var retract = 0.0;
+                var extend = 0.0;
+                for (var i = 0; i < this.segments.length; i = (i + 1) | 0) {
+                    retract += this._maxRetract[i];
+                    extend += this._maxExtend[i];
+                }
+                this._minReach = UnityEngine.Mathf.Max(this.RestReach - retract, Sandbox.Monster.PrototypeTelescopeLeg.MinReachFloor);
+                return this.RestReach + extend;
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ReachLimit end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ReadSlider start.*/
+            ReadSlider: function (i, slider, claw) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#ReadSlider", this ); }
+
+                var parent = slider.connectedBody.transform;
+                slider.autoConfigureConnectedAnchor = false;
+                var anchor = UnityEngine.Vector2.FromVector3(slider.transform.TransformPoint$1(UnityEngine.Vector3.FromVector2(slider.anchor)));
+                var outward = (claw.$clone().sub( anchor )).clone().normalize().$clone();
+                this._slideAxis[i] = UnityEngine.Vector2.FromVector3(parent.InverseTransformVector(UnityEngine.Vector3.FromVector2(outward))).clone().normalize().$clone();
+                this._restExtension[i] = this.Extension(i);
+
+                var axis = UnityEngine.Vector2.FromVector3(slider.transform.TransformVector(UnityEngine.Vector3.FromVector2(Sandbox.Monster.PrototypeRig.Direction(slider.angle)))).clone().normalize().$clone();
+                var sign = (axis.dot( outward ) < 0.0) ? 1.0 : -1.0;
+                if (!slider.useLimits) {
+                    return;
+                }
+
+                var limits = slider.limits.$clone();
+                var rest = slider.jointTranslation;
+                var lowest = sign * (limits.min - rest);
+                var highest = sign * (limits.max - rest);
+                this._maxExtend[i] = UnityEngine.Mathf.Max(0.0, UnityEngine.Mathf.Max(lowest, highest));
+                this._maxRetract[i] = UnityEngine.Mathf.Max(0.0, -UnityEngine.Mathf.Min(lowest, highest));
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ReadSlider end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Extension start.*/
+            Extension: function (i) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#Extension", this ); }
+
+                var slider = this._sliders[i];
+                var parent = slider.connectedBody.transform;
+                var own = UnityEngine.Vector2.FromVector3(slider.transform.TransformPoint$1(UnityEngine.Vector3.FromVector2(slider.anchor)));
+                var other = UnityEngine.Vector2.FromVector3(parent.TransformPoint$1(UnityEngine.Vector3.FromVector2(slider.connectedAnchor)));
+                var axis = UnityEngine.Vector2.FromVector3(parent.TransformVector(UnityEngine.Vector3.FromVector2(this._slideAxis[i]))).clone().normalize().$clone();
+                return own.$clone().sub( other ).dot( axis );
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Extension end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.MeasureRockers start.*/
+            /**
+             * The claw's sideways travel per unit sine of the first rocker's turn, measured at its limit, and the
+             foot shift range that leaves.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeTelescopeLeg
+             * @memberof Sandbox.Monster.PrototypeTelescopeLeg
+             * @param   {UnityEngine.Transform}    rig     
+             * @param   {UnityEngine.Vector2}      claw
+             * @return  {void}
+             */
+            MeasureRockers: function (rig, claw) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#MeasureRockers", this ); }
+
+                this._rockerReach = 0.0;
+                this._lateralRange = 0.0;
+                if (this._firstRocker < 0) {
+                    return;
+                }
+
+                var first = this._hinges[this._firstRocker];
+                var limit = first.useLimits ? UnityEngine.Mathf.Min(Math.abs(this._lower[this._firstRocker]), Math.abs(this._upper[this._firstRocker])) : Sandbox.Monster.PrototypeTelescopeLeg.UnlimitedRockerAngle;
+                var lateral = this.LateralAt(rig, limit, claw);
+                this._rockerReach = lateral / UnityEngine.Mathf.Max(Math.sin(limit * UnityEngine.Mathf.Deg2Rad), 0.001);
+                this._lateralRange = UnityEngine.Mathf.Min(this.footShiftRange, Math.abs(lateral));
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.MeasureRockers end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.LateralAt start.*/
+            LateralAt: function (rig, degrees, claw) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#LateralAt", this ); }
+
+                var start = Sandbox.Monster.PrototypeRig.ToRig(rig, Sandbox.Monster.PrototypeRig.JointPoint(this._hinges[this._firstRocker]));
+                var foot = Sandbox.Monster.PrototypeRig.ToRig(rig, claw);
+                var moved = new UnityEngine.Vector2();
+                if (this._secondRocker >= 0) {
+                    var middle = Sandbox.Monster.PrototypeRig.ToRig(rig, Sandbox.Monster.PrototypeRig.JointPoint(this._hinges[this._secondRocker]));
+                    moved = start.$clone().add( Sandbox.Monster.PrototypeRig.Rotate(middle.$clone().sub( start ), degrees) ).add( Sandbox.Monster.PrototypeRig.Rotate(foot.$clone().sub( middle ), degrees * (1.0 - this.rockerCounterShare)) );
+                } else {
+                    moved = start.$clone().add( Sandbox.Monster.PrototypeRig.Rotate(foot.$clone().sub( start ), degrees) );
+                }
+                var right = Sandbox.Monster.PrototypeRig.Direction(Sandbox.Monster.PrototypeRig.RigAngle(rig, this.BaseTransform));
+                return moved.$clone().sub( foot ).dot( right );
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.LateralAt end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Shift start.*/
+            /**
+             * Splits the sideways reach of <b /> into the lean, the foot shift and the hip
+             shift, and moves both shifts toward their share. Returns the hip shift's rate, units/s along the body.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeTelescopeLeg
+             * @memberof Sandbox.Monster.PrototypeTelescopeLeg
+             * @param   {UnityEngine.Vector2}    fromHip    
+             * @param   {UnityEngine.Vector2}    right      
+             * @param   {UnityEngine.Vector2}    up         
+             * @param   {number}                 motion     
+             * @param   {number}                 dt
+             * @return  {number}
+             */
+            Shift: function (fromHip, right, up, motion, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#Shift", this ); }
+
+                var lateral = fromHip.dot( right );
+                var height = Math.abs(fromHip.dot( up ));
+                var tiltRange = Math.tan(this.tiltLimit * UnityEngine.Mathf.Deg2Rad) * height;
+                var rest = lateral - Math.max(-tiltRange, Math.min(lateral * this.tiltShare, tiltRange));
+                var wantedFoot = Math.max(-this._lateralRange, Math.min(rest * this.footShiftShare, this._lateralRange));
+                var wantedHip = Math.max(-this.hipShiftRange, Math.min(rest - wantedFoot, this.hipShiftRange));
+
+                this._hipGoal = (this.hipShiftFollow > 0.0) ? pc.math.lerp(this._hipGoal, wantedHip, Math.max(0, Math.min(1, dt * this.hipShiftFollow))) : wantedHip;
+                var before = this._hipShift;
+                this._hipShift = UnityEngine.Mathf.MoveTowards(this._hipShift, this._hipGoal, this.hipShiftSpeed * motion * dt);
+                this._footShift = UnityEngine.Mathf.MoveTowards(this._footShift, wantedFoot, this.footShiftSpeed * motion * dt);
+                return (this._hipShift - before) / dt;
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.Shift end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.PlaceTargets start.*/
+            PlaceTargets: function (offset, bodyAngle) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#PlaceTargets", this ); }
+
+                var heading = UnityEngine.Mathf.DeltaAngle(bodyAngle, Math.atan2(offset.y, offset.x) * UnityEngine.Mathf.Rad2Deg);
+                var tilt = Math.max(-this.tiltLimit, Math.min(UnityEngine.Mathf.DeltaAngle(this._restHeading, heading), this.tiltLimit));
+                this._targets[0] = Math.max(this._lower[0], Math.min(tilt, this._upper[0]));
+
+                this.ShareSlides(Math.max(this._minReach, Math.min(offset.length(), this.MaxReach)) - this.RestReach);
+
+                if (this._firstRocker < 0) {
+                    return;
+                }
+                var rock = (Math.abs(this._rockerReach) > 0.001) ? Math.asin(Math.max(-1.0, Math.min(this._footShift / this._rockerReach, 1.0))) * UnityEngine.Mathf.Rad2Deg : 0.0;
+                this._targets[this._firstRocker] = Math.max(this._lower[this._firstRocker], Math.min(rock, this._upper[this._firstRocker]));
+                if (this._secondRocker >= 0) {
+                    this._targets[this._secondRocker] = Math.max(this._lower[this._secondRocker], Math.min(-rock * this.rockerCounterShare, this._upper[this._secondRocker]));
+                }
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.PlaceTargets end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ShareSlides start.*/
+            ShareSlides: function (extension) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#ShareSlides", this ); }
+
+                if (this._slideCount === 0) {
+                    return;
+                }
+
+                var share = extension / this._slideCount;
+                var left = 0.0;
+                for (var i = 0; i < this.segments.length; i = (i + 1) | 0) {
+                    if (!this._isSlider[i]) {
+                        continue;
+                    }
+                    this._targets[i] = Math.max(-this._maxRetract[i], Math.min(share, this._maxExtend[i]));
+                    left += share - this._targets[i];
+                }
+                for (var i1 = 0; (i1 < this.segments.length) && (Math.abs(left) > 0.0001); i1 = (i1 + 1) | 0) {
+                    if (!this._isSlider[i1]) {
+                        continue;
+                    }
+                    var before = this._targets[i1];
+                    this._targets[i1] = Math.max(-this._maxRetract[i1], Math.min(before + left, this._maxExtend[i1]));
+                    left -= this._targets[i1] - before;
+                }
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.ShareSlides end.*/
+
+            /*Sandbox.Monster.PrototypeTelescopeLeg.DriveJoints start.*/
+            /**
+             * Velocity drive, hip to claw: each hinge turns its body at the parent's spin plus its servo rate
+             about the joint (the pivot also carried along the body by the hip shift); each slider moves its body with
+             the parent plus its servo rate along the column.
+             *
+             * @instance
+             * @private
+             * @this Sandbox.Monster.PrototypeTelescopeLeg
+             * @memberof Sandbox.Monster.PrototypeTelescopeLeg
+             * @param   {number}    hipRate    
+             * @param   {number}    motion     
+             * @param   {number}    pace       
+             * @param   {number}    dt
+             * @return  {void}
+             */
+            DriveJoints: function (hipRate, motion, pace, dt) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.PrototypeTelescopeLeg#DriveJoints", this ); }
+
+                var mirror = Sandbox.Monster.PrototypeRig.Mirror(this.Rig);
+                var gainCap = Sandbox.Monster.PrototypeTelescopeLeg.StableGainStep / dt;
+                var parent = this._pivot.connectedBody;
+                var previous = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.BaseTransform);
+                for (var i = 0; i < this.segments.length; i = (i + 1) | 0) {
+                    var body = this.segments[i].Body;
+                    var angle = Sandbox.Monster.PrototypeRig.RigAngle(this.Rig, this.segments[i].transform);
+                    var relative = UnityEngine.Mathf.DeltaAngle(previous, angle);
+                    previous = angle;
+
+                    var target = this._targets[i];
+                    var rate = (target - this._command[i]) / dt;
+                    var feedforward = 0.5 * (rate + this._commandRate[i]);
+                    this._commandRate[i] = rate;
+                    this._command[i] = target;
+
+                    if (this._isSlider[i]) {
+                        var slider = this._sliders[i];
+                        if (slider.useMotor) {
+                            slider.useMotor = false;
+                        }
+                        var error = target - (this.Extension(i) - this._restExtension[i]);
+                        if (Math.abs(error) < this.slideDeadzone) {
+                            error = 0.0;
+                        }
+                        var ceiling = this.maxSlideSpeed * motion;
+                        var slide = Math.max(-ceiling, Math.min((error * UnityEngine.Mathf.Min(this.slideGain * motion, gainCap)) + feedforward, ceiling));
+                        var axis = UnityEngine.Vector2.FromVector3(parent.transform.TransformVector(UnityEngine.Vector3.FromVector2(this._slideAxis[i]))).clone().normalize().$clone();
+                        Sandbox.Monster.PrototypeRig.SetSlide(parent, body, axis, slide);
+                        parent = body;
+                        continue;
+                    }
+
+                    // The reference's: the pivot keeps its ceiling and follows the tilt's rate; the rockers' ceiling rises
+                    // with the boost, and they are held to their angle with no rate fed forward.
+                    var isPivot = i === 0;
+                    var measured = UnityEngine.Mathf.DeltaAngle(this._restRelative[i], relative);
+                    var gain = UnityEngine.Mathf.Min((isPivot ? this.pivotGain : this.rockerGain) * motion, gainCap);
+                    var maxSpeed = isPivot ? (this.maxPivotSpeed * pace) : (this.maxRockerSpeed * motion);
+                    var lead = isPivot ? feedforward : 0.0;
+                    var speed = Math.max(-maxSpeed, Math.min(Sandbox.Monster.PrototypeRig.ServoRate(target - measured, gain, 3.40282347E+38) + lead, maxSpeed));
+                    var hinge = this._hinges[i];
+                    if (hinge.useMotor) {
+                        hinge.useMotor = false;
+                    }
+                    Sandbox.Monster.PrototypeRig.SetTurn(parent, body, Sandbox.Monster.PrototypeRig.JointPoint(hinge), parent.angularVelocity + (mirror * speed));
+                    if (isPivot) {
+                        body.linearVelocity = body.linearVelocity.$clone().add( UnityEngine.Vector2.FromVector3(this.BaseTransform.TransformVector(pc.Vec3.RIGHT.clone())).clone().normalize().$clone().scale( hipRate ) );
+                    }
+                    parent = body;
+                }
+            },
+            /*Sandbox.Monster.PrototypeTelescopeLeg.DriveJoints end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.PrototypeTelescopeLeg end.*/
+
+    /*Sandbox.Monster.VerityBody start.*/
+    /**
+     * Verity's body (source VerityBody): one sphere that never moves on its own and only rolls, falls and flies under
+     physics (GDD Mechanic XIX §2). It has no rig and no attack.
+     <p>Playable port: the source's freeze / float / pace hooks (Ice Gun, Ballooning Staff, vortex) are not ported (spec
+     non-goals), nor is the spawn reset through CharacterSystem: a monster is instantiated on placement, so a fresh
+     instance is already whole. It has no {@link }: Verity never hunts, so nothing switches it ON and
+     humans and zombies never pick it as a target (as the source, whose brainless Verity was never hostile).</p>
+     *
+     * @public
+     * @class Sandbox.Monster.VerityBody
+     * @augments UnityEngine.MonoBehaviour
+     * @implements  Sandbox.Monster.IMonsterBody
+     */
+    Bridge.define("Sandbox.Monster.VerityBody", {
+        inherits: [UnityEngine.MonoBehaviour,Sandbox.Monster.IMonsterBody],
+        fields: {
+            sphere: null,
+            IsCollapsed: false
+        },
+        props: {
+            Core: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityBody#Core#get", this ); }
+
+                    return UnityEngine.Object.op_Implicit(this.sphere) ? this.sphere.Body : null;
+                }
+            },
+            KeepsLimbsOnDeath: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityBody#KeepsLimbsOnDeath#get", this ); }
+
+                    return false;
+                }
+            },
+            IsDragged: {
+                get: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityBody#IsDragged#get", this ); }
+
+                    return UnityEngine.Object.op_Implicit(this.sphere) && (this.sphere.GrabCount > 0);
+                }
+            }
+        },
+        alias: [
+            "Core", "Sandbox$Monster$IMonsterBody$Core",
+            "IsCollapsed", "Sandbox$Monster$IMonsterBody$IsCollapsed",
+            "KeepsLimbsOnDeath", "Sandbox$Monster$IMonsterBody$KeepsLimbsOnDeath",
+            "IsDragged", "Sandbox$Monster$IMonsterBody$IsDragged",
+            "IsStrikingWith", "Sandbox$Monster$IMonsterBody$IsStrikingWith",
+            "Collapse", "Sandbox$Monster$IMonsterBody$Collapse"
+        ],
+        methods: {
+            /*Sandbox.Monster.VerityBody.IsStrikingWith start.*/
+            /**
+             * Verity never attacks.
+             *
+             * @instance
+             * @public
+             * @this Sandbox.Monster.VerityBody
+             * @memberof Sandbox.Monster.VerityBody
+             * @param   {UnityEngine.Rigidbody2D}    body
+             * @return  {boolean}
+             */
+            IsStrikingWith: function (body) {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityBody#IsStrikingWith", this ); }
+
+                return false;
+            },
+            /*Sandbox.Monster.VerityBody.IsStrikingWith end.*/
+
+            /*Sandbox.Monster.VerityBody.Collapse start.*/
+            Collapse: function () {
+if ( TRACE ) { TRACE( "Sandbox.Monster.VerityBody#Collapse", this ); }
+
+                this.IsCollapsed = true;
+            },
+            /*Sandbox.Monster.VerityBody.Collapse end.*/
+
+
+        }
+    });
+    /*Sandbox.Monster.VerityBody end.*/
 
     /*Sandbox.Ragdoll.Ragdoll start.*/
     /**
@@ -47109,7 +56149,7 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     /*N99.Playable.N99EndgameView end.*/
 
     /*N99.Playable.N99Layout start.*/
-    $m("N99.Playable.N99Layout", function () { return {"nested":[$n[4].N99Layout.RectState],"att":1048833,"a":2,"at":[new UnityEngine.DefaultExecutionOrder(-500)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Apply","t":8,"sn":"Apply","rt":$n[0].Void},{"a":1,"n":"ApplyLandscape","t":8,"sn":"ApplyLandscape","rt":$n[0].Void},{"a":1,"n":"ApplyPortrait","t":8,"sn":"ApplyPortrait","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"Capture","t":8,"sn":"Capture","rt":$n[0].Void},{"a":2,"n":"Configure","t":8,"pi":[{"n":"canvasScaler","pt":$n[3].CanvasScaler,"ps":0},{"n":"cam","pt":$n[2].Camera,"ps":1},{"n":"root","pt":$n[2].RectTransform,"ps":2},{"n":"catPane","pt":$n[2].RectTransform,"ps":3},{"n":"catContent","pt":$n[2].RectTransform,"ps":4},{"n":"pane","pt":$n[2].RectTransform,"ps":5},{"n":"viewport","pt":$n[2].RectTransform,"ps":6},{"n":"scroll","pt":$n[3].ScrollRect,"ps":7},{"n":"content","pt":$n[2].RectTransform,"ps":8},{"n":"bar","pt":$n[2].RectTransform,"ps":9},{"n":"tools","pt":$n[2].RectTransform,"ps":10},{"n":"adapter","pt":$n[5].PaletteItemGridAdapter,"ps":11},{"n":"zoom","pt":$n[2].RectTransform,"ps":12},{"n":"safe","pt":$n[2].RectTransform,"ps":13},{"n":"paletteController","dv":null,"o":true,"pt":$n[5].PalettePanelController,"ps":14}],"sn":"Configure","rt":$n[0].Void,"p":[$n[3].CanvasScaler,$n[2].Camera,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[3].ScrollRect,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[5].PaletteItemGridAdapter,$n[2].RectTransform,$n[2].RectTransform,$n[5].PalettePanelController]},{"a":1,"n":"LayoutCells","t":8,"pi":[{"n":"vertical","pt":$n[0].Boolean,"ps":0}],"sn":"LayoutCells","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":1,"n":"OnEnable","t":8,"sn":"OnEnable","rt":$n[0].Void},{"a":1,"n":"OnTabChanged","t":8,"pi":[{"n":"tab","pt":$n[0].Int32,"ps":0}],"sn":"OnTabChanged","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Set","is":true,"t":8,"pi":[{"n":"r","pt":$n[2].RectTransform,"ps":0},{"n":"aMin","pt":$n[2].Vector2,"ps":1},{"n":"aMax","pt":$n[2].Vector2,"ps":2},{"n":"pivot","pt":$n[2].Vector2,"ps":3},{"n":"pos","pt":$n[2].Vector2,"ps":4},{"n":"size","pt":$n[2].Vector2,"ps":5}],"sn":"Set","rt":$n[0].Void,"p":[$n[2].RectTransform,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2]},{"a":1,"n":"SetLayoutGroups","is":true,"t":8,"pi":[{"n":"r","pt":$n[2].RectTransform,"ps":0},{"n":"on","pt":$n[0].Boolean,"ps":1}],"sn":"SetLayoutGroups","rt":$n[0].Void,"p":[$n[2].RectTransform,$n[0].Boolean]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateCameraRect","t":8,"sn":"UpdateCameraRect","rt":$n[0].Void},{"a":2,"n":"IsPortrait","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsPortrait","t":8,"rt":$n[0].Boolean,"fg":"IsPortrait","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsPortrait"},{"a":1,"n":"_captured","t":4,"rt":$n[0].Boolean,"sn":"_captured","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_isPortrait","t":4,"rt":$n[0].Boolean,"sn":"_isPortrait","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_landscape","t":4,"rt":$n[6].Dictionary$2(UnityEngine.RectTransform,N99.Playable.N99Layout.RectState),"sn":"_landscape","ro":true},{"a":1,"n":"_lastScreen","t":4,"rt":$n[2].Vector2,"sn":"_lastScreen"},{"a":1,"n":"_tabs","t":4,"rt":$n[6].List$1(UnityEngine.RectTransform),"sn":"_tabs","ro":true},{"a":1,"n":"_tools","t":4,"rt":$n[6].List$1(UnityEngine.RectTransform),"sn":"_tools","ro":true},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"buttonColumn","t":4,"rt":$n[2].RectTransform,"sn":"buttonColumn"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"categoryContent","t":4,"rt":$n[2].RectTransform,"sn":"categoryContent"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"categoryPane","t":4,"rt":$n[2].RectTransform,"sn":"categoryPane"},{"at":[new UnityEngine.HeaderAttribute("Grid (game values)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cell","t":4,"rt":$n[0].Single,"sn":"cell","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"grid","t":4,"rt":$n[5].PaletteItemGridAdapter,"sn":"grid"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemContent","t":4,"rt":$n[2].RectTransform,"sn":"itemContent"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemPane","t":4,"rt":$n[2].RectTransform,"sn":"itemPane"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemScroll","t":4,"rt":$n[3].ScrollRect,"sn":"itemScroll"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemViewport","t":4,"rt":$n[2].RectTransform,"sn":"itemViewport"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"padding","t":4,"rt":$n[2].Vector4,"sn":"padding"},{"at":[new UnityEngine.TooltipAttribute("Re-lays out the grid when the palette switches tabs."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"palette","t":4,"rt":$n[5].PalettePanelController,"sn":"palette"},{"at":[new UnityEngine.HeaderAttribute("Palette parts (from the game's PalettePanel prefab)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"paletteRoot","t":4,"rt":$n[2].RectTransform,"sn":"paletteRoot"},{"at":[new UnityEngine.HeaderAttribute("Portrait"),new UnityEngine.TooltipAttribute("Palette panel height in portrait, canvas units at 1080x1920."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitPanelHeight","t":4,"rt":$n[0].Single,"sn":"portraitPanelHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitTabRow","t":4,"rt":$n[0].Single,"sn":"portraitTabRow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitToolRow","t":4,"rt":$n[0].Single,"sn":"portraitToolRow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Portrait: how far the top-right buttons move down so the notch never covers them."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitTopButtonsDrop","t":4,"rt":$n[0].Single,"sn":"portraitTopButtonsDrop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitTopInset","t":4,"rt":$n[0].Single,"sn":"portraitTopInset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The top-right button group (SettingPanel/Target): moved down in portrait to clear the notch."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"safeArea","t":4,"rt":$n[2].RectTransform,"sn":"safeArea"},{"at":[new UnityEngine.HeaderAttribute("Canvas"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"scaler","t":4,"rt":$n[3].CanvasScaler,"sn":"scaler"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"scrollbar","t":4,"rt":$n[2].RectTransform,"sn":"scrollbar"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"spacing","t":4,"rt":$n[0].Single,"sn":"spacing","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"worldCamera","t":4,"rt":$n[2].Camera,"sn":"worldCamera"},{"at":[new UnityEngine.HeaderAttribute("Other UI"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"zoomSlider","t":4,"rt":$n[2].RectTransform,"sn":"zoomSlider"}]}; }, $n);
+    $m("N99.Playable.N99Layout", function () { return {"nested":[$n[4].N99Layout.RectState],"att":1048833,"a":2,"at":[new UnityEngine.DefaultExecutionOrder(-500)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Apply","t":8,"sn":"Apply","rt":$n[0].Void},{"a":1,"n":"ApplyLandscape","t":8,"sn":"ApplyLandscape","rt":$n[0].Void},{"a":1,"n":"ApplyPortrait","t":8,"sn":"ApplyPortrait","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"Capture","t":8,"sn":"Capture","rt":$n[0].Void},{"a":2,"n":"Configure","t":8,"pi":[{"n":"canvasScaler","pt":$n[3].CanvasScaler,"ps":0},{"n":"cam","pt":$n[2].Camera,"ps":1},{"n":"root","pt":$n[2].RectTransform,"ps":2},{"n":"catPane","pt":$n[2].RectTransform,"ps":3},{"n":"catContent","pt":$n[2].RectTransform,"ps":4},{"n":"pane","pt":$n[2].RectTransform,"ps":5},{"n":"viewport","pt":$n[2].RectTransform,"ps":6},{"n":"scroll","pt":$n[3].ScrollRect,"ps":7},{"n":"content","pt":$n[2].RectTransform,"ps":8},{"n":"bar","pt":$n[2].RectTransform,"ps":9},{"n":"tools","pt":$n[2].RectTransform,"ps":10},{"n":"adapter","pt":$n[5].PaletteItemGridAdapter,"ps":11},{"n":"zoom","pt":$n[2].RectTransform,"ps":12},{"n":"safe","pt":$n[2].RectTransform,"ps":13},{"n":"paletteController","dv":null,"o":true,"pt":$n[5].PalettePanelController,"ps":14}],"sn":"Configure","rt":$n[0].Void,"p":[$n[3].CanvasScaler,$n[2].Camera,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[3].ScrollRect,$n[2].RectTransform,$n[2].RectTransform,$n[2].RectTransform,$n[5].PaletteItemGridAdapter,$n[2].RectTransform,$n[2].RectTransform,$n[5].PalettePanelController]},{"a":1,"n":"LayoutCells","t":8,"pi":[{"n":"vertical","pt":$n[0].Boolean,"ps":0}],"sn":"LayoutCells","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":1,"n":"OnEnable","t":8,"sn":"OnEnable","rt":$n[0].Void},{"a":1,"n":"OnTabChanged","t":8,"pi":[{"n":"tab","pt":$n[0].Int32,"ps":0}],"sn":"OnTabChanged","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Set","is":true,"t":8,"pi":[{"n":"r","pt":$n[2].RectTransform,"ps":0},{"n":"aMin","pt":$n[2].Vector2,"ps":1},{"n":"aMax","pt":$n[2].Vector2,"ps":2},{"n":"pivot","pt":$n[2].Vector2,"ps":3},{"n":"pos","pt":$n[2].Vector2,"ps":4},{"n":"size","pt":$n[2].Vector2,"ps":5}],"sn":"Set","rt":$n[0].Void,"p":[$n[2].RectTransform,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2]},{"a":1,"n":"SetLayoutGroups","is":true,"t":8,"pi":[{"n":"r","pt":$n[2].RectTransform,"ps":0},{"n":"on","pt":$n[0].Boolean,"ps":1}],"sn":"SetLayoutGroups","rt":$n[0].Void,"p":[$n[2].RectTransform,$n[0].Boolean]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateCameraRect","t":8,"sn":"UpdateCameraRect","rt":$n[0].Void},{"a":2,"n":"IsPortrait","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsPortrait","t":8,"rt":$n[0].Boolean,"fg":"IsPortrait","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsPortrait"},{"a":1,"n":"_captured","t":4,"rt":$n[0].Boolean,"sn":"_captured","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_isPortrait","t":4,"rt":$n[0].Boolean,"sn":"_isPortrait","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_landscape","t":4,"rt":$n[6].Dictionary$2(UnityEngine.RectTransform,N99.Playable.N99Layout.RectState),"sn":"_landscape","ro":true},{"a":1,"n":"_lastScreen","t":4,"rt":$n[2].Vector2,"sn":"_lastScreen"},{"a":1,"n":"_tabs","t":4,"rt":$n[6].List$1(UnityEngine.RectTransform),"sn":"_tabs","ro":true},{"a":1,"n":"_tools","t":4,"rt":$n[6].List$1(UnityEngine.RectTransform),"sn":"_tools","ro":true},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"buttonColumn","t":4,"rt":$n[2].RectTransform,"sn":"buttonColumn"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"categoryContent","t":4,"rt":$n[2].RectTransform,"sn":"categoryContent"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"categoryPane","t":4,"rt":$n[2].RectTransform,"sn":"categoryPane"},{"at":[new UnityEngine.HeaderAttribute("Grid (game values)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cell","t":4,"rt":$n[0].Single,"sn":"cell","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"grid","t":4,"rt":$n[5].PaletteItemGridAdapter,"sn":"grid"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemContent","t":4,"rt":$n[2].RectTransform,"sn":"itemContent"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemPane","t":4,"rt":$n[2].RectTransform,"sn":"itemPane"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemScroll","t":4,"rt":$n[3].ScrollRect,"sn":"itemScroll"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"itemViewport","t":4,"rt":$n[2].RectTransform,"sn":"itemViewport"},{"at":[new UnityEngine.HeaderAttribute("Landscape"),new UnityEngine.TooltipAttribute("Landscape: how far the left palette moves right, and the right-edge UI (top-right buttons, zoom slider) moves left, so a notch on either side never covers them. Canvas units at 1920x1080."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"landscapeSideInset","t":4,"rt":$n[0].Single,"sn":"landscapeSideInset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"padding","t":4,"rt":$n[2].Vector4,"sn":"padding"},{"at":[new UnityEngine.TooltipAttribute("Re-lays out the grid when the palette switches tabs."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"palette","t":4,"rt":$n[5].PalettePanelController,"sn":"palette"},{"at":[new UnityEngine.HeaderAttribute("Palette parts (from the game's PalettePanel prefab)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"paletteRoot","t":4,"rt":$n[2].RectTransform,"sn":"paletteRoot"},{"at":[new UnityEngine.HeaderAttribute("Portrait"),new UnityEngine.TooltipAttribute("Palette panel height in portrait, canvas units at 1080x1920."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitPanelHeight","t":4,"rt":$n[0].Single,"sn":"portraitPanelHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitTabRow","t":4,"rt":$n[0].Single,"sn":"portraitTabRow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitToolRow","t":4,"rt":$n[0].Single,"sn":"portraitToolRow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Portrait: how far the top-right buttons move down so the notch never covers them."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitTopButtonsDrop","t":4,"rt":$n[0].Single,"sn":"portraitTopButtonsDrop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"portraitTopInset","t":4,"rt":$n[0].Single,"sn":"portraitTopInset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The top-right button group (SettingPanel/Target): moved down in portrait to clear the notch."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"safeArea","t":4,"rt":$n[2].RectTransform,"sn":"safeArea"},{"at":[new UnityEngine.HeaderAttribute("Canvas"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"scaler","t":4,"rt":$n[3].CanvasScaler,"sn":"scaler"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"scrollbar","t":4,"rt":$n[2].RectTransform,"sn":"scrollbar"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"spacing","t":4,"rt":$n[0].Single,"sn":"spacing","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"worldCamera","t":4,"rt":$n[2].Camera,"sn":"worldCamera"},{"at":[new UnityEngine.HeaderAttribute("Other UI"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"zoomSlider","t":4,"rt":$n[2].RectTransform,"sn":"zoomSlider"}]}; }, $n);
     /*N99.Playable.N99Layout end.*/
 
     /*N99.Playable.N99Layout+RectState start.*/
@@ -47125,11 +56165,15 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     /*N99.Playable.N99PaletteTools end.*/
 
     /*N99.Playable.N99Playable start.*/
-    $m("N99.Playable.N99Playable", function () { return {"att":1048833,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Configure","t":8,"pi":[{"n":"runner","pt":$n[4].N99TutorialRunner,"ps":0},{"n":"paletteController","pt":$n[5].PalettePanelController,"ps":1},{"n":"placementController","pt":$n[7].CharacterPlacementController,"ps":2},{"n":"dragController","pt":$n[10].DragController,"ps":3},{"n":"gestureInput","pt":$n[10].PointerGestureInput,"ps":4},{"n":"endgameView","pt":$n[4].N99EndgameView,"ps":5},{"n":"bg","pt":$n[2].SpriteRenderer,"ps":6},{"n":"sfx","pt":$n[2].AudioSource,"ps":7},{"n":"music","pt":$n[2].AudioSource,"ps":8},{"n":"click","pt":$n[2].AudioClip,"ps":9},{"n":"impact","pt":$n[2].AudioClip,"ps":10}],"sn":"Configure","rt":$n[0].Void,"p":[$n[4].N99TutorialRunner,$n[5].PalettePanelController,$n[7].CharacterPlacementController,$n[10].DragController,$n[10].PointerGestureInput,$n[4].N99EndgameView,$n[2].SpriteRenderer,$n[2].AudioSource,$n[2].AudioSource,$n[2].AudioClip,$n[2].AudioClip]},{"a":2,"n":"EndGame","t":8,"sn":"EndGame","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":1,"n":"OnEnable","t":8,"sn":"OnEnable","rt":$n[0].Void},{"a":1,"n":"OnHardImpact","t":8,"pi":[{"n":"impact","pt":$n[7].CharacterImpact,"ps":0}],"sn":"OnHardImpact","rt":$n[0].Void,"p":[$n[7].CharacterImpact]},{"a":2,"n":"OnInertButton","t":8,"sn":"OnInertButton","rt":$n[0].Void},{"a":1,"n":"OnTutorialCompleted","t":8,"sn":"OnTutorialCompleted","rt":$n[0].Void},{"a":1,"n":"PlayClick","t":8,"sn":"PlayClick","rt":$n[0].Void},{"a":1,"n":"Redirect","t":8,"sn":"Redirect","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"HasEnded","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_HasEnded","t":8,"rt":$n[0].Boolean,"fg":"HasEnded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"HasEnded"},{"a":2,"n":"Redirected","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Redirected","t":8,"rt":$n[0].Boolean,"fg":"Redirected","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Redirected"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 5, "Look & Sound")],"a":2,"n":"BGM","t":4,"rt":$n[2].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("Background", 6, "Look & Sound")],"a":2,"n":"Background","t":4,"rt":$n[2].Texture2D,"sn":"Background"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Click Count (mode 1)", 1, "Store Rules", false, null)],"a":2,"n":"ClickCount","t":4,"rt":$n[0].Int32,"sn":"ClickCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("End Mode (0=Tutorial done, 1=Clicks, 2=Time)", 0, "Store Rules", false, null),new UnityEngine.RangeAttribute(0.0, 2.0)],"a":2,"n":"EndMode","t":4,"rt":$n[0].Int32,"sn":"EndMode","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Endgame auto store seconds (0 = only on tap)", 4, "Store Rules", false, null)],"a":2,"n":"EndgameAutoStore","t":4,"rt":$n[0].Single,"sn":"EndgameAutoStore","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Show Endgame before store", 3, "Store Rules", false, null)],"a":2,"n":"ShowEndgame","t":4,"rt":$n[0].Boolean,"sn":"ShowEndgame","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Limit seconds (mode 2)", 2, "Store Rules", false, null)],"a":2,"n":"TimeLimit","t":4,"rt":$n[0].Single,"sn":"TimeLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_clicks","t":4,"rt":$n[0].Int32,"sn":"_clicks","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_ended","t":4,"rt":$n[0].Boolean,"sn":"_ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_redirected","t":4,"rt":$n[0].Boolean,"sn":"_redirected","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_startTime","t":4,"rt":$n[0].Single,"sn":"_startTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"backgroundRenderer","t":4,"rt":$n[2].SpriteRenderer,"sn":"backgroundRenderer"},{"at":[new UnityEngine.TooltipAttribute("SO_Audio_Click -> ClickSound2.wav, volume 0.6"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clickSound","t":4,"rt":$n[2].AudioClip,"sn":"clickSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clickVolume","t":4,"rt":$n[0].Single,"sn":"clickVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"drag","t":4,"rt":$n[10].DragController,"sn":"drag"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endgame","t":4,"rt":$n[4].N99EndgameView,"sn":"endgame"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"gesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"gesture"},{"at":[new UnityEngine.TooltipAttribute("SO_Audio_BodyImpact -> Kick.wav, volume 1"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"impactSound","t":4,"rt":$n[2].AudioClip,"sn":"impactSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"impactVolume","t":4,"rt":$n[0].Single,"sn":"impactVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"musicSource","t":4,"rt":$n[2].AudioSource,"sn":"musicSource"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"palette","t":4,"rt":$n[5].PalettePanelController,"sn":"palette"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"placement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"placement"},{"at":[new UnityEngine.HeaderAttribute("Audio (game cues)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"sfxSource","t":4,"rt":$n[2].AudioSource,"sn":"sfxSource"},{"at":[new UnityEngine.HeaderAttribute("Refs"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tutorial","t":4,"rt":$n[4].N99TutorialRunner,"sn":"tutorial"}]}; }, $n);
+    $m("N99.Playable.N99Playable", function () { return {"att":1048833,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Configure","t":8,"pi":[{"n":"runner","pt":$n[4].N99TutorialRunner,"ps":0},{"n":"paletteController","pt":$n[5].PalettePanelController,"ps":1},{"n":"placementController","pt":$n[7].CharacterPlacementController,"ps":2},{"n":"dragController","pt":$n[10].DragController,"ps":3},{"n":"gestureInput","pt":$n[10].PointerGestureInput,"ps":4},{"n":"endgameView","pt":$n[4].N99EndgameView,"ps":5},{"n":"bg","pt":$n[2].SpriteRenderer,"ps":6},{"n":"sfx","pt":$n[2].AudioSource,"ps":7},{"n":"music","pt":$n[2].AudioSource,"ps":8},{"n":"click","pt":$n[2].AudioClip,"ps":9},{"n":"impact","pt":$n[2].AudioClip,"ps":10}],"sn":"Configure","rt":$n[0].Void,"p":[$n[4].N99TutorialRunner,$n[5].PalettePanelController,$n[7].CharacterPlacementController,$n[10].DragController,$n[10].PointerGestureInput,$n[4].N99EndgameView,$n[2].SpriteRenderer,$n[2].AudioSource,$n[2].AudioSource,$n[2].AudioClip,$n[2].AudioClip]},{"a":2,"n":"EndGame","t":8,"sn":"EndGame","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":1,"n":"OnEnable","t":8,"sn":"OnEnable","rt":$n[0].Void},{"a":1,"n":"OnHardImpact","t":8,"pi":[{"n":"impact","pt":$n[7].CharacterImpact,"ps":0}],"sn":"OnHardImpact","rt":$n[0].Void,"p":[$n[7].CharacterImpact]},{"a":2,"n":"OnInertButton","t":8,"sn":"OnInertButton","rt":$n[0].Void},{"a":1,"n":"OnTutorialCompleted","t":8,"sn":"OnTutorialCompleted","rt":$n[0].Void},{"a":1,"n":"PlayClick","t":8,"sn":"PlayClick","rt":$n[0].Void},{"a":1,"n":"Redirect","t":8,"sn":"Redirect","rt":$n[0].Void},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"HasEnded","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_HasEnded","t":8,"rt":$n[0].Boolean,"fg":"HasEnded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"HasEnded"},{"a":2,"n":"Redirected","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_Redirected","t":8,"rt":$n[0].Boolean,"fg":"Redirected","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"Redirected"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 6, "Look & Sound")],"a":2,"n":"BGM","t":4,"rt":$n[2].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("Background", 7, "Look & Sound")],"a":2,"n":"Background","t":4,"rt":$n[2].Texture2D,"sn":"Background"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Click Count (mode 1)", 1, "Store Rules", false, null)],"a":2,"n":"ClickCount","t":4,"rt":$n[0].Int32,"sn":"ClickCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("End Mode (0=Tutorial done, 1=Clicks, 2=Time)", 0, "Store Rules", false, null),new UnityEngine.RangeAttribute(0.0, 2.0)],"a":2,"n":"EndMode","t":4,"rt":$n[0].Int32,"sn":"EndMode","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Endgame auto store seconds (0 = only on tap)", 4, "Store Rules", false, null)],"a":2,"n":"EndgameAutoStore","t":4,"rt":$n[0].Single,"sn":"EndgameAutoStore","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Show Endgame before store", 3, "Store Rules", false, null)],"a":2,"n":"ShowEndgame","t":4,"rt":$n[0].Boolean,"sn":"ShowEndgame","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Time Limit seconds (mode 2)", 2, "Store Rules", false, null)],"a":2,"n":"TimeLimit","t":4,"rt":$n[0].Single,"sn":"TimeLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Delay after tutorial done seconds (mode 0)", 5, "Store Rules", false, null)],"a":2,"n":"TutorialEndDelay","t":4,"rt":$n[0].Single,"sn":"TutorialEndDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_clicks","t":4,"rt":$n[0].Int32,"sn":"_clicks","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_endAt","t":4,"rt":$n[0].Single,"sn":"_endAt","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_ended","t":4,"rt":$n[0].Boolean,"sn":"_ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_redirected","t":4,"rt":$n[0].Boolean,"sn":"_redirected","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_startTime","t":4,"rt":$n[0].Single,"sn":"_startTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"backgroundRenderer","t":4,"rt":$n[2].SpriteRenderer,"sn":"backgroundRenderer"},{"at":[new UnityEngine.TooltipAttribute("SO_Audio_Click -> ClickSound2.wav, volume 0.6"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clickSound","t":4,"rt":$n[2].AudioClip,"sn":"clickSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clickVolume","t":4,"rt":$n[0].Single,"sn":"clickVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"drag","t":4,"rt":$n[10].DragController,"sn":"drag"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"endgame","t":4,"rt":$n[4].N99EndgameView,"sn":"endgame"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"gesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"gesture"},{"at":[new UnityEngine.TooltipAttribute("SO_Audio_BodyImpact -> Kick.wav, volume 1"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"impactSound","t":4,"rt":$n[2].AudioClip,"sn":"impactSound"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"impactVolume","t":4,"rt":$n[0].Single,"sn":"impactVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"musicSource","t":4,"rt":$n[2].AudioSource,"sn":"musicSource"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"palette","t":4,"rt":$n[5].PalettePanelController,"sn":"palette"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"placement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"placement"},{"at":[new UnityEngine.HeaderAttribute("Audio (game cues)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"sfxSource","t":4,"rt":$n[2].AudioSource,"sn":"sfxSource"},{"at":[new UnityEngine.HeaderAttribute("Refs"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tutorial","t":4,"rt":$n[4].N99TutorialRunner,"sn":"tutorial"}]}; }, $n);
     /*N99.Playable.N99Playable end.*/
 
+    /*N99.Playable.N99TutorialMode start.*/
+    $m("N99.Playable.N99TutorialMode", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"MonsterSpawn","is":true,"t":4,"rt":$n[4].N99TutorialMode,"sn":"MonsterSpawn","box":function ($v) { return Bridge.box($v, N99.Playable.N99TutorialMode, System.Enum.toStringFn(N99.Playable.N99TutorialMode));}},{"a":2,"n":"Onboarding","is":true,"t":4,"rt":$n[4].N99TutorialMode,"sn":"Onboarding","box":function ($v) { return Bridge.box($v, N99.Playable.N99TutorialMode, System.Enum.toStringFn(N99.Playable.N99TutorialMode));}}]}; }, $n);
+    /*N99.Playable.N99TutorialMode end.*/
+
     /*N99.Playable.N99TutorialRunner start.*/
-    $m("N99.Playable.N99TutorialRunner", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DefaultExecutionOrder(1000)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Abort","t":8,"sn":"Abort","rt":$n[0].Void},{"a":2,"n":"Configure","t":8,"pi":[{"n":"config","pt":$n[11].TutorialConfig,"ps":0},{"n":"canvas","pt":$n[2].Canvas,"ps":1},{"n":"cam","pt":$n[2].Camera,"ps":2},{"n":"palette","pt":$n[5].PalettePanelController,"ps":3},{"n":"grid","pt":$n[5].PaletteItemGridAdapter,"ps":4},{"n":"placement","pt":$n[7].CharacterPlacementController,"ps":5},{"n":"gesture","pt":$n[10].PointerGestureInput,"ps":6},{"n":"pan","pt":$n[12].CameraPanController,"ps":7}],"sn":"Configure","rt":$n[0].Void,"p":[$n[11].TutorialConfig,$n[2].Canvas,$n[2].Camera,$n[5].PalettePanelController,$n[5].PaletteItemGridAdapter,$n[7].CharacterPlacementController,$n[10].PointerGestureInput,$n[12].CameraPanController]},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"OnFinished","t":8,"sn":"OnFinished","rt":$n[0].Void},{"a":1,"n":"OnStepEntered","t":8,"pi":[{"n":"index","pt":$n[0].Int32,"ps":0}],"sn":"OnStepEntered","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":2,"n":"IsRunning","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsRunning","t":8,"rt":$n[0].Boolean,"fg":"IsRunning","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsRunning"},{"a":1,"n":"_controller","t":4,"rt":$n[13].OnboardingTutorialController,"sn":"_controller"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cameraPan","t":4,"rt":$n[12].CameraPanController,"sn":"cameraPan"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"characterPlacement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"characterPlacement"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"onboardingConfig","t":4,"rt":$n[11].TutorialConfig,"sn":"onboardingConfig"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"paletteGrid","t":4,"rt":$n[5].PaletteItemGridAdapter,"sn":"paletteGrid"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"palettePanel","t":4,"rt":$n[5].PalettePanelController,"sn":"palettePanel"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pointerGesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"pointerGesture"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"referenceCanvas","t":4,"rt":$n[2].Canvas,"sn":"referenceCanvas"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"worldCamera","t":4,"rt":$n[2].Camera,"sn":"worldCamera"},{"a":2,"n":"Completed","t":2,"ad":{"a":2,"n":"add_Completed","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addCompleted","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_Completed","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeCompleted","rt":$n[0].Void,"p":[Function]}},{"a":2,"n":"StepEntered","t":2,"ad":{"a":2,"n":"add_StepEntered","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addStepEntered","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_StepEntered","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeStepEntered","rt":$n[0].Void,"p":[Function]}}]}; }, $n);
+    $m("N99.Playable.N99TutorialRunner", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DefaultExecutionOrder(1000)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Abort","t":8,"sn":"Abort","rt":$n[0].Void},{"a":2,"n":"Configure","t":8,"pi":[{"n":"config","pt":$n[11].TutorialConfig,"ps":0},{"n":"canvas","pt":$n[2].Canvas,"ps":1},{"n":"cam","pt":$n[2].Camera,"ps":2},{"n":"palette","pt":$n[5].PalettePanelController,"ps":3},{"n":"grid","pt":$n[5].PaletteItemGridAdapter,"ps":4},{"n":"placement","pt":$n[7].CharacterPlacementController,"ps":5},{"n":"gesture","pt":$n[10].PointerGestureInput,"ps":6},{"n":"pan","pt":$n[12].CameraPanController,"ps":7}],"sn":"Configure","rt":$n[0].Void,"p":[$n[11].TutorialConfig,$n[2].Canvas,$n[2].Camera,$n[5].PalettePanelController,$n[5].PaletteItemGridAdapter,$n[7].CharacterPlacementController,$n[10].PointerGestureInput,$n[12].CameraPanController]},{"a":2,"n":"ConfigureMonsterSpawn","t":8,"pi":[{"n":"tutorialMode","pt":$n[4].N99TutorialMode,"ps":0},{"n":"config","pt":$n[11].TutorialConfig,"ps":1},{"n":"monsters","pt":$n[0].Array.type(System.String),"ps":2}],"sn":"ConfigureMonsterSpawn","rt":$n[0].Void,"p":[$n[4].N99TutorialMode,$n[11].TutorialConfig,$n[0].Array.type(System.String)]},{"a":1,"n":"LateUpdate","t":8,"sn":"LateUpdate","rt":$n[0].Void},{"a":1,"n":"OnDestroy","t":8,"sn":"OnDestroy","rt":$n[0].Void},{"a":1,"n":"OnFinished","t":8,"sn":"OnFinished","rt":$n[0].Void},{"a":1,"n":"OnStepEntered","t":8,"pi":[{"n":"index","pt":$n[0].Int32,"ps":0}],"sn":"OnStepEntered","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"ActiveConfig","t":16,"rt":$n[11].TutorialConfig,"g":{"a":1,"n":"get_ActiveConfig","t":8,"rt":$n[11].TutorialConfig,"fg":"ActiveConfig"},"fn":"ActiveConfig"},{"a":2,"n":"IsRunning","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsRunning","t":8,"rt":$n[0].Boolean,"fg":"IsRunning","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsRunning"},{"a":1,"n":"_controller","t":4,"rt":$n[13].TutorialControllerBase,"sn":"_controller"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cameraPan","t":4,"rt":$n[12].CameraPanController,"sn":"cameraPan"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"characterPlacement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"characterPlacement"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"mode","t":4,"rt":$n[4].N99TutorialMode,"sn":"mode","box":function ($v) { return Bridge.box($v, N99.Playable.N99TutorialMode, System.Enum.toStringFn(N99.Playable.N99TutorialMode));}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"monsterSpawnConfig","t":4,"rt":$n[11].TutorialConfig,"sn":"monsterSpawnConfig"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"onboardingConfig","t":4,"rt":$n[11].TutorialConfig,"sn":"onboardingConfig"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"paletteGrid","t":4,"rt":$n[5].PaletteItemGridAdapter,"sn":"paletteGrid"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"palettePanel","t":4,"rt":$n[5].PalettePanelController,"sn":"palettePanel"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pointerGesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"pointerGesture"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"referenceCanvas","t":4,"rt":$n[2].Canvas,"sn":"referenceCanvas"},{"at":[new UnityEngine.TooltipAttribute("Monster cells (display or prefab name), in tutorial order. The last one is then dragged. The config needs 2 + 2 x this many steps."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"spawnMonsters","t":4,"rt":$n[0].Array.type(System.String),"sn":"spawnMonsters"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"worldCamera","t":4,"rt":$n[2].Camera,"sn":"worldCamera"},{"a":2,"n":"Completed","t":2,"ad":{"a":2,"n":"add_Completed","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addCompleted","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_Completed","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeCompleted","rt":$n[0].Void,"p":[Function]}},{"a":2,"n":"StepEntered","t":2,"ad":{"a":2,"n":"add_StepEntered","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"addStepEntered","rt":$n[0].Void,"p":[Function]},"r":{"a":2,"n":"remove_StepEntered","t":8,"pi":[{"n":"value","pt":Function,"ps":0}],"sn":"removeStepEntered","rt":$n[0].Void,"p":[Function]}}]}; }, $n);
     /*N99.Playable.N99TutorialRunner end.*/
 
     /*Sandbox.Zombie.HumanInfection start.*/
@@ -47303,7 +56347,7 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     /*Sandbox.Monster.CatnapTailWhip end.*/
 
     /*Sandbox.Monster.PrototypeJointGuard start.*/
-    $m("Sandbox.Monster.PrototypeJointGuard", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[2].Transform],"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0}],"sn":"ctor"},{"a":1,"n":"CollectHanging","t":8,"pi":[{"n":"root","pt":$n[2].Rigidbody2D,"ps":0},{"n":"host","pt":$n[2].Rigidbody2D,"ps":1}],"sn":"CollectHanging","rt":$n[0].Void,"p":[$n[2].Rigidbody2D,$n[2].Rigidbody2D]},{"a":1,"n":"IsLive","is":true,"t":8,"pi":[{"n":"joint","pt":$n[2].AnchoredJoint2D,"ps":0}],"sn":"IsLive","rt":$n[0].Boolean,"p":[$n[2].AnchoredJoint2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Tick","t":8,"pi":[{"n":"slipLimit","pt":$n[0].Single,"ps":0}],"sn":"Tick","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"Unwind","t":8,"pi":[{"n":"hinge","pt":$n[2].HingeJoint2D,"ps":0}],"sn":"Unwind","rt":$n[0].Void,"p":[$n[2].HingeJoint2D]},{"a":1,"n":"FullTurn","is":true,"t":4,"rt":$n[0].Single,"sn":"FullTurn","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_joints","t":4,"rt":$n[6].List$1(UnityEngine.AnchoredJoint2D),"sn":"_joints","ro":true},{"a":1,"n":"_piece","t":4,"rt":$n[6].List$1(UnityEngine.Rigidbody2D),"sn":"_piece","ro":true}]}; }, $n);
+    $m("Sandbox.Monster.PrototypeJointGuard", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[2].Transform],"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0}],"sn":"ctor"},{"a":1,"n":"CollectHanging","t":8,"pi":[{"n":"root","pt":$n[2].Rigidbody2D,"ps":0},{"n":"host","pt":$n[2].Rigidbody2D,"ps":1}],"sn":"CollectHanging","rt":$n[0].Void,"p":[$n[2].Rigidbody2D,$n[2].Rigidbody2D]},{"a":1,"n":"HoldSlide","t":8,"pi":[{"n":"slider","pt":$n[2].SliderJoint2D,"ps":0},{"n":"slipLimit","pt":$n[0].Single,"ps":1}],"sn":"HoldSlide","rt":$n[0].Void,"p":[$n[2].SliderJoint2D,$n[0].Single]},{"a":1,"n":"IsLive","is":true,"t":8,"pi":[{"n":"joint","pt":$n[2].AnchoredJoint2D,"ps":0}],"sn":"IsLive","rt":$n[0].Boolean,"p":[$n[2].AnchoredJoint2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Tick","t":8,"pi":[{"n":"slipLimit","pt":$n[0].Single,"ps":0}],"sn":"Tick","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"Unwind","t":8,"pi":[{"n":"hinge","pt":$n[2].HingeJoint2D,"ps":0}],"sn":"Unwind","rt":$n[0].Void,"p":[$n[2].HingeJoint2D]},{"a":1,"n":"FullTurn","is":true,"t":4,"rt":$n[0].Single,"sn":"FullTurn","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_joints","t":4,"rt":$n[6].List$1(UnityEngine.AnchoredJoint2D),"sn":"_joints","ro":true},{"a":1,"n":"_piece","t":4,"rt":$n[6].List$1(UnityEngine.Rigidbody2D),"sn":"_piece","ro":true}]}; }, $n);
     /*Sandbox.Monster.PrototypeJointGuard end.*/
 
     /*Sandbox.Monster.PrototypeRecoverySettings start.*/
@@ -47423,7 +56467,7 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     /*Sandbox.Monster.MonsterMuscleSettings end.*/
 
     /*Sandbox.Monster.MonsterPart start.*/
-    $m("Sandbox.Monster.MonsterPart", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DisallowMultipleComponent(),new UnityEngine.RequireComponent.ctor(UnityEngine.Rigidbody2D)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"BeginGrab","t":8,"sn":"BeginGrab","rt":$n[0].Void},{"a":2,"n":"ClearGrabs","t":8,"sn":"ClearGrabs","rt":$n[0].Void},{"a":2,"n":"DrivePose","t":8,"pi":[{"n":"isFirm","pt":$n[0].Boolean,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"DrivePose","rt":$n[0].Void,"p":[$n[0].Boolean,$n[0].Single]},{"a":2,"n":"EndGrab","t":8,"sn":"EndGrab","rt":$n[0].Void},{"a":2,"n":"MarkDetached","t":8,"sn":"MarkDetached","rt":$n[0].Void},{"a":2,"n":"Body","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Body","t":8,"rt":$n[2].Rigidbody2D,"fg":"Body"},"fn":"Body"},{"a":2,"n":"DragProxyMassScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DragProxyMassScale","t":8,"rt":$n[0].Single,"fg":"DragProxyMassScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"DragProxyMassScale"},{"a":2,"n":"DragTarget","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_DragTarget","t":8,"rt":$n[2].Rigidbody2D,"fg":"DragTarget"},"fn":"DragTarget"},{"a":2,"n":"DriveRateScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DriveRateScale","t":8,"rt":$n[0].Single,"fg":"DriveRateScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_DriveRateScale","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"DriveRateScale"},"fn":"DriveRateScale"},{"a":2,"n":"GrabCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_GrabCount","t":8,"rt":$n[0].Int32,"fg":"GrabCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_GrabCount","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"GrabCount"},"fn":"GrabCount"},{"a":2,"n":"Hinge","t":16,"rt":$n[2].HingeJoint2D,"g":{"a":2,"n":"get_Hinge","t":8,"rt":$n[2].HingeJoint2D,"fg":"Hinge"},"fn":"Hinge"},{"a":2,"n":"IsDetached","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDetached","t":8,"rt":$n[0].Boolean,"fg":"IsDetached","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsDetached","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsDetached"},"fn":"IsDetached"},{"a":2,"n":"IsHead","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsHead","t":8,"rt":$n[0].Boolean,"fg":"IsHead","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsHead"},{"a":2,"n":"IsOutOfReach","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsOutOfReach","t":8,"rt":$n[0].Boolean,"fg":"IsOutOfReach","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsOutOfReach"},{"a":2,"n":"IsPresent","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsPresent","t":8,"rt":$n[0].Boolean,"fg":"IsPresent","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsPresent"},{"a":2,"n":"IsRelaxed","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsRelaxed","t":8,"rt":$n[0].Boolean,"fg":"IsRelaxed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":2,"n":"set_IsRelaxed","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsRelaxed"},"fn":"IsRelaxed"},{"a":2,"n":"IsVital","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsVital","t":8,"rt":$n[0].Boolean,"fg":"IsVital","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsVital"},{"a":2,"n":"Lead","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Lead","t":8,"rt":$n[2].Rigidbody2D,"fg":"Lead"},"fn":"Lead"},{"a":2,"n":"RestRotation","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RestRotation","t":8,"rt":$n[0].Single,"fg":"RestRotation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_RestRotation","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"RestRotation"},"fn":"RestRotation"},{"a":1,"n":"FirmDriveRate","is":true,"t":4,"rt":$n[0].Single,"sn":"FirmDriveRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LooseDriveRate","is":true,"t":4,"rt":$n[0].Single,"sn":"LooseDriveRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"__Property__Initializer__DriveRateScale","t":4,"rt":$n[0].Single,"sn":"__Property__Initializer__DriveRateScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_body","t":4,"rt":$n[2].Rigidbody2D,"sn":"_body"},{"a":1,"n":"_hinge","t":4,"rt":$n[2].HingeJoint2D,"sn":"_hinge"},{"at":[new UnityEngine.TooltipAttribute("The head: the rig's hierarchy root, never motor driven, still turned by its own pose drive."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isHead","t":4,"rt":$n[0].Boolean,"sn":"isHead","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Held loosely outside the walk, as the reference holds the arms (its rememberPos)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isLoose","t":4,"rt":$n[0].Boolean,"sn":"isLoose","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Too high for a zombie to reach while the monster stands, so a zombie never aims for it; it still takes a touch that lands (The Prototype's claw arms and rider arms, GD 2026-11-27)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isOutOfReach","t":4,"rt":$n[0].Boolean,"sn":"isOutOfReach","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("A body piece whose HP running out kills the monster, besides the head and the core body (The Prototype's second body piece, GDD Mechanic XIX \u00a75.3)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isVital","t":4,"rt":$n[0].Boolean,"sn":"isVital","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("The body this part's angle is measured against: the torso for the head and each limb's first segment, the segment above for the rest. The torso leads itself."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lead","t":4,"rt":$n[2].Rigidbody2D,"sn":"lead"},{"at":[new UnityEngine.TooltipAttribute("Rest angle relative to the lead body, degrees, written by the animation clips. The field name is the clips' binding."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"restRotation","t":4,"rt":$n[0].Single,"sn":"restRotation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<DriveRateScale>k__BackingField","t":4,"rt":$n[0].Single,"sn":"DriveRateScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<GrabCount>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"GrabCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<IsDetached>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsDetached","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<IsRelaxed>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsRelaxed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    $m("Sandbox.Monster.MonsterPart", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DisallowMultipleComponent(),new UnityEngine.RequireComponent.ctor(UnityEngine.Rigidbody2D)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"BeginGrab","t":8,"sn":"BeginGrab","rt":$n[0].Void},{"a":2,"n":"ClearGrabs","t":8,"sn":"ClearGrabs","rt":$n[0].Void},{"a":2,"n":"DrivePose","t":8,"pi":[{"n":"isFirm","pt":$n[0].Boolean,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"DrivePose","rt":$n[0].Void,"p":[$n[0].Boolean,$n[0].Single]},{"a":2,"n":"EndGrab","t":8,"sn":"EndGrab","rt":$n[0].Void},{"a":2,"n":"MarkDetached","t":8,"sn":"MarkDetached","rt":$n[0].Void},{"a":2,"n":"Body","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Body","t":8,"rt":$n[2].Rigidbody2D,"fg":"Body"},"fn":"Body"},{"a":2,"n":"DragProxyMassScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DragProxyMassScale","t":8,"rt":$n[0].Single,"fg":"DragProxyMassScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"DragProxyMassScale"},{"a":2,"n":"DragTarget","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_DragTarget","t":8,"rt":$n[2].Rigidbody2D,"fg":"DragTarget"},"fn":"DragTarget"},{"a":2,"n":"DriveRateScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DriveRateScale","t":8,"rt":$n[0].Single,"fg":"DriveRateScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_DriveRateScale","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"DriveRateScale"},"fn":"DriveRateScale"},{"a":2,"n":"GrabCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_GrabCount","t":8,"rt":$n[0].Int32,"fg":"GrabCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_GrabCount","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"GrabCount"},"fn":"GrabCount"},{"a":2,"n":"Hinge","t":16,"rt":$n[2].HingeJoint2D,"g":{"a":2,"n":"get_Hinge","t":8,"rt":$n[2].HingeJoint2D,"fg":"Hinge"},"fn":"Hinge"},{"a":2,"n":"IsDetached","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDetached","t":8,"rt":$n[0].Boolean,"fg":"IsDetached","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsDetached","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsDetached"},"fn":"IsDetached"},{"a":2,"n":"IsHead","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsHead","t":8,"rt":$n[0].Boolean,"fg":"IsHead","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsHead"},{"a":2,"n":"IsOutOfReach","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsOutOfReach","t":8,"rt":$n[0].Boolean,"fg":"IsOutOfReach","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsOutOfReach"},{"a":2,"n":"IsPresent","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsPresent","t":8,"rt":$n[0].Boolean,"fg":"IsPresent","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsPresent"},{"a":2,"n":"IsRelaxed","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsRelaxed","t":8,"rt":$n[0].Boolean,"fg":"IsRelaxed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":2,"n":"set_IsRelaxed","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsRelaxed"},"fn":"IsRelaxed"},{"a":2,"n":"IsVital","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsVital","t":8,"rt":$n[0].Boolean,"fg":"IsVital","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsVital"},{"a":2,"n":"Lead","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Lead","t":8,"rt":$n[2].Rigidbody2D,"fg":"Lead"},"fn":"Lead"},{"a":2,"n":"RestRotation","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RestRotation","t":8,"rt":$n[0].Single,"fg":"RestRotation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_RestRotation","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"RestRotation"},"fn":"RestRotation"},{"a":2,"n":"Slider","t":16,"rt":$n[2].SliderJoint2D,"g":{"a":2,"n":"get_Slider","t":8,"rt":$n[2].SliderJoint2D,"fg":"Slider"},"fn":"Slider"},{"a":1,"n":"FirmDriveRate","is":true,"t":4,"rt":$n[0].Single,"sn":"FirmDriveRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LooseDriveRate","is":true,"t":4,"rt":$n[0].Single,"sn":"LooseDriveRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"__Property__Initializer__DriveRateScale","t":4,"rt":$n[0].Single,"sn":"__Property__Initializer__DriveRateScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_body","t":4,"rt":$n[2].Rigidbody2D,"sn":"_body"},{"a":1,"n":"_hinge","t":4,"rt":$n[2].HingeJoint2D,"sn":"_hinge"},{"a":1,"n":"_slider","t":4,"rt":$n[2].SliderJoint2D,"sn":"_slider"},{"at":[new UnityEngine.TooltipAttribute("The head: the rig's hierarchy root, never motor driven, still turned by its own pose drive."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isHead","t":4,"rt":$n[0].Boolean,"sn":"isHead","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Held loosely outside the walk, as the reference holds the arms (its rememberPos)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isLoose","t":4,"rt":$n[0].Boolean,"sn":"isLoose","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Too high for a zombie to reach while the monster stands, so a zombie never aims for it; it still takes a touch that lands (The Prototype's claw arms and rider arms, GD 2026-11-27)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isOutOfReach","t":4,"rt":$n[0].Boolean,"sn":"isOutOfReach","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("A body piece whose HP running out kills the monster, besides the head and the core body (The Prototype's second body piece, GDD Mechanic XIX \u00a75.3)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"isVital","t":4,"rt":$n[0].Boolean,"sn":"isVital","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("The body this part's angle is measured against: the torso for the head and each limb's first segment, the segment above for the rest. The torso leads itself."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"lead","t":4,"rt":$n[2].Rigidbody2D,"sn":"lead"},{"at":[new UnityEngine.TooltipAttribute("Rest angle relative to the lead body, degrees, written by the animation clips. The field name is the clips' binding."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"restRotation","t":4,"rt":$n[0].Single,"sn":"restRotation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<DriveRateScale>k__BackingField","t":4,"rt":$n[0].Single,"sn":"DriveRateScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<GrabCount>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"GrabCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<IsDetached>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsDetached","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<IsRelaxed>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsRelaxed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
     /*Sandbox.Monster.MonsterPart end.*/
 
     /*Sandbox.Monster.MonsterPartHealth start.*/
@@ -47501,6 +56545,82 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     /*Sandbox.Monster.MonsterWalkInput start.*/
     $m("Sandbox.Monster.MonsterWalkInput", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[Function,$n[14].MonsterClipState,$n[14].MonsterPelvisPin,$n[14].MonsterGetUpSequence,$n[14].MonsterRagdollSwitch],"pi":[{"n":"facingSign","pt":Function,"ps":0},{"n":"clip","pt":$n[14].MonsterClipState,"ps":1},{"n":"pin","pt":$n[14].MonsterPelvisPin,"ps":2},{"n":"getUp","pt":$n[14].MonsterGetUpSequence,"ps":3},{"n":"ragdoll","pt":$n[14].MonsterRagdollSwitch,"ps":4}],"sn":"ctor"},{"a":1,"n":"Halt","t":8,"sn":"Halt","rt":$n[0].Void},{"a":2,"n":"Resume","t":8,"sn":"Resume","rt":$n[0].Void},{"a":2,"n":"SetControlled","t":8,"pi":[{"n":"isControlled","pt":$n[0].Boolean,"ps":0}],"sn":"SetControlled","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"StartWalk","t":8,"sn":"StartWalk","rt":$n[0].Void},{"a":2,"n":"Suspend","t":8,"sn":"Suspend","rt":$n[0].Void},{"a":2,"n":"Tick","t":8,"sn":"Tick","rt":$n[0].Void},{"a":2,"n":"IsControlled","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsControlled","t":8,"rt":$n[0].Boolean,"fg":"IsControlled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsControlled","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsControlled"},"fn":"IsControlled"},{"a":2,"n":"MoveInput","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MoveInput","t":8,"rt":$n[0].Single,"fg":"MoveInput","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":2,"n":"set_MoveInput","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"MoveInput"},"fn":"MoveInput"},{"a":1,"n":"BackwardSpeed","is":true,"t":4,"rt":$n[0].Single,"sn":"BackwardSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"DeadZone","is":true,"t":4,"rt":$n[0].Single,"sn":"DeadZone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ForwardSpeed","is":true,"t":4,"rt":$n[0].Single,"sn":"ForwardSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_clip","t":4,"rt":$n[14].MonsterClipState,"sn":"_clip","ro":true},{"a":1,"n":"_facingSign","t":4,"rt":Function,"sn":"_facingSign","ro":true},{"a":1,"n":"_getUp","t":4,"rt":$n[14].MonsterGetUpSequence,"sn":"_getUp","ro":true},{"a":1,"n":"_isSuspended","t":4,"rt":$n[0].Boolean,"sn":"_isSuspended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_pin","t":4,"rt":$n[14].MonsterPelvisPin,"sn":"_pin","ro":true},{"a":1,"n":"_ragdoll","t":4,"rt":$n[14].MonsterRagdollSwitch,"sn":"_ragdoll","ro":true},{"a":1,"backing":true,"n":"<IsControlled>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsControlled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<MoveInput>k__BackingField","t":4,"rt":$n[0].Single,"sn":"MoveInput","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
     /*Sandbox.Monster.MonsterWalkInput end.*/
+
+    /*Sandbox.Monster.PrototypeBodySettings start.*/
+    $m("Sandbox.Monster.PrototypeBodySettings", function () { return {"att":1057025,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"AlignDamping","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_AlignDamping","t":8,"rt":$n[0].Single,"fg":"AlignDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"AlignDamping"},{"a":2,"n":"AlignStiffness","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_AlignStiffness","t":8,"rt":$n[0].Single,"fg":"AlignStiffness","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"AlignStiffness"},{"a":2,"n":"ClearPushAcceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ClearPushAcceleration","t":8,"rt":$n[0].Single,"fg":"ClearPushAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ClearPushAcceleration"},{"a":2,"n":"ClearPushSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ClearPushSpeed","t":8,"rt":$n[0].Single,"fg":"ClearPushSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ClearPushSpeed"},{"a":2,"n":"CornerSeekAngle","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_CornerSeekAngle","t":8,"rt":$n[0].Single,"fg":"CornerSeekAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"CornerSeekAngle"},{"a":2,"n":"CrossoverRecovery","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_CrossoverRecovery","t":8,"rt":$n[0].Single,"fg":"CrossoverRecovery","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"CrossoverRecovery"},{"a":2,"n":"CrossoverSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_CrossoverSpeed","t":8,"rt":$n[0].Single,"fg":"CrossoverSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"CrossoverSpeed"},{"a":2,"n":"DropFaceDepth","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DropFaceDepth","t":8,"rt":$n[0].Single,"fg":"DropFaceDepth","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"DropFaceDepth"},{"a":2,"n":"DropLook","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DropLook","t":8,"rt":$n[0].Single,"fg":"DropLook","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"DropLook"},{"a":2,"n":"DropWeight","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_DropWeight","t":8,"rt":$n[0].Single,"fg":"DropWeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"DropWeight"},{"a":2,"n":"ForgetDelay","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ForgetDelay","t":8,"rt":$n[0].Single,"fg":"ForgetDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ForgetDelay"},{"a":2,"n":"GaitTopSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_GaitTopSpeed","t":8,"rt":$n[0].Single,"fg":"GaitTopSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"GaitTopSpeed"},{"a":2,"n":"HeldSwingDamping","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_HeldSwingDamping","t":8,"rt":$n[0].Single,"fg":"HeldSwingDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"HeldSwingDamping"},{"a":2,"n":"InputRate","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_InputRate","t":8,"rt":$n[0].Single,"fg":"InputRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"InputRate"},{"a":2,"n":"InvertedCatchDot","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_InvertedCatchDot","t":8,"rt":$n[0].Single,"fg":"InvertedCatchDot","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"InvertedCatchDot"},{"a":2,"n":"LiftReleaseFactor","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_LiftReleaseFactor","t":8,"rt":$n[0].Single,"fg":"LiftReleaseFactor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"LiftReleaseFactor"},{"a":2,"n":"MaxAlignAccel","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxAlignAccel","t":8,"rt":$n[0].Single,"fg":"MaxAlignAccel","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxAlignAccel"},{"a":2,"n":"MaxSuspensionAccel","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxSuspensionAccel","t":8,"rt":$n[0].Single,"fg":"MaxSuspensionAccel","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxSuspensionAccel"},{"a":2,"n":"MaxSuspensionIntegral","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxSuspensionIntegral","t":8,"rt":$n[0].Single,"fg":"MaxSuspensionIntegral","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxSuspensionIntegral"},{"a":2,"n":"MaxTraction","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxTraction","t":8,"rt":$n[0].Single,"fg":"MaxTraction","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxTraction"},{"a":2,"n":"MoveSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MoveSpeed","t":8,"rt":$n[0].Single,"fg":"MoveSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MoveSpeed"},{"a":2,"n":"NormalFollow","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_NormalFollow","t":8,"rt":$n[0].Single,"fg":"NormalFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"NormalFollow"},{"a":2,"n":"NormalTurnSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_NormalTurnSpeed","t":8,"rt":$n[0].Single,"fg":"NormalTurnSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"NormalTurnSpeed"},{"a":2,"n":"ProbeRangeFactor","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ProbeRangeFactor","t":8,"rt":$n[0].Single,"fg":"ProbeRangeFactor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ProbeRangeFactor"},{"a":2,"n":"RideHeight","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RideHeight","t":8,"rt":$n[0].Single,"fg":"RideHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"RideHeight"},{"a":2,"n":"SlipLimit","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SlipLimit","t":8,"rt":$n[0].Single,"fg":"SlipLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SlipLimit"},{"a":2,"n":"SpeedMemoryFade","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SpeedMemoryFade","t":8,"rt":$n[0].Single,"fg":"SpeedMemoryFade","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SpeedMemoryFade"},{"a":2,"n":"StanceNormalWeight","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_StanceNormalWeight","t":8,"rt":$n[0].Single,"fg":"StanceNormalWeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"StanceNormalWeight"},{"a":2,"n":"StandGain","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_StandGain","t":8,"rt":$n[0].Single,"fg":"StandGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"StandGain"},{"a":2,"n":"StandRecapture","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_StandRecapture","t":8,"rt":$n[0].Single,"fg":"StandRecapture","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"StandRecapture"},{"a":2,"n":"Stations","t":16,"rt":$n[0].Array.type(System.Single),"g":{"a":2,"n":"get_Stations","t":8,"rt":$n[0].Array.type(System.Single),"fg":"Stations"},"fn":"Stations"},{"a":2,"n":"SteepCatchNormalY","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SteepCatchNormalY","t":8,"rt":$n[0].Single,"fg":"SteepCatchNormalY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SteepCatchNormalY"},{"a":2,"n":"SuspensionDamping","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SuspensionDamping","t":8,"rt":$n[0].Single,"fg":"SuspensionDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SuspensionDamping"},{"a":2,"n":"SuspensionIntegral","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SuspensionIntegral","t":8,"rt":$n[0].Single,"fg":"SuspensionIntegral","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SuspensionIntegral"},{"a":2,"n":"SuspensionLead","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SuspensionLead","t":8,"rt":$n[0].Single,"fg":"SuspensionLead","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SuspensionLead"},{"a":2,"n":"SuspensionStiffness","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SuspensionStiffness","t":8,"rt":$n[0].Single,"fg":"SuspensionStiffness","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SuspensionStiffness"},{"a":2,"n":"TractionGain","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TractionGain","t":8,"rt":$n[0].Single,"fg":"TractionGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TractionGain"},{"a":2,"n":"WallCatchSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_WallCatchSpeed","t":8,"rt":$n[0].Single,"fg":"WallCatchSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"WallCatchSpeed"},{"a":2,"n":"WallProbeDepth","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_WallProbeDepth","t":8,"rt":$n[0].Single,"fg":"WallProbeDepth","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"WallProbeDepth"},{"a":2,"n":"WallProbeLength","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_WallProbeLength","t":8,"rt":$n[0].Single,"fg":"WallProbeLength","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"WallProbeLength"},{"a":2,"n":"WallWeight","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_WallWeight","t":8,"rt":$n[0].Single,"fg":"WallWeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"WallWeight"},{"a":2,"n":"YieldFadeEnd","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_YieldFadeEnd","t":8,"rt":$n[0].Single,"fg":"YieldFadeEnd","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"YieldFadeEnd"},{"a":2,"n":"YieldSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_YieldSpeed","t":8,"rt":$n[0].Single,"fg":"YieldSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"YieldSpeed"},{"at":[new UnityEngine.TooltipAttribute("Alignment damping, 1/s."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"alignDamping","t":4,"rt":$n[0].Single,"sn":"alignDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Alignment to the surface, 1/s\u00b2 on the rig's rotational inertia."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"alignStiffness","t":4,"rt":$n[0].Single,"sn":"alignStiffness","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How fast each of that character's parts is brought up to the push speed, units/s\u00b2: low enough that a standing character slides rather than falls."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clearPushAcceleration","t":4,"rt":$n[0].Single,"sn":"clearPushAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A human or zombie inside a leg that passes through it, or under the body, is moved sideways away from the core at up to this speed, units/s (GD 2026-11-27), so the leg can collide with it again."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clearPushSpeed","t":4,"rt":$n[0].Single,"sn":"clearPushSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A station whose ray down finds nothing casts again this many degrees back from the motion, so the body wraps over an edge (reference CornerSeekAngle 60)."),new UnityEngine.RangeAttribute(0.0, 90.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cornerSeekAngle","t":4,"rt":$n[0].Single,"sn":"cornerSeekAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The walk's speed ceiling recovers at this rate after a crossing, units/s\u00b2 (reference CrossoverSpeedRecovery 6)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"crossoverRecovery","t":4,"rt":$n[0].Single,"sn":"crossoverRecovery","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("While the claws stand on two surfaces, the walk is held to this speed, units/s (reference CrossoverSpeedLimit 2.8)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"crossoverSpeed","t":4,"rt":$n[0].Single,"sn":"crossoverSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("With no ground ahead, the ledge's face is looked for this many ride heights below the surface (reference DropFaceDepth 1)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"dropFaceDepth","t":4,"rt":$n[0].Single,"sn":"dropFaceDepth","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Walking, the drop probe looks this many ride heights past the front station for ground ahead (reference DropLook 1)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"dropLook","t":4,"rt":$n[0].Single,"sn":"dropLook","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Weight of a ledge's face, as a share of the wall weight (reference DropWeight 0.6)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"dropWeight","t":4,"rt":$n[0].Single,"sn":"dropWeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds without support after which the surface normal snaps back to straight up (reference 0.2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"forgetDelay","t":4,"rt":$n[0].Single,"sn":"forgetDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The speed the gait reaches its longest stride and shortest duty at, units/s. Below it the steps shorten and the feet stand longer. 5, over Move Speed 4 (2026-11-27): at the reference's MaxSpeed 4 the back legs, walking at 4, swung up to 3 u over the floor, their servos too slow for the longest stride."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"gaitTopSpeed","t":4,"rt":$n[0].Single,"sn":"gaitTopSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Held by a drag off the ground, the rig's swing about the grip loses this share of its turn rate per second (a couple about its centre of mass). The reference settles hanging nose-down within a couple of swings; undamped, ours swung through upside down and on round."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"heldSwingDamping","t":4,"rt":$n[0].Single,"sn":"heldSwingDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How fast the walk input follows the brain's command, per second (reference 5)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"inputRate","t":4,"rt":$n[0].Single,"sn":"inputRate","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Coming down from no support, a surface whose normal is this far against the body's up is not caught (reference InvertedCatchDot -0.1)."),new UnityEngine.RangeAttribute(-1.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"invertedCatchDot","t":4,"rt":$n[0].Single,"sn":"invertedCatchDot","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A core higher over the ground than this many ride heights counts as no support at all; support fades in linearly below it (reference LiftReleaseFactor 2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"liftReleaseFactor","t":4,"rt":$n[0].Single,"sn":"liftReleaseFactor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Clamp of the alignment's angular acceleration, rad/s\u00b2."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxAlignAccel","t":4,"rt":$n[0].Single,"sn":"maxAlignAccel","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Clamp of each pair's suspension acceleration, units/s\u00b2 (reference 30)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxSuspensionAccel","t":4,"rt":$n[0].Single,"sn":"maxSuspensionAccel","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Clamp of the suspension integral, units/s\u00b2 (reference 12)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxSuspensionIntegral","t":4,"rt":$n[0].Single,"sn":"maxSuspensionIntegral","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Clamp of the traction acceleration, units/s\u00b2 (reference MaxAccel 20)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxTraction","t":4,"rt":$n[0].Single,"sn":"maxTraction","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Walking speed along the surface, units/s: Config -> Monster Move Speed 4 (GD 2026-11-27; the reference's 2.56 before)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"moveSpeed","t":4,"rt":$n[0].Single,"sn":"moveSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The surface normal's target follows the probes at this rate, per second (reference 5)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"normalFollow","t":4,"rt":$n[0].Single,"sn":"normalFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The surface normal turns toward its target at up to this rate, degrees/s (reference 260)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"normalTurnSpeed","t":4,"rt":$n[0].Single,"sn":"normalTurnSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The ground probes reach this many ride heights below the body (reference ProbeRange 2.4)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"probeRangeFactor","t":4,"rt":$n[0].Single,"sn":"probeRangeFactor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Height of the core's origin over the planted claws the body is held at, units. The reference's core stands 1.62 over the floor with its hips 1.41 up, half its leg's length (2.84); ours stands where its hips are the same share of our longer legs (3.38): hips 1.68 up, core 1.89 (GD 2026-11-25, measured against the reference's proportions)."),new UnityEngine.Serialization.FormerlySerializedAsAttribute("hipHeight"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rideHeight","t":4,"rt":$n[0].Single,"sn":"rideHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A slider pulled this far past its limits (a telescope leg yanked out by a drag) is put back on them, units (reference JointGuard SlipLimit 0.25)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"slipLimit","t":4,"rt":$n[0].Single,"sn":"slipLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How fast the remembered top speed fades, units/s\u00b2 (reference ThrowMemoryFade 8)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"speedMemoryFade","t":4,"rt":$n[0].Single,"sn":"speedMemoryFade","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Weight of the planted claws' mean normal against the probes' normal in the alignment (reference StanceNormalWeight 2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stanceNormalWeight","t":4,"rt":$n[0].Single,"sn":"stanceNormalWeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Standing, the body is held over the spot it stopped at with this gain, 1/s\u00b2 (reference StandGain 20)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"standGain","t":4,"rt":$n[0].Single,"sn":"standGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Standing, a drift past this many units re-captures the spot instead of pulling back (reference 2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"standRecapture","t":4,"rt":$n[0].Single,"sn":"standRecapture","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Ground probe stations along the core's x axis through its origin, units (reference SensorSpan 0.9: -0.9, 0, 0.9)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stations","t":4,"rt":$n[0].Array.type(System.Single),"sn":"stations"},{"at":[new UnityEngine.TooltipAttribute("Coming down from no support, a surface steeper than this normal y is not caught while the body moves faster than the catch speed (reference SteepCatchNormalY 0.5)."),new UnityEngine.RangeAttribute(-1.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"steepCatchNormalY","t":4,"rt":$n[0].Single,"sn":"steepCatchNormalY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Suspension damping, 1/s (reference 14)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"suspensionDamping","t":4,"rt":$n[0].Single,"sn":"suspensionDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Suspension integral gain, 1/s\u00b3 (reference 8); it carries the loose parts' weight."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"suspensionIntegral","t":4,"rt":$n[0].Single,"sn":"suspensionIntegral","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds a pair's share of the suspension takes to follow its standing legs (reference 0.08)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"suspensionLead","t":4,"rt":$n[0].Single,"sn":"suspensionLead","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Suspension spring, 1/s\u00b2 (reference 80)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"suspensionStiffness","t":4,"rt":$n[0].Single,"sn":"suspensionStiffness","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Traction gain on the speed error, 1/s (reference AccelGain 10)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tractionGain","t":4,"rt":$n[0].Single,"sn":"tractionGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Units/s above which a steep surface is not caught (reference WallCatchSpeed 2.5)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"wallCatchSpeed","t":4,"rt":$n[0].Single,"sn":"wallCatchSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Wall probes cast forward from the front station, from the core's origin down to this many units below it (reference WallProbeDepth 0.5, 3 rows)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"wallProbeDepth","t":4,"rt":$n[0].Single,"sn":"wallProbeDepth","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Walking, a wall within this many units ahead tilts the surface normal toward it so the body climbs (reference WallLookAhead 2.6)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"wallProbeLength","t":4,"rt":$n[0].Single,"sn":"wallProbeLength","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Weight of a wall right ahead against the ground probes' normals, fading to 0 at the probe's end (reference WallNormalWeight 5)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"wallWeight","t":4,"rt":$n[0].Single,"sn":"wallWeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Traction is gone at this many yield speeds of error (reference YieldFadeEnd 2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"yieldFadeEnd","t":4,"rt":$n[0].Single,"sn":"yieldFadeEnd","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Speed error at which traction starts to yield to an outside push, units/s (reference YieldSpeed 3)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"yieldSpeed","t":4,"rt":$n[0].Single,"sn":"yieldSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeBodySettings end.*/
+
+    /*Sandbox.Monster.PrototypeCharacterPush start.*/
+    $m("Sandbox.Monster.PrototypeCharacterPush", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[0].Int32],"pi":[{"n":"characterMask","pt":$n[0].Int32,"ps":0}],"sn":"ctor"},{"a":1,"n":"Add","t":8,"pi":[{"n":"owner","pt":$n[15].Ragdoll,"ps":0}],"sn":"Add","rt":$n[0].Void,"p":[$n[15].Ragdoll]},{"a":1,"n":"CollectInside","t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0},{"n":"isPushedOnly","pt":$n[0].Boolean,"ps":1}],"sn":"CollectInside","rt":$n[0].Void,"p":[$n[14].PrototypeLeg,$n[0].Boolean]},{"a":1,"n":"CollectUnder","t":8,"pi":[{"n":"piece","pt":$n[2].Rigidbody2D,"ps":0}],"sn":"CollectUnder","rt":$n[0].Void,"p":[$n[2].Rigidbody2D]},{"a":2,"n":"Forget","t":8,"sn":"Forget","rt":$n[0].Void},{"a":2,"n":"ForgetAll","t":8,"sn":"ForgetAll","rt":$n[0].Void},{"a":1,"n":"OwnerOf","is":true,"t":8,"pi":[{"n":"contact","pt":$n[2].Collider2D,"ps":0}],"sn":"OwnerOf","rt":$n[15].Ragdoll,"p":[$n[2].Collider2D]},{"a":2,"n":"Push","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"facingSign","pt":$n[0].Single,"ps":2},{"n":"legs","pt":System.Array.type(Sandbox.Monster.PrototypeLeg),"ps":3},{"n":"ghost","pt":$n[14].PrototypeLegGhost,"ps":4},{"n":"isSkipped","pt":$n[0].Array.type(System.Boolean),"ps":5},{"n":"isSpawnGhost","pt":$n[0].Array.type(System.Boolean),"ps":6},{"n":"bodyPieces","pt":System.Array.type(UnityEngine.Rigidbody2D),"ps":7},{"n":"dt","pt":$n[0].Single,"ps":8}],"sn":"Push","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[2].Rigidbody2D,$n[0].Single,System.Array.type(Sandbox.Monster.PrototypeLeg),$n[14].PrototypeLegGhost,$n[0].Array.type(System.Boolean),$n[0].Array.type(System.Boolean),System.Array.type(UnityEngine.Rigidbody2D),$n[0].Single]},{"a":1,"n":"PushAway","is":true,"t":8,"pi":[{"n":"character","pt":$n[15].Ragdoll,"ps":0},{"n":"coreX","pt":$n[0].Single,"ps":1},{"n":"facingSign","pt":$n[0].Single,"ps":2},{"n":"speed","pt":$n[0].Single,"ps":3},{"n":"step","pt":$n[0].Single,"ps":4}],"sn":"PushAway","rt":$n[0].Void,"p":[$n[15].Ragdoll,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":2,"n":"PushedCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_PushedCount","t":8,"rt":$n[0].Int32,"fg":"PushedCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"PushedCount"},{"a":1,"n":"CenteredGap","is":true,"t":4,"rt":$n[0].Single,"sn":"CenteredGap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ContactSkin","is":true,"t":4,"rt":$n[0].Single,"sn":"ContactSkin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LevelNormal","is":true,"t":4,"rt":$n[0].Single,"sn":"LevelNormal","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_characters","t":4,"rt":$n[6].List$1(Sandbox.Ragdoll.Ragdoll),"sn":"_characters","ro":true},{"a":1,"n":"_lastPushed","t":4,"rt":$n[6].List$1(Sandbox.Ragdoll.Ragdoll),"sn":"_lastPushed","ro":true},{"a":1,"n":"_mask","t":4,"rt":$n[0].Int32,"sn":"_mask","ro":true,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"s_contacts","is":true,"t":4,"rt":$n[6].List$1(UnityEngine.Collider2D),"sn":"s_contacts","ro":true}]}; }, $n);
+    /*Sandbox.Monster.PrototypeCharacterPush end.*/
+
+    /*Sandbox.Monster.PrototypeGait start.*/
+    $m("Sandbox.Monster.PrototypeGait", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[System.Array.type(Sandbox.Monster.PrototypeLeg),$n[14].PrototypeGroundSensor],"pi":[{"n":"legs","pt":System.Array.type(Sandbox.Monster.PrototypeLeg),"ps":0},{"n":"sensor","pt":$n[14].PrototypeGroundSensor,"ps":1}],"sn":"ctor"},{"a":2,"n":"Anchor","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"Anchor","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":1,"n":"AnyTransferring","t":8,"sn":"AnyTransferring","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"BodyRestTarget","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"BodyRestTarget","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":2,"n":"ClawDirection","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"ClawDirection","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":2,"n":"Dangle","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"taken","pt":$n[0].Array.type(System.Boolean),"ps":1},{"n":"canHold","pt":$n[0].Boolean,"ps":2}],"sn":"Dangle","rt":$n[0].Void,"p":[$n[14].PrototypeGaitSettings,$n[0].Array.type(System.Boolean),$n[0].Boolean]},{"a":1,"n":"Drift","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"Drift","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"FindCrossing","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0}],"sn":"FindCrossing","rt":$n[0].Boolean,"p":[$n[14].PrototypeGaitSettings],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"FootNormal","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"FootNormal","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":2,"n":"Forget","t":8,"sn":"Forget","rt":$n[0].Void},{"a":1,"n":"HasFooting","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"HasFooting","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"HasUnlikeNeighbour","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"leg","pt":$n[0].Int32,"ps":1}],"sn":"HasUnlikeNeighbour","rt":$n[0].Boolean,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"HoldAnchor","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1}],"sn":"HoldAnchor","rt":$n[0].Boolean,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsChangingSurface","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0},{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":1}],"sn":"IsChangingSurface","rt":$n[0].Boolean,"p":[$n[0].Int32,$n[14].PrototypeGaitSettings],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsHangingWithBody","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"IsHangingWithBody","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsLeftBehind","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1}],"sn":"IsLeftBehind","rt":$n[0].Boolean,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsStanding","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"IsStanding","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsSwinging","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"IsSwinging","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsTransferring","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"IsTransferring","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"Land","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"Land","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"PairMask","is":true,"t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0}],"sn":"PairMask","rt":$n[0].Int32,"p":[$n[14].PrototypeLeg],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PlantAlong","t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0}],"sn":"PlantAlong","rt":$n[0].Single,"p":[$n[14].PrototypeLeg],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PlantOn","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"met","pt":$n[2].RaycastHit2D,"ps":2}],"sn":"PlantOn","rt":$n[2].Vector2,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[2].RaycastHit2D]},{"a":1,"n":"PlantPoint","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"lead","pt":$n[0].Single,"ps":2},{"n":"canGrab","pt":$n[0].Boolean,"ps":3},{"n":"isOnGround","out":true,"pt":$n[0].Boolean,"ps":4}],"sn":"PlantPoint","rt":$n[2].Vector2,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[0].Single,$n[0].Boolean,$n[0].Boolean]},{"a":2,"n":"Release","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"Release","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":2,"n":"RestTarget","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"RestTarget","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":1,"n":"Scan","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"taken","pt":$n[0].Array.type(System.Boolean),"ps":1},{"n":"isMoving","pt":$n[0].Boolean,"ps":2},{"n":"isAnySwinging","out":true,"pt":$n[0].Boolean,"ps":3},{"n":"needsRegroom","out":true,"pt":$n[0].Boolean,"ps":4},{"n":"swingingPairs","out":true,"pt":$n[0].Int32,"ps":5}],"sn":"Scan","rt":$n[0].Void,"p":[$n[14].PrototypeGaitSettings,$n[0].Array.type(System.Boolean),$n[0].Boolean,$n[0].Boolean,$n[0].Boolean,$n[0].Int32]},{"a":1,"n":"ShortestWorkingRange","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"taken","pt":$n[0].Array.type(System.Boolean),"ps":1}],"sn":"ShortestWorkingRange","rt":$n[0].Single,"p":[$n[14].PrototypeGaitSettings,$n[0].Array.type(System.Boolean)],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Square","is":true,"t":8,"pi":[{"n":"value","pt":$n[0].Single,"ps":0}],"sn":"Square","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"StanceTarget","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"sag","pt":$n[0].Single,"ps":2},{"n":"tilt","pt":$n[0].Single,"ps":3},{"n":"center","pt":$n[2].Vector2,"ps":4}],"sn":"StanceTarget","rt":$n[2].Vector2,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[0].Single,$n[0].Single,$n[2].Vector2]},{"a":2,"n":"StandingNormalSum","t":8,"sn":"StandingNormalSum","rt":$n[2].Vector2},{"a":1,"n":"StartTransfer","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"taken","pt":$n[0].Array.type(System.Boolean),"ps":1}],"sn":"StartTransfer","rt":$n[0].Void,"p":[$n[14].PrototypeGaitSettings,$n[0].Array.type(System.Boolean)]},{"a":2,"n":"Step","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"maxSpeed","pt":$n[0].Single,"ps":1},{"n":"command","pt":$n[0].Single,"ps":2},{"n":"along","pt":$n[0].Single,"ps":3},{"n":"pace","pt":$n[0].Single,"ps":4},{"n":"taken","pt":$n[0].Array.type(System.Boolean),"ps":5},{"n":"sag","pt":$n[0].Single,"ps":6},{"n":"tilt","pt":$n[0].Single,"ps":7},{"n":"center","pt":$n[2].Vector2,"ps":8},{"n":"dt","pt":$n[0].Single,"ps":9}],"sn":"Step","rt":$n[0].Void,"p":[$n[14].PrototypeGaitSettings,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Array.type(System.Boolean),$n[0].Single,$n[0].Single,$n[2].Vector2,$n[0].Single]},{"a":1,"n":"StepLeg","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"isStepping","pt":$n[0].Boolean,"ps":2},{"n":"isScrambling","pt":$n[0].Boolean,"ps":3},{"n":"swingingPairs","ref":true,"pt":$n[0].Int32,"ps":4},{"n":"sag","pt":$n[0].Single,"ps":5},{"n":"tilt","pt":$n[0].Single,"ps":6},{"n":"center","pt":$n[2].Vector2,"ps":7},{"n":"dt","pt":$n[0].Single,"ps":8}],"sn":"StepLeg","rt":$n[0].Void,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[0].Boolean,$n[0].Boolean,$n[0].Int32,$n[0].Single,$n[0].Single,$n[2].Vector2,$n[0].Single]},{"a":2,"n":"SwingProgress","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"SwingProgress","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SwingTarget","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"t","pt":$n[0].Single,"ps":2}],"sn":"SwingTarget","rt":$n[2].Vector2,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[0].Single]},{"a":2,"n":"Target","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"Target","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":1,"n":"TryGrab","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"plant","out":true,"pt":$n[2].Vector2,"ps":2}],"sn":"TryGrab","rt":$n[0].Boolean,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[2].Vector2],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"TryStartSwing","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"i","pt":$n[0].Int32,"ps":1},{"n":"isForced","pt":$n[0].Boolean,"ps":2}],"sn":"TryStartSwing","rt":$n[0].Boolean,"p":[$n[14].PrototypeGaitSettings,$n[0].Int32,$n[0].Boolean],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"UpdateRhythm","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"maxSpeed","pt":$n[0].Single,"ps":1},{"n":"command","pt":$n[0].Single,"ps":2},{"n":"pace","pt":$n[0].Single,"ps":3},{"n":"taken","pt":$n[0].Array.type(System.Boolean),"ps":4},{"n":"dt","pt":$n[0].Single,"ps":5}],"sn":"UpdateRhythm","rt":$n[0].Void,"p":[$n[14].PrototypeGaitSettings,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Array.type(System.Boolean),$n[0].Single]},{"a":1,"n":"WorkingRange","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":0},{"n":"leg","pt":$n[14].PrototypeLeg,"ps":1}],"sn":"WorkingRange","rt":$n[0].Single,"p":[$n[14].PrototypeGaitSettings,$n[14].PrototypeLeg],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"HangsWithBody","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_HangsWithBody","t":8,"rt":$n[0].Boolean,"fg":"HangsWithBody","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":2,"n":"set_HangsWithBody","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"HangsWithBody"},"fn":"HangsWithBody"},{"a":2,"n":"IsCrossing","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsCrossing","t":8,"rt":$n[0].Boolean,"fg":"IsCrossing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsCrossing","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsCrossing"},"fn":"IsCrossing"},{"a":2,"n":"SpeedLimit","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SpeedLimit","t":8,"rt":$n[0].Single,"fg":"SpeedLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_SpeedLimit","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"SpeedLimit"},"fn":"SpeedLimit"},{"a":2,"n":"SpeedRatio","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SpeedRatio","t":8,"rt":$n[0].Single,"fg":"SpeedRatio","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_SpeedRatio","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"SpeedRatio"},"fn":"SpeedRatio"},{"a":1,"n":"BlockedShare","is":true,"t":4,"rt":$n[0].Single,"sn":"BlockedShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"CrawlDuty","is":true,"t":4,"rt":$n[0].Single,"sn":"CrawlDuty","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"CrawlLiftShare","is":true,"t":4,"rt":$n[0].Single,"sn":"CrawlLiftShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"CrawlStrideShare","is":true,"t":4,"rt":$n[0].Single,"sn":"CrawlStrideShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"FootingProbe","is":true,"t":4,"rt":$n[0].Single,"sn":"FootingProbe","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LeadCap","is":true,"t":4,"rt":$n[0].Single,"sn":"LeadCap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LiftEdge","is":true,"t":4,"rt":$n[0].Single,"sn":"LiftEdge","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MinHipHeight","is":true,"t":4,"rt":$n[0].Single,"sn":"MinHipHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MovingSpeed","is":true,"t":4,"rt":$n[0].Single,"sn":"MovingSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PlanBlend","is":true,"t":4,"rt":$n[0].Single,"sn":"PlanBlend","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PlantNarrowing","is":true,"t":4,"rt":$n[0].Single,"sn":"PlantNarrowing","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PressFollow","is":true,"t":4,"rt":$n[0].Single,"sn":"PressFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ReplantLeadShare","is":true,"t":4,"rt":$n[0].Single,"sn":"ReplantLeadShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"RunDuty","is":true,"t":4,"rt":$n[0].Single,"sn":"RunDuty","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"StanceCover","is":true,"t":4,"rt":$n[0].Single,"sn":"StanceCover","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"StrideShare","is":true,"t":4,"rt":$n[0].Single,"sn":"StrideShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SwingTouchdown","is":true,"t":4,"rt":$n[0].Single,"sn":"SwingTouchdown","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"__Property__Initializer__SpeedLimit","t":4,"rt":$n[0].Single,"sn":"__Property__Initializer__SpeedLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_anchor","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_anchor","ro":true},{"a":1,"n":"_footNormal","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_footNormal","ro":true},{"a":1,"n":"_forcedLeft","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_forcedLeft","ro":true},{"a":1,"n":"_forcedTotal","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_forcedTotal","ro":true},{"a":1,"n":"_frequency","t":4,"rt":$n[0].Single,"sn":"_frequency","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_hasAnchor","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_hasAnchor","ro":true},{"a":1,"n":"_isLandingOnGround","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isLandingOnGround","ro":true},{"a":1,"n":"_isSwinging","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isSwinging","ro":true},{"a":1,"n":"_isTransfer","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isTransfer","ro":true},{"a":1,"n":"_landing","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_landing","ro":true},{"a":1,"n":"_lead","t":4,"rt":$n[0].Single,"sn":"_lead","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_legs","t":4,"rt":System.Array.type(Sandbox.Monster.PrototypeLeg),"sn":"_legs","ro":true},{"a":1,"n":"_liftoff","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_liftoff","ro":true},{"a":1,"n":"_liftoffNormal","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_liftoffNormal","ro":true},{"a":1,"n":"_phase","t":4,"rt":$n[0].Single,"sn":"_phase","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_roughness","t":4,"rt":$n[0].Single,"sn":"_roughness","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_sensor","t":4,"rt":$n[14].PrototypeGroundSensor,"sn":"_sensor","ro":true},{"a":1,"n":"_stepHeight","t":4,"rt":$n[0].Single,"sn":"_stepHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_swing","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_swing","ro":true},{"a":1,"n":"_swingShare","t":4,"rt":$n[0].Single,"sn":"_swingShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_target","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_target","ro":true},{"a":1,"n":"_trackedSpeed","t":4,"rt":$n[0].Single,"sn":"_trackedSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<HangsWithBody>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"HangsWithBody","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<IsCrossing>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsCrossing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<SpeedLimit>k__BackingField","t":4,"rt":$n[0].Single,"sn":"SpeedLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<SpeedRatio>k__BackingField","t":4,"rt":$n[0].Single,"sn":"SpeedRatio","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeGait end.*/
+
+    /*Sandbox.Monster.PrototypeGaitSettings start.*/
+    $m("Sandbox.Monster.PrototypeGaitSettings", function () { return {"att":1057025,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"LegAcceleration","t":8,"pi":[{"n":"joint","pt":$n[0].Int32,"ps":0}],"sn":"LegAcceleration","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ArmBrakeAcceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ArmBrakeAcceleration","t":8,"rt":$n[0].Single,"fg":"ArmBrakeAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ArmBrakeAcceleration"},{"a":2,"n":"ArmDeadzone","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ArmDeadzone","t":8,"rt":$n[0].Single,"fg":"ArmDeadzone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ArmDeadzone"},{"a":2,"n":"ArmMaxSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ArmMaxSpeed","t":8,"rt":$n[0].Single,"fg":"ArmMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ArmMaxSpeed"},{"a":2,"n":"ArmTorquePerKilogram","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ArmTorquePerKilogram","t":8,"rt":$n[0].Single,"fg":"ArmTorquePerKilogram","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ArmTorquePerKilogram"},{"a":2,"n":"CadenceFloor","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_CadenceFloor","t":8,"rt":$n[0].Single,"fg":"CadenceFloor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"CadenceFloor"},{"a":2,"n":"ClawRise","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ClawRise","t":8,"rt":$n[0].Single,"fg":"ClawRise","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ClawRise"},{"a":2,"n":"CrossingSwingScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_CrossingSwingScale","t":8,"rt":$n[0].Single,"fg":"CrossingSwingScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"CrossingSwingScale"},{"a":2,"n":"GrabLook","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_GrabLook","t":8,"rt":$n[0].Single,"fg":"GrabLook","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"GrabLook"},{"a":2,"n":"GrabReach","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_GrabReach","t":8,"rt":$n[0].Single,"fg":"GrabReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"GrabReach"},{"a":2,"n":"HipSpan","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_HipSpan","t":8,"rt":$n[0].Single,"fg":"HipSpan","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"HipSpan"},{"a":2,"n":"LegGain","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_LegGain","t":8,"rt":$n[0].Single,"fg":"LegGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"LegGain"},{"a":2,"n":"LegMaxSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_LegMaxSpeed","t":8,"rt":$n[0].Single,"fg":"LegMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"LegMaxSpeed"},{"a":2,"n":"MaxCadence","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxCadence","t":8,"rt":$n[0].Single,"fg":"MaxCadence","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxCadence"},{"a":2,"n":"MaxLegSag","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxLegSag","t":8,"rt":$n[0].Single,"fg":"MaxLegSag","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MaxLegSag"},{"a":2,"n":"MinStride","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MinStride","t":8,"rt":$n[0].Single,"fg":"MinStride","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MinStride"},{"a":2,"n":"NeckTorquePerKilogram","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_NeckTorquePerKilogram","t":8,"rt":$n[0].Single,"fg":"NeckTorquePerKilogram","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"NeckTorquePerKilogram"},{"a":2,"n":"OutOfTurnStretch","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_OutOfTurnStretch","t":8,"rt":$n[0].Single,"fg":"OutOfTurnStretch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"OutOfTurnStretch"},{"a":2,"n":"PairStagger","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PairStagger","t":8,"rt":$n[0].Single,"fg":"PairStagger","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PairStagger"},{"a":2,"n":"PlantReach","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PlantReach","t":8,"rt":$n[0].Single,"fg":"PlantReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PlantReach"},{"a":2,"n":"PostureGain","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PostureGain","t":8,"rt":$n[0].Single,"fg":"PostureGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PostureGain"},{"a":2,"n":"PostureMaxSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PostureMaxSpeed","t":8,"rt":$n[0].Single,"fg":"PostureMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PostureMaxSpeed"},{"a":2,"n":"Press","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Press","t":8,"rt":$n[0].Single,"fg":"Press","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Press"},{"a":2,"n":"RegroomDrift","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RegroomDrift","t":8,"rt":$n[0].Single,"fg":"RegroomDrift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"RegroomDrift"},{"a":2,"n":"ReplantTrigger","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ReplantTrigger","t":8,"rt":$n[0].Single,"fg":"ReplantTrigger","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ReplantTrigger"},{"a":2,"n":"RoughFollow","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RoughFollow","t":8,"rt":$n[0].Single,"fg":"RoughFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"RoughFollow"},{"a":2,"n":"RoughLift","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RoughLift","t":8,"rt":$n[0].Single,"fg":"RoughLift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"RoughLift"},{"a":2,"n":"RoughStride","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RoughStride","t":8,"rt":$n[0].Single,"fg":"RoughStride","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"RoughStride"},{"a":2,"n":"ScrambleSpread","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_ScrambleSpread","t":8,"rt":$n[0].Single,"fg":"ScrambleSpread","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"ScrambleSpread"},{"a":2,"n":"SeatTorquePerKilogram","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SeatTorquePerKilogram","t":8,"rt":$n[0].Single,"fg":"SeatTorquePerKilogram","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SeatTorquePerKilogram"},{"a":2,"n":"SpeedFollow","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SpeedFollow","t":8,"rt":$n[0].Single,"fg":"SpeedFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SpeedFollow"},{"a":2,"n":"SpeedHeadroom","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SpeedHeadroom","t":8,"rt":$n[0].Single,"fg":"SpeedHeadroom","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SpeedHeadroom"},{"a":2,"n":"StepHeight","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_StepHeight","t":8,"rt":$n[0].Single,"fg":"StepHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"StepHeight"},{"a":2,"n":"SurfaceDot","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SurfaceDot","t":8,"rt":$n[0].Single,"fg":"SurfaceDot","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SurfaceDot"},{"a":2,"n":"SwingBoost","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SwingBoost","t":8,"rt":$n[0].Single,"fg":"SwingBoost","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SwingBoost"},{"a":2,"n":"SwingBoostAtRest","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SwingBoostAtRest","t":8,"rt":$n[0].Single,"fg":"SwingBoostAtRest","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SwingBoostAtRest"},{"a":2,"n":"SwingReachLimit","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_SwingReachLimit","t":8,"rt":$n[0].Single,"fg":"SwingReachLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"SwingReachLimit"},{"a":2,"n":"TailSlideAcceleration","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TailSlideAcceleration","t":8,"rt":$n[0].Single,"fg":"TailSlideAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TailSlideAcceleration"},{"a":2,"n":"TailSlideDeadzone","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TailSlideDeadzone","t":8,"rt":$n[0].Single,"fg":"TailSlideDeadzone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TailSlideDeadzone"},{"a":2,"n":"TailSlideGain","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TailSlideGain","t":8,"rt":$n[0].Single,"fg":"TailSlideGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TailSlideGain"},{"a":2,"n":"TailSlideMaxSpeed","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TailSlideMaxSpeed","t":8,"rt":$n[0].Single,"fg":"TailSlideMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TailSlideMaxSpeed"},{"a":2,"n":"TiltCompensation","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TiltCompensation","t":8,"rt":$n[0].Single,"fg":"TiltCompensation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TiltCompensation"},{"a":2,"n":"TransferStretch","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_TransferStretch","t":8,"rt":$n[0].Single,"fg":"TransferStretch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"TransferStretch"},{"a":2,"n":"UnreachEnter","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_UnreachEnter","t":8,"rt":$n[0].Single,"fg":"UnreachEnter","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"UnreachEnter"},{"a":2,"n":"UnreachExit","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_UnreachExit","t":8,"rt":$n[0].Single,"fg":"UnreachExit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"UnreachExit"},{"a":1,"n":"HipAcceleration","is":true,"t":4,"rt":$n[0].Single,"sn":"HipAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A rider arm's posture motor asks for no more speed than it can brake from at this deceleration within the error left, degrees/s\u00b2 (reference 90): the arm settles into its pose instead of snapping to it."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"armBrakeAcceleration","t":4,"rt":$n[0].Single,"sn":"armBrakeAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Angle error below which a rider arm's posture motor holds instead of chasing, degrees (reference 2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"armDeadzone","t":4,"rt":$n[0].Single,"sn":"armDeadzone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Speed ceiling of the rider arms' posture motors, degrees/s (reference PrototypeArmPosture 200)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"armMaxSpeed","t":4,"rt":$n[0].Single,"sn":"armMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Torque ceiling of each rider arm's posture motor per kilogram of arm, N\u00b7m/kg: the reference's 80 on its 1.6 kg arm."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"armTorquePerKilogram","t":4,"rt":$n[0].Single,"sn":"armTorquePerKilogram","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Slowest step cadence, Hz (reference CadenceFloor 0.7). Also the cadence of re-grooming steps while standing."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cadenceFloor","t":4,"rt":$n[0].Single,"sn":"cadenceFloor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A claw put on a surface ahead climbs it no higher than this share of the leg's reach above the hip (reference ClawRise 0.9)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"clawRise","t":4,"rt":$n[0].Single,"sn":"clawRise","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A swing from one surface to another, or a claw letting go to step over to one, is driven this many times faster and stiffer (reference CrossoverSwingSpeedScale 1.5, which scales the speed alone; on the speed alone ours stopped short of a wall's top)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"crossingSwingScale","t":4,"rt":$n[0].Single,"sn":"crossingSwingScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Walking, a leg looks this many of its reaches ahead of its hip, along the surface, for a surface to grab (reference ObstacleProbeSpan 1.25)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"grabLook","t":4,"rt":$n[0].Single,"sn":"grabLook","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A surface ahead is grabbed within this share of the leg's reach from its hip (reference GrabReach 0.8)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"grabReach","t":4,"rt":$n[0].Single,"sn":"grabReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A landing's offset along the surface from the hip is held within this many working ranges (reference HipSpan 1.5)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hipSpan","t":4,"rt":$n[0].Single,"sn":"hipSpan","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The give of an outer leg's joints, hip to claw: how fast each joint can change its turn rate, degrees/s\u00b2. The reference's motor torque (150 at the hip, \u00d7 0.9 per joint down the chain) over the inertia of the segment it turns about its joint, which is what a 2D solver's joint motor moves; a push or a load harder than that bends the joint until its drive catches up."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"legAcceleration","t":4,"rt":$n[0].Array.type(System.Single),"sn":"legAcceleration"},{"at":[new UnityEngine.TooltipAttribute("Leg servo gain on the angle error, 1/s (reference prefab 30)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"legGain","t":4,"rt":$n[0].Single,"sn":"legGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Leg servo speed ceiling, degrees/s (reference prefab 600)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"legMaxSpeed","t":4,"rt":$n[0].Single,"sn":"legMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Fastest step cadence, Hz (reference 3.5)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxCadence","t":4,"rt":$n[0].Single,"sn":"maxCadence","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A planted foot's target follows the body's height error along the normal up to this far, units, so the legs flex with the suspension instead of fighting it (reference MaxLegSag 0.35)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxLegSag","t":4,"rt":$n[0].Single,"sn":"maxLegSag","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Shortest half stride, units (reference 0.15)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"minStride","t":4,"rt":$n[0].Single,"sn":"minStride","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Torque ceiling of the neck's posture motor per kilogram of head, N\u00b7m/kg: the reference's 10000 on 3 kg, a head held rigid."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"neckTorquePerKilogram","t":4,"rt":$n[0].Single,"sn":"neckTorquePerKilogram","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Walking, a foot left further than this many working ranges from its plant spot along the surface steps out of turn (reference OutOfTurnStretch 1.2)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"outOfTurnStretch","t":4,"rt":$n[0].Single,"sn":"outOfTurnStretch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Phase stagger between leg pairs, front to back, as a share of the cycle (reference PairStagger 0.1)."),new UnityEngine.RangeAttribute(0.0, 0.5),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pairStagger","t":4,"rt":$n[0].Single,"sn":"pairStagger","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A landing is laid no further along the surface than the leg reaches at this share of its reach, at its hip's height (reference PlantReach 0.9): a straightened leg lands and jitters there."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"plantReach","t":4,"rt":$n[0].Single,"sn":"plantReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Gain of the motors that hold the rider's body on the core, the head on the rider and the rider's arms, 1/s (reference posture servo 20)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"postureGain","t":4,"rt":$n[0].Single,"sn":"postureGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Speed ceiling of the posture motors, degrees/s (reference 600)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"postureMaxSpeed","t":4,"rt":$n[0].Single,"sn":"postureMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A planted foot is aimed this far into the ground, units, but never more than 0.85 of how far it already is above its anchor (reference FootPress 0.15)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"press","t":4,"rt":$n[0].Single,"sn":"press","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Standing, while any foot is planted further than this along the surface from its plant spot, every leg steps in its window, units (reference RegroomTolerance 0.3)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"regroomDrift","t":4,"rt":$n[0].Single,"sn":"regroomDrift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A planted claw keeps its anchor while it is within this share of the leg's grab reach from the hip; further, it is re-planted on ground within reach (half a lead ahead when walking), and lets go and hangs only with none (reference ReplantTrigger 1.05)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"replantTrigger","t":4,"rt":$n[0].Single,"sn":"replantTrigger","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How fast the roughness follows the ground, 1/s (reference RoughFollow 4)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"roughFollow","t":4,"rt":$n[0].Single,"sn":"roughFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The step height's multiplier on fully rough ground (reference RoughLift 1.8)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"roughLift","t":4,"rt":$n[0].Single,"sn":"roughLift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The stride's share on fully rough ground (reference RoughStride 0.3)."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"roughStride","t":4,"rt":$n[0].Single,"sn":"roughStride","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The stations' height spread at which the ground counts as fully rough, units (reference ScrambleSpread 0.25). Over it, no two legs swing at once."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"scrambleSpread","t":4,"rt":$n[0].Single,"sn":"scrambleSpread","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Torque ceiling of the seat's posture motor per kilogram it carries (the rider, its head and arms), N\u00b7m/kg. 27.8 is the reference's 200 on its 7.2 kg, so the lighter auto-mass rider here feels the same."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"seatTorquePerKilogram","t":4,"rt":$n[0].Single,"sn":"seatTorquePerKilogram","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How fast the speed the rhythm follows tracks the body's actual speed, 1/s (reference SpeedFollow 6). Unfiltered, every jolt of the suspension moved the landing spots."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"speedFollow","t":4,"rt":$n[0].Single,"sn":"speedFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The rhythm counts the tracked speed up to this many times the commanded one, so a body carried faster than it walks still steps fast enough (reference GaitSpeedHeadroom 1.6)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"speedHeadroom","t":4,"rt":$n[0].Single,"sn":"speedHeadroom","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Peak foot lift of a step at full speed, units (reference StepLift 0.6). Half of it at a crawl."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"stepHeight","t":4,"rt":$n[0].Single,"sn":"stepHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Two claws stand on different surfaces when their normals' dot is below this (reference CrossoverPlantDot 0.7)."),new UnityEngine.RangeAttribute(-1.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"surfaceDot","t":4,"rt":$n[0].Single,"sn":"surfaceDot","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Gain and acceleration multiplier on a swinging leg, ramping in over the first 12 % of the swing (reference SwingSpeedScale and SwingTorqueScale 3). An outer leg's speed ceiling is not boosted, as the reference's motor keeps its own; a middle leg's shift and slide speeds are, as the reference's are."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"swingBoost","t":4,"rt":$n[0].Single,"sn":"swingBoost","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Share of the swing boost a step gets at a standstill, rising to all of it at full speed (reference SwingBoostAtRest 0.5)."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"swingBoostAtRest","t":4,"rt":$n[0].Single,"sn":"swingBoostAtRest","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A step is refused, and the leg stays planted, while its landing's surface lies further below the hip than this share of the leg's reach (reference SwingReachLimit 1)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"swingReachLimit","t":4,"rt":$n[0].Single,"sn":"swingReachLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Force ceiling of the claw arms' slide servo per kilogram of arm, m/s\u00b2. This is the stiffness: lower, an arm yields further to a push before it springs back. 50 is the reference's force 50 on its 1 kg arm, so the lighter auto-mass arms here feel the same."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tailSlideAcceleration","t":4,"rt":$n[0].Single,"sn":"tailSlideAcceleration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Slide error below which a claw arm's servo holds instead of chasing, u (reference 0.01)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tailSlideDeadzone","t":4,"rt":$n[0].Single,"sn":"tailSlideDeadzone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Gain of the servo that slides each claw arm back to its rest place, 1/s (reference PostureSlideGain 12)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tailSlideGain","t":4,"rt":$n[0].Single,"sn":"tailSlideGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Speed ceiling of the claw arms' slide servo, u/s (reference 6)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tailSlideMaxSpeed","t":4,"rt":$n[0].Single,"sn":"tailSlideMaxSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A planted foot's target moves along the normal by the body's tilt error times its distance from the body, times this, so the legs lean into a correction (reference TiltCompensation 0.8)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tiltCompensation","t":4,"rt":$n[0].Single,"sn":"tiltCompensation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("With claws on two surfaces, the rearmost one stretched past this share of its reach steps over to the new surface (reference CrossoverReleaseReach 0.82)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"transferStretch","t":4,"rt":$n[0].Single,"sn":"transferStretch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("A planted claw lets go once its surface lies deeper below the hip than this share of the leg's reach (reference UnreachEnter 0.97)."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unreachEnter","t":4,"rt":$n[0].Single,"sn":"unreachEnter","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("An unplanted claw takes hold again once its surface lies within this share of the leg's reach below the hip (reference UnreachExit 0.95); below the letting-go share, so it does not chatter."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"unreachExit","t":4,"rt":$n[0].Single,"sn":"unreachExit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeGaitSettings end.*/
+
+    /*Sandbox.Monster.PrototypeGroundSensor start.*/
+    $m("Sandbox.Monster.PrototypeGroundSensor", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[2].Transform,$n[2].Rigidbody2D,$n[2].LayerMask],"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"groundMask","pt":$n[2].LayerMask,"ps":2}],"sn":"ctor"},{"a":2,"n":"Cast","t":8,"pi":[{"n":"origin","pt":$n[2].Vector2,"ps":0},{"n":"direction","pt":$n[2].Vector2,"ps":1},{"n":"length","pt":$n[0].Single,"ps":2},{"n":"hit","out":true,"pt":$n[2].RaycastHit2D,"ps":3}],"sn":"Cast","rt":$n[0].Boolean,"p":[$n[2].Vector2,$n[2].Vector2,$n[0].Single,$n[2].RaycastHit2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"DropAhead","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0}],"sn":"DropAhead","rt":$n[2].Vector2,"p":[$n[14].PrototypeBodySettings]},{"a":2,"n":"Forget","t":8,"sn":"Forget","rt":$n[0].Void},{"a":2,"n":"ForgetWalk","t":8,"sn":"ForgetWalk","rt":$n[0].Void},{"a":2,"n":"Forward","t":8,"sn":"Forward","rt":$n[2].Vector2},{"a":1,"n":"IsCatchable","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"normal","pt":$n[2].Vector2,"ps":1},{"n":"up","pt":$n[2].Vector2,"ps":2}],"sn":"IsCatchable","rt":$n[0].Boolean,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[2].Vector2],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"ProbeStations","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"up","pt":$n[2].Vector2,"ps":1},{"n":"motion","pt":$n[2].Vector2,"ps":2},{"n":"pointSum","out":true,"pt":$n[2].Vector2,"ps":3},{"n":"lowest","out":true,"pt":$n[0].Single,"ps":4},{"n":"heightSum","out":true,"pt":$n[0].Single,"ps":5},{"n":"count","out":true,"pt":$n[0].Int32,"ps":6}],"sn":"ProbeStations","rt":$n[2].Vector2,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[0].Single,$n[0].Single,$n[0].Int32]},{"a":2,"n":"Sense","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"moveSign","pt":$n[0].Single,"ps":1},{"n":"dt","pt":$n[0].Single,"ps":2}],"sn":"Sense","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[0].Single,$n[0].Single]},{"a":2,"n":"Settle","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"footNormalSum","pt":$n[2].Vector2,"ps":1},{"n":"dt","pt":$n[0].Single,"ps":2}],"sn":"Settle","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[0].Single]},{"a":1,"n":"TurnToward","is":true,"t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"current","pt":$n[2].Vector2,"ps":1},{"n":"target","ref":true,"pt":$n[2].Vector2,"ps":2},{"n":"raw","pt":$n[2].Vector2,"ps":3},{"n":"dt","pt":$n[0].Single,"ps":4}],"sn":"TurnToward","rt":$n[2].Vector2,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[0].Single]},{"a":2,"n":"Up","t":8,"sn":"Up","rt":$n[2].Vector2},{"a":1,"n":"WallAhead","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"up","pt":$n[2].Vector2,"ps":1},{"n":"motion","pt":$n[2].Vector2,"ps":2}],"sn":"WallAhead","rt":$n[2].Vector2,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[2].Vector2]},{"a":2,"n":"AlignNormal","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_AlignNormal","t":8,"rt":$n[2].Vector2,"fg":"AlignNormal"},"s":{"a":1,"n":"set_AlignNormal","t":8,"p":[$n[2].Vector2],"rt":$n[0].Void,"fs":"AlignNormal"},"fn":"AlignNormal"},{"a":2,"n":"Clearance","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Clearance","t":8,"rt":$n[0].Single,"fg":"Clearance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_Clearance","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"Clearance"},"fn":"Clearance"},{"a":2,"n":"FootNormal","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_FootNormal","t":8,"rt":$n[2].Vector2,"fg":"FootNormal"},"s":{"a":1,"n":"set_FootNormal","t":8,"p":[$n[2].Vector2],"rt":$n[0].Void,"fs":"FootNormal"},"fn":"FootNormal"},{"a":2,"n":"HasGround","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_HasGround","t":8,"rt":$n[0].Boolean,"fg":"HasGround","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_HasGround","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"HasGround"},"fn":"HasGround"},{"a":2,"n":"HeightSpread","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_HeightSpread","t":8,"rt":$n[0].Single,"fg":"HeightSpread","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_HeightSpread","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"HeightSpread"},"fn":"HeightSpread"},{"a":2,"n":"Mask","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Mask","t":8,"rt":$n[0].Int32,"fg":"Mask","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Mask"},{"a":2,"n":"MoveSign","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MoveSign","t":8,"rt":$n[0].Single,"fg":"MoveSign","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"MoveSign"},{"a":2,"n":"Normal","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_Normal","t":8,"rt":$n[2].Vector2,"fg":"Normal"},"s":{"a":1,"n":"set_Normal","t":8,"p":[$n[2].Vector2],"rt":$n[0].Void,"fs":"Normal"},"fn":"Normal"},{"a":2,"n":"StanceNormal","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_StanceNormal","t":8,"rt":$n[2].Vector2,"fg":"StanceNormal"},"s":{"a":1,"n":"set_StanceNormal","t":8,"p":[$n[2].Vector2],"rt":$n[0].Void,"fs":"StanceNormal"},"fn":"StanceNormal"},{"a":2,"n":"Support","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Support","t":8,"rt":$n[0].Single,"fg":"Support","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":1,"n":"set_Support","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"Support"},"fn":"Support"},{"a":2,"n":"SurfacePoint","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_SurfacePoint","t":8,"rt":$n[2].Vector2,"fg":"SurfacePoint"},"fn":"SurfacePoint"},{"a":2,"n":"Tangent","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_Tangent","t":8,"rt":$n[2].Vector2,"fg":"Tangent"},"s":{"a":1,"n":"set_Tangent","t":8,"p":[$n[2].Vector2],"rt":$n[0].Void,"fs":"Tangent"},"fn":"Tangent"},{"a":1,"n":"WallRows","is":true,"t":4,"rt":$n[0].Int32,"sn":"WallRows","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"__Property__Initializer__AlignNormal","t":4,"rt":$n[2].Vector2,"sn":"__Property__Initializer__AlignNormal"},{"a":1,"n":"__Property__Initializer__Clearance","t":4,"rt":$n[0].Single,"sn":"__Property__Initializer__Clearance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"__Property__Initializer__FootNormal","t":4,"rt":$n[2].Vector2,"sn":"__Property__Initializer__FootNormal"},{"a":1,"n":"__Property__Initializer__Normal","t":4,"rt":$n[2].Vector2,"sn":"__Property__Initializer__Normal"},{"a":1,"n":"__Property__Initializer__StanceNormal","t":4,"rt":$n[2].Vector2,"sn":"__Property__Initializer__StanceNormal"},{"a":1,"n":"__Property__Initializer__Tangent","t":4,"rt":$n[2].Vector2,"sn":"__Property__Initializer__Tangent"},{"a":1,"n":"_core","t":4,"rt":$n[2].Rigidbody2D,"sn":"_core","ro":true},{"a":1,"n":"_mask","t":4,"rt":$n[0].Int32,"sn":"_mask","ro":true,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_moveSign","t":4,"rt":$n[0].Single,"sn":"_moveSign","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_normalTarget","t":4,"rt":$n[2].Vector2,"sn":"_normalTarget"},{"a":1,"n":"_recentSpeed","t":4,"rt":$n[0].Single,"sn":"_recentSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_rig","t":4,"rt":$n[2].Transform,"sn":"_rig","ro":true},{"a":1,"n":"_stanceTarget","t":4,"rt":$n[2].Vector2,"sn":"_stanceTarget"},{"a":1,"n":"_surfacePoint","t":4,"rt":$n[2].Vector2,"sn":"_surfacePoint"},{"a":1,"n":"_unsupportedSeconds","t":4,"rt":$n[0].Single,"sn":"_unsupportedSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"s_hits","is":true,"t":4,"rt":System.Array.type(UnityEngine.RaycastHit2D),"sn":"s_hits","ro":true},{"a":1,"backing":true,"n":"<AlignNormal>k__BackingField","t":4,"rt":$n[2].Vector2,"sn":"AlignNormal"},{"a":1,"backing":true,"n":"<Clearance>k__BackingField","t":4,"rt":$n[0].Single,"sn":"Clearance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<FootNormal>k__BackingField","t":4,"rt":$n[2].Vector2,"sn":"FootNormal"},{"a":1,"backing":true,"n":"<HasGround>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"HasGround","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<HeightSpread>k__BackingField","t":4,"rt":$n[0].Single,"sn":"HeightSpread","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Normal>k__BackingField","t":4,"rt":$n[2].Vector2,"sn":"Normal"},{"a":1,"backing":true,"n":"<StanceNormal>k__BackingField","t":4,"rt":$n[2].Vector2,"sn":"StanceNormal"},{"a":1,"backing":true,"n":"<Support>k__BackingField","t":4,"rt":$n[0].Single,"sn":"Support","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Tangent>k__BackingField","t":4,"rt":$n[2].Vector2,"sn":"Tangent"}]}; }, $n);
+    /*Sandbox.Monster.PrototypeGroundSensor end.*/
+
+    /*Sandbox.Monster.PrototypeHingeLeg start.*/
+    $m("Sandbox.Monster.PrototypeHingeLeg", function () { return {"att":1048833,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AimClaw","t":8,"pi":[{"n":"hip","pt":$n[2].Vector2,"ps":0},{"n":"baseAngle","pt":$n[0].Single,"ps":1},{"n":"clawAngle","pt":$n[0].Single,"ps":2}],"sn":"AimClaw","rt":$n[0].Void,"p":[$n[2].Vector2,$n[0].Single,$n[0].Single]},{"a":1,"n":"BoundedTurn","t":8,"pi":[{"n":"joint","pt":$n[0].Int32,"ps":0},{"n":"turn","pt":$n[0].Single,"ps":1},{"n":"wind","pt":$n[0].Single,"ps":2}],"sn":"BoundedTurn","rt":$n[0].Single,"p":[$n[0].Int32,$n[0].Single,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"ov":true,"a":3,"n":"BuildChain","t":8,"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0}],"sn":"BuildChain","rt":$n[0].Void,"p":[$n[2].Transform]},{"ov":true,"a":2,"n":"Drive","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0},{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":1},{"n":"boost","pt":$n[0].Single,"ps":2},{"n":"speedBoost","pt":$n[0].Single,"ps":3},{"n":"pace","pt":$n[0].Single,"ps":4}],"sn":"Drive","rt":$n[0].Void,"p":[$n[0].Single,$n[14].PrototypeGaitSettings,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":1,"n":"Forward","t":8,"pi":[{"n":"hip","pt":$n[2].Vector2,"ps":0},{"n":"baseAngle","pt":$n[0].Single,"ps":1}],"sn":"Forward","rt":$n[0].Void,"p":[$n[2].Vector2,$n[0].Single]},{"ov":true,"a":3,"n":"ReachLimit","t":8,"sn":"ReachLimit","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"ov":true,"a":2,"n":"Release","t":8,"sn":"Release","rt":$n[0].Void},{"ov":true,"a":2,"n":"ResetSolution","t":8,"sn":"ResetSolution","rt":$n[0].Void},{"ov":true,"a":2,"n":"Solve","t":8,"pi":[{"n":"targetWorld","pt":$n[2].Vector2,"ps":0},{"n":"clawDirectionWorld","pt":$n[2].Vector2,"ps":1},{"n":"isPlanted","pt":$n[0].Boolean,"ps":2},{"n":"dt","pt":$n[0].Single,"ps":3}],"sn":"Solve","rt":$n[0].Void,"p":[$n[2].Vector2,$n[2].Vector2,$n[0].Boolean,$n[0].Single]},{"ov":true,"a":2,"n":"SolveRest","t":8,"pi":[{"n":"targetWorld","pt":$n[2].Vector2,"ps":0},{"n":"clawDirectionWorld","pt":$n[2].Vector2,"ps":1},{"n":"dt","pt":$n[0].Single,"ps":2}],"sn":"SolveRest","rt":$n[0].Void,"p":[$n[2].Vector2,$n[2].Vector2,$n[0].Single]},{"ov":true,"a":2,"n":"StrideRange","t":8,"pi":[{"n":"hipHeight","pt":$n[0].Single,"ps":0}],"sn":"StrideRange","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Sweep","t":8,"pi":[{"n":"hip","pt":$n[2].Vector2,"ps":0},{"n":"baseAngle","pt":$n[0].Single,"ps":1},{"n":"target","pt":$n[2].Vector2,"ps":2},{"n":"joints","pt":$n[0].Int32,"ps":3}],"sn":"Sweep","rt":$n[0].Void,"p":[$n[2].Vector2,$n[0].Single,$n[2].Vector2,$n[0].Int32]},{"a":1,"n":"Wind","t":8,"sn":"Wind","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"ov":true,"a":2,"n":"HasSegments","t":16,"rt":$n[0].Boolean,"g":{"ov":true,"a":2,"n":"get_HasSegments","t":8,"rt":$n[0].Boolean,"fg":"HasSegments","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"HasSegments"},{"ov":true,"a":2,"n":"HipWorld","t":16,"rt":$n[2].Vector2,"g":{"ov":true,"a":2,"n":"get_HipWorld","t":8,"rt":$n[2].Vector2,"fg":"HipWorld"},"fn":"HipWorld"},{"a":1,"n":"ChainReachShare","is":true,"t":4,"rt":$n[0].Single,"sn":"ChainReachShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ClawPasses","is":true,"t":4,"rt":$n[0].Int32,"sn":"ClawPasses","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"MaxHeightShare","is":true,"t":4,"rt":$n[0].Single,"sn":"MaxHeightShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MinHeightShare","is":true,"t":4,"rt":$n[0].Single,"sn":"MinHeightShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ProximalBias","is":true,"t":4,"rt":$n[0].Single,"sn":"ProximalBias","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ReachScale","is":true,"t":4,"rt":$n[0].Single,"sn":"ReachScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SolveTolerance","is":true,"t":4,"rt":$n[0].Single,"sn":"SolveTolerance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SolverSweeps","is":true,"t":4,"rt":$n[0].Int32,"sn":"SolverSweeps","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"StableGainStep","is":true,"t":4,"rt":$n[0].Single,"sn":"StableGainStep","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"WarmStart","is":true,"t":4,"rt":$n[0].Single,"sn":"WarmStart","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"WarmStartStep","is":true,"t":4,"rt":$n[0].Single,"sn":"WarmStartStep","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"WindLimit","is":true,"t":4,"rt":$n[0].Single,"sn":"WindLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_absolute","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_absolute"},{"a":1,"n":"_bias","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_bias"},{"a":1,"n":"_chain","t":4,"rt":$n[0].Single,"sn":"_chain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_command","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_command"},{"a":1,"n":"_commandRate","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_commandRate"},{"a":1,"n":"_hinges","t":4,"rt":System.Array.type(UnityEngine.HingeJoint2D),"sn":"_hinges"},{"a":1,"n":"_lengths","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_lengths"},{"a":1,"n":"_lower","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_lower"},{"a":1,"n":"_offsets","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_offsets"},{"a":1,"n":"_points","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_points"},{"a":1,"n":"_restRelative","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_restRelative"},{"a":1,"n":"_solution","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_solution"},{"a":1,"n":"_upper","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_upper"}]}; }, $n);
+    /*Sandbox.Monster.PrototypeHingeLeg end.*/
+
+    /*Sandbox.Monster.PrototypeLeg start.*/
+    $m("Sandbox.Monster.PrototypeLeg", function () { return {"att":1048705,"a":2,"at":[new UnityEngine.DisallowMultipleComponent()],"m":[{"a":3,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Build","t":8,"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0}],"sn":"Build","rt":$n[0].Void,"p":[$n[2].Transform]},{"ab":true,"a":3,"n":"BuildChain","t":8,"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0}],"sn":"BuildChain","rt":$n[0].Void,"p":[$n[2].Transform]},{"a":2,"n":"Contains","t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0}],"sn":"Contains","rt":$n[0].Boolean,"p":[$n[2].Rigidbody2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"ab":true,"a":2,"n":"Drive","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0},{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":1},{"n":"boost","pt":$n[0].Single,"ps":2},{"n":"speedBoost","pt":$n[0].Single,"ps":3},{"n":"pace","pt":$n[0].Single,"ps":4}],"sn":"Drive","rt":$n[0].Void,"p":[$n[0].Single,$n[14].PrototypeGaitSettings,$n[0].Single,$n[0].Single,$n[0].Single]},{"ab":true,"a":3,"n":"ReachLimit","t":8,"sn":"ReachLimit","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"ab":true,"a":2,"n":"Release","t":8,"sn":"Release","rt":$n[0].Void},{"ab":true,"a":2,"n":"ResetSolution","t":8,"sn":"ResetSolution","rt":$n[0].Void},{"ab":true,"a":2,"n":"Solve","t":8,"pi":[{"n":"targetWorld","pt":$n[2].Vector2,"ps":0},{"n":"clawDirectionWorld","pt":$n[2].Vector2,"ps":1},{"n":"isPlanted","pt":$n[0].Boolean,"ps":2},{"n":"dt","pt":$n[0].Single,"ps":3}],"sn":"Solve","rt":$n[0].Void,"p":[$n[2].Vector2,$n[2].Vector2,$n[0].Boolean,$n[0].Single]},{"v":true,"a":2,"n":"SolveRest","t":8,"pi":[{"n":"targetWorld","pt":$n[2].Vector2,"ps":0},{"n":"clawDirectionWorld","pt":$n[2].Vector2,"ps":1},{"n":"dt","pt":$n[0].Single,"ps":2}],"sn":"SolveRest","rt":$n[0].Void,"p":[$n[2].Vector2,$n[2].Vector2,$n[0].Single]},{"ab":true,"a":2,"n":"StrideRange","t":8,"pi":[{"n":"hipHeight","pt":$n[0].Single,"ps":0}],"sn":"StrideRange","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"BaseBody","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_BaseBody","t":8,"rt":$n[2].Rigidbody2D,"fg":"BaseBody"},"fn":"BaseBody"},{"a":3,"n":"BaseTransform","t":16,"rt":$n[2].Transform,"g":{"a":3,"n":"get_BaseTransform","t":8,"rt":$n[2].Transform,"fg":"BaseTransform"},"s":{"a":1,"n":"set_BaseTransform","t":8,"p":[$n[2].Transform],"rt":$n[0].Void,"fs":"BaseTransform"},"fn":"BaseTransform"},{"a":2,"n":"ClawWorld","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_ClawWorld","t":8,"rt":$n[2].Vector2,"fg":"ClawWorld"},"fn":"ClawWorld"},{"v":true,"a":2,"n":"GateReach","t":16,"rt":$n[0].Single,"g":{"v":true,"a":2,"n":"get_GateReach","t":8,"rt":$n[0].Single,"fg":"GateReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"GateReach"},{"ab":true,"a":2,"n":"HasSegments","t":16,"rt":$n[0].Boolean,"g":{"ab":true,"a":2,"n":"get_HasSegments","t":8,"rt":$n[0].Boolean,"fg":"HasSegments","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"HasSegments"},{"ab":true,"a":2,"n":"HipWorld","t":16,"rt":$n[2].Vector2,"g":{"ab":true,"a":2,"n":"get_HipWorld","t":8,"rt":$n[2].Vector2,"fg":"HipWorld"},"fn":"HipWorld"},{"a":2,"n":"IsIntact","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsIntact","t":8,"rt":$n[0].Boolean,"fg":"IsIntact","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsIntact"},{"a":2,"n":"LiftScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_LiftScale","t":8,"rt":$n[0].Single,"fg":"LiftScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"LiftScale"},{"a":2,"n":"MaxReach","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_MaxReach","t":8,"rt":$n[0].Single,"fg":"MaxReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":3,"n":"set_MaxReach","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"MaxReach"},"fn":"MaxReach"},{"a":2,"n":"PairIndex","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_PairIndex","t":8,"rt":$n[0].Int32,"fg":"PairIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"PairIndex"},{"a":2,"n":"PhaseOffset","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_PhaseOffset","t":8,"rt":$n[0].Single,"fg":"PhaseOffset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"PhaseOffset"},{"a":2,"n":"RestClawWorld","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_RestClawWorld","t":8,"rt":$n[2].Vector2,"fg":"RestClawWorld"},"fn":"RestClawWorld"},{"a":2,"n":"RestOffset","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_RestOffset","t":8,"rt":$n[2].Vector2,"fg":"RestOffset"},"fn":"RestOffset"},{"a":2,"n":"RestReach","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RestReach","t":8,"rt":$n[0].Single,"fg":"RestReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"s":{"a":3,"n":"set_RestReach","t":8,"p":[$n[0].Single],"rt":$n[0].Void,"fs":"RestReach"},"fn":"RestReach"},{"a":3,"n":"Rig","t":16,"rt":$n[2].Transform,"g":{"a":3,"n":"get_Rig","t":8,"rt":$n[2].Transform,"fg":"Rig"},"s":{"a":1,"n":"set_Rig","t":8,"p":[$n[2].Transform],"rt":$n[0].Void,"fs":"Rig"},"fn":"Rig"},{"a":2,"n":"Segments","t":16,"rt":System.Array.type(Sandbox.Monster.MonsterPart),"g":{"a":2,"n":"get_Segments","t":8,"rt":System.Array.type(Sandbox.Monster.MonsterPart),"fg":"Segments"},"fn":"Segments"},{"a":1,"n":"_restFootInBase","t":4,"rt":$n[2].Vector2,"sn":"_restFootInBase"},{"at":[new UnityEngine.TooltipAttribute("The claw's tip, in the last segment's local space."),new UnityEngine.SerializeFieldAttribute()],"a":3,"n":"footTip","t":4,"rt":$n[2].Vector2,"sn":"footTip"},{"at":[new UnityEngine.TooltipAttribute("Step height multiplier for this leg (reference: 1, the middle pair 1.1)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"liftScale","t":4,"rt":$n[0].Single,"sn":"liftScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("0 front, 1 middle, 2 back."),new UnityEngine.RangeAttribute(0.0, 2.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pairIndex","t":4,"rt":$n[0].Int32,"sn":"pairIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("Share of the gait cycle this leg's step is offset by: the two tripods are 0 and 0.5 (reference)."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"phaseOffset","t":4,"rt":$n[0].Single,"sn":"phaseOffset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("The leg's segments from the hip to the claw; the first is hinged to its body piece, each other one jointed to the one before."),new UnityEngine.SerializeFieldAttribute()],"a":3,"n":"segments","t":4,"rt":System.Array.type(Sandbox.Monster.MonsterPart),"sn":"segments"},{"a":1,"backing":true,"n":"<BaseTransform>k__BackingField","t":4,"rt":$n[2].Transform,"sn":"BaseTransform"},{"a":1,"backing":true,"n":"<HasSegments>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"HasSegments","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<HipWorld>k__BackingField","t":4,"rt":$n[2].Vector2,"sn":"HipWorld"},{"a":1,"backing":true,"n":"<MaxReach>k__BackingField","t":4,"rt":$n[0].Single,"sn":"MaxReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<RestReach>k__BackingField","t":4,"rt":$n[0].Single,"sn":"RestReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"backing":true,"n":"<Rig>k__BackingField","t":4,"rt":$n[2].Transform,"sn":"Rig"}]}; }, $n);
+    /*Sandbox.Monster.PrototypeLeg end.*/
+
+    /*Sandbox.Monster.PrototypeLegGhost start.*/
+    $m("Sandbox.Monster.PrototypeLegGhost", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[System.Array.type(Sandbox.Monster.PrototypeLeg),$n[0].Int32],"pi":[{"n":"legs","pt":System.Array.type(Sandbox.Monster.PrototypeLeg),"ps":0},{"n":"characterMask","pt":$n[0].Int32,"ps":1}],"sn":"ctor"},{"a":2,"n":"Ghost","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"Ghost","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":2,"n":"IsGhosted","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"IsGhosted","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsSunkIntoCharacter","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0},{"n":"depth","pt":$n[0].Single,"ps":1}],"sn":"IsSunkIntoCharacter","rt":$n[0].Boolean,"p":[$n[0].Int32,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"OverlapsCharacter","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"OverlapsCharacter","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"RestoreAll","t":8,"sn":"RestoreAll","rt":$n[0].Void},{"a":1,"n":"Unghost","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"Unghost","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":2,"n":"UpdateClearance","t":8,"pi":[{"n":"isKept","pt":$n[0].Array.type(System.Boolean),"ps":0}],"sn":"UpdateClearance","rt":$n[0].Void,"p":[$n[0].Array.type(System.Boolean)]},{"a":1,"n":"GhostLayerName","is":true,"t":4,"rt":$n[0].String,"sn":"GhostLayerName"},{"a":1,"n":"_ghostLayer","t":4,"rt":$n[0].Int32,"sn":"_ghostLayer","ro":true,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_isGhosted","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isGhosted","ro":true},{"a":1,"n":"_layers","t":4,"rt":$n[0].Array.type(System.Array.type(System.Int32)),"sn":"_layers","ro":true},{"a":1,"n":"_mask","t":4,"rt":$n[0].Int32,"sn":"_mask","ro":true,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_segments","t":4,"rt":System.Array.type(System.Array.type(Sandbox.Monster.MonsterPart)),"sn":"_segments","ro":true}]}; }, $n);
+    /*Sandbox.Monster.PrototypeLegGhost end.*/
+
+    /*Sandbox.Monster.PrototypeAttackPhase start.*/
+    $m("Sandbox.Monster.PrototypeAttackPhase", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Hold","is":true,"t":4,"rt":$n[14].PrototypeAttackPhase,"sn":"Hold","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}},{"a":2,"n":"Idle","is":true,"t":4,"rt":$n[14].PrototypeAttackPhase,"sn":"Idle","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}},{"a":2,"n":"Strike","is":true,"t":4,"rt":$n[14].PrototypeAttackPhase,"sn":"Strike","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}},{"a":2,"n":"Windup","is":true,"t":4,"rt":$n[14].PrototypeAttackPhase,"sn":"Windup","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeAttackPhase end.*/
+
+    /*Sandbox.Monster.PrototypeLegStrike start.*/
+    $m("Sandbox.Monster.PrototypeLegStrike", function () { return {"att":1048832,"a":4,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[2].Component,$n[2].Transform,System.Array.type(Sandbox.Monster.PrototypeLeg),$n[14].PrototypeStrikeSettings],"pi":[{"n":"owner","pt":$n[2].Component,"ps":0},{"n":"body","pt":$n[2].Transform,"ps":1},{"n":"frontLegs","pt":System.Array.type(Sandbox.Monster.PrototypeLeg),"ps":2},{"n":"settings","pt":$n[14].PrototypeStrikeSettings,"ps":3}],"sn":"ctor"},{"a":2,"n":"Begin","t":8,"sn":"Begin","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Boost","t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0}],"sn":"Boost","rt":$n[0].Single,"p":[$n[14].PrototypeLeg],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"CanBeHit","is":true,"t":8,"pi":[{"n":"part","pt":$n[15].RagdollPart,"ps":0}],"sn":"CanBeHit","rt":$n[0].Boolean,"p":[$n[15].RagdollPart],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Cancel","t":8,"sn":"Cancel","rt":$n[0].Void},{"a":2,"n":"ClawTarget","t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0},{"n":"clawDirection","out":true,"pt":$n[2].Vector2,"ps":1}],"sn":"ClawTarget","rt":$n[2].Vector2,"p":[$n[14].PrototypeLeg,$n[2].Vector2]},{"a":1,"n":"Finish","t":8,"sn":"Finish","rt":$n[0].Void},{"a":1,"n":"HoldEnd","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"HoldEnd","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"IsLegDamaging","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"IsLegDamaging","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsStrikingWith","t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0}],"sn":"IsStrikingWith","rt":$n[0].Boolean,"p":[$n[2].Rigidbody2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"Knock","t":8,"pi":[{"n":"ragdoll","pt":$n[15].Ragdoll,"ps":0},{"n":"victimBody","pt":$n[2].Rigidbody2D,"ps":1}],"sn":"Knock","rt":$n[0].Void,"p":[$n[15].Ragdoll,$n[2].Rigidbody2D]},{"a":2,"n":"PitchMotion","t":8,"pi":[{"n":"rate","out":true,"pt":$n[0].Single,"ps":0}],"sn":"PitchMotion","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Reset","t":8,"sn":"Reset","rt":$n[0].Void},{"a":1,"n":"ResolveHits","t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0}],"sn":"ResolveHits","rt":$n[0].Void,"p":[$n[14].PrototypeLeg]},{"a":1,"n":"SelectAttackers","t":8,"sn":"SelectAttackers","rt":$n[0].Void},{"a":1,"n":"SmoothSlope","is":true,"t":8,"pi":[{"n":"share","pt":$n[0].Single,"ps":0}],"sn":"SmoothSlope","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"StrikeEnd","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"StrikeEnd","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Takes","t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0}],"sn":"Takes","rt":$n[0].Boolean,"p":[$n[14].PrototypeLeg],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Tick","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0},{"n":"cooldownDt","pt":$n[0].Single,"ps":1}],"sn":"Tick","rt":$n[0].Void,"p":[$n[0].Single,$n[0].Single]},{"a":1,"n":"TryStrike","t":8,"pi":[{"n":"segment","pt":$n[2].Rigidbody2D,"ps":0},{"n":"contact","pt":$n[2].Collider2D,"ps":1}],"sn":"TryStrike","rt":$n[0].Void,"p":[$n[2].Rigidbody2D,$n[2].Collider2D]},{"a":1,"n":"WindupEnd","t":8,"pi":[{"n":"leg","pt":$n[0].Int32,"ps":0}],"sn":"WindupEnd","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Current","t":16,"rt":$n[14].PrototypeAttackPhase,"g":{"a":2,"n":"get_Current","t":8,"rt":$n[14].PrototypeAttackPhase,"fg":"Current","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}},"s":{"a":1,"n":"set_Current","t":8,"p":[$n[14].PrototypeAttackPhase],"rt":$n[0].Void,"fs":"Current"},"fn":"Current"},{"a":2,"n":"HitCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_HitCount","t":8,"rt":$n[0].Int32,"fg":"HitCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_HitCount","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"HitCount"},"fn":"HitCount"},{"a":2,"n":"IsActive","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsActive","t":8,"rt":$n[0].Boolean,"fg":"IsActive","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsActive"},{"a":2,"n":"IsDamaging","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDamaging","t":8,"rt":$n[0].Boolean,"fg":"IsDamaging","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsDamaging"},{"a":2,"n":"Legs","t":16,"rt":$n[6].IReadOnlyList$1(Sandbox.Monster.PrototypeLeg),"g":{"a":2,"n":"get_Legs","t":8,"rt":$n[6].IReadOnlyList$1(Sandbox.Monster.PrototypeLeg),"fg":"Legs"},"fn":"Legs"},{"a":2,"n":"Pitch","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Pitch","t":8,"rt":$n[0].Single,"fg":"Pitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Pitch"},{"a":2,"n":"VictimMask","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_VictimMask","t":8,"rt":$n[0].Int32,"fg":"VictimMask","box":function ($v) { return Bridge.box($v, System.Int32);}},"s":{"a":1,"n":"set_VictimMask","t":8,"p":[$n[0].Int32],"rt":$n[0].Void,"fs":"VictimMask"},"fn":"VictimMask"},{"a":1,"n":"StrikeMargin","is":true,"t":4,"rt":$n[0].Single,"sn":"StrikeMargin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_attackers","t":4,"rt":$n[6].List$1(Sandbox.Monster.PrototypeLeg),"sn":"_attackers","ro":true},{"a":1,"n":"_body","t":4,"rt":$n[2].Transform,"sn":"_body","ro":true},{"a":1,"n":"_cooldown","t":4,"rt":$n[0].Single,"sn":"_cooldown","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_front","t":4,"rt":System.Array.type(Sandbox.Monster.PrototypeLeg),"sn":"_front","ro":true},{"a":1,"n":"_owner","t":4,"rt":$n[2].Component,"sn":"_owner","ro":true},{"a":1,"n":"_settings","t":4,"rt":$n[14].PrototypeStrikeSettings,"sn":"_settings","ro":true},{"a":1,"n":"_struck","t":4,"rt":$n[6].HashSet$1(Sandbox.Ragdoll.Ragdoll),"sn":"_struck","ro":true},{"a":1,"n":"_time","t":4,"rt":$n[0].Single,"sn":"_time","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"s_contacts","is":true,"t":4,"rt":$n[6].List$1(UnityEngine.Collider2D),"sn":"s_contacts","ro":true},{"a":1,"backing":true,"n":"<Current>k__BackingField","t":4,"rt":$n[14].PrototypeAttackPhase,"sn":"Current","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}},{"a":1,"backing":true,"n":"<HitCount>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"HitCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"backing":true,"n":"<VictimMask>k__BackingField","t":4,"rt":$n[0].Int32,"sn":"VictimMask","box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeLegStrike end.*/
+
+    /*Sandbox.Monster.PrototypeProbe start.*/
+    $m("Sandbox.Monster.PrototypeProbe", function () { return {"att":1048960,"a":4,"s":true,"m":[{"a":1,"n":"LocalBox","is":true,"t":8,"pi":[{"n":"polygon","pt":$n[2].PolygonCollider2D,"ps":0}],"sn":"LocalBox","rt":$n[2].Rect,"p":[$n[2].PolygonCollider2D]},{"a":2,"n":"Overlap","is":true,"t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0},{"n":"mask","pt":$n[0].Int32,"ps":1},{"n":"margin","pt":$n[0].Single,"ps":2},{"n":"results","pt":$n[6].List$1(UnityEngine.Collider2D),"ps":3}],"sn":"Overlap","rt":$n[0].Void,"p":[$n[2].Rigidbody2D,$n[0].Int32,$n[0].Single,$n[6].List$1(UnityEngine.Collider2D)]},{"a":1,"n":"OverlapNonAlloc","is":true,"t":8,"pi":[{"n":"collider","pt":$n[2].Collider2D,"ps":0},{"n":"mask","pt":$n[0].Int32,"ps":1},{"n":"margin","pt":$n[0].Single,"ps":2},{"n":"buffer","pt":System.Array.type(UnityEngine.Collider2D),"ps":3}],"sn":"OverlapNonAlloc","rt":$n[0].Int32,"p":[$n[2].Collider2D,$n[0].Int32,$n[0].Single,System.Array.type(UnityEngine.Collider2D)],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"Overlaps","is":true,"t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0},{"n":"mask","pt":$n[0].Int32,"ps":1},{"n":"margin","pt":$n[0].Single,"ps":2}],"sn":"Overlaps","rt":$n[0].Boolean,"p":[$n[2].Rigidbody2D,$n[0].Int32,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"s_attached","is":true,"t":4,"rt":System.Array.type(UnityEngine.Collider2D),"sn":"s_attached","ro":true},{"a":1,"n":"s_overlaps","is":true,"t":4,"rt":System.Array.type(UnityEngine.Collider2D),"sn":"s_overlaps","ro":true},{"a":1,"n":"s_polygonBoxes","is":true,"t":4,"rt":$n[6].Dictionary$2(UnityEngine.PolygonCollider2D,UnityEngine.Rect),"sn":"s_polygonBoxes","ro":true}]}; }, $n);
+    /*Sandbox.Monster.PrototypeProbe end.*/
+
+    /*Sandbox.Monster.PrototypeRecovery start.*/
+    $m("Sandbox.Monster.PrototypeRecovery", function () { return {"att":1048832,"a":4,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Assist","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeRecoverySettings,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"inertia","pt":$n[0].Single,"ps":2},{"n":"tilt","pt":$n[0].Single,"ps":3},{"n":"alignError","pt":$n[0].Single,"ps":4},{"n":"dt","pt":$n[0].Single,"ps":5}],"sn":"Assist","rt":$n[0].Void,"p":[$n[14].PrototypeRecoverySettings,$n[2].Rigidbody2D,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":1,"n":"CenterOfMass","is":true,"t":8,"pi":[{"n":"bodies","pt":System.Array.type(UnityEngine.Rigidbody2D),"ps":0},{"n":"bodyCount","pt":$n[0].Int32,"ps":1},{"n":"core","pt":$n[2].Rigidbody2D,"ps":2}],"sn":"CenterOfMass","rt":$n[2].Vector2,"p":[System.Array.type(UnityEngine.Rigidbody2D),$n[0].Int32,$n[2].Rigidbody2D]},{"a":2,"n":"Forget","t":8,"sn":"Forget","rt":$n[0].Void},{"a":1,"n":"Radius","is":true,"t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0},{"n":"pivot","pt":$n[2].Vector2,"ps":1}],"sn":"Radius","rt":$n[0].Single,"p":[$n[2].Rigidbody2D,$n[2].Vector2],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Roll","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeRecoverySettings,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"bodies","pt":System.Array.type(UnityEngine.Rigidbody2D),"ps":2},{"n":"bodyCount","pt":$n[0].Int32,"ps":3},{"n":"tilt","pt":$n[0].Single,"ps":4},{"n":"isForced","pt":$n[0].Boolean,"ps":5}],"sn":"Roll","rt":$n[0].Void,"p":[$n[14].PrototypeRecoverySettings,$n[2].Rigidbody2D,System.Array.type(UnityEngine.Rigidbody2D),$n[0].Int32,$n[0].Single,$n[0].Boolean]},{"a":2,"n":"Tick","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeRecoverySettings,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"bodies","pt":System.Array.type(UnityEngine.Rigidbody2D),"ps":2},{"n":"bodyCount","pt":$n[0].Int32,"ps":3},{"n":"inertia","pt":$n[0].Single,"ps":4},{"n":"isSupported","pt":$n[0].Boolean,"ps":5},{"n":"isTouching","pt":$n[0].Boolean,"ps":6},{"n":"isDragged","pt":$n[0].Boolean,"ps":7},{"n":"alignError","pt":$n[0].Single,"ps":8},{"n":"dt","pt":$n[0].Single,"ps":9}],"sn":"Tick","rt":$n[0].Void,"p":[$n[14].PrototypeRecoverySettings,$n[2].Rigidbody2D,System.Array.type(UnityEngine.Rigidbody2D),$n[0].Int32,$n[0].Single,$n[0].Boolean,$n[0].Boolean,$n[0].Boolean,$n[0].Single,$n[0].Single]},{"a":2,"n":"IsLanding","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsLanding","t":8,"rt":$n[0].Boolean,"fg":"IsLanding","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsLanding"},{"a":2,"n":"IsOverturned","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsOverturned","t":8,"rt":$n[0].Boolean,"fg":"IsOverturned","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsOverturned","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsOverturned"},"fn":"IsOverturned"},{"a":2,"n":"IsRolling","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsRolling","t":8,"rt":$n[0].Boolean,"fg":"IsRolling","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsRolling"},{"a":1,"n":"InvertedDelayFactor","is":true,"t":4,"rt":$n[0].Single,"sn":"InvertedDelayFactor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LandedUp","is":true,"t":4,"rt":$n[0].Single,"sn":"LandedUp","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MinInvertedSeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"MinInvertedSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SteadySeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"SteadySeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SteadySpin","is":true,"t":4,"rt":$n[0].Single,"sn":"SteadySpin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SteadyTilt","is":true,"t":4,"rt":$n[0].Single,"sn":"SteadyTilt","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_cooldown","t":4,"rt":$n[0].Single,"sn":"_cooldown","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_invertedSeconds","t":4,"rt":$n[0].Single,"sn":"_invertedSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_isAssisting","t":4,"rt":$n[0].Boolean,"sn":"_isAssisting","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_isLanded","t":4,"rt":$n[0].Boolean,"sn":"_isLanded","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_restSeconds","t":4,"rt":$n[0].Single,"sn":"_restSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_steadySeconds","t":4,"rt":$n[0].Single,"sn":"_steadySeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"s_attached","is":true,"t":4,"rt":System.Array.type(UnityEngine.Collider2D),"sn":"s_attached","ro":true},{"a":1,"backing":true,"n":"<IsOverturned>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsOverturned","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeRecovery end.*/
+
+    /*Sandbox.Monster.PrototypeStance start.*/
+    $m("Sandbox.Monster.PrototypeStance", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DisallowMultipleComponent()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"AimAttack","t":8,"pi":[{"n":"point","pt":$n[2].Vector2,"ps":0}],"sn":"AimAttack","rt":$n[0].Void,"p":[$n[2].Vector2]},{"a":1,"n":"AnyGrabbed","t":8,"sn":"AnyGrabbed","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"AreFrontLegsIntact","t":8,"sn":"AreFrontLegsIntact","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"ArmRate","t":8,"pi":[{"n":"error","pt":$n[0].Single,"ps":0}],"sn":"ArmRate","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Attack","t":8,"sn":"Attack","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"BuildParts","t":8,"sn":"BuildParts","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"BuildPosture","t":8,"sn":"BuildPosture","rt":$n[0].Void},{"a":1,"n":"CanStrike","t":8,"sn":"CanStrike","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"CancelAttack","t":8,"sn":"CancelAttack","rt":$n[0].Void},{"a":1,"n":"CancelGravity","t":8,"pi":[{"n":"support","pt":$n[0].Single,"ps":0}],"sn":"CancelGravity","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"CarriedMass","is":true,"t":8,"pi":[{"n":"piece","pt":$n[2].Transform,"ps":0}],"sn":"CarriedMass","rt":$n[0].Single,"p":[$n[2].Transform],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"CarryBody","t":8,"pi":[{"n":"command","pt":$n[0].Single,"ps":0},{"n":"support","pt":$n[0].Single,"ps":1},{"n":"dt","pt":$n[0].Single,"ps":2}],"sn":"CarryBody","rt":$n[0].Void,"p":[$n[0].Single,$n[0].Single,$n[0].Single]},{"a":2,"n":"ClearAttackAim","t":8,"sn":"ClearAttackAim","rt":$n[0].Void},{"a":2,"n":"Collapse","t":8,"sn":"Collapse","rt":$n[0].Void},{"a":1,"n":"CommandAlong","t":8,"sn":"CommandAlong","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"DampHeldSwing","t":8,"pi":[{"n":"support","pt":$n[0].Single,"ps":0}],"sn":"DampHeldSwing","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"DrivePosture","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"DrivePosture","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"DriveTails","t":8,"sn":"DriveTails","rt":$n[0].Void},{"a":2,"n":"Face","t":8,"pi":[{"n":"sign","pt":$n[0].Single,"ps":0}],"sn":"Face","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"FixedUpdate","t":8,"sn":"FixedUpdate","rt":$n[0].Void},{"a":1,"n":"GoDormant","t":8,"sn":"GoDormant","rt":$n[0].Void},{"a":1,"n":"HasRig","t":8,"sn":"HasRig","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Initialize","t":8,"sn":"Initialize","rt":$n[0].Void},{"a":1,"n":"IsCarried","t":8,"pi":[{"n":"part","pt":$n[14].MonsterPart,"ps":0}],"sn":"IsCarried","rt":$n[0].Boolean,"p":[$n[14].MonsterPart],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsLegHeld","is":true,"t":8,"pi":[{"n":"leg","pt":$n[14].PrototypeLeg,"ps":0}],"sn":"IsLegHeld","rt":$n[0].Boolean,"p":[$n[14].PrototypeLeg],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsLegPart","t":8,"pi":[{"n":"part","pt":$n[14].MonsterPart,"ps":0}],"sn":"IsLegPart","rt":$n[0].Boolean,"p":[$n[14].MonsterPart],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsMovingWithRig","t":8,"pi":[{"n":"part","pt":$n[14].MonsterPart,"ps":0}],"sn":"IsMovingWithRig","rt":$n[0].Boolean,"p":[$n[14].MonsterPart],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"IsStrikingWith","t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0}],"sn":"IsStrikingWith","rt":$n[0].Boolean,"p":[$n[2].Rigidbody2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsTouchingGround","t":8,"sn":"IsTouchingGround","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Knockdown","t":8,"sn":"Knockdown","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"LimitCrossing","t":8,"pi":[{"n":"command","pt":$n[0].Single,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"LimitCrossing","rt":$n[0].Single,"p":[$n[0].Single,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MarkTakenLegs","t":8,"sn":"MarkTakenLegs","rt":$n[0].Void},{"a":1,"n":"MeasurePairs","t":8,"pi":[{"n":"normal","pt":$n[2].Vector2,"ps":0}],"sn":"MeasurePairs","rt":$n[0].Void,"p":[$n[2].Vector2]},{"a":1,"n":"Mirror","t":8,"sn":"Mirror","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":1,"n":"PushCharactersClear","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"PushCharactersClear","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"RefreshPresence","t":8,"sn":"RefreshPresence","rt":$n[0].Void},{"a":1,"n":"ReleaseLegs","t":8,"sn":"ReleaseLegs","rt":$n[0].Void},{"a":1,"n":"ReleaseMotors","t":8,"sn":"ReleaseMotors","rt":$n[0].Void},{"a":1,"n":"ReseatLimits","t":8,"sn":"ReseatLimits","rt":$n[0].Void},{"a":1,"n":"RigTurn","t":8,"pi":[{"n":"hinge","pt":$n[2].HingeJoint2D,"ps":0}],"sn":"RigTurn","rt":$n[0].Single,"p":[$n[2].HingeJoint2D],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ScaleCarriedVelocity","t":8,"pi":[{"n":"scale","pt":$n[0].Single,"ps":0}],"sn":"ScaleCarriedVelocity","rt":$n[0].Void,"p":[$n[0].Single]},{"a":2,"n":"SetWalk","t":8,"pi":[{"n":"isControlled","pt":$n[0].Boolean,"ps":0},{"n":"moveInput","pt":$n[0].Single,"ps":1}],"sn":"SetWalk","rt":$n[0].Void,"p":[$n[0].Boolean,$n[0].Single]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":2,"n":"Step","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"Step","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"StepLegs","t":8,"pi":[{"n":"command","pt":$n[0].Single,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"StepLegs","rt":$n[0].Void,"p":[$n[0].Single,$n[0].Single]},{"a":1,"n":"UpdateGhosts","t":8,"sn":"UpdateGhosts","rt":$n[0].Void},{"a":1,"n":"UpdateInput","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateInput","rt":$n[0].Void,"p":[$n[0].Single]},{"a":2,"n":"AttackHits","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_AttackHits","t":8,"rt":$n[0].Int32,"fg":"AttackHits","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"AttackHits"},{"a":2,"n":"AttackLegs","t":16,"rt":$n[6].IReadOnlyList$1(Sandbox.Monster.PrototypeLeg),"g":{"a":2,"n":"get_AttackLegs","t":8,"rt":$n[6].IReadOnlyList$1(Sandbox.Monster.PrototypeLeg),"fg":"AttackLegs"},"fn":"AttackLegs"},{"a":2,"n":"AttackPhase","t":16,"rt":$n[14].PrototypeAttackPhase,"g":{"a":2,"n":"get_AttackPhase","t":8,"rt":$n[14].PrototypeAttackPhase,"fg":"AttackPhase","box":function ($v) { return Bridge.box($v, Sandbox.Monster.PrototypeAttackPhase, System.Enum.toStringFn(Sandbox.Monster.PrototypeAttackPhase));}},"fn":"AttackPhase"},{"a":2,"n":"AttackRange","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_AttackRange","t":8,"rt":$n[0].Single,"fg":"AttackRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"AttackRange"},{"a":2,"n":"CanTurn","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_CanTurn","t":8,"rt":$n[0].Boolean,"fg":"CanTurn","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"CanTurn"},{"a":2,"n":"Core","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Core","t":8,"rt":$n[2].Rigidbody2D,"fg":"Core"},"fn":"Core"},{"a":2,"n":"FacingSign","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_FacingSign","t":8,"rt":$n[0].Single,"fg":"FacingSign","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"FacingSign"},{"a":2,"n":"Head","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Head","t":8,"rt":$n[2].Rigidbody2D,"fg":"Head"},"fn":"Head"},{"a":2,"n":"IntactLegCount","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_IntactLegCount","t":8,"rt":$n[0].Int32,"fg":"IntactLegCount","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"IntactLegCount"},{"a":2,"n":"IsActionLost","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsActionLost","t":8,"rt":$n[0].Boolean,"fg":"IsActionLost","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsActionLost"},{"a":2,"n":"IsAttacking","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsAttacking","t":8,"rt":$n[0].Boolean,"fg":"IsAttacking","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsAttacking"},{"a":2,"n":"IsCollapsed","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsCollapsed","t":8,"rt":$n[0].Boolean,"fg":"IsCollapsed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsCollapsed","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsCollapsed"},"fn":"IsCollapsed"},{"a":2,"n":"IsDormant","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDormant","t":8,"rt":$n[0].Boolean,"fg":"IsDormant","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsDormant"},{"a":2,"n":"IsDragged","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDragged","t":8,"rt":$n[0].Boolean,"fg":"IsDragged","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsDragged","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsDragged"},"fn":"IsDragged"},{"a":2,"n":"IsFallen","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsFallen","t":8,"rt":$n[0].Boolean,"fg":"IsFallen","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsFallen"},{"a":2,"n":"IsFlickedOnRelease","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsFlickedOnRelease","t":8,"rt":$n[0].Boolean,"fg":"IsFlickedOnRelease","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsFlickedOnRelease"},{"a":2,"n":"IsStriking","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsStriking","t":8,"rt":$n[0].Boolean,"fg":"IsStriking","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsStriking"},{"a":2,"n":"IsWalking","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsWalking","t":8,"rt":$n[0].Boolean,"fg":"IsWalking","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsWalking"},{"a":2,"n":"KeepsLimbsOnDeath","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_KeepsLimbsOnDeath","t":8,"rt":$n[0].Boolean,"fg":"KeepsLimbsOnDeath","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"KeepsLimbsOnDeath"},{"a":2,"n":"Legs","t":16,"rt":$n[6].IReadOnlyList$1(Sandbox.Monster.PrototypeLeg),"g":{"a":2,"n":"get_Legs","t":8,"rt":$n[6].IReadOnlyList$1(Sandbox.Monster.PrototypeLeg),"fg":"Legs"},"fn":"Legs"},{"a":2,"n":"PushedCharacters","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_PushedCharacters","t":8,"rt":$n[0].Int32,"fg":"PushedCharacters","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"PushedCharacters"},{"a":2,"n":"Support","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Support","t":8,"rt":$n[0].Single,"fg":"Support","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Support"},{"a":2,"n":"Torso","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Torso","t":8,"rt":$n[2].Rigidbody2D,"fg":"Torso"},"fn":"Torso"},{"a":1,"n":"AirborneFallSeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"AirborneFallSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ArmPostureStart","is":true,"t":4,"rt":$n[0].Int32,"sn":"ArmPostureStart","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"InputDeadzone","is":true,"t":4,"rt":$n[0].Single,"sn":"InputDeadzone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LandingGhostSeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"LandingGhostSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LegsToStand","is":true,"t":4,"rt":$n[0].Int32,"sn":"LegsToStand","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"SettledSupport","is":true,"t":4,"rt":$n[0].Single,"sn":"SettledSupport","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SunkDepth","is":true,"t":4,"rt":$n[0].Single,"sn":"SunkDepth","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SupportedShare","is":true,"t":4,"rt":$n[0].Single,"sn":"SupportedShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SwingBoostRamp","is":true,"t":4,"rt":$n[0].Single,"sn":"SwingBoostRamp","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"TurnUpright","is":true,"t":4,"rt":$n[0].Single,"sn":"TurnUpright","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_airborneSeconds","t":4,"rt":$n[0].Single,"sn":"_airborneSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_bodyPieces","t":4,"rt":System.Array.type(UnityEngine.Rigidbody2D),"sn":"_bodyPieces"},{"a":1,"n":"_carried","t":4,"rt":System.Array.type(UnityEngine.Rigidbody2D),"sn":"_carried"},{"a":1,"n":"_carriedCount","t":4,"rt":$n[0].Int32,"sn":"_carriedCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_carriedMass","t":4,"rt":$n[0].Single,"sn":"_carriedMass","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_frontLegs","t":4,"rt":System.Array.type(Sandbox.Monster.PrototypeLeg),"sn":"_frontLegs"},{"a":1,"n":"_gait","t":4,"rt":$n[14].PrototypeGait,"sn":"_gait"},{"a":1,"n":"_ghost","t":4,"rt":$n[14].PrototypeLegGhost,"sn":"_ghost"},{"a":1,"n":"_inertia","t":4,"rt":$n[0].Single,"sn":"_inertia","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_input","t":4,"rt":$n[0].Single,"sn":"_input","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_isDormant","t":4,"rt":$n[0].Boolean,"sn":"_isDormant","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_isGhostKept","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isGhostKept"},{"a":1,"n":"_isInitialized","t":4,"rt":$n[0].Boolean,"sn":"_isInitialized","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_isLanding","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isLanding"},{"a":1,"n":"_isPushSkipped","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isPushSkipped"},{"a":1,"n":"_isSpawnGhost","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isSpawnGhost"},{"a":1,"n":"_isWalkControlled","t":4,"rt":$n[0].Boolean,"sn":"_isWalkControlled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_jointGuard","t":4,"rt":$n[14].PrototypeJointGuard,"sn":"_jointGuard"},{"a":1,"n":"_landedSeconds","t":4,"rt":$n[0].Single,"sn":"_landedSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_limpLeft","t":4,"rt":$n[0].Single,"sn":"_limpLeft","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_moveInput","t":4,"rt":$n[0].Single,"sn":"_moveInput","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_pace","t":4,"rt":$n[0].Single,"sn":"_pace","ro":true,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_pairBodies","t":4,"rt":System.Array.type(UnityEngine.Rigidbody2D),"sn":"_pairBodies","ro":true},{"a":1,"n":"_pairHeights","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_pairHeights","ro":true},{"a":1,"n":"_pairPoints","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_pairPoints","ro":true},{"a":1,"n":"_pairStanding","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_pairStanding","ro":true},{"a":1,"n":"_parts","t":4,"rt":System.Array.type(Sandbox.Monster.MonsterPart),"sn":"_parts"},{"a":1,"n":"_postureHinges","t":4,"rt":System.Array.type(UnityEngine.HingeJoint2D),"sn":"_postureHinges"},{"a":1,"n":"_postureRest","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_postureRest"},{"a":1,"n":"_postureTorque","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_postureTorque"},{"a":1,"n":"_presentCount","t":4,"rt":$n[0].Int32,"sn":"_presentCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_push","t":4,"rt":$n[14].PrototypeCharacterPush,"sn":"_push"},{"a":1,"n":"_recovery","t":4,"rt":$n[14].PrototypeRecovery,"sn":"_recovery"},{"a":1,"n":"_reseatAfter","t":4,"rt":$n[0].Single,"sn":"_reseatAfter","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_reseatBefore","t":4,"rt":$n[6].List$1(System.Single),"sn":"_reseatBefore","ro":true},{"a":1,"n":"_reseatHinges","t":4,"rt":$n[6].List$1(UnityEngine.HingeJoint2D),"sn":"_reseatHinges","ro":true},{"a":1,"n":"_reseatLimits","t":4,"rt":$n[6].List$1(UnityEngine.JointAngleLimits2D),"sn":"_reseatLimits","ro":true},{"a":1,"n":"_reseatRigTurn","t":4,"rt":$n[6].List$1(System.Single),"sn":"_reseatRigTurn","ro":true},{"a":1,"n":"_rigBodies","t":4,"rt":System.Array.type(UnityEngine.Rigidbody2D),"sn":"_rigBodies"},{"a":1,"n":"_rigBodyCount","t":4,"rt":$n[0].Int32,"sn":"_rigBodyCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_sensor","t":4,"rt":$n[14].PrototypeGroundSensor,"sn":"_sensor"},{"a":1,"n":"_speedCeiling","t":4,"rt":$n[0].Single,"sn":"_speedCeiling","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_strike","t":4,"rt":$n[14].PrototypeLegStrike,"sn":"_strike"},{"a":1,"n":"_suspension","t":4,"rt":$n[14].PrototypeSuspension,"sn":"_suspension"},{"a":1,"n":"_tailSliders","t":4,"rt":System.Array.type(UnityEngine.SliderJoint2D),"sn":"_tailSliders"},{"a":1,"n":"_taken","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_taken"},{"a":1,"n":"_traction","t":4,"rt":$n[14].PrototypeTraction,"sn":"_traction"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"bodySettings","t":4,"rt":$n[14].PrototypeBodySettings,"sn":"bodySettings"},{"at":[new UnityEngine.TooltipAttribute("The front body piece: the core the brain measures from and the body forces push."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"core","t":4,"rt":$n[2].Rigidbody2D,"sn":"core"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"gaitSettings","t":4,"rt":$n[14].PrototypeGaitSettings,"sn":"gaitSettings"},{"at":[new UnityEngine.TooltipAttribute("What the probes and the feet stand on. The builder excludes the characters' and the monsters' own layers."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"groundMask","t":4,"rt":$n[2].LayerMask,"sn":"groundMask"},{"at":[new UnityEngine.TooltipAttribute("The head, hinged to the rider's body; its loss ends the monster."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"head","t":4,"rt":$n[14].MonsterPart,"sn":"head"},{"at":[new UnityEngine.TooltipAttribute("The six legs: front, middle and back pairs."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"legs","t":4,"rt":System.Array.type(Sandbox.Monster.PrototypeLeg),"sn":"legs"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"recoverySettings","t":4,"rt":$n[14].PrototypeRecoverySettings,"sn":"recoverySettings"},{"at":[new UnityEngine.TooltipAttribute("The rider's arms, hinged to its body and held in their hanging pose by the posture servo (reference)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"riderArms","t":4,"rt":System.Array.type(Sandbox.Monster.MonsterPart),"sn":"riderArms"},{"at":[new UnityEngine.TooltipAttribute("The rider's body: the second body piece, seated on the core and held upright by a posture motor."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"riderBody","t":4,"rt":$n[14].MonsterPart,"sn":"riderBody"},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"strikeSettings","t":4,"rt":$n[14].PrototypeStrikeSettings,"sn":"strikeSettings"},{"a":1,"backing":true,"n":"<IsCollapsed>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsCollapsed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<IsDragged>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsDragged","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeStance end.*/
+
+    /*Sandbox.Monster.PrototypeStrikeSettings start.*/
+    $m("Sandbox.Monster.PrototypeStrikeSettings", function () { return {"att":1057025,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"AttackRange","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_AttackRange","t":8,"rt":$n[0].Single,"fg":"AttackRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"AttackRange"},{"a":2,"n":"BothLegsChance","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_BothLegsChance","t":8,"rt":$n[0].Single,"fg":"BothLegsChance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"BothLegsChance"},{"a":2,"n":"CooldownSeconds","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_CooldownSeconds","t":8,"rt":$n[0].Single,"fg":"CooldownSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"CooldownSeconds"},{"a":2,"n":"Damage","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Damage","t":8,"rt":$n[0].Single,"fg":"Damage","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Damage"},{"a":2,"n":"HitImpulse","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_HitImpulse","t":8,"rt":$n[0].Single,"fg":"HitImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"HitImpulse"},{"a":2,"n":"HoldSeconds","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_HoldSeconds","t":8,"rt":$n[0].Single,"fg":"HoldSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"HoldSeconds"},{"a":2,"n":"KnockImpulse","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_KnockImpulse","t":8,"rt":$n[0].Single,"fg":"KnockImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"KnockImpulse"},{"a":2,"n":"LegStagger","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_LegStagger","t":8,"rt":$n[0].Single,"fg":"LegStagger","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"LegStagger"},{"a":2,"n":"RearPitch","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_RearPitch","t":8,"rt":$n[0].Single,"fg":"RearPitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"RearPitch"},{"a":2,"n":"StrikeReach","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_StrikeReach","t":8,"rt":$n[2].Vector2,"fg":"StrikeReach"},"fn":"StrikeReach"},{"a":2,"n":"StrikeScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_StrikeScale","t":8,"rt":$n[0].Single,"fg":"StrikeScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"StrikeScale"},{"a":2,"n":"StrikeSeconds","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_StrikeSeconds","t":8,"rt":$n[0].Single,"fg":"StrikeSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"StrikeSeconds"},{"a":2,"n":"VictimMask","t":16,"rt":$n[2].LayerMask,"g":{"a":2,"n":"get_VictimMask","t":8,"rt":$n[2].LayerMask,"fg":"VictimMask"},"fn":"VictimMask"},{"a":2,"n":"WindupReach","t":16,"rt":$n[2].Vector2,"g":{"a":2,"n":"get_WindupReach","t":8,"rt":$n[2].Vector2,"fg":"WindupReach"},"fn":"WindupReach"},{"a":2,"n":"WindupScale","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_WindupScale","t":8,"rt":$n[0].Single,"fg":"WindupScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"WindupScale"},{"a":2,"n":"WindupSeconds","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_WindupSeconds","t":8,"rt":$n[0].Single,"fg":"WindupSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"WindupSeconds"},{"at":[new UnityEngine.TooltipAttribute("Horizontal gap to the target's head at which the monster starts winding up, units. GDD: Attack Range 3."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"attackRange","t":4,"rt":$n[0].Single,"sn":"attackRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Chance an attack strikes with both front legs; otherwise one picked at random strikes (reference prefab 0.2)."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"bothLegsChance","t":4,"rt":$n[0].Single,"sn":"bothLegsChance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds from the end of a strike until the next windup may start: Config -> Monster Attack Cooldown 0.8 (GD 2026-11-27; the reference's 0.4 before)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"cooldownSeconds","t":4,"rt":$n[0].Single,"sn":"cooldownSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Weapon-channel damage dealt to the struck part, once per character per strike. GDD: 2."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"damage","t":4,"rt":$n[0].Single,"sn":"damage","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Impulse pushed into a struck part along the claw's motion, in reference units (scaled by ReferenceScale.Impulse)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hitImpulse","t":4,"rt":$n[0].Single,"sn":"hitImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds the leg stays down after the strike, still damaging (reference 0.08)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"holdSeconds","t":4,"rt":$n[0].Single,"sn":"holdSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Impulse given to a struck character's torso (human or zombie) straight away from the core, in reference units (scaled by ReferenceScale.Impulse): the claw comes down, so its own push barely moves the character off (GD 2026-11-26: zombies, then every character, at 6). 6 pushes a standing zombie 0.97 u off in 0.5 s, against 0.07 u with none."),new UnityEngine.Serialization.FormerlySerializedAsAttribute("zombieKnockImpulse"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"knockImpulse","t":4,"rt":$n[0].Single,"sn":"knockImpulse","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds the second leg of a two-legged attack starts its strike after the first (reference 0.04)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"legStagger","t":4,"rt":$n[0].Single,"sn":"legStagger","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Nose-up pitch the body takes at the top of the windup, degrees (reference prefab RearPitch 3)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rearPitch","t":4,"rt":$n[0].Single,"sn":"rearPitch","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Struck claw, from the hip in the body's frame and rest-reach units: forward, up (reference 1.05, -1.35; the leg's reach clamps it)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"strikeReach","t":4,"rt":$n[2].Vector2,"sn":"strikeReach"},{"at":[new UnityEngine.TooltipAttribute("Leg servo gain and acceleration multiplier while the leg comes down; the speed ceiling stays (reference prefab 4, its speed and torque scales)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"strikeScale","t":4,"rt":$n[0].Single,"sn":"strikeScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds the leg takes to come down (reference 0.12). It damages from here to the end of the hold."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"strikeSeconds","t":4,"rt":$n[0].Single,"sn":"strikeSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Layers the strike damages: the humans' and the zombies' parts. Empty uses RagdollPart and EnemyPart."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"victimMask","t":4,"rt":$n[2].LayerMask,"sn":"victimMask"},{"at":[new UnityEngine.TooltipAttribute("Raised claw, from the hip in the body's frame and rest-reach units: forward, up (reference 0.4, 0.65)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"windupReach","t":4,"rt":$n[2].Vector2,"sn":"windupReach"},{"at":[new UnityEngine.TooltipAttribute("Leg servo gain and acceleration multiplier during the windup and the hold; the speed ceiling stays (reference prefab 3, its speed and torque scales)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"windupScale","t":4,"rt":$n[0].Single,"sn":"windupScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Seconds the front leg rises before it comes down. Reference 0.2 (GD 2026-11-26: strike as fast as the reference; GDD 0.8)."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"windupSeconds","t":4,"rt":$n[0].Single,"sn":"windupSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeStrikeSettings end.*/
+
+    /*Sandbox.Monster.PrototypeSuspension start.*/
+    $m("Sandbox.Monster.PrototypeSuspension", function () { return {"att":1048832,"a":4,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Align","is":true,"t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"normal","pt":$n[2].Vector2,"ps":2},{"n":"pitch","pt":$n[0].Single,"ps":3},{"n":"pitchRate","pt":$n[0].Single,"ps":4},{"n":"inertia","pt":$n[0].Single,"ps":5},{"n":"support","pt":$n[0].Single,"ps":6}],"sn":"Align","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[2].Rigidbody2D,$n[2].Vector2,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":2,"n":"AlignError","is":true,"t":8,"pi":[{"n":"core","pt":$n[2].Rigidbody2D,"ps":0},{"n":"normal","pt":$n[2].Vector2,"ps":1},{"n":"pitch","pt":$n[0].Single,"ps":2}],"sn":"AlignError","rt":$n[0].Single,"p":[$n[2].Rigidbody2D,$n[2].Vector2,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"Hold","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"normal","pt":$n[2].Vector2,"ps":1},{"n":"support","pt":$n[0].Single,"ps":2},{"n":"mass","pt":$n[0].Single,"ps":3},{"n":"points","pt":System.Array.type(UnityEngine.Vector2),"ps":4},{"n":"heights","pt":$n[0].Array.type(System.Single),"ps":5},{"n":"standing","pt":$n[0].Array.type(System.Single),"ps":6},{"n":"bodies","pt":System.Array.type(UnityEngine.Rigidbody2D),"ps":7},{"n":"core","pt":$n[2].Rigidbody2D,"ps":8},{"n":"clearance","pt":$n[0].Single,"ps":9},{"n":"dt","pt":$n[0].Single,"ps":10}],"sn":"Hold","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[0].Single,$n[0].Single,System.Array.type(UnityEngine.Vector2),$n[0].Array.type(System.Single),$n[0].Array.type(System.Single),System.Array.type(UnityEngine.Rigidbody2D),$n[2].Rigidbody2D,$n[0].Single,$n[0].Single]},{"a":1,"n":"HoldOnProbes","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"normal","pt":$n[2].Vector2,"ps":1},{"n":"support","pt":$n[0].Single,"ps":2},{"n":"mass","pt":$n[0].Single,"ps":3},{"n":"core","pt":$n[2].Rigidbody2D,"ps":4},{"n":"error","pt":$n[0].Single,"ps":5},{"n":"dt","pt":$n[0].Single,"ps":6}],"sn":"HoldOnProbes","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[2].Vector2,$n[0].Single,$n[0].Single,$n[2].Rigidbody2D,$n[0].Single,$n[0].Single]},{"a":1,"n":"Integrate","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"error","pt":$n[0].Single,"ps":1},{"n":"dt","pt":$n[0].Single,"ps":2}],"sn":"Integrate","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[0].Single,$n[0].Single]},{"a":2,"n":"Reset","t":8,"sn":"Reset","rt":$n[0].Void},{"a":2,"n":"PairCount","is":true,"t":4,"rt":$n[0].Int32,"sn":"PairCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_bodies","t":4,"rt":System.Array.type(UnityEngine.Rigidbody2D),"sn":"_bodies","ro":true},{"a":1,"n":"_heights","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_heights","ro":true},{"a":1,"n":"_integral","t":4,"rt":$n[0].Single,"sn":"_integral","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_points","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_points","ro":true},{"a":1,"n":"_weights","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_weights","ro":true}]}; }, $n);
+    /*Sandbox.Monster.PrototypeSuspension end.*/
+
+    /*Sandbox.Monster.PrototypeTelescopeLeg start.*/
+    $m("Sandbox.Monster.PrototypeTelescopeLeg", function () { return {"att":1048833,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"ov":true,"a":3,"n":"BuildChain","t":8,"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0}],"sn":"BuildChain","rt":$n[0].Void,"p":[$n[2].Transform]},{"ov":true,"a":2,"n":"Drive","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0},{"n":"settings","pt":$n[14].PrototypeGaitSettings,"ps":1},{"n":"boost","pt":$n[0].Single,"ps":2},{"n":"speedBoost","pt":$n[0].Single,"ps":3},{"n":"pace","pt":$n[0].Single,"ps":4}],"sn":"Drive","rt":$n[0].Void,"p":[$n[0].Single,$n[14].PrototypeGaitSettings,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":1,"n":"DriveJoints","t":8,"pi":[{"n":"hipRate","pt":$n[0].Single,"ps":0},{"n":"motion","pt":$n[0].Single,"ps":1},{"n":"pace","pt":$n[0].Single,"ps":2},{"n":"dt","pt":$n[0].Single,"ps":3}],"sn":"DriveJoints","rt":$n[0].Void,"p":[$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":1,"n":"Extension","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"Extension","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"LateralAt","t":8,"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0},{"n":"degrees","pt":$n[0].Single,"ps":1},{"n":"claw","pt":$n[2].Vector2,"ps":2}],"sn":"LateralAt","rt":$n[0].Single,"p":[$n[2].Transform,$n[0].Single,$n[2].Vector2],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"MeasureRockers","t":8,"pi":[{"n":"rig","pt":$n[2].Transform,"ps":0},{"n":"claw","pt":$n[2].Vector2,"ps":1}],"sn":"MeasureRockers","rt":$n[0].Void,"p":[$n[2].Transform,$n[2].Vector2]},{"a":1,"n":"PlaceTargets","t":8,"pi":[{"n":"offset","pt":$n[2].Vector2,"ps":0},{"n":"bodyAngle","pt":$n[0].Single,"ps":1}],"sn":"PlaceTargets","rt":$n[0].Void,"p":[$n[2].Vector2,$n[0].Single]},{"ov":true,"a":3,"n":"ReachLimit","t":8,"sn":"ReachLimit","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ReadSlider","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0},{"n":"slider","pt":$n[2].SliderJoint2D,"ps":1},{"n":"claw","pt":$n[2].Vector2,"ps":2}],"sn":"ReadSlider","rt":$n[0].Void,"p":[$n[0].Int32,$n[2].SliderJoint2D,$n[2].Vector2]},{"ov":true,"a":2,"n":"Release","t":8,"sn":"Release","rt":$n[0].Void},{"ov":true,"a":2,"n":"ResetSolution","t":8,"sn":"ResetSolution","rt":$n[0].Void},{"a":1,"n":"ShareSlides","t":8,"pi":[{"n":"extension","pt":$n[0].Single,"ps":0}],"sn":"ShareSlides","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"Shift","t":8,"pi":[{"n":"fromHip","pt":$n[2].Vector2,"ps":0},{"n":"right","pt":$n[2].Vector2,"ps":1},{"n":"up","pt":$n[2].Vector2,"ps":2},{"n":"motion","pt":$n[0].Single,"ps":3},{"n":"dt","pt":$n[0].Single,"ps":4}],"sn":"Shift","rt":$n[0].Single,"p":[$n[2].Vector2,$n[2].Vector2,$n[2].Vector2,$n[0].Single,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"ov":true,"a":2,"n":"Solve","t":8,"pi":[{"n":"targetWorld","pt":$n[2].Vector2,"ps":0},{"n":"clawDirectionWorld","pt":$n[2].Vector2,"ps":1},{"n":"isPlanted","pt":$n[0].Boolean,"ps":2},{"n":"dt","pt":$n[0].Single,"ps":3}],"sn":"Solve","rt":$n[0].Void,"p":[$n[2].Vector2,$n[2].Vector2,$n[0].Boolean,$n[0].Single]},{"ov":true,"a":2,"n":"StrideRange","t":8,"pi":[{"n":"hipHeight","pt":$n[0].Single,"ps":0}],"sn":"StrideRange","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"ov":true,"a":2,"n":"GateReach","t":16,"rt":$n[0].Single,"g":{"ov":true,"a":2,"n":"get_GateReach","t":8,"rt":$n[0].Single,"fg":"GateReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"GateReach"},{"ov":true,"a":2,"n":"HasSegments","t":16,"rt":$n[0].Boolean,"g":{"ov":true,"a":2,"n":"get_HasSegments","t":8,"rt":$n[0].Boolean,"fg":"HasSegments","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"HasSegments"},{"ov":true,"a":2,"n":"HipWorld","t":16,"rt":$n[2].Vector2,"g":{"ov":true,"a":2,"n":"get_HipWorld","t":8,"rt":$n[2].Vector2,"fg":"HipWorld"},"fn":"HipWorld"},{"a":1,"n":"MinReachFloor","is":true,"t":4,"rt":$n[0].Single,"sn":"MinReachFloor","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"StableGainStep","is":true,"t":4,"rt":$n[0].Single,"sn":"StableGainStep","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"UnlimitedRockerAngle","is":true,"t":4,"rt":$n[0].Single,"sn":"UnlimitedRockerAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_command","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_command"},{"a":1,"n":"_commandRate","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_commandRate"},{"a":1,"n":"_firstRocker","t":4,"rt":$n[0].Int32,"sn":"_firstRocker","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_footShift","t":4,"rt":$n[0].Single,"sn":"_footShift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_hasTarget","t":4,"rt":$n[0].Boolean,"sn":"_hasTarget","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_hinges","t":4,"rt":System.Array.type(UnityEngine.HingeJoint2D),"sn":"_hinges"},{"a":1,"n":"_hipGoal","t":4,"rt":$n[0].Single,"sn":"_hipGoal","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_hipShift","t":4,"rt":$n[0].Single,"sn":"_hipShift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_isSlider","t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"_isSlider"},{"a":1,"n":"_lateralRange","t":4,"rt":$n[0].Single,"sn":"_lateralRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_lower","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_lower"},{"a":1,"n":"_maxExtend","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_maxExtend"},{"a":1,"n":"_maxRetract","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_maxRetract"},{"a":1,"n":"_minReach","t":4,"rt":$n[0].Single,"sn":"_minReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_pivot","t":4,"rt":$n[2].HingeJoint2D,"sn":"_pivot"},{"a":1,"n":"_restAnchor","t":4,"rt":$n[2].Vector2,"sn":"_restAnchor"},{"a":1,"n":"_restExtension","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_restExtension"},{"a":1,"n":"_restHeading","t":4,"rt":$n[0].Single,"sn":"_restHeading","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_restRelative","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_restRelative"},{"a":1,"n":"_rockerReach","t":4,"rt":$n[0].Single,"sn":"_rockerReach","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_secondRocker","t":4,"rt":$n[0].Int32,"sn":"_secondRocker","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_slideAxis","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"_slideAxis"},{"a":1,"n":"_slideCount","t":4,"rt":$n[0].Int32,"sn":"_slideCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_sliders","t":4,"rt":System.Array.type(UnityEngine.SliderJoint2D),"sn":"_sliders"},{"a":1,"n":"_target","t":4,"rt":$n[2].Vector2,"sn":"_target"},{"a":1,"n":"_targets","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_targets"},{"a":1,"n":"_upper","t":4,"rt":$n[0].Array.type(System.Single),"sn":"_upper"},{"at":[new UnityEngine.TooltipAttribute("How far the claw may be moved sideways by the rockers either way, units; capped by what the rockers reach at their limits."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"footShiftRange","t":4,"rt":$n[0].Single,"sn":"footShiftRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Share of what the lean leaves that the rockers take; the hip shift takes the rest."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"footShiftShare","t":4,"rt":$n[0].Single,"sn":"footShiftShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Foot shift speed, units/s."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"footShiftSpeed","t":4,"rt":$n[0].Single,"sn":"footShiftSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How fast the hip's share follows the target, 1/s: the share comes from the body's live pose, so unfiltered its shake would feed back into the leg. 0 turns the filter off."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hipShiftFollow","t":4,"rt":$n[0].Single,"sn":"hipShiftFollow","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How far the hip may slide along the body either way, units."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hipShiftRange","t":4,"rt":$n[0].Single,"sn":"hipShiftRange","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Hip shift speed, units/s."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"hipShiftSpeed","t":4,"rt":$n[0].Single,"sn":"hipShiftSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxPivotSpeed","t":4,"rt":$n[0].Single,"sn":"maxPivotSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxRockerSpeed","t":4,"rt":$n[0].Single,"sn":"maxRockerSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"maxSlideSpeed","t":4,"rt":$n[0].Single,"sn":"maxSlideSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Drive (reference values)"),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"pivotGain","t":4,"rt":$n[0].Single,"sn":"pivotGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("How far the second rocker turns back per degree of the first, so the claw stays upright."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rockerCounterShare","t":4,"rt":$n[0].Single,"sn":"rockerCounterShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"rockerGain","t":4,"rt":$n[0].Single,"sn":"rockerGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"slideDeadzone","t":4,"rt":$n[0].Single,"sn":"slideDeadzone","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"slideGain","t":4,"rt":$n[0].Single,"sn":"slideGain","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Step decomposition (reference values)"),new UnityEngine.TooltipAttribute("Largest lean of the whole column at the pivot, degrees."),new UnityEngine.RangeAttribute(0.0, 45.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tiltLimit","t":4,"rt":$n[0].Single,"sn":"tiltLimit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Share of the sideways reach taken by the lean."),new UnityEngine.RangeAttribute(0.0, 1.0),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"tiltShare","t":4,"rt":$n[0].Single,"sn":"tiltShare","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeTelescopeLeg end.*/
+
+    /*Sandbox.Monster.PrototypeTraction start.*/
+    $m("Sandbox.Monster.PrototypeTraction", function () { return {"att":1048832,"a":4,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Drive","t":8,"pi":[{"n":"settings","pt":$n[14].PrototypeBodySettings,"ps":0},{"n":"core","pt":$n[2].Rigidbody2D,"ps":1},{"n":"tangent","pt":$n[2].Vector2,"ps":2},{"n":"command","pt":$n[0].Single,"ps":3},{"n":"mass","pt":$n[0].Single,"ps":4},{"n":"support","pt":$n[0].Single,"ps":5}],"sn":"Drive","rt":$n[0].Void,"p":[$n[14].PrototypeBodySettings,$n[2].Rigidbody2D,$n[2].Vector2,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":2,"n":"Forget","t":8,"sn":"Forget","rt":$n[0].Void},{"a":1,"n":"MinYieldSpeed","is":true,"t":4,"rt":$n[0].Single,"sn":"MinYieldSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_anchor","t":4,"rt":$n[2].Vector2,"sn":"_anchor"},{"a":1,"n":"_hasAnchor","t":4,"rt":$n[0].Boolean,"sn":"_hasAnchor","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    /*Sandbox.Monster.PrototypeTraction end.*/
+
+    /*Sandbox.Monster.VerityBody start.*/
+    $m("Sandbox.Monster.VerityBody", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DisallowMultipleComponent()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Collapse","t":8,"sn":"Collapse","rt":$n[0].Void},{"a":2,"n":"IsStrikingWith","t":8,"pi":[{"n":"body","pt":$n[2].Rigidbody2D,"ps":0}],"sn":"IsStrikingWith","rt":$n[0].Boolean,"p":[$n[2].Rigidbody2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Core","t":16,"rt":$n[2].Rigidbody2D,"g":{"a":2,"n":"get_Core","t":8,"rt":$n[2].Rigidbody2D,"fg":"Core"},"fn":"Core"},{"a":2,"n":"IsCollapsed","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsCollapsed","t":8,"rt":$n[0].Boolean,"fg":"IsCollapsed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"s":{"a":1,"n":"set_IsCollapsed","t":8,"p":[$n[0].Boolean],"rt":$n[0].Void,"fs":"IsCollapsed"},"fn":"IsCollapsed"},{"a":2,"n":"IsDragged","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDragged","t":8,"rt":$n[0].Boolean,"fg":"IsDragged","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsDragged"},{"a":2,"n":"KeepsLimbsOnDeath","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_KeepsLimbsOnDeath","t":8,"rt":$n[0].Boolean,"fg":"KeepsLimbsOnDeath","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"KeepsLimbsOnDeath"},{"at":[new UnityEngine.TooltipAttribute("The sphere: its body, its HP piece and what a drag holds."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"sphere","t":4,"rt":$n[14].MonsterPart,"sn":"sphere"},{"a":1,"backing":true,"n":"<IsCollapsed>k__BackingField","t":4,"rt":$n[0].Boolean,"sn":"IsCollapsed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}}]}; }, $n);
+    /*Sandbox.Monster.VerityBody end.*/
+
+    /*Sandbox.Monster.VerityFace start.*/
+    $m("Sandbox.Monster.VerityFace", function () { return {"att":1048833,"a":2,"at":[new UnityEngine.DisallowMultipleComponent(),new UnityEngine.RequireComponent.ctor(Sandbox.Monster.MonsterHealth)],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"BandOf","is":true,"t":8,"pi":[{"n":"healthShare","pt":$n[0].Single,"ps":0},{"n":"thresholdPercents","pt":$n[0].Array.type(System.Single),"ps":1}],"sn":"BandOf","rt":$n[0].Int32,"p":[$n[0].Single,$n[0].Array.type(System.Single)],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"Initialize","t":8,"sn":"Initialize","rt":$n[0].Void},{"a":1,"n":"OnDamaged","t":8,"sn":"OnDamaged","rt":$n[0].Void},{"a":1,"n":"OnDisable","t":8,"sn":"OnDisable","rt":$n[0].Void},{"a":1,"n":"OnEnable","t":8,"sn":"OnEnable","rt":$n[0].Void},{"a":1,"n":"Show","t":8,"pi":[{"n":"band","pt":$n[0].Int32,"ps":0}],"sn":"Show","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Subscribe","t":8,"sn":"Subscribe","rt":$n[0].Void},{"a":2,"n":"Band","t":16,"rt":$n[0].Int32,"g":{"a":2,"n":"get_Band","t":8,"rt":$n[0].Int32,"fg":"Band","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"Band"},{"a":1,"n":"_band","t":4,"rt":$n[0].Int32,"sn":"_band","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_health","t":4,"rt":$n[14].MonsterHealth,"sn":"_health"},{"a":1,"n":"_isSubscribed","t":4,"rt":$n[0].Boolean,"sn":"_isSubscribed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_piece","t":4,"rt":$n[14].MonsterPartHealth,"sn":"_piece"},{"at":[new UnityEngine.TooltipAttribute("The face drawn on the sphere. Its sprite is swapped; its place on the sphere is the prefab's."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"face","t":4,"rt":$n[2].SpriteRenderer,"sn":"face"},{"at":[new UnityEngine.TooltipAttribute("One face per HP band, from full health down. GD 2026-11-20: 03 excited, 02 tired, 04 uncanny, 05 anxious."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"faces","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"faces"},{"at":[new UnityEngine.TooltipAttribute("HP shares (%) at or below which the next face shows, highest first. GDD Config -> Monster: 75, 50, 25."),new UnityEngine.SerializeFieldAttribute()],"a":1,"n":"thresholdPercents","t":4,"rt":$n[0].Array.type(System.Single),"sn":"thresholdPercents"}]}; }, $n);
+    /*Sandbox.Monster.VerityFace end.*/
 
     /*Sandbox.Interaction.BodyPicker start.*/
     $m("Sandbox.Interaction.BodyPicker", function () { return {"att":1048961,"a":2,"s":true,"m":[{"a":2,"n":"DrawOrderOf","is":true,"t":8,"pi":[{"n":"target","pt":$n[2].Component,"ps":0}],"sn":"DrawOrderOf","rt":$n[0].Int64,"p":[$n[2].Component]},{"a":1,"n":"FamilyOf","is":true,"t":8,"pi":[{"n":"col","pt":$n[2].Collider2D,"ps":0}],"sn":"FamilyOf","rt":$n[0].Nullable$1(Sandbox.Interaction.PickFamily),"p":[$n[2].Collider2D],"box":function ($v) { return Bridge.box($v, Sandbox.Interaction.PickFamily, System.Nullable.toStringFn(System.Enum.toStringFn(Sandbox.Interaction.PickFamily)), System.Nullable.getHashCode);}},{"a":1,"n":"IsLiveBodyPart","is":true,"t":8,"pi":[{"n":"col","pt":$n[2].Collider2D,"ps":0}],"sn":"IsLiveBodyPart","rt":$n[0].Boolean,"p":[$n[2].Collider2D],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsPickable","is":true,"t":8,"pi":[{"n":"col","pt":$n[2].Collider2D,"ps":0},{"n":"debrisLayer","pt":$n[0].Int32,"ps":1}],"sn":"IsPickable","rt":$n[0].Boolean,"p":[$n[2].Collider2D,$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"Pick","is":true,"t":8,"pi":[{"n":"world","pt":$n[2].Vector2,"ps":0}],"sn":"Pick","rt":$n[2].Rigidbody2D,"p":[$n[2].Vector2]},{"a":1,"n":"OverlapBuffer","is":true,"t":4,"rt":System.Array.type(UnityEngine.Collider2D),"sn":"OverlapBuffer","ro":true}]}; }, $n);
@@ -47834,6 +56954,10 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     $m("_Project.Scripts.Tutorial.ITutorialPresenter", function () { return {"att":1048737,"a":2,"m":[{"ab":true,"a":2,"n":"ClearTarget","t":8,"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$ClearTarget","rt":$n[0].Void},{"ab":true,"a":2,"n":"Dismiss","t":8,"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$Dismiss","rt":$n[0].Void},{"ab":true,"a":2,"n":"SetHandDragOffset","t":8,"pi":[{"n":"referenceOffset","pt":$n[2].Vector2,"ps":0}],"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$SetHandDragOffset","rt":$n[0].Void,"p":[$n[2].Vector2]},{"ab":true,"a":2,"n":"SetHoleOnly","t":8,"pi":[{"n":"screenHole","pt":$n[2].Rect,"ps":0}],"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$SetHoleOnly","rt":$n[0].Void,"p":[$n[2].Rect]},{"ab":true,"a":2,"n":"SetTarget","t":8,"pi":[{"n":"screenPoint","pt":$n[2].Vector2,"ps":0},{"n":"screenHole","pt":$n[2].Rect,"ps":1}],"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$SetTarget","rt":$n[0].Void,"p":[$n[2].Vector2,$n[2].Rect]},{"ab":true,"a":2,"n":"ShowStep","t":8,"pi":[{"n":"step","pt":$n[11].TutorialStepConfig,"ps":0}],"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$ShowStep","rt":$n[0].Void,"p":[$n[11].TutorialStepConfig]},{"ab":true,"a":2,"n":"PixelsPerReferenceUnit","t":16,"rt":$n[0].Single,"g":{"ab":true,"a":2,"n":"get_PixelsPerReferenceUnit","t":8,"rt":$n[0].Single,"fg":"_Project$Scripts$Tutorial$ITutorialPresenter$PixelsPerReferenceUnit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"_Project$Scripts$Tutorial$ITutorialPresenter$PixelsPerReferenceUnit"},{"a":1,"backing":true,"n":"<PixelsPerReferenceUnit>k__BackingField","t":4,"rt":$n[0].Single,"sn":"_Project$Scripts$Tutorial$ITutorialPresenter$PixelsPerReferenceUnit","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
     /*_Project.Scripts.Tutorial.ITutorialPresenter end.*/
 
+    /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController start.*/
+    $m("_Project.Scripts.Tutorial.MonsterSpawnTutorialController", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[11].TutorialConfig,$n[24].ITutorialCheckpointStore,$n[13].ITutorialPresenter,$n[2].Camera,$n[5].PalettePanelController,$n[5].PaletteItemGridAdapter,$n[7].CharacterPlacementController,$n[10].PointerGestureInput,$n[12].CameraPanController,$n[13].ITutorialOcclusionProbe,$n[0].Array.type(System.String)],"pi":[{"n":"config","pt":$n[11].TutorialConfig,"ps":0},{"n":"store","pt":$n[24].ITutorialCheckpointStore,"ps":1},{"n":"presenter","pt":$n[13].ITutorialPresenter,"ps":2},{"n":"camera","pt":$n[2].Camera,"ps":3},{"n":"palette","pt":$n[5].PalettePanelController,"ps":4},{"n":"paletteGrid","pt":$n[5].PaletteItemGridAdapter,"ps":5},{"n":"placement","pt":$n[7].CharacterPlacementController,"ps":6},{"n":"gesture","pt":$n[10].PointerGestureInput,"ps":7},{"n":"panController","pt":$n[12].CameraPanController,"ps":8},{"n":"occlusionProbe","pt":$n[13].ITutorialOcclusionProbe,"ps":9},{"n":"monsterNames","pt":$n[0].Array.type(System.String),"ps":10}],"sn":"ctor"},{"ov":true,"a":3,"n":"BuildConditions","t":8,"sn":"BuildConditions","rt":$n[6].IReadOnlyList$1(_Project.Scripts.Tutorial.Core.ITutorialStepCondition)},{"a":1,"n":"EnterDragStep","t":8,"sn":"EnterDragStep","rt":$n[0].Void},{"a":1,"n":"FindCell","t":8,"pi":[{"n":"name","pt":$n[0].String,"ps":0}],"sn":"FindCell","rt":$n[0].Int32,"p":[$n[0].String],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"FindMonsterTab","t":8,"sn":"FindMonsterTab","rt":$n[0].Int32,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"HasSettled","t":8,"sn":"HasSettled","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsCellStep","t":8,"pi":[{"n":"step","pt":$n[0].Int32,"ps":0}],"sn":"IsCellStep","rt":$n[0].Boolean,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsDragBodyAlive","t":8,"sn":"IsDragBodyAlive","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"MonsterOf","is":true,"t":8,"pi":[{"n":"step","pt":$n[0].Int32,"ps":0}],"sn":"MonsterOf","rt":$n[0].Int32,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"ov":true,"a":3,"n":"OnStepEntered","t":8,"pi":[{"n":"stepIndex","pt":$n[0].Int32,"ps":0}],"sn":"OnStepEntered","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"PickPlacementPoint","t":8,"pi":[{"n":"monster","pt":$n[0].Int32,"ps":0}],"sn":"PickPlacementPoint","rt":$n[2].Vector2,"p":[$n[0].Int32]},{"a":1,"n":"PrefabNameOf","t":8,"pi":[{"n":"name","pt":$n[0].String,"ps":0}],"sn":"PrefabNameOf","rt":$n[0].String,"p":[$n[0].String]},{"a":1,"n":"RecoverDragTarget","t":8,"sn":"RecoverDragTarget","rt":$n[0].Void},{"ov":true,"a":3,"n":"RecoverLostTarget","t":8,"pi":[{"n":"stepIndex","pt":$n[0].Int32,"ps":0}],"sn":"RecoverLostTarget","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"TryResolveCellTarget","t":8,"pi":[{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":0}],"sn":"TryResolveCellTarget","rt":$n[0].Boolean,"p":[$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"TryResolveDragTarget","t":8,"pi":[{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":0}],"sn":"TryResolveDragTarget","rt":$n[0].Boolean,"p":[$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"TryResolveTabTarget","t":8,"pi":[{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":0}],"sn":"TryResolveTabTarget","rt":$n[0].Boolean,"p":[$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"ov":true,"a":3,"n":"TryResolveTarget","t":8,"pi":[{"n":"stepIndex","pt":$n[0].Int32,"ps":0},{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":1}],"sn":"TryResolveTarget","rt":$n[0].Boolean,"p":[$n[0].Int32,$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"DragStep","t":16,"rt":$n[0].Int32,"g":{"a":1,"n":"get_DragStep","t":8,"rt":$n[0].Int32,"fg":"DragStep","box":function ($v) { return Bridge.box($v, System.Int32);}},"fn":"DragStep"},{"a":1,"n":"MaxSettleWaitSeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"MaxSettleWaitSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"MonsterCategoryId","is":true,"t":4,"rt":$n[0].String,"sn":"MonsterCategoryId"},{"a":1,"n":"SettleConfirmSeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"SettleConfirmSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SettledFallSpeed","is":true,"t":4,"rt":$n[0].Single,"sn":"SettledFallSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SpawnRowFraction","is":true,"t":4,"rt":$n[0].Single,"sn":"SpawnRowFraction","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"TabStep","is":true,"t":4,"rt":$n[0].Int32,"sn":"TabStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_calmSince","t":4,"rt":$n[0].Single,"sn":"_calmSince","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_cellIndex","t":4,"rt":$n[0].Int32,"sn":"_cellIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_dragBody","t":4,"rt":$n[2].Rigidbody2D,"sn":"_dragBody"},{"a":1,"n":"_dragCondition","t":4,"rt":$n[25].MonsterDraggedCondition,"sn":"_dragCondition"},{"a":1,"n":"_dragEnteredAt","t":4,"rt":$n[0].Single,"sn":"_dragEnteredAt","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_gesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"_gesture","ro":true},{"a":1,"n":"_hasSettled","t":4,"rt":$n[0].Boolean,"sn":"_hasSettled","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_monsterNames","t":4,"rt":$n[0].Array.type(System.String),"sn":"_monsterNames","ro":true},{"a":1,"n":"_monsterTabIndex","t":4,"rt":$n[0].Int32,"sn":"_monsterTabIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_palette","t":4,"rt":$n[5].PalettePanelController,"sn":"_palette","ro":true},{"a":1,"n":"_paletteGrid","t":4,"rt":$n[5].PaletteItemGridAdapter,"sn":"_paletteGrid","ro":true},{"a":1,"n":"_panController","t":4,"rt":$n[12].CameraPanController,"sn":"_panController","ro":true},{"a":1,"n":"_placedConditions","t":4,"rt":System.Array.type(_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition),"sn":"_placedConditions"},{"a":1,"n":"_placement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"_placement","ro":true},{"a":1,"n":"_placementPoint","t":4,"rt":$n[2].Vector2,"sn":"_placementPoint"},{"a":1,"n":"s_columns","is":true,"t":4,"rt":$n[0].Array.type(System.Single),"sn":"s_columns","ro":true}]}; }, $n);
+    /*_Project.Scripts.Tutorial.MonsterSpawnTutorialController end.*/
+
     /*_Project.Scripts.Tutorial.OnboardingTutorialController start.*/
     $m("_Project.Scripts.Tutorial.OnboardingTutorialController", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[11].TutorialConfig,$n[24].ITutorialCheckpointStore,$n[13].ITutorialPresenter,$n[2].Camera,$n[5].PalettePanelController,$n[5].PaletteItemGridAdapter,$n[7].CharacterPlacementController,$n[10].PointerGestureInput,$n[12].CameraPanController,$n[13].ITutorialOcclusionProbe],"pi":[{"n":"config","pt":$n[11].TutorialConfig,"ps":0},{"n":"store","pt":$n[24].ITutorialCheckpointStore,"ps":1},{"n":"presenter","pt":$n[13].ITutorialPresenter,"ps":2},{"n":"camera","pt":$n[2].Camera,"ps":3},{"n":"palette","pt":$n[5].PalettePanelController,"ps":4},{"n":"paletteGrid","pt":$n[5].PaletteItemGridAdapter,"ps":5},{"n":"placement","pt":$n[7].CharacterPlacementController,"ps":6},{"n":"gesture","pt":$n[10].PointerGestureInput,"ps":7},{"n":"panController","pt":$n[12].CameraPanController,"ps":8},{"n":"occlusionProbe","pt":$n[13].ITutorialOcclusionProbe,"ps":9}],"sn":"ctor"},{"ov":true,"a":3,"n":"BuildConditions","t":8,"sn":"BuildConditions","rt":$n[6].IReadOnlyList$1(_Project.Scripts.Tutorial.Core.ITutorialStepCondition)},{"a":1,"n":"HasLanded","t":8,"sn":"HasLanded","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsFootTouchingGround","t":8,"sn":"IsFootTouchingGround","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsTorsoAlive","t":8,"sn":"IsTorsoAlive","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"IsTorsoBelowSettleThresholdStreak","t":8,"sn":"IsTorsoBelowSettleThresholdStreak","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"ov":true,"a":3,"n":"OnStepEntered","t":8,"pi":[{"n":"stepIndex","pt":$n[0].Int32,"ps":0}],"sn":"OnStepEntered","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"RecoverDragTarget","t":8,"sn":"RecoverDragTarget","rt":$n[0].Void},{"ov":true,"a":3,"n":"RecoverLostTarget","t":8,"pi":[{"n":"stepIndex","pt":$n[0].Int32,"ps":0}],"sn":"RecoverLostTarget","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"TryResolveDragTarget","t":8,"pi":[{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":0}],"sn":"TryResolveDragTarget","rt":$n[0].Boolean,"p":[$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"TryResolvePaletteTarget","t":8,"pi":[{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":0}],"sn":"TryResolvePaletteTarget","rt":$n[0].Boolean,"p":[$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"ov":true,"a":3,"n":"TryResolveTarget","t":8,"pi":[{"n":"stepIndex","pt":$n[0].Int32,"ps":0},{"n":"target","out":true,"pt":$n[13].TutorialTarget,"ps":1}],"sn":"TryResolveTarget","rt":$n[0].Boolean,"p":[$n[0].Int32,$n[13].TutorialTarget],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"GroundLayerMask","t":16,"rt":$n[2].LayerMask,"g":{"a":1,"n":"get_GroundLayerMask","t":8,"rt":$n[2].LayerMask,"fg":"GroundLayerMask"},"fn":"GroundLayerMask"},{"a":1,"n":"DragStep","is":true,"t":4,"rt":$n[0].Int32,"sn":"DragStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PaletteStep","is":true,"t":4,"rt":$n[0].Int32,"sn":"PaletteStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PlacementStep","is":true,"t":4,"rt":$n[0].Int32,"sn":"PlacementStep","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"SettleConfirmSeconds","is":true,"t":4,"rt":$n[0].Single,"sn":"SettleConfirmSeconds","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SettledAngularSpeedThreshold","is":true,"t":4,"rt":$n[0].Single,"sn":"SettledAngularSpeedThreshold","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SettledLinearSpeedThreshold","is":true,"t":4,"rt":$n[0].Single,"sn":"SettledLinearSpeedThreshold","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_belowThresholdSinceUnscaledTime","t":4,"rt":$n[0].Single,"sn":"_belowThresholdSinceUnscaledTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"_gesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"_gesture","ro":true},{"a":1,"n":"_groundLayerMask","t":4,"rt":$n[2].LayerMask,"sn":"_groundLayerMask"},{"a":1,"n":"_hasGroundLayerMask","t":4,"rt":$n[0].Boolean,"sn":"_hasGroundLayerMask","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_hasLandedLatched","t":4,"rt":$n[0].Boolean,"sn":"_hasLandedLatched","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_palette","t":4,"rt":$n[5].PalettePanelController,"sn":"_palette","ro":true},{"a":1,"n":"_paletteGrid","t":4,"rt":$n[5].PaletteItemGridAdapter,"sn":"_paletteGrid","ro":true},{"a":1,"n":"_paletteTargetIndex","t":4,"rt":$n[0].Int32,"sn":"_paletteTargetIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_panController","t":4,"rt":$n[12].CameraPanController,"sn":"_panController","ro":true},{"a":1,"n":"_placedCondition","t":4,"rt":$n[25].CharacterPlacedCondition,"sn":"_placedCondition"},{"a":1,"n":"_placement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"_placement","ro":true},{"a":1,"n":"_placementPoint","t":4,"rt":$n[2].Vector2,"sn":"_placementPoint"},{"a":1,"n":"_ragdoll","t":4,"rt":$n[15].Ragdoll,"sn":"_ragdoll"},{"a":1,"n":"_torso","t":4,"rt":$n[2].Rigidbody2D,"sn":"_torso"}]}; }, $n);
     /*_Project.Scripts.Tutorial.OnboardingTutorialController end.*/
@@ -47870,9 +56994,21 @@ if ( TRACE ) { TRACE( "_Project.Scripts.Weapon.RangedWeapon#OnReleased", this );
     $m("_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[7].CharacterPlacementController],"pi":[{"n":"placement","pt":$n[7].CharacterPlacementController,"ps":0}],"sn":"ctor"},{"a":2,"n":"Arm","t":8,"pi":[{"n":"onSatisfied","pt":Function,"ps":0}],"sn":"Arm","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"Disarm","t":8,"sn":"Disarm","rt":$n[0].Void},{"a":1,"n":"OnCharacterPlaced","t":8,"pi":[{"n":"handle","pt":$n[7].CharacterHandle,"ps":0}],"sn":"OnCharacterPlaced","rt":$n[0].Void,"p":[$n[7].CharacterHandle]},{"a":2,"n":"PlacedCharacter","t":16,"rt":$n[7].CharacterHandle,"g":{"a":2,"n":"get_PlacedCharacter","t":8,"rt":$n[7].CharacterHandle,"fg":"PlacedCharacter"},"s":{"a":1,"n":"set_PlacedCharacter","t":8,"p":[$n[7].CharacterHandle],"rt":$n[0].Void,"fs":"PlacedCharacter"},"fn":"PlacedCharacter"},{"a":1,"n":"_isArmed","t":4,"rt":$n[0].Boolean,"sn":"_isArmed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_onSatisfied","t":4,"rt":Function,"sn":"_onSatisfied"},{"a":1,"n":"_placement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"_placement","ro":true},{"a":1,"backing":true,"n":"<PlacedCharacter>k__BackingField","t":4,"rt":$n[7].CharacterHandle,"sn":"PlacedCharacter"}]}; }, $n);
     /*_Project.Scripts.Tutorial.Steps.CharacterPlacedCondition end.*/
 
+    /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition start.*/
+    $m("_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[10].PointerGestureInput,$n[2].Camera],"pi":[{"n":"gesture","pt":$n[10].PointerGestureInput,"ps":0},{"n":"camera","pt":$n[2].Camera,"ps":1}],"sn":"ctor"},{"a":2,"n":"Arm","t":8,"pi":[{"n":"onSatisfied","pt":Function,"ps":0}],"sn":"Arm","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"Disarm","t":8,"sn":"Disarm","rt":$n[0].Void},{"a":1,"n":"OnEnded","t":8,"pi":[{"n":"info","pt":$n[12].PointerGestureInfo,"ps":0}],"sn":"OnEnded","rt":$n[0].Void,"p":[$n[12].PointerGestureInfo]},{"a":1,"n":"OnPressed","t":8,"pi":[{"n":"info","pt":$n[12].PointerGestureInfo,"ps":0}],"sn":"OnPressed","rt":$n[0].Void,"p":[$n[12].PointerGestureInfo]},{"a":2,"n":"Target","t":16,"rt":$n[2].Transform,"g":{"a":2,"n":"get_Target","t":8,"rt":$n[2].Transform,"fg":"Target"},"s":{"a":2,"n":"set_Target","t":8,"p":[$n[2].Transform],"rt":$n[0].Void,"fs":"Target"},"fn":"Target"},{"a":1,"n":"_camera","t":4,"rt":$n[2].Camera,"sn":"_camera","ro":true},{"a":1,"n":"_gesture","t":4,"rt":$n[10].PointerGestureInput,"sn":"_gesture","ro":true},{"a":1,"n":"_isArmed","t":4,"rt":$n[0].Boolean,"sn":"_isArmed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_onSatisfied","t":4,"rt":Function,"sn":"_onSatisfied"},{"a":1,"n":"_startedOnMonster","t":4,"rt":$n[0].Boolean,"sn":"_startedOnMonster","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"backing":true,"n":"<Target>k__BackingField","t":4,"rt":$n[2].Transform,"sn":"Target"}]}; }, $n);
+    /*_Project.Scripts.Tutorial.Steps.MonsterDraggedCondition end.*/
+
+    /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition start.*/
+    $m("_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[7].CharacterPlacementController],"pi":[{"n":"placement","pt":$n[7].CharacterPlacementController,"ps":0}],"sn":"ctor"},{"a":2,"n":"Arm","t":8,"pi":[{"n":"onSatisfied","pt":Function,"ps":0}],"sn":"Arm","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"Disarm","t":8,"sn":"Disarm","rt":$n[0].Void},{"a":1,"n":"OnItemPlaced","t":8,"pi":[{"n":"placed","pt":$n[2].GameObject,"ps":0},{"n":"kind","pt":$n[20].PaletteItemKind,"ps":1}],"sn":"OnItemPlaced","rt":$n[0].Void,"p":[$n[2].GameObject,$n[20].PaletteItemKind]},{"a":2,"n":"PlacedMonster","t":16,"rt":$n[2].GameObject,"g":{"a":2,"n":"get_PlacedMonster","t":8,"rt":$n[2].GameObject,"fg":"PlacedMonster"},"s":{"a":1,"n":"set_PlacedMonster","t":8,"p":[$n[2].GameObject],"rt":$n[0].Void,"fs":"PlacedMonster"},"fn":"PlacedMonster"},{"a":2,"n":"RequiredName","t":16,"rt":$n[0].String,"g":{"a":2,"n":"get_RequiredName","t":8,"rt":$n[0].String,"fg":"RequiredName"},"s":{"a":2,"n":"set_RequiredName","t":8,"p":[$n[0].String],"rt":$n[0].Void,"fs":"RequiredName"},"fn":"RequiredName"},{"a":1,"n":"_isArmed","t":4,"rt":$n[0].Boolean,"sn":"_isArmed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_onSatisfied","t":4,"rt":Function,"sn":"_onSatisfied"},{"a":1,"n":"_placement","t":4,"rt":$n[7].CharacterPlacementController,"sn":"_placement","ro":true},{"a":1,"backing":true,"n":"<PlacedMonster>k__BackingField","t":4,"rt":$n[2].GameObject,"sn":"PlacedMonster"},{"a":1,"backing":true,"n":"<RequiredName>k__BackingField","t":4,"rt":$n[0].String,"sn":"RequiredName"}]}; }, $n);
+    /*_Project.Scripts.Tutorial.Steps.MonsterPlacedCondition end.*/
+
     /*_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition start.*/
     $m("_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[5].PalettePanelController,$n[0].String,$n[0].Int32],"pi":[{"n":"palette","pt":$n[5].PalettePanelController,"ps":0},{"n":"categoryName","pt":$n[0].String,"ps":1},{"n":"requiredItemIndex","pt":$n[0].Int32,"ps":2}],"sn":"ctor"},{"a":2,"n":"Arm","t":8,"pi":[{"n":"onSatisfied","pt":Function,"ps":0}],"sn":"Arm","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"Disarm","t":8,"sn":"Disarm","rt":$n[0].Void},{"a":1,"n":"OnItemSelected","t":8,"pi":[{"n":"category","pt":$n[0].String,"ps":0},{"n":"index","pt":$n[0].Int32,"ps":1}],"sn":"OnItemSelected","rt":$n[0].Void,"p":[$n[0].String,$n[0].Int32]},{"a":2,"n":"AnyItem","is":true,"t":4,"rt":$n[0].Int32,"sn":"AnyItem","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"_categoryName","t":4,"rt":$n[0].String,"sn":"_categoryName","ro":true},{"a":1,"n":"_isArmed","t":4,"rt":$n[0].Boolean,"sn":"_isArmed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_onSatisfied","t":4,"rt":Function,"sn":"_onSatisfied"},{"a":1,"n":"_palette","t":4,"rt":$n[5].PalettePanelController,"sn":"_palette","ro":true},{"a":1,"n":"_requiredItemIndex","t":4,"rt":$n[0].Int32,"sn":"_requiredItemIndex","ro":true,"box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
     /*_Project.Scripts.Tutorial.Steps.PaletteItemTappedCondition end.*/
+
+    /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition start.*/
+    $m("_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition", function () { return {"att":1048833,"a":2,"m":[{"a":2,"n":".ctor","t":1,"p":[$n[5].PalettePanelController,$n[0].Int32],"pi":[{"n":"palette","pt":$n[5].PalettePanelController,"ps":0},{"n":"requiredTabIndex","pt":$n[0].Int32,"ps":1}],"sn":"ctor"},{"a":2,"n":"Arm","t":8,"pi":[{"n":"onSatisfied","pt":Function,"ps":0}],"sn":"Arm","rt":$n[0].Void,"p":[Function]},{"a":2,"n":"Disarm","t":8,"sn":"Disarm","rt":$n[0].Void},{"a":1,"n":"OnButtonClicked","t":8,"sn":"OnButtonClicked","rt":$n[0].Void},{"a":1,"n":"OnTabChanged","t":8,"pi":[{"n":"index","pt":$n[0].Int32,"ps":0}],"sn":"OnTabChanged","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Satisfy","t":8,"sn":"Satisfy","rt":$n[0].Void},{"a":1,"n":"_isArmed","t":4,"rt":$n[0].Boolean,"sn":"_isArmed","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"_onSatisfied","t":4,"rt":Function,"sn":"_onSatisfied"},{"a":1,"n":"_palette","t":4,"rt":$n[5].PalettePanelController,"sn":"_palette","ro":true},{"a":1,"n":"_requiredTabIndex","t":4,"rt":$n[0].Int32,"sn":"_requiredTabIndex","ro":true,"box":function ($v) { return Bridge.box($v, System.Int32);}}]}; }, $n);
+    /*_Project.Scripts.Tutorial.Steps.PaletteTabShownCondition end.*/
 
     /*_Project.Scripts.Tutorial.Core.ITutorialCheckpointStore start.*/
     $m("_Project.Scripts.Tutorial.Core.ITutorialCheckpointStore", function () { return {"att":1048737,"a":2,"m":[{"ab":true,"a":2,"n":"Flush","t":8,"sn":"_Project$Scripts$Tutorial$Core$ITutorialCheckpointStore$Flush","rt":$n[0].Void},{"ab":true,"a":2,"n":"GetStep","t":8,"pi":[{"n":"tutorialId","pt":$n[0].String,"ps":0}],"sn":"_Project$Scripts$Tutorial$Core$ITutorialCheckpointStore$GetStep","rt":$n[0].Int32,"p":[$n[0].String],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"ab":true,"a":2,"n":"IsCompleted","t":8,"pi":[{"n":"tutorialId","pt":$n[0].String,"ps":0}],"sn":"_Project$Scripts$Tutorial$Core$ITutorialCheckpointStore$IsCompleted","rt":$n[0].Boolean,"p":[$n[0].String],"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"ab":true,"a":2,"n":"SaveCompleted","t":8,"pi":[{"n":"tutorialId","pt":$n[0].String,"ps":0}],"sn":"_Project$Scripts$Tutorial$Core$ITutorialCheckpointStore$SaveCompleted","rt":$n[0].Void,"p":[$n[0].String]},{"ab":true,"a":2,"n":"SaveStep","t":8,"pi":[{"n":"tutorialId","pt":$n[0].String,"ps":0},{"n":"stepIndex","pt":$n[0].Int32,"ps":1}],"sn":"_Project$Scripts$Tutorial$Core$ITutorialCheckpointStore$SaveStep","rt":$n[0].Void,"p":[$n[0].String,$n[0].Int32]}]}; }, $n);

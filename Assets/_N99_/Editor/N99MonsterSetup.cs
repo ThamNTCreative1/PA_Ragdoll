@@ -6,12 +6,14 @@ namespace N99.EditorTools
 {
     /// <summary>
     /// Task 10/16 asset step, run by <see cref="N99SceneBuilder.Build"/> (idempotent). For each copied monster prefab
-    /// (Prefabs/Character/Monsters/HuggyWuggyMonster, HuggyWuggyNightmare, MamaLongLegs, VerityMonster):
+    /// (Prefabs/Character/Monsters/HuggyWuggyMonster, HuggyWuggyNightmare, MamaLongLegs, VerityMonster, Catnap, Verity,
+    /// ThePrototype):
     /// - drops the source components that are not ported (missing scripts: MonsterIce, MonsterBalloon,
     ///   MonsterFlameTarget, MonsterVoice) and the character-only CharacterHandle / CharacterIdentity, so the monster is
     ///   placed and despawned as an item (PlacedObjects instantiates / destroys it, no pool);
     /// - swaps the URP sprite material for Sprites-Default;
     /// - switches the brain ON at spawn (spec 9.1), targeting humans (RagdollPart) plus zombies (EnemyPart) as the source;
+    ///   Verity has no brain (a physics sphere that never hunts, as the source) and keeps none;
     /// - adds <see cref="MonsterSounds"/> with the attack clips (AttackStart, Swing, AttackHit) and compresses them
     ///   (mono, Vorbis 50%) - a monster without copied clips (Verity Monster: no voice in the source) gets none;
     /// - saves every attack smear (TrailRenderer) emitting, since Luna can only switch it on and off;
@@ -21,7 +23,7 @@ namespace N99.EditorTools
     {
         const string PrefabRoot = "Assets/_N99_/Prefabs/Character/Monsters/";
         const string Sfx = "Assets/_N99_/Audio/SFX/Monster/";
-        public static readonly string[] Monsters = { "HuggyWuggyMonster", "HuggyWuggyNightmare", "MamaLongLegs", "VerityMonster", "Catnap" };
+        public static readonly string[] Monsters = { "HuggyWuggyMonster", "HuggyWuggyNightmare", "MamaLongLegs", "VerityMonster", "Catnap", "Verity", "ThePrototype" };
         const string CatnapArt = "Assets/_N99_/Art/NewSprites/Characters/Catnap/";
         const string VfxMaterials = "Assets/_N99_/Art/Materials/VFX/";
 
@@ -96,7 +98,8 @@ namespace N99.EditorTools
                         dirty = true;
                     }
                 }
-                else Debug.LogWarning("[N99MonsterSetup] no MonsterBrain on " + path);
+                // Only a body that moves on its own needs a brain; Verity (VerityBody) has none, as the source.
+                else if (root.GetComponent<IMonsterLocomotion>() != null) Debug.LogWarning("[N99MonsterSetup] no MonsterBrain on " + path);
 
                 MonsterSounds sounds = root.GetComponent<MonsterSounds>();
                 bool hasClips = start || swing || hit || stomp || kick || tailWhip;

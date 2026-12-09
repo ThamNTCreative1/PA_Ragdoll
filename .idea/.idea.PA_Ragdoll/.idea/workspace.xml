@@ -11,23 +11,35 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4589492b-f29c-468f-9802-de4b76cb03a8" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.PA_Ragdoll/.idea/claudeCodeTabState.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PA_Ragdoll/.idea/claudeCodeTabState.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.PA_Ragdoll/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.PA_Ragdoll/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/SVC_Luna.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/SVC_Luna.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/_Game/Scripts/Core/AudioManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_Game/Scripts/Core/AudioManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Editor/N99MonsterSetup.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Editor/N99MonsterSetup.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Editor/N99SceneBuilder.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Editor/N99SceneBuilder.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Editor/Tests/MonsterTests.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Editor/Tests/MonsterTests.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Bed.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Bed.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Chair.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Chair.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Crate.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Crate.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Ham.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Ham.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Potted_Flower.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Potted_Flower.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Radish.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Prefabs/Props/Breakable_Radish.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scenes/N99_Tutorial.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scenes/N99_Tutorial.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scripts/Monster/Catnap/PrototypeJointGuard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scripts/Monster/Catnap/PrototypeJointGuard.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scripts/Monster/MonsterHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scripts/Monster/MonsterHealth.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scripts/Monster/MonsterPart.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scripts/Monster/MonsterPart.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scripts/Playable/N99Layout.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scripts/Playable/N99Layout.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scripts/Playable/N99Playable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scripts/Playable/N99Playable.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/_N99_/Scripts/Playable/N99TutorialRunner.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/_N99_/Scripts/Playable/N99TutorialRunner.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/.buildID" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/.buildID" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/Assemblies/scriptData.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/Assemblies/scriptData.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/luna-cache.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/luna-cache.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/project-config.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/project-config.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/assets/bundles/addressables.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/assets/bundles/addressables.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/assets/project-settings/-1.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/assets/project-settings/-1.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/assets/resources/0.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/assets/resources/0.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/assets/scenes/0.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/assets/scenes/0.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/js/deserializers.js" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/js/deserializers.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/js/playground.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/js/playground.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/js/rootPaths.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/js/rootPaths.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage1/js/roots.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage1/js/roots.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/stage2/assets/project-settings/-1.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage2/assets/project-settings/-1.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage2/assets/resources/0.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage2/assets/resources/0.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage2/assets/scenes/0.blob" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage2/assets/scenes/0.blob" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage2/assets/scenes/0.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage2/assets/scenes/0.json" afterDir="false" />
@@ -40,9 +52,7 @@
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/assets/shaders.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/assets/shaders.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/deps.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/engine/unity/bin/UnityScriptsCompiler.js" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/engine/unity/bin/UnityScriptsCompiler.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/engine/unity/bin/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/engine/unity/bin/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/js/deserializers.js" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/js/deserializers.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/js/playable_health_check.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/js/playable_health_check.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/js/playground.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/js/playground.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage3/js/rootPaths.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage3/js/rootPaths.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/assets/bundles/-1/bundle.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/assets/bundles/-1/bundle.json" afterDir="false" />
@@ -50,17 +60,11 @@
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/assets/bundles/-2/bundle.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/assets/bundles/-2/bundle.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/assets/shaders.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/assets/shaders.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/engine/unity/bin/UnityScriptsCompiler.js" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/engine/unity/bin/UnityScriptsCompiler.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/engine/unity/bin/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/engine/unity/bin/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/iframe.html" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/iframe.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/deserializers.js" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/deserializers.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/playable_health_check.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/playable_health_check.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/playground.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/playground.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/rootPaths.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/js/rootPaths.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LunaTemp/stage4/develop/luna.json" beforeDir="false" afterPath="$PROJECT_DIR$/LunaTemp/stage4/develop/luna.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/Physics2DSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Physics2DSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/luna.json" beforeDir="false" afterPath="$PROJECT_DIR$/luna.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -69,10 +73,13 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="9" />
+    <option name="cachedIndexableFilesCount" value="10" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/../PA_BrainPuzzle/Assets/00 SCRIPTS/AudioController.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -99,7 +106,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "RSNM2__V01",
+    "git-widget-placeholder": "RSNM2__V02",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -159,6 +166,7 @@
       <workItem from="1794362276168" duration="10758000" />
       <workItem from="1796269327793" duration="4718000" />
       <workItem from="1796612961282" duration="36836000" />
+      <workItem from="1796801097168" duration="7457000" />
     </task>
     <servers />
   </component>

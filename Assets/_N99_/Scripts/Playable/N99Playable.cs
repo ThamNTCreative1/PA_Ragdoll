@@ -27,9 +27,11 @@ namespace N99.Playable
         public bool ShowEndgame = false;
         [LunaPlaygroundField("Endgame auto store seconds (0 = only on tap)", 4, "Store Rules")]
         public float EndgameAutoStore = 0f;
+        [LunaPlaygroundField("Delay after tutorial done seconds (mode 0)", 5, "Store Rules")]
+        public float TutorialEndDelay = 2f;
 
-        [LunaPlaygroundAsset("BGM", 5, "Look & Sound")] public AudioClip BGM;
-        [LunaPlaygroundAsset("Background", 6, "Look & Sound")] public Texture2D Background;
+        [LunaPlaygroundAsset("BGM", 6, "Look & Sound")] public AudioClip BGM;
+        [LunaPlaygroundAsset("Background", 7, "Look & Sound")] public Texture2D Background;
 
         [Header("Refs")]
         [SerializeField] private N99TutorialRunner tutorial;
@@ -54,6 +56,7 @@ namespace N99.Playable
         private float _startTime;
         private bool _ended;
         private bool _redirected;
+        private float _endAt = -1f;
 
         public bool HasEnded => this._ended;
 
@@ -123,6 +126,12 @@ namespace N99.Playable
         {
             if (this._ended) return;
 
+            if (this._endAt >= 0f && Time.unscaledTime >= this._endAt)
+            {
+                this.EndGame();
+                return;
+            }
+
             if (LegacyPointer.AnyPressThisFrame())
             {
                 this._clicks++;
@@ -141,7 +150,10 @@ namespace N99.Playable
 
         private void OnTutorialCompleted()
         {
-            if (this.EndMode == 0) this.EndGame();
+            if (this.EndMode != 0) return;
+            // Let the last step's result play out (the tutorial overlay is already gone) before the store.
+            if (this.TutorialEndDelay > 0f) this._endAt = Time.unscaledTime + this.TutorialEndDelay;
+            else this.EndGame();
         }
 
         /// <summary>The store rule fired: freeze gameplay, then endgame screen or straight to the store.</summary>

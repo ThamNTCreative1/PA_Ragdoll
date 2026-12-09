@@ -172,10 +172,13 @@ namespace Sandbox.Monster
                 outer.MarkDetached();
                 HingeJoint2D hinge = outer.Part.Hinge;
                 if (hinge) hinge.useMotor = false;
+                SliderJoint2D slider = outer.Part.Slider;
+                if (slider) slider.useMotor = false;
             }
             this._severed.Clear();
 
             DestroyJoint(piece.Part.Hinge);
+            DestroyJoint(piece.Part.Slider);
             piece.transform.SetParent(null, true);
             // Registered so Erase / Reset reach it; the fade leaves through PlacedObjects.Despawn.
             PlacedObjects.Register(piece.gameObject);
