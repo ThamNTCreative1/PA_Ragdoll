@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: fad22e96e91c48d4875eed759dfc0698, type: 3}
+  m_Name: Nuke
+  segments:
+  - center: {x: 0, y: -0.49, z: 0}
+    size: {x: 0.25, y: 0.49, z: 0.25}
+    sides: 10
+    topRadius: 1.8
+    color: {r: 1.0000, g: 0.7373, b: 0.2353, a: 1}
+  - center: {x: 0, y: 0.04, z: 0}
+    size: {x: 0.45, y: 0.58, z: 0.45}
+    sides: 10
+    topRadius: 1
+    color: {r: 1.0000, g: 0.7373, b: 0.2353, a: 1}
+  - center: {x: 0, y: 0.5, z: 0}
+    size: {x: 0.45, y: 0.34, z: 0.45}
+    sides: 10
+    topRadius: 0.64
+    color: {r: 1.0000, g: 0.7373, b: 0.2353, a: 1}
+  - center: {x: 0, y: 0.76, z: 0}
+    size: {x: 0.29, y: 0.18, z: 0.29}
+    sides: 10
+    topRadius: 0.18
+    color: {r: 1.0000, g: 0.7373, b: 0.2353, a: 1}
+  - center: {x: 0, y: 0.12, z: 0}
+    size: {x: 0.46, y: 0.14, z: 0.46}
+    sides: 10
+    topRadius: 1
+    color: {r: 0.2353, g: 0.2627, b: 0.2980, a: 1}
+  - center: {x: 0, y: -0.65, z: 0}
+    size: {x: 0.84, y: 0.48, z: 0.1}
+    sides: 4
+    topRadius: 1
+    color: {r: 0.2353, g: 0.2627, b: 0.2980, a: 1}
+  - center: {x: 0, y: -0.65, z: 0}
+    size: {x: 0.1, y: 0.48, z: 0.84}
+    sides: 4
+    topRadius: 1
+    color: {r: 0.2353, g: 0.2627, b: 0.2980, a: 1}

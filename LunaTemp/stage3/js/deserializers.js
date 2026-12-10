@@ -1,1818 +1,1856 @@
 var Deserializers = {}
 Deserializers["UnityEngine.JointSpring"] = function (request, data, root) {
-  var i1308 = root || request.c( 'UnityEngine.JointSpring' )
-  var i1309 = data
-  i1308.spring = i1309[0]
-  i1308.damper = i1309[1]
-  i1308.targetPosition = i1309[2]
-  return i1308
-}
-
-Deserializers["UnityEngine.JointMotor"] = function (request, data, root) {
-  var i1310 = root || request.c( 'UnityEngine.JointMotor' )
-  var i1311 = data
-  i1310.m_TargetVelocity = i1311[0]
-  i1310.m_Force = i1311[1]
-  i1310.m_FreeSpin = i1311[2]
-  return i1310
-}
-
-Deserializers["UnityEngine.JointLimits"] = function (request, data, root) {
-  var i1312 = root || request.c( 'UnityEngine.JointLimits' )
-  var i1313 = data
-  i1312.m_Min = i1313[0]
-  i1312.m_Max = i1313[1]
-  i1312.m_Bounciness = i1313[2]
-  i1312.m_BounceMinVelocity = i1313[3]
-  i1312.m_ContactDistance = i1313[4]
-  i1312.minBounce = i1313[5]
-  i1312.maxBounce = i1313[6]
-  return i1312
-}
-
-Deserializers["UnityEngine.JointDrive"] = function (request, data, root) {
-  var i1314 = root || request.c( 'UnityEngine.JointDrive' )
-  var i1315 = data
-  i1314.m_PositionSpring = i1315[0]
-  i1314.m_PositionDamper = i1315[1]
-  i1314.m_MaximumForce = i1315[2]
-  i1314.m_UseAcceleration = i1315[3]
-  return i1314
-}
-
-Deserializers["UnityEngine.SoftJointLimitSpring"] = function (request, data, root) {
-  var i1316 = root || request.c( 'UnityEngine.SoftJointLimitSpring' )
-  var i1317 = data
-  i1316.m_Spring = i1317[0]
-  i1316.m_Damper = i1317[1]
-  return i1316
-}
-
-Deserializers["UnityEngine.SoftJointLimit"] = function (request, data, root) {
-  var i1318 = root || request.c( 'UnityEngine.SoftJointLimit' )
-  var i1319 = data
-  i1318.m_Limit = i1319[0]
-  i1318.m_Bounciness = i1319[1]
-  i1318.m_ContactDistance = i1319[2]
-  return i1318
-}
-
-Deserializers["UnityEngine.WheelFrictionCurve"] = function (request, data, root) {
-  var i1320 = root || request.c( 'UnityEngine.WheelFrictionCurve' )
-  var i1321 = data
-  i1320.m_ExtremumSlip = i1321[0]
-  i1320.m_ExtremumValue = i1321[1]
-  i1320.m_AsymptoteSlip = i1321[2]
-  i1320.m_AsymptoteValue = i1321[3]
-  i1320.m_Stiffness = i1321[4]
-  return i1320
-}
-
-Deserializers["UnityEngine.JointAngleLimits2D"] = function (request, data, root) {
-  var i1322 = root || request.c( 'UnityEngine.JointAngleLimits2D' )
-  var i1323 = data
-  i1322.m_LowerAngle = i1323[0]
-  i1322.m_UpperAngle = i1323[1]
-  return i1322
-}
-
-Deserializers["UnityEngine.JointMotor2D"] = function (request, data, root) {
-  var i1324 = root || request.c( 'UnityEngine.JointMotor2D' )
-  var i1325 = data
-  i1324.m_MotorSpeed = i1325[0]
-  i1324.m_MaximumMotorTorque = i1325[1]
-  return i1324
-}
-
-Deserializers["UnityEngine.JointSuspension2D"] = function (request, data, root) {
-  var i1326 = root || request.c( 'UnityEngine.JointSuspension2D' )
-  var i1327 = data
-  i1326.m_DampingRatio = i1327[0]
-  i1326.m_Frequency = i1327[1]
-  i1326.m_Angle = i1327[2]
-  return i1326
-}
-
-Deserializers["UnityEngine.JointTranslationLimits2D"] = function (request, data, root) {
-  var i1328 = root || request.c( 'UnityEngine.JointTranslationLimits2D' )
-  var i1329 = data
-  i1328.m_LowerTranslation = i1329[0]
-  i1328.m_UpperTranslation = i1329[1]
-  return i1328
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Textures.Texture2D"] = function (request, data, root) {
-  var i1330 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Textures.Texture2D' )
-  var i1331 = data
-  i1330.name = i1331[0]
-  i1330.width = i1331[1]
-  i1330.height = i1331[2]
-  i1330.mipmapCount = i1331[3]
-  i1330.anisoLevel = i1331[4]
-  i1330.filterMode = i1331[5]
-  i1330.hdr = !!i1331[6]
-  i1330.format = i1331[7]
-  i1330.wrapMode = i1331[8]
-  i1330.alphaIsTransparency = !!i1331[9]
-  i1330.alphaSource = i1331[10]
-  i1330.graphicsFormat = i1331[11]
-  i1330.sRGBTexture = !!i1331[12]
-  i1330.desiredColorSpace = i1331[13]
-  i1330.wrapU = i1331[14]
-  i1330.wrapV = i1331[15]
-  return i1330
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material"] = function (request, data, root) {
-  var i1332 = root || new pc.UnityMaterial()
-  var i1333 = data
-  i1332.name = i1333[0]
-  request.r(i1333[1], i1333[2], 0, i1332, 'shader')
-  i1332.renderQueue = i1333[3]
-  i1332.enableInstancing = !!i1333[4]
-  var i1335 = i1333[5]
-  var i1334 = []
-  for(var i = 0; i < i1335.length; i += 1) {
-    i1334.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter', i1335[i + 0]) );
-  }
-  i1332.floatParameters = i1334
-  var i1337 = i1333[6]
-  var i1336 = []
-  for(var i = 0; i < i1337.length; i += 1) {
-    i1336.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter', i1337[i + 0]) );
-  }
-  i1332.colorParameters = i1336
-  var i1339 = i1333[7]
-  var i1338 = []
-  for(var i = 0; i < i1339.length; i += 1) {
-    i1338.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter', i1339[i + 0]) );
-  }
-  i1332.vectorParameters = i1338
-  var i1341 = i1333[8]
-  var i1340 = []
-  for(var i = 0; i < i1341.length; i += 1) {
-    i1340.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter', i1341[i + 0]) );
-  }
-  i1332.textureParameters = i1340
-  var i1343 = i1333[9]
-  var i1342 = []
-  for(var i = 0; i < i1343.length; i += 1) {
-    i1342.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag', i1343[i + 0]) );
-  }
-  i1332.materialFlags = i1342
-  return i1332
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter"] = function (request, data, root) {
-  var i1346 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter' )
-  var i1347 = data
-  i1346.name = i1347[0]
-  i1346.value = i1347[1]
-  return i1346
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter"] = function (request, data, root) {
-  var i1350 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter' )
-  var i1351 = data
-  i1350.name = i1351[0]
-  i1350.value = new pc.Color(i1351[1], i1351[2], i1351[3], i1351[4])
-  return i1350
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter"] = function (request, data, root) {
-  var i1354 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter' )
-  var i1355 = data
-  i1354.name = i1355[0]
-  i1354.value = new pc.Vec4( i1355[1], i1355[2], i1355[3], i1355[4] )
-  return i1354
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter"] = function (request, data, root) {
-  var i1358 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter' )
-  var i1359 = data
-  i1358.name = i1359[0]
-  request.r(i1359[1], i1359[2], 0, i1358, 'value')
-  return i1358
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag"] = function (request, data, root) {
-  var i1362 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag' )
-  var i1363 = data
-  i1362.name = i1363[0]
-  i1362.enabled = !!i1363[1]
-  return i1362
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Scene.Scene"] = function (request, data, root) {
-  var i1364 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Scene.Scene' )
-  var i1365 = data
-  i1364.name = i1365[0]
-  i1364.index = i1365[1]
-  i1364.startup = !!i1365[2]
-  return i1364
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Components.Camera"] = function (request, data, root) {
-  var i1366 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.Camera' )
-  var i1367 = data
-  i1366.aspect = i1367[0]
-  i1366.orthographic = !!i1367[1]
-  i1366.orthographicSize = i1367[2]
-  i1366.backgroundColor = new pc.Color(i1367[3], i1367[4], i1367[5], i1367[6])
-  i1366.nearClipPlane = i1367[7]
-  i1366.farClipPlane = i1367[8]
-  i1366.fieldOfView = i1367[9]
-  i1366.depth = i1367[10]
-  i1366.clearFlags = i1367[11]
-  i1366.cullingMask = i1367[12]
-  i1366.rect = i1367[13]
-  request.r(i1367[14], i1367[15], 0, i1366, 'targetTexture')
-  i1366.usePhysicalProperties = !!i1367[16]
-  i1366.focalLength = i1367[17]
-  i1366.sensorSize = new pc.Vec2( i1367[18], i1367[19] )
-  i1366.lensShift = new pc.Vec2( i1367[20], i1367[21] )
-  i1366.gateFit = i1367[22]
-  i1366.commandBufferCount = i1367[23]
-  i1366.cameraType = i1367[24]
-  i1366.enabled = !!i1367[25]
-  return i1366
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Scene.GameObject"] = function (request, data, root) {
-  var i1368 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Scene.GameObject' )
-  var i1369 = data
-  i1368.name = i1369[0]
-  i1368.tagId = i1369[1]
-  i1368.enabled = !!i1369[2]
-  i1368.isStatic = !!i1369[3]
-  i1368.layer = i1369[4]
-  return i1368
-}
-
-Deserializers["UnityEngine.EventSystems.EventSystem"] = function (request, data, root) {
-  var i1370 = root || request.c( 'UnityEngine.EventSystems.EventSystem' )
-  var i1371 = data
-  request.r(i1371[0], i1371[1], 0, i1370, 'm_FirstSelected')
-  i1370.m_sendNavigationEvents = !!i1371[2]
-  i1370.m_DragThreshold = i1371[3]
-  return i1370
-}
-
-Deserializers["UnityEngine.EventSystems.StandaloneInputModule"] = function (request, data, root) {
-  var i1372 = root || request.c( 'UnityEngine.EventSystems.StandaloneInputModule' )
-  var i1373 = data
-  i1372.m_HorizontalAxis = i1373[0]
-  i1372.m_VerticalAxis = i1373[1]
-  i1372.m_SubmitButton = i1373[2]
-  i1372.m_CancelButton = i1373[3]
-  i1372.m_InputActionsPerSecond = i1373[4]
-  i1372.m_RepeatDelay = i1373[5]
-  i1372.m_ForceModuleActive = !!i1373[6]
-  i1372.m_SendPointerHoverToParent = !!i1373[7]
-  return i1372
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Components.RectTransform"] = function (request, data, root) {
-  var i1374 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.RectTransform' )
-  var i1375 = data
-  i1374.pivot = new pc.Vec2( i1375[0], i1375[1] )
-  i1374.anchorMin = new pc.Vec2( i1375[2], i1375[3] )
-  i1374.anchorMax = new pc.Vec2( i1375[4], i1375[5] )
-  i1374.sizeDelta = new pc.Vec2( i1375[6], i1375[7] )
-  i1374.anchoredPosition3D = new pc.Vec3( i1375[8], i1375[9], i1375[10] )
-  i1374.rotation = new pc.Quat(i1375[11], i1375[12], i1375[13], i1375[14])
-  i1374.scale = new pc.Vec3( i1375[15], i1375[16], i1375[17] )
-  return i1374
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Components.Canvas"] = function (request, data, root) {
-  var i1376 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.Canvas' )
-  var i1377 = data
-  i1376.planeDistance = i1377[0]
-  i1376.referencePixelsPerUnit = i1377[1]
-  i1376.isFallbackOverlay = !!i1377[2]
-  i1376.renderMode = i1377[3]
-  i1376.renderOrder = i1377[4]
-  i1376.sortingLayerName = i1377[5]
-  i1376.sortingOrder = i1377[6]
-  i1376.scaleFactor = i1377[7]
-  request.r(i1377[8], i1377[9], 0, i1376, 'worldCamera')
-  i1376.overrideSorting = !!i1377[10]
-  i1376.pixelPerfect = !!i1377[11]
-  i1376.targetDisplay = i1377[12]
-  i1376.overridePixelPerfect = !!i1377[13]
-  i1376.enabled = !!i1377[14]
-  return i1376
-}
-
-Deserializers["UnityEngine.UI.CanvasScaler"] = function (request, data, root) {
-  var i1378 = root || request.c( 'UnityEngine.UI.CanvasScaler' )
-  var i1379 = data
-  i1378.m_UiScaleMode = i1379[0]
-  i1378.m_ReferencePixelsPerUnit = i1379[1]
-  i1378.m_ScaleFactor = i1379[2]
-  i1378.m_ReferenceResolution = new pc.Vec2( i1379[3], i1379[4] )
-  i1378.m_ScreenMatchMode = i1379[5]
-  i1378.m_MatchWidthOrHeight = i1379[6]
-  i1378.m_PhysicalUnit = i1379[7]
-  i1378.m_FallbackScreenDPI = i1379[8]
-  i1378.m_DefaultSpriteDPI = i1379[9]
-  i1378.m_DynamicPixelsPerUnit = i1379[10]
-  i1378.m_PresetInfoIsWorld = !!i1379[11]
-  return i1378
-}
-
-Deserializers["UnityEngine.UI.GraphicRaycaster"] = function (request, data, root) {
-  var i1380 = root || request.c( 'UnityEngine.UI.GraphicRaycaster' )
-  var i1381 = data
-  i1380.m_IgnoreReversedGraphics = !!i1381[0]
-  i1380.m_BlockingObjects = i1381[1]
-  i1380.m_BlockingMask = UnityEngine.LayerMask.FromIntegerValue( i1381[2] )
-  return i1380
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Components.CanvasRenderer"] = function (request, data, root) {
-  var i1382 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.CanvasRenderer' )
-  var i1383 = data
-  i1382.cullTransparentMesh = !!i1383[0]
-  return i1382
-}
-
-Deserializers["UnityEngine.UI.RawImage"] = function (request, data, root) {
-  var i1384 = root || request.c( 'UnityEngine.UI.RawImage' )
-  var i1385 = data
-  request.r(i1385[0], i1385[1], 0, i1384, 'm_Texture')
-  i1384.m_UVRect = UnityEngine.Rect.MinMaxRect(i1385[2], i1385[3], i1385[4], i1385[5])
-  request.r(i1385[6], i1385[7], 0, i1384, 'm_Material')
-  i1384.m_Maskable = !!i1385[8]
-  i1384.m_Color = new pc.Color(i1385[9], i1385[10], i1385[11], i1385[12])
-  i1384.m_RaycastTarget = !!i1385[13]
-  i1384.m_RaycastPadding = new pc.Vec4( i1385[14], i1385[15], i1385[16], i1385[17] )
-  return i1384
-}
-
-Deserializers["UnityEngine.UI.Image"] = function (request, data, root) {
-  var i1386 = root || request.c( 'UnityEngine.UI.Image' )
-  var i1387 = data
-  request.r(i1387[0], i1387[1], 0, i1386, 'm_Sprite')
-  i1386.m_Type = i1387[2]
-  i1386.m_PreserveAspect = !!i1387[3]
-  i1386.m_FillCenter = !!i1387[4]
-  i1386.m_FillMethod = i1387[5]
-  i1386.m_FillAmount = i1387[6]
-  i1386.m_FillClockwise = !!i1387[7]
-  i1386.m_FillOrigin = i1387[8]
-  i1386.m_UseSpriteMesh = !!i1387[9]
-  i1386.m_PixelsPerUnitMultiplier = i1387[10]
-  request.r(i1387[11], i1387[12], 0, i1386, 'm_Material')
-  i1386.m_Maskable = !!i1387[13]
-  i1386.m_Color = new pc.Color(i1387[14], i1387[15], i1387[16], i1387[17])
-  i1386.m_RaycastTarget = !!i1387[18]
-  i1386.m_RaycastPadding = new pc.Vec4( i1387[19], i1387[20], i1387[21], i1387[22] )
-  return i1386
-}
-
-Deserializers["UnityEngine.UI.ScrollRect"] = function (request, data, root) {
-  var i1388 = root || request.c( 'UnityEngine.UI.ScrollRect' )
-  var i1389 = data
-  request.r(i1389[0], i1389[1], 0, i1388, 'm_Content')
-  i1388.m_Horizontal = !!i1389[2]
-  i1388.m_Vertical = !!i1389[3]
-  i1388.m_MovementType = i1389[4]
-  i1388.m_Elasticity = i1389[5]
-  i1388.m_Inertia = !!i1389[6]
-  i1388.m_DecelerationRate = i1389[7]
-  i1388.m_ScrollSensitivity = i1389[8]
-  request.r(i1389[9], i1389[10], 0, i1388, 'm_Viewport')
-  request.r(i1389[11], i1389[12], 0, i1388, 'm_HorizontalScrollbar')
-  request.r(i1389[13], i1389[14], 0, i1388, 'm_VerticalScrollbar')
-  i1388.m_HorizontalScrollbarVisibility = i1389[15]
-  i1388.m_VerticalScrollbarVisibility = i1389[16]
-  i1388.m_HorizontalScrollbarSpacing = i1389[17]
-  i1388.m_VerticalScrollbarSpacing = i1389[18]
-  i1388.m_OnValueChanged = request.d('UnityEngine.UI.ScrollRect+ScrollRectEvent', i1389[19], i1388.m_OnValueChanged)
-  return i1388
-}
-
-Deserializers["UnityEngine.UI.ScrollRect+ScrollRectEvent"] = function (request, data, root) {
-  var i1390 = root || request.c( 'UnityEngine.UI.ScrollRect+ScrollRectEvent' )
-  var i1391 = data
-  i1390.m_PersistentCalls = request.d('UnityEngine.Events.PersistentCallGroup', i1391[0], i1390.m_PersistentCalls)
-  return i1390
-}
-
-Deserializers["UnityEngine.Events.PersistentCallGroup"] = function (request, data, root) {
-  var i1392 = root || request.c( 'UnityEngine.Events.PersistentCallGroup' )
+  var i1392 = root || request.c( 'UnityEngine.JointSpring' )
   var i1393 = data
-  var i1395 = i1393[0]
-  var i1394 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.Events.PersistentCall')))
-  for(var i = 0; i < i1395.length; i += 1) {
-    i1394.add(request.d('UnityEngine.Events.PersistentCall', i1395[i + 0]));
-  }
-  i1392.m_Calls = i1394
+  i1392.spring = i1393[0]
+  i1392.damper = i1393[1]
+  i1392.targetPosition = i1393[2]
   return i1392
 }
 
-Deserializers["UnityEngine.Events.PersistentCall"] = function (request, data, root) {
-  var i1398 = root || request.c( 'UnityEngine.Events.PersistentCall' )
+Deserializers["UnityEngine.JointMotor"] = function (request, data, root) {
+  var i1394 = root || request.c( 'UnityEngine.JointMotor' )
+  var i1395 = data
+  i1394.m_TargetVelocity = i1395[0]
+  i1394.m_Force = i1395[1]
+  i1394.m_FreeSpin = i1395[2]
+  return i1394
+}
+
+Deserializers["UnityEngine.JointLimits"] = function (request, data, root) {
+  var i1396 = root || request.c( 'UnityEngine.JointLimits' )
+  var i1397 = data
+  i1396.m_Min = i1397[0]
+  i1396.m_Max = i1397[1]
+  i1396.m_Bounciness = i1397[2]
+  i1396.m_BounceMinVelocity = i1397[3]
+  i1396.m_ContactDistance = i1397[4]
+  i1396.minBounce = i1397[5]
+  i1396.maxBounce = i1397[6]
+  return i1396
+}
+
+Deserializers["UnityEngine.JointDrive"] = function (request, data, root) {
+  var i1398 = root || request.c( 'UnityEngine.JointDrive' )
   var i1399 = data
-  request.r(i1399[0], i1399[1], 0, i1398, 'm_Target')
-  i1398.m_TargetAssemblyTypeName = i1399[2]
-  i1398.m_MethodName = i1399[3]
-  i1398.m_Mode = i1399[4]
-  i1398.m_Arguments = request.d('UnityEngine.Events.ArgumentCache', i1399[5], i1398.m_Arguments)
-  i1398.m_CallState = i1399[6]
+  i1398.m_PositionSpring = i1399[0]
+  i1398.m_PositionDamper = i1399[1]
+  i1398.m_MaximumForce = i1399[2]
+  i1398.m_UseAcceleration = i1399[3]
   return i1398
 }
 
-Deserializers["UnityEngine.UI.Button"] = function (request, data, root) {
-  var i1400 = root || request.c( 'UnityEngine.UI.Button' )
+Deserializers["UnityEngine.SoftJointLimitSpring"] = function (request, data, root) {
+  var i1400 = root || request.c( 'UnityEngine.SoftJointLimitSpring' )
   var i1401 = data
-  i1400.m_OnClick = request.d('UnityEngine.UI.Button+ButtonClickedEvent', i1401[0], i1400.m_OnClick)
-  i1400.m_Navigation = request.d('UnityEngine.UI.Navigation', i1401[1], i1400.m_Navigation)
-  i1400.m_Transition = i1401[2]
-  i1400.m_Colors = request.d('UnityEngine.UI.ColorBlock', i1401[3], i1400.m_Colors)
-  i1400.m_SpriteState = request.d('UnityEngine.UI.SpriteState', i1401[4], i1400.m_SpriteState)
-  i1400.m_AnimationTriggers = request.d('UnityEngine.UI.AnimationTriggers', i1401[5], i1400.m_AnimationTriggers)
-  i1400.m_Interactable = !!i1401[6]
-  request.r(i1401[7], i1401[8], 0, i1400, 'm_TargetGraphic')
+  i1400.m_Spring = i1401[0]
+  i1400.m_Damper = i1401[1]
   return i1400
 }
 
-Deserializers["UnityEngine.UI.Button+ButtonClickedEvent"] = function (request, data, root) {
-  var i1402 = root || request.c( 'UnityEngine.UI.Button+ButtonClickedEvent' )
+Deserializers["UnityEngine.SoftJointLimit"] = function (request, data, root) {
+  var i1402 = root || request.c( 'UnityEngine.SoftJointLimit' )
   var i1403 = data
-  i1402.m_PersistentCalls = request.d('UnityEngine.Events.PersistentCallGroup', i1403[0], i1402.m_PersistentCalls)
+  i1402.m_Limit = i1403[0]
+  i1402.m_Bounciness = i1403[1]
+  i1402.m_ContactDistance = i1403[2]
   return i1402
 }
 
-Deserializers["UnityEngine.UI.Navigation"] = function (request, data, root) {
-  var i1404 = root || request.c( 'UnityEngine.UI.Navigation' )
+Deserializers["UnityEngine.WheelFrictionCurve"] = function (request, data, root) {
+  var i1404 = root || request.c( 'UnityEngine.WheelFrictionCurve' )
   var i1405 = data
-  i1404.m_Mode = i1405[0]
-  i1404.m_WrapAround = !!i1405[1]
-  request.r(i1405[2], i1405[3], 0, i1404, 'm_SelectOnUp')
-  request.r(i1405[4], i1405[5], 0, i1404, 'm_SelectOnDown')
-  request.r(i1405[6], i1405[7], 0, i1404, 'm_SelectOnLeft')
-  request.r(i1405[8], i1405[9], 0, i1404, 'm_SelectOnRight')
+  i1404.m_ExtremumSlip = i1405[0]
+  i1404.m_ExtremumValue = i1405[1]
+  i1404.m_AsymptoteSlip = i1405[2]
+  i1404.m_AsymptoteValue = i1405[3]
+  i1404.m_Stiffness = i1405[4]
   return i1404
 }
 
-Deserializers["UnityEngine.UI.ColorBlock"] = function (request, data, root) {
-  var i1406 = root || request.c( 'UnityEngine.UI.ColorBlock' )
+Deserializers["UnityEngine.JointAngleLimits2D"] = function (request, data, root) {
+  var i1406 = root || request.c( 'UnityEngine.JointAngleLimits2D' )
   var i1407 = data
-  i1406.m_NormalColor = new pc.Color(i1407[0], i1407[1], i1407[2], i1407[3])
-  i1406.m_HighlightedColor = new pc.Color(i1407[4], i1407[5], i1407[6], i1407[7])
-  i1406.m_PressedColor = new pc.Color(i1407[8], i1407[9], i1407[10], i1407[11])
-  i1406.m_SelectedColor = new pc.Color(i1407[12], i1407[13], i1407[14], i1407[15])
-  i1406.m_DisabledColor = new pc.Color(i1407[16], i1407[17], i1407[18], i1407[19])
-  i1406.m_ColorMultiplier = i1407[20]
-  i1406.m_FadeDuration = i1407[21]
+  i1406.m_LowerAngle = i1407[0]
+  i1406.m_UpperAngle = i1407[1]
   return i1406
 }
 
-Deserializers["UnityEngine.UI.SpriteState"] = function (request, data, root) {
-  var i1408 = root || request.c( 'UnityEngine.UI.SpriteState' )
+Deserializers["UnityEngine.JointMotor2D"] = function (request, data, root) {
+  var i1408 = root || request.c( 'UnityEngine.JointMotor2D' )
   var i1409 = data
-  request.r(i1409[0], i1409[1], 0, i1408, 'm_HighlightedSprite')
-  request.r(i1409[2], i1409[3], 0, i1408, 'm_PressedSprite')
-  request.r(i1409[4], i1409[5], 0, i1408, 'm_SelectedSprite')
-  request.r(i1409[6], i1409[7], 0, i1408, 'm_DisabledSprite')
+  i1408.m_MotorSpeed = i1409[0]
+  i1408.m_MaximumMotorTorque = i1409[1]
   return i1408
 }
 
-Deserializers["UnityEngine.UI.AnimationTriggers"] = function (request, data, root) {
-  var i1410 = root || request.c( 'UnityEngine.UI.AnimationTriggers' )
+Deserializers["UnityEngine.JointSuspension2D"] = function (request, data, root) {
+  var i1410 = root || request.c( 'UnityEngine.JointSuspension2D' )
   var i1411 = data
-  i1410.m_NormalTrigger = i1411[0]
-  i1410.m_HighlightedTrigger = i1411[1]
-  i1410.m_PressedTrigger = i1411[2]
-  i1410.m_SelectedTrigger = i1411[3]
-  i1410.m_DisabledTrigger = i1411[4]
+  i1410.m_DampingRatio = i1411[0]
+  i1410.m_Frequency = i1411[1]
+  i1410.m_Angle = i1411[2]
   return i1410
 }
 
-Deserializers["TMPro.TextMeshProUGUI"] = function (request, data, root) {
-  var i1412 = root || request.c( 'TMPro.TextMeshProUGUI' )
+Deserializers["UnityEngine.JointTranslationLimits2D"] = function (request, data, root) {
+  var i1412 = root || request.c( 'UnityEngine.JointTranslationLimits2D' )
   var i1413 = data
-  i1412.m_hasFontAssetChanged = !!i1413[0]
-  request.r(i1413[1], i1413[2], 0, i1412, 'm_baseMaterial')
-  i1412.m_maskOffset = new pc.Vec4( i1413[3], i1413[4], i1413[5], i1413[6] )
-  i1412.m_text = i1413[7]
-  i1412.m_isRightToLeft = !!i1413[8]
-  request.r(i1413[9], i1413[10], 0, i1412, 'm_fontAsset')
-  request.r(i1413[11], i1413[12], 0, i1412, 'm_sharedMaterial')
-  var i1415 = i1413[13]
-  var i1414 = []
-  for(var i = 0; i < i1415.length; i += 2) {
-  request.r(i1415[i + 0], i1415[i + 1], 2, i1414, '')
-  }
-  i1412.m_fontSharedMaterials = i1414
-  request.r(i1413[14], i1413[15], 0, i1412, 'm_fontMaterial')
-  var i1417 = i1413[16]
-  var i1416 = []
-  for(var i = 0; i < i1417.length; i += 2) {
-  request.r(i1417[i + 0], i1417[i + 1], 2, i1416, '')
-  }
-  i1412.m_fontMaterials = i1416
-  i1412.m_fontColor32 = UnityEngine.Color32.ConstructColor(i1413[17], i1413[18], i1413[19], i1413[20])
-  i1412.m_fontColor = new pc.Color(i1413[21], i1413[22], i1413[23], i1413[24])
-  i1412.m_enableVertexGradient = !!i1413[25]
-  i1412.m_colorMode = i1413[26]
-  i1412.m_fontColorGradient = request.d('TMPro.VertexGradient', i1413[27], i1412.m_fontColorGradient)
-  request.r(i1413[28], i1413[29], 0, i1412, 'm_fontColorGradientPreset')
-  request.r(i1413[30], i1413[31], 0, i1412, 'm_spriteAsset')
-  i1412.m_tintAllSprites = !!i1413[32]
-  request.r(i1413[33], i1413[34], 0, i1412, 'm_StyleSheet')
-  i1412.m_TextStyleHashCode = i1413[35]
-  i1412.m_overrideHtmlColors = !!i1413[36]
-  i1412.m_faceColor = UnityEngine.Color32.ConstructColor(i1413[37], i1413[38], i1413[39], i1413[40])
-  i1412.m_fontSize = i1413[41]
-  i1412.m_fontSizeBase = i1413[42]
-  i1412.m_fontWeight = i1413[43]
-  i1412.m_enableAutoSizing = !!i1413[44]
-  i1412.m_fontSizeMin = i1413[45]
-  i1412.m_fontSizeMax = i1413[46]
-  i1412.m_fontStyle = i1413[47]
-  i1412.m_HorizontalAlignment = i1413[48]
-  i1412.m_VerticalAlignment = i1413[49]
-  i1412.m_textAlignment = i1413[50]
-  i1412.m_characterSpacing = i1413[51]
-  i1412.m_wordSpacing = i1413[52]
-  i1412.m_lineSpacing = i1413[53]
-  i1412.m_lineSpacingMax = i1413[54]
-  i1412.m_paragraphSpacing = i1413[55]
-  i1412.m_charWidthMaxAdj = i1413[56]
-  i1412.m_TextWrappingMode = i1413[57]
-  i1412.m_wordWrappingRatios = i1413[58]
-  i1412.m_overflowMode = i1413[59]
-  request.r(i1413[60], i1413[61], 0, i1412, 'm_linkedTextComponent')
-  request.r(i1413[62], i1413[63], 0, i1412, 'parentLinkedComponent')
-  i1412.m_enableKerning = !!i1413[64]
-  var i1419 = i1413[65]
-  var i1418 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.OTL_FeatureTag')))
-  for(var i = 0; i < i1419.length; i += 1) {
-    i1418.add(i1419[i + 0]);
-  }
-  i1412.m_ActiveFontFeatures = i1418
-  i1412.m_enableExtraPadding = !!i1413[66]
-  i1412.checkPaddingRequired = !!i1413[67]
-  i1412.m_isRichText = !!i1413[68]
-  i1412.m_parseCtrlCharacters = !!i1413[69]
-  i1412.m_isOrthographic = !!i1413[70]
-  i1412.m_isCullingEnabled = !!i1413[71]
-  i1412.m_horizontalMapping = i1413[72]
-  i1412.m_verticalMapping = i1413[73]
-  i1412.m_uvLineOffset = i1413[74]
-  i1412.m_geometrySortingOrder = i1413[75]
-  i1412.m_IsTextObjectScaleStatic = !!i1413[76]
-  i1412.m_VertexBufferAutoSizeReduction = !!i1413[77]
-  i1412.m_useMaxVisibleDescender = !!i1413[78]
-  i1412.m_pageToDisplay = i1413[79]
-  i1412.m_margin = new pc.Vec4( i1413[80], i1413[81], i1413[82], i1413[83] )
-  i1412.m_isUsingLegacyAnimationComponent = !!i1413[84]
-  i1412.m_isVolumetricText = !!i1413[85]
-  request.r(i1413[86], i1413[87], 0, i1412, 'm_Material')
-  i1412.m_EmojiFallbackSupport = !!i1413[88]
-  i1412.m_Maskable = !!i1413[89]
-  i1412.m_Color = new pc.Color(i1413[90], i1413[91], i1413[92], i1413[93])
-  i1412.m_RaycastTarget = !!i1413[94]
-  i1412.m_RaycastPadding = new pc.Vec4( i1413[95], i1413[96], i1413[97], i1413[98] )
+  i1412.m_LowerTranslation = i1413[0]
+  i1412.m_UpperTranslation = i1413[1]
   return i1412
 }
 
-Deserializers["TMPro.VertexGradient"] = function (request, data, root) {
-  var i1422 = root || request.c( 'TMPro.VertexGradient' )
-  var i1423 = data
-  i1422.topLeft = new pc.Color(i1423[0], i1423[1], i1423[2], i1423[3])
-  i1422.topRight = new pc.Color(i1423[4], i1423[5], i1423[6], i1423[7])
-  i1422.bottomLeft = new pc.Color(i1423[8], i1423[9], i1423[10], i1423[11])
-  i1422.bottomRight = new pc.Color(i1423[12], i1423[13], i1423[14], i1423[15])
-  return i1422
+Deserializers["Luna.Unity.DTO.UnityEngine.Textures.Texture2D"] = function (request, data, root) {
+  var i1414 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Textures.Texture2D' )
+  var i1415 = data
+  i1414.name = i1415[0]
+  i1414.width = i1415[1]
+  i1414.height = i1415[2]
+  i1414.mipmapCount = i1415[3]
+  i1414.anisoLevel = i1415[4]
+  i1414.filterMode = i1415[5]
+  i1414.hdr = !!i1415[6]
+  i1414.format = i1415[7]
+  i1414.wrapMode = i1415[8]
+  i1414.alphaIsTransparency = !!i1415[9]
+  i1414.alphaSource = i1415[10]
+  i1414.graphicsFormat = i1415[11]
+  i1414.sRGBTexture = !!i1415[12]
+  i1414.desiredColorSpace = i1415[13]
+  i1414.wrapU = i1415[14]
+  i1414.wrapV = i1415[15]
+  return i1414
 }
 
-Deserializers["UnityEngine.UI.Mask"] = function (request, data, root) {
-  var i1426 = root || request.c( 'UnityEngine.UI.Mask' )
-  var i1427 = data
-  i1426.m_ShowMaskGraphic = !!i1427[0]
-  return i1426
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material"] = function (request, data, root) {
+  var i1416 = root || new pc.UnityMaterial()
+  var i1417 = data
+  i1416.name = i1417[0]
+  request.r(i1417[1], i1417[2], 0, i1416, 'shader')
+  i1416.renderQueue = i1417[3]
+  i1416.enableInstancing = !!i1417[4]
+  var i1419 = i1417[5]
+  var i1418 = []
+  for(var i = 0; i < i1419.length; i += 1) {
+    i1418.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter', i1419[i + 0]) );
+  }
+  i1416.floatParameters = i1418
+  var i1421 = i1417[6]
+  var i1420 = []
+  for(var i = 0; i < i1421.length; i += 1) {
+    i1420.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter', i1421[i + 0]) );
+  }
+  i1416.colorParameters = i1420
+  var i1423 = i1417[7]
+  var i1422 = []
+  for(var i = 0; i < i1423.length; i += 1) {
+    i1422.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter', i1423[i + 0]) );
+  }
+  i1416.vectorParameters = i1422
+  var i1425 = i1417[8]
+  var i1424 = []
+  for(var i = 0; i < i1425.length; i += 1) {
+    i1424.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter', i1425[i + 0]) );
+  }
+  i1416.textureParameters = i1424
+  var i1427 = i1417[9]
+  var i1426 = []
+  for(var i = 0; i < i1427.length; i += 1) {
+    i1426.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag', i1427[i + 0]) );
+  }
+  i1416.materialFlags = i1426
+  return i1416
 }
 
-Deserializers["EndcardLayout"] = function (request, data, root) {
-  var i1428 = root || request.c( 'EndcardLayout' )
-  var i1429 = data
-  request.r(i1429[0], i1429[1], 0, i1428, 'logo')
-  request.r(i1429[2], i1429[3], 0, i1428, 'title')
-  request.r(i1429[4], i1429[5], 0, i1428, 'play')
-  return i1428
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Components.AudioSource"] = function (request, data, root) {
-  var i1430 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.AudioSource' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter"] = function (request, data, root) {
+  var i1430 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter' )
   var i1431 = data
-  request.r(i1431[0], i1431[1], 0, i1430, 'clip')
-  request.r(i1431[2], i1431[3], 0, i1430, 'outputAudioMixerGroup')
-  i1430.playOnAwake = !!i1431[4]
-  i1430.loop = !!i1431[5]
-  i1430.time = i1431[6]
-  i1430.volume = i1431[7]
-  i1430.pitch = i1431[8]
-  i1430.enabled = !!i1431[9]
+  i1430.name = i1431[0]
+  i1430.value = i1431[1]
   return i1430
 }
 
-Deserializers["MelonAd.WeaponInventoryPLA"] = function (request, data, root) {
-  var i1432 = root || request.c( 'MelonAd.WeaponInventoryPLA' )
-  var i1433 = data
-  request.r(i1433[0], i1433[1], 0, i1432, 'BGTexture')
-  request.r(i1433[2], i1433[3], 0, i1432, 'BGM')
-  i1432.EndTime = i1433[4]
-  request.r(i1433[5], i1433[6], 0, i1432, 'scaler')
-  request.r(i1433[7], i1433[8], 0, i1432, 'background')
-  request.r(i1433[9], i1433[10], 0, i1432, 'inventoryPanel')
-  request.r(i1433[11], i1433[12], 0, i1432, 'header')
-  request.r(i1433[13], i1433[14], 0, i1432, 'scroll')
-  request.r(i1433[15], i1433[16], 0, i1432, 'viewport')
-  request.r(i1433[17], i1433[18], 0, i1432, 'content')
-  var i1435 = i1433[19]
-  var i1434 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.RectTransform')))
-  for(var i = 0; i < i1435.length; i += 2) {
-  request.r(i1435[i + 0], i1435[i + 1], 1, i1434, '')
-  }
-  i1432.slots = i1434
-  request.r(i1433[20], i1433[21], 0, i1432, 'tabInventory')
-  request.r(i1433[22], i1433[23], 0, i1432, 'tabLab')
-  request.r(i1433[24], i1433[25], 0, i1432, 'tabInventoryBg')
-  request.r(i1433[26], i1433[27], 0, i1432, 'tabLabBg')
-  request.r(i1433[28], i1433[29], 0, i1432, 'tabInventoryLabel')
-  request.r(i1433[30], i1433[31], 0, i1432, 'tabLabLabel')
-  request.r(i1433[32], i1433[33], 0, i1432, 'tabOnSprite')
-  request.r(i1433[34], i1433[35], 0, i1432, 'tabOffSprite')
-  i1432.tabOnText = new pc.Color(i1433[36], i1433[37], i1433[38], i1433[39])
-  i1432.tabOffText = new pc.Color(i1433[40], i1433[41], i1433[42], i1433[43])
-  i1432.startOnLab = !!i1433[44]
-  request.r(i1433[45], i1433[46], 0, i1432, 'selectFrame')
-  i1432.selectFrameOutset = i1433[47]
-  request.r(i1433[48], i1433[49], 0, i1432, 'labContent')
-  var i1437 = i1433[50]
-  var i1436 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.RectTransform')))
-  for(var i = 0; i < i1437.length; i += 2) {
-  request.r(i1437[i + 0], i1437[i + 1], 1, i1436, '')
-  }
-  i1432.labItems = i1436
-  var i1439 = i1433[51]
-  var i1438 = new (System.Collections.Generic.List$1(Bridge.ns('System.Boolean')))
-  for(var i = 0; i < i1439.length; i += 1) {
-    i1438.add(!!i1439[i + 0]);
-  }
-  i1432.labIsHeader = i1438
-  i1432.sectionHeaderHeight = i1433[52]
-  request.r(i1433[53], i1433[54], 0, i1432, 'ctaArea')
-  request.r(i1433[55], i1433[56], 0, i1432, 'title')
-  request.r(i1433[57], i1433[58], 0, i1432, 'startButton')
-  request.r(i1433[59], i1433[60], 0, i1432, 'startLabel')
-  request.r(i1433[61], i1433[62], 0, i1432, 'endcard')
-  request.r(i1433[63], i1433[64], 0, i1432, 'playButton')
-  request.r(i1433[65], i1433[66], 0, i1432, 'bgmSource')
-  request.r(i1433[67], i1433[68], 0, i1432, 'safeRoot')
-  i1432.minTopPortrait = i1433[69]
-  i1432.minBottomPortrait = i1433[70]
-  i1432.minSideLandscape = i1433[71]
-  i1432.minBottomLandscape = i1433[72]
-  i1432.targetCell = i1433[73]
-  i1432.targetCellLandscape = i1433[74]
-  i1432.gap = i1433[75]
-  i1432.pad = i1433[76]
-  i1432.nameHeight = i1433[77]
-  i1432.minColumns = i1433[78]
-  i1432.maxColumns = i1433[79]
-  request.r(i1433[80], i1433[81], 0, i1432, 'hand')
-  request.r(i1433[82], i1433[83], 0, i1432, 'handImage')
-  i1432.handSwipeUp = !!i1433[84]
-  i1432.hintDelay = i1433[85]
-  i1432.idleRepeat = i1433[86]
-  i1432.loopPause = i1433[87]
-  i1432.hintDistance = i1433[88]
-  var i1441 = i1433[89]
-  var i1440 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.AudioSource')))
-  for(var i = 0; i < i1441.length; i += 2) {
-  request.r(i1441[i + 0], i1441[i + 1], 1, i1440, '')
-  }
-  i1432.sfxSources = i1440
-  request.r(i1433[90], i1433[91], 0, i1432, 'clickSfx')
-  request.r(i1433[92], i1433[93], 0, i1432, 'selectSfx')
-  i1432.bgmVolume = i1433[94]
-  i1432.sfxVolume = i1433[95]
-  return i1432
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter"] = function (request, data, root) {
+  var i1434 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter' )
+  var i1435 = data
+  i1434.name = i1435[0]
+  i1434.value = new pc.Color(i1435[1], i1435[2], i1435[3], i1435[4])
+  return i1434
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.RenderSettings"] = function (request, data, root) {
-  var i1448 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.RenderSettings' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter"] = function (request, data, root) {
+  var i1438 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter' )
+  var i1439 = data
+  i1438.name = i1439[0]
+  i1438.value = new pc.Vec4( i1439[1], i1439[2], i1439[3], i1439[4] )
+  return i1438
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter"] = function (request, data, root) {
+  var i1442 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter' )
+  var i1443 = data
+  i1442.name = i1443[0]
+  request.r(i1443[1], i1443[2], 0, i1442, 'value')
+  return i1442
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag"] = function (request, data, root) {
+  var i1446 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag' )
+  var i1447 = data
+  i1446.name = i1447[0]
+  i1446.enabled = !!i1447[1]
+  return i1446
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Scene.Scene"] = function (request, data, root) {
+  var i1448 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Scene.Scene' )
   var i1449 = data
-  i1448.ambientIntensity = i1449[0]
-  i1448.reflectionIntensity = i1449[1]
-  i1448.ambientMode = i1449[2]
-  i1448.ambientLight = new pc.Color(i1449[3], i1449[4], i1449[5], i1449[6])
-  i1448.ambientSkyColor = new pc.Color(i1449[7], i1449[8], i1449[9], i1449[10])
-  i1448.ambientGroundColor = new pc.Color(i1449[11], i1449[12], i1449[13], i1449[14])
-  i1448.ambientEquatorColor = new pc.Color(i1449[15], i1449[16], i1449[17], i1449[18])
-  i1448.fogColor = new pc.Color(i1449[19], i1449[20], i1449[21], i1449[22])
-  i1448.fogEndDistance = i1449[23]
-  i1448.fogStartDistance = i1449[24]
-  i1448.fogDensity = i1449[25]
-  i1448.fog = !!i1449[26]
-  request.r(i1449[27], i1449[28], 0, i1448, 'skybox')
-  i1448.fogMode = i1449[29]
-  var i1451 = i1449[30]
-  var i1450 = []
-  for(var i = 0; i < i1451.length; i += 1) {
-    i1450.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap', i1451[i + 0]) );
-  }
-  i1448.lightmaps = i1450
-  i1448.lightProbes = request.d('Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+LightProbes', i1449[31], i1448.lightProbes)
-  i1448.lightmapsMode = i1449[32]
-  i1448.mixedBakeMode = i1449[33]
-  i1448.environmentLightingMode = i1449[34]
-  i1448.ambientProbe = new pc.SphericalHarmonicsL2(i1449[35])
-  request.r(i1449[36], i1449[37], 0, i1448, 'customReflection')
-  request.r(i1449[38], i1449[39], 0, i1448, 'defaultReflection')
-  i1448.defaultReflectionMode = i1449[40]
-  i1448.defaultReflectionResolution = i1449[41]
-  i1448.sunLightObjectId = i1449[42]
-  i1448.pixelLightCount = i1449[43]
-  i1448.defaultReflectionHDR = !!i1449[44]
-  i1448.hasLightDataAsset = !!i1449[45]
-  i1448.hasManualGenerate = !!i1449[46]
+  i1448.name = i1449[0]
+  i1448.index = i1449[1]
+  i1448.startup = !!i1449[2]
   return i1448
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap"] = function (request, data, root) {
-  var i1454 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Components.Camera"] = function (request, data, root) {
+  var i1450 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.Camera' )
+  var i1451 = data
+  i1450.aspect = i1451[0]
+  i1450.orthographic = !!i1451[1]
+  i1450.orthographicSize = i1451[2]
+  i1450.backgroundColor = new pc.Color(i1451[3], i1451[4], i1451[5], i1451[6])
+  i1450.nearClipPlane = i1451[7]
+  i1450.farClipPlane = i1451[8]
+  i1450.fieldOfView = i1451[9]
+  i1450.depth = i1451[10]
+  i1450.clearFlags = i1451[11]
+  i1450.cullingMask = i1451[12]
+  i1450.rect = i1451[13]
+  request.r(i1451[14], i1451[15], 0, i1450, 'targetTexture')
+  i1450.usePhysicalProperties = !!i1451[16]
+  i1450.focalLength = i1451[17]
+  i1450.sensorSize = new pc.Vec2( i1451[18], i1451[19] )
+  i1450.lensShift = new pc.Vec2( i1451[20], i1451[21] )
+  i1450.gateFit = i1451[22]
+  i1450.commandBufferCount = i1451[23]
+  i1450.cameraType = i1451[24]
+  i1450.enabled = !!i1451[25]
+  return i1450
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Scene.GameObject"] = function (request, data, root) {
+  var i1452 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Scene.GameObject' )
+  var i1453 = data
+  i1452.name = i1453[0]
+  i1452.tagId = i1453[1]
+  i1452.enabled = !!i1453[2]
+  i1452.isStatic = !!i1453[3]
+  i1452.layer = i1453[4]
+  return i1452
+}
+
+Deserializers["UnityEngine.EventSystems.EventSystem"] = function (request, data, root) {
+  var i1454 = root || request.c( 'UnityEngine.EventSystems.EventSystem' )
   var i1455 = data
-  request.r(i1455[0], i1455[1], 0, i1454, 'lightmapColor')
-  request.r(i1455[2], i1455[3], 0, i1454, 'lightmapDirection')
-  request.r(i1455[4], i1455[5], 0, i1454, 'shadowMask')
+  request.r(i1455[0], i1455[1], 0, i1454, 'm_FirstSelected')
+  i1454.m_sendNavigationEvents = !!i1455[2]
+  i1454.m_DragThreshold = i1455[3]
   return i1454
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+LightProbes"] = function (request, data, root) {
-  var i1456 = root || new UnityEngine.LightProbes()
+Deserializers["UnityEngine.EventSystems.StandaloneInputModule"] = function (request, data, root) {
+  var i1456 = root || request.c( 'UnityEngine.EventSystems.StandaloneInputModule' )
   var i1457 = data
+  i1456.m_HorizontalAxis = i1457[0]
+  i1456.m_VerticalAxis = i1457[1]
+  i1456.m_SubmitButton = i1457[2]
+  i1456.m_CancelButton = i1457[3]
+  i1456.m_InputActionsPerSecond = i1457[4]
+  i1456.m_RepeatDelay = i1457[5]
+  i1456.m_ForceModuleActive = !!i1457[6]
+  i1456.m_SendPointerHoverToParent = !!i1457[7]
   return i1456
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader"] = function (request, data, root) {
-  var i1464 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Components.RectTransform"] = function (request, data, root) {
+  var i1458 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.RectTransform' )
+  var i1459 = data
+  i1458.pivot = new pc.Vec2( i1459[0], i1459[1] )
+  i1458.anchorMin = new pc.Vec2( i1459[2], i1459[3] )
+  i1458.anchorMax = new pc.Vec2( i1459[4], i1459[5] )
+  i1458.sizeDelta = new pc.Vec2( i1459[6], i1459[7] )
+  i1458.anchoredPosition3D = new pc.Vec3( i1459[8], i1459[9], i1459[10] )
+  i1458.rotation = new pc.Quat(i1459[11], i1459[12], i1459[13], i1459[14])
+  i1458.scale = new pc.Vec3( i1459[15], i1459[16], i1459[17] )
+  return i1458
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Components.Canvas"] = function (request, data, root) {
+  var i1460 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.Canvas' )
+  var i1461 = data
+  i1460.planeDistance = i1461[0]
+  i1460.referencePixelsPerUnit = i1461[1]
+  i1460.isFallbackOverlay = !!i1461[2]
+  i1460.renderMode = i1461[3]
+  i1460.renderOrder = i1461[4]
+  i1460.sortingLayerName = i1461[5]
+  i1460.sortingOrder = i1461[6]
+  i1460.scaleFactor = i1461[7]
+  request.r(i1461[8], i1461[9], 0, i1460, 'worldCamera')
+  i1460.overrideSorting = !!i1461[10]
+  i1460.pixelPerfect = !!i1461[11]
+  i1460.targetDisplay = i1461[12]
+  i1460.overridePixelPerfect = !!i1461[13]
+  i1460.enabled = !!i1461[14]
+  return i1460
+}
+
+Deserializers["UnityEngine.UI.CanvasScaler"] = function (request, data, root) {
+  var i1462 = root || request.c( 'UnityEngine.UI.CanvasScaler' )
+  var i1463 = data
+  i1462.m_UiScaleMode = i1463[0]
+  i1462.m_ReferencePixelsPerUnit = i1463[1]
+  i1462.m_ScaleFactor = i1463[2]
+  i1462.m_ReferenceResolution = new pc.Vec2( i1463[3], i1463[4] )
+  i1462.m_ScreenMatchMode = i1463[5]
+  i1462.m_MatchWidthOrHeight = i1463[6]
+  i1462.m_PhysicalUnit = i1463[7]
+  i1462.m_FallbackScreenDPI = i1463[8]
+  i1462.m_DefaultSpriteDPI = i1463[9]
+  i1462.m_DynamicPixelsPerUnit = i1463[10]
+  i1462.m_PresetInfoIsWorld = !!i1463[11]
+  return i1462
+}
+
+Deserializers["UnityEngine.UI.GraphicRaycaster"] = function (request, data, root) {
+  var i1464 = root || request.c( 'UnityEngine.UI.GraphicRaycaster' )
   var i1465 = data
-  var i1467 = i1465[0]
-  var i1466 = new (System.Collections.Generic.List$1(Bridge.ns('Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError')))
-  for(var i = 0; i < i1467.length; i += 1) {
-    i1466.add(request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError', i1467[i + 0]));
-  }
-  i1464.ShaderCompilationErrors = i1466
-  i1464.name = i1465[1]
-  i1464.guid = i1465[2]
-  var i1469 = i1465[3]
-  var i1468 = []
-  for(var i = 0; i < i1469.length; i += 1) {
-    i1468.push( i1469[i + 0] );
-  }
-  i1464.shaderDefinedKeywords = i1468
-  var i1471 = i1465[4]
-  var i1470 = []
-  for(var i = 0; i < i1471.length; i += 1) {
-    i1470.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass', i1471[i + 0]) );
-  }
-  i1464.passes = i1470
-  var i1473 = i1465[5]
-  var i1472 = []
-  for(var i = 0; i < i1473.length; i += 1) {
-    i1472.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass', i1473[i + 0]) );
-  }
-  i1464.usePasses = i1472
-  var i1475 = i1465[6]
-  var i1474 = []
-  for(var i = 0; i < i1475.length; i += 1) {
-    i1474.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue', i1475[i + 0]) );
-  }
-  i1464.defaultParameterValues = i1474
-  request.r(i1465[7], i1465[8], 0, i1464, 'unityFallbackShader')
-  i1464.readDepth = !!i1465[9]
-  i1464.hasDepthOnlyPass = !!i1465[10]
-  i1464.isCreatedByShaderGraph = !!i1465[11]
-  i1464.disableBatching = !!i1465[12]
-  i1464.compiled = !!i1465[13]
+  i1464.m_IgnoreReversedGraphics = !!i1465[0]
+  i1464.m_BlockingObjects = i1465[1]
+  i1464.m_BlockingMask = UnityEngine.LayerMask.FromIntegerValue( i1465[2] )
   return i1464
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError"] = function (request, data, root) {
-  var i1478 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError' )
-  var i1479 = data
-  i1478.shaderName = i1479[0]
-  i1478.errorMessage = i1479[1]
-  return i1478
+Deserializers["Luna.Unity.DTO.UnityEngine.Components.CanvasRenderer"] = function (request, data, root) {
+  var i1466 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.CanvasRenderer' )
+  var i1467 = data
+  i1466.cullTransparentMesh = !!i1467[0]
+  return i1466
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass"] = function (request, data, root) {
-  var i1484 = root || new pc.UnityShaderPass()
-  var i1485 = data
-  i1484.id = i1485[0]
-  i1484.subShaderIndex = i1485[1]
-  i1484.name = i1485[2]
-  i1484.passType = i1485[3]
-  i1484.grabPassTextureName = i1485[4]
-  i1484.usePass = !!i1485[5]
-  i1484.zTest = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[6], i1484.zTest)
-  i1484.zWrite = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[7], i1484.zWrite)
-  i1484.culling = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[8], i1484.culling)
-  i1484.blending = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending', i1485[9], i1484.blending)
-  i1484.alphaBlending = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending', i1485[10], i1484.alphaBlending)
-  i1484.colorWriteMask = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[11], i1484.colorWriteMask)
-  i1484.offsetUnits = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[12], i1484.offsetUnits)
-  i1484.offsetFactor = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[13], i1484.offsetFactor)
-  i1484.stencilRef = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[14], i1484.stencilRef)
-  i1484.stencilReadMask = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[15], i1484.stencilReadMask)
-  i1484.stencilWriteMask = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1485[16], i1484.stencilWriteMask)
-  i1484.stencilOp = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp', i1485[17], i1484.stencilOp)
-  i1484.stencilOpFront = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp', i1485[18], i1484.stencilOpFront)
-  i1484.stencilOpBack = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp', i1485[19], i1484.stencilOpBack)
-  var i1487 = i1485[20]
-  var i1486 = []
-  for(var i = 0; i < i1487.length; i += 1) {
-    i1486.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag', i1487[i + 0]) );
+Deserializers["UnityEngine.UI.RawImage"] = function (request, data, root) {
+  var i1468 = root || request.c( 'UnityEngine.UI.RawImage' )
+  var i1469 = data
+  request.r(i1469[0], i1469[1], 0, i1468, 'm_Texture')
+  i1468.m_UVRect = UnityEngine.Rect.MinMaxRect(i1469[2], i1469[3], i1469[4], i1469[5])
+  request.r(i1469[6], i1469[7], 0, i1468, 'm_Material')
+  i1468.m_Maskable = !!i1469[8]
+  i1468.m_Color = new pc.Color(i1469[9], i1469[10], i1469[11], i1469[12])
+  i1468.m_RaycastTarget = !!i1469[13]
+  i1468.m_RaycastPadding = new pc.Vec4( i1469[14], i1469[15], i1469[16], i1469[17] )
+  return i1468
+}
+
+Deserializers["UnityEngine.UI.Image"] = function (request, data, root) {
+  var i1470 = root || request.c( 'UnityEngine.UI.Image' )
+  var i1471 = data
+  request.r(i1471[0], i1471[1], 0, i1470, 'm_Sprite')
+  i1470.m_Type = i1471[2]
+  i1470.m_PreserveAspect = !!i1471[3]
+  i1470.m_FillCenter = !!i1471[4]
+  i1470.m_FillMethod = i1471[5]
+  i1470.m_FillAmount = i1471[6]
+  i1470.m_FillClockwise = !!i1471[7]
+  i1470.m_FillOrigin = i1471[8]
+  i1470.m_UseSpriteMesh = !!i1471[9]
+  i1470.m_PixelsPerUnitMultiplier = i1471[10]
+  request.r(i1471[11], i1471[12], 0, i1470, 'm_Material')
+  i1470.m_Maskable = !!i1471[13]
+  i1470.m_Color = new pc.Color(i1471[14], i1471[15], i1471[16], i1471[17])
+  i1470.m_RaycastTarget = !!i1471[18]
+  i1470.m_RaycastPadding = new pc.Vec4( i1471[19], i1471[20], i1471[21], i1471[22] )
+  return i1470
+}
+
+Deserializers["TMPro.TextMeshProUGUI"] = function (request, data, root) {
+  var i1472 = root || request.c( 'TMPro.TextMeshProUGUI' )
+  var i1473 = data
+  i1472.m_hasFontAssetChanged = !!i1473[0]
+  request.r(i1473[1], i1473[2], 0, i1472, 'm_baseMaterial')
+  i1472.m_maskOffset = new pc.Vec4( i1473[3], i1473[4], i1473[5], i1473[6] )
+  i1472.m_text = i1473[7]
+  i1472.m_isRightToLeft = !!i1473[8]
+  request.r(i1473[9], i1473[10], 0, i1472, 'm_fontAsset')
+  request.r(i1473[11], i1473[12], 0, i1472, 'm_sharedMaterial')
+  var i1475 = i1473[13]
+  var i1474 = []
+  for(var i = 0; i < i1475.length; i += 2) {
+  request.r(i1475[i + 0], i1475[i + 1], 2, i1474, '')
   }
-  i1484.tags = i1486
-  var i1489 = i1485[21]
-  var i1488 = []
-  for(var i = 0; i < i1489.length; i += 1) {
-    i1488.push( i1489[i + 0] );
+  i1472.m_fontSharedMaterials = i1474
+  request.r(i1473[14], i1473[15], 0, i1472, 'm_fontMaterial')
+  var i1477 = i1473[16]
+  var i1476 = []
+  for(var i = 0; i < i1477.length; i += 2) {
+  request.r(i1477[i + 0], i1477[i + 1], 2, i1476, '')
   }
-  i1484.passDefinedKeywords = i1488
-  var i1491 = i1485[22]
-  var i1490 = []
-  for(var i = 0; i < i1491.length; i += 1) {
-    i1490.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup', i1491[i + 0]) );
+  i1472.m_fontMaterials = i1476
+  i1472.m_fontColor32 = UnityEngine.Color32.ConstructColor(i1473[17], i1473[18], i1473[19], i1473[20])
+  i1472.m_fontColor = new pc.Color(i1473[21], i1473[22], i1473[23], i1473[24])
+  i1472.m_enableVertexGradient = !!i1473[25]
+  i1472.m_colorMode = i1473[26]
+  i1472.m_fontColorGradient = request.d('TMPro.VertexGradient', i1473[27], i1472.m_fontColorGradient)
+  request.r(i1473[28], i1473[29], 0, i1472, 'm_fontColorGradientPreset')
+  request.r(i1473[30], i1473[31], 0, i1472, 'm_spriteAsset')
+  i1472.m_tintAllSprites = !!i1473[32]
+  request.r(i1473[33], i1473[34], 0, i1472, 'm_StyleSheet')
+  i1472.m_TextStyleHashCode = i1473[35]
+  i1472.m_overrideHtmlColors = !!i1473[36]
+  i1472.m_faceColor = UnityEngine.Color32.ConstructColor(i1473[37], i1473[38], i1473[39], i1473[40])
+  i1472.m_fontSize = i1473[41]
+  i1472.m_fontSizeBase = i1473[42]
+  i1472.m_fontWeight = i1473[43]
+  i1472.m_enableAutoSizing = !!i1473[44]
+  i1472.m_fontSizeMin = i1473[45]
+  i1472.m_fontSizeMax = i1473[46]
+  i1472.m_fontStyle = i1473[47]
+  i1472.m_HorizontalAlignment = i1473[48]
+  i1472.m_VerticalAlignment = i1473[49]
+  i1472.m_textAlignment = i1473[50]
+  i1472.m_characterSpacing = i1473[51]
+  i1472.m_wordSpacing = i1473[52]
+  i1472.m_lineSpacing = i1473[53]
+  i1472.m_lineSpacingMax = i1473[54]
+  i1472.m_paragraphSpacing = i1473[55]
+  i1472.m_charWidthMaxAdj = i1473[56]
+  i1472.m_TextWrappingMode = i1473[57]
+  i1472.m_wordWrappingRatios = i1473[58]
+  i1472.m_overflowMode = i1473[59]
+  request.r(i1473[60], i1473[61], 0, i1472, 'm_linkedTextComponent')
+  request.r(i1473[62], i1473[63], 0, i1472, 'parentLinkedComponent')
+  i1472.m_enableKerning = !!i1473[64]
+  var i1479 = i1473[65]
+  var i1478 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.OTL_FeatureTag')))
+  for(var i = 0; i < i1479.length; i += 1) {
+    i1478.add(i1479[i + 0]);
   }
-  i1484.passDefinedKeywordGroups = i1490
-  var i1493 = i1485[23]
-  var i1492 = []
+  i1472.m_ActiveFontFeatures = i1478
+  i1472.m_enableExtraPadding = !!i1473[66]
+  i1472.checkPaddingRequired = !!i1473[67]
+  i1472.m_isRichText = !!i1473[68]
+  i1472.m_parseCtrlCharacters = !!i1473[69]
+  i1472.m_isOrthographic = !!i1473[70]
+  i1472.m_isCullingEnabled = !!i1473[71]
+  i1472.m_horizontalMapping = i1473[72]
+  i1472.m_verticalMapping = i1473[73]
+  i1472.m_uvLineOffset = i1473[74]
+  i1472.m_geometrySortingOrder = i1473[75]
+  i1472.m_IsTextObjectScaleStatic = !!i1473[76]
+  i1472.m_VertexBufferAutoSizeReduction = !!i1473[77]
+  i1472.m_useMaxVisibleDescender = !!i1473[78]
+  i1472.m_pageToDisplay = i1473[79]
+  i1472.m_margin = new pc.Vec4( i1473[80], i1473[81], i1473[82], i1473[83] )
+  i1472.m_isUsingLegacyAnimationComponent = !!i1473[84]
+  i1472.m_isVolumetricText = !!i1473[85]
+  request.r(i1473[86], i1473[87], 0, i1472, 'm_Material')
+  i1472.m_EmojiFallbackSupport = !!i1473[88]
+  i1472.m_Maskable = !!i1473[89]
+  i1472.m_Color = new pc.Color(i1473[90], i1473[91], i1473[92], i1473[93])
+  i1472.m_RaycastTarget = !!i1473[94]
+  i1472.m_RaycastPadding = new pc.Vec4( i1473[95], i1473[96], i1473[97], i1473[98] )
+  return i1472
+}
+
+Deserializers["TMPro.VertexGradient"] = function (request, data, root) {
+  var i1482 = root || request.c( 'TMPro.VertexGradient' )
+  var i1483 = data
+  i1482.topLeft = new pc.Color(i1483[0], i1483[1], i1483[2], i1483[3])
+  i1482.topRight = new pc.Color(i1483[4], i1483[5], i1483[6], i1483[7])
+  i1482.bottomLeft = new pc.Color(i1483[8], i1483[9], i1483[10], i1483[11])
+  i1482.bottomRight = new pc.Color(i1483[12], i1483[13], i1483[14], i1483[15])
+  return i1482
+}
+
+Deserializers["UnityEngine.UI.Button"] = function (request, data, root) {
+  var i1486 = root || request.c( 'UnityEngine.UI.Button' )
+  var i1487 = data
+  i1486.m_OnClick = request.d('UnityEngine.UI.Button+ButtonClickedEvent', i1487[0], i1486.m_OnClick)
+  i1486.m_Navigation = request.d('UnityEngine.UI.Navigation', i1487[1], i1486.m_Navigation)
+  i1486.m_Transition = i1487[2]
+  i1486.m_Colors = request.d('UnityEngine.UI.ColorBlock', i1487[3], i1486.m_Colors)
+  i1486.m_SpriteState = request.d('UnityEngine.UI.SpriteState', i1487[4], i1486.m_SpriteState)
+  i1486.m_AnimationTriggers = request.d('UnityEngine.UI.AnimationTriggers', i1487[5], i1486.m_AnimationTriggers)
+  i1486.m_Interactable = !!i1487[6]
+  request.r(i1487[7], i1487[8], 0, i1486, 'm_TargetGraphic')
+  return i1486
+}
+
+Deserializers["UnityEngine.UI.Button+ButtonClickedEvent"] = function (request, data, root) {
+  var i1488 = root || request.c( 'UnityEngine.UI.Button+ButtonClickedEvent' )
+  var i1489 = data
+  i1488.m_PersistentCalls = request.d('UnityEngine.Events.PersistentCallGroup', i1489[0], i1488.m_PersistentCalls)
+  return i1488
+}
+
+Deserializers["UnityEngine.Events.PersistentCallGroup"] = function (request, data, root) {
+  var i1490 = root || request.c( 'UnityEngine.Events.PersistentCallGroup' )
+  var i1491 = data
+  var i1493 = i1491[0]
+  var i1492 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.Events.PersistentCall')))
   for(var i = 0; i < i1493.length; i += 1) {
-    i1492.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant', i1493[i + 0]) );
+    i1492.add(request.d('UnityEngine.Events.PersistentCall', i1493[i + 0]));
   }
-  i1484.variants = i1492
-  var i1495 = i1485[24]
-  var i1494 = []
-  for(var i = 0; i < i1495.length; i += 1) {
-    i1494.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant', i1495[i + 0]) );
-  }
-  i1484.excludedVariants = i1494
-  i1484.hasDepthReader = !!i1485[25]
-  return i1484
+  i1490.m_Calls = i1492
+  return i1490
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value"] = function (request, data, root) {
-  var i1496 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value' )
+Deserializers["UnityEngine.Events.PersistentCall"] = function (request, data, root) {
+  var i1496 = root || request.c( 'UnityEngine.Events.PersistentCall' )
   var i1497 = data
-  i1496.val = i1497[0]
-  i1496.name = i1497[1]
+  request.r(i1497[0], i1497[1], 0, i1496, 'm_Target')
+  i1496.m_TargetAssemblyTypeName = i1497[2]
+  i1496.m_MethodName = i1497[3]
+  i1496.m_Mode = i1497[4]
+  i1496.m_Arguments = request.d('UnityEngine.Events.ArgumentCache', i1497[5], i1496.m_Arguments)
+  i1496.m_CallState = i1497[6]
   return i1496
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending"] = function (request, data, root) {
-  var i1498 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending' )
+Deserializers["UnityEngine.UI.Navigation"] = function (request, data, root) {
+  var i1498 = root || request.c( 'UnityEngine.UI.Navigation' )
   var i1499 = data
-  i1498.src = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1499[0], i1498.src)
-  i1498.dst = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1499[1], i1498.dst)
-  i1498.op = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1499[2], i1498.op)
+  i1498.m_Mode = i1499[0]
+  i1498.m_WrapAround = !!i1499[1]
+  request.r(i1499[2], i1499[3], 0, i1498, 'm_SelectOnUp')
+  request.r(i1499[4], i1499[5], 0, i1498, 'm_SelectOnDown')
+  request.r(i1499[6], i1499[7], 0, i1498, 'm_SelectOnLeft')
+  request.r(i1499[8], i1499[9], 0, i1498, 'm_SelectOnRight')
   return i1498
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp"] = function (request, data, root) {
-  var i1500 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp' )
+Deserializers["UnityEngine.UI.ColorBlock"] = function (request, data, root) {
+  var i1500 = root || request.c( 'UnityEngine.UI.ColorBlock' )
   var i1501 = data
-  i1500.pass = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1501[0], i1500.pass)
-  i1500.fail = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1501[1], i1500.fail)
-  i1500.zFail = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1501[2], i1500.zFail)
-  i1500.comp = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1501[3], i1500.comp)
+  i1500.m_NormalColor = new pc.Color(i1501[0], i1501[1], i1501[2], i1501[3])
+  i1500.m_HighlightedColor = new pc.Color(i1501[4], i1501[5], i1501[6], i1501[7])
+  i1500.m_PressedColor = new pc.Color(i1501[8], i1501[9], i1501[10], i1501[11])
+  i1500.m_SelectedColor = new pc.Color(i1501[12], i1501[13], i1501[14], i1501[15])
+  i1500.m_DisabledColor = new pc.Color(i1501[16], i1501[17], i1501[18], i1501[19])
+  i1500.m_ColorMultiplier = i1501[20]
+  i1500.m_FadeDuration = i1501[21]
   return i1500
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag"] = function (request, data, root) {
-  var i1504 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag' )
+Deserializers["UnityEngine.UI.SpriteState"] = function (request, data, root) {
+  var i1502 = root || request.c( 'UnityEngine.UI.SpriteState' )
+  var i1503 = data
+  request.r(i1503[0], i1503[1], 0, i1502, 'm_HighlightedSprite')
+  request.r(i1503[2], i1503[3], 0, i1502, 'm_PressedSprite')
+  request.r(i1503[4], i1503[5], 0, i1502, 'm_SelectedSprite')
+  request.r(i1503[6], i1503[7], 0, i1502, 'm_DisabledSprite')
+  return i1502
+}
+
+Deserializers["UnityEngine.UI.AnimationTriggers"] = function (request, data, root) {
+  var i1504 = root || request.c( 'UnityEngine.UI.AnimationTriggers' )
   var i1505 = data
-  i1504.name = i1505[0]
-  i1504.value = i1505[1]
+  i1504.m_NormalTrigger = i1505[0]
+  i1504.m_HighlightedTrigger = i1505[1]
+  i1504.m_PressedTrigger = i1505[2]
+  i1504.m_SelectedTrigger = i1505[3]
+  i1504.m_DisabledTrigger = i1505[4]
   return i1504
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup"] = function (request, data, root) {
-  var i1508 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup' )
+Deserializers["EndcardLayout"] = function (request, data, root) {
+  var i1506 = root || request.c( 'EndcardLayout' )
+  var i1507 = data
+  request.r(i1507[0], i1507[1], 0, i1506, 'logo')
+  request.r(i1507[2], i1507[3], 0, i1506, 'title')
+  request.r(i1507[4], i1507[5], 0, i1506, 'play')
+  return i1506
+}
+
+Deserializers["MelonAd.PulseScale"] = function (request, data, root) {
+  var i1508 = root || request.c( 'MelonAd.PulseScale' )
   var i1509 = data
-  var i1511 = i1509[0]
-  var i1510 = []
-  for(var i = 0; i < i1511.length; i += 1) {
-    i1510.push( i1511[i + 0] );
-  }
-  i1508.keywords = i1510
-  i1508.hasDiscard = !!i1509[1]
+  i1508.amount = i1509[0]
+  i1508.speed = i1509[1]
   return i1508
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant"] = function (request, data, root) {
-  var i1514 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant' )
-  var i1515 = data
-  i1514.passId = i1515[0]
-  i1514.subShaderIndex = i1515[1]
-  var i1517 = i1515[2]
-  var i1516 = []
-  for(var i = 0; i < i1517.length; i += 1) {
-    i1516.push( i1517[i + 0] );
+Deserializers["Luna.Unity.DTO.UnityEngine.Components.AudioSource"] = function (request, data, root) {
+  var i1510 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Components.AudioSource' )
+  var i1511 = data
+  request.r(i1511[0], i1511[1], 0, i1510, 'clip')
+  request.r(i1511[2], i1511[3], 0, i1510, 'outputAudioMixerGroup')
+  i1510.playOnAwake = !!i1511[4]
+  i1510.loop = !!i1511[5]
+  i1510.time = i1511[6]
+  i1510.volume = i1511[7]
+  i1510.pitch = i1511[8]
+  i1510.enabled = !!i1511[9]
+  return i1510
+}
+
+Deserializers["MelonAd.ExplosiveTapPLA"] = function (request, data, root) {
+  var i1512 = root || request.c( 'MelonAd.ExplosiveTapPLA' )
+  var i1513 = data
+  request.r(i1513[0], i1513[1], 0, i1512, 'BGTexture')
+  request.r(i1513[2], i1513[3], 0, i1512, 'BGM')
+  i1512.EndTime = i1513[4]
+  i1512.tapsWave1 = i1513[5]
+  i1512.ctaDelay = i1513[6]
+  request.r(i1513[7], i1513[8], 0, i1512, 'scaler')
+  request.r(i1513[9], i1513[10], 0, i1512, 'background')
+  request.r(i1513[11], i1513[12], 0, i1512, 'canvasRect')
+  request.r(i1513[13], i1513[14], 0, i1512, 'stage')
+  request.r(i1513[15], i1513[16], 0, i1512, 'floor')
+  request.r(i1513[17], i1513[18], 0, i1512, 'decalRoot')
+  request.r(i1513[19], i1513[20], 0, i1512, 'monsterRoot')
+  request.r(i1513[21], i1513[22], 0, i1512, 'fxRoot')
+  request.r(i1513[23], i1513[24], 0, i1512, 'safeRoot')
+  request.r(i1513[25], i1513[26], 0, i1512, 'panel')
+  var i1515 = i1513[27]
+  var i1514 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.RectTransform')))
+  for(var i = 0; i < i1515.length; i += 2) {
+  request.r(i1515[i + 0], i1515[i + 1], 1, i1514, '')
   }
-  i1514.keywords = i1516
-  i1514.vertexProgram = i1515[3]
-  i1514.fragmentProgram = i1515[4]
-  i1514.exportedForWebGl2 = !!i1515[5]
-  i1514.readDepth = !!i1515[6]
-  return i1514
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass"] = function (request, data, root) {
-  var i1520 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass' )
-  var i1521 = data
-  request.r(i1521[0], i1521[1], 0, i1520, 'shader')
-  i1520.pass = i1521[2]
-  return i1520
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue"] = function (request, data, root) {
-  var i1524 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue' )
-  var i1525 = data
-  i1524.name = i1525[0]
-  i1524.type = i1525[1]
-  i1524.value = new pc.Vec4( i1525[2], i1525[3], i1525[4], i1525[5] )
-  i1524.textureValue = i1525[6]
-  i1524.shaderPropertyFlag = i1525[7]
-  return i1524
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Textures.Sprite"] = function (request, data, root) {
-  var i1526 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Textures.Sprite' )
-  var i1527 = data
-  i1526.name = i1527[0]
-  request.r(i1527[1], i1527[2], 0, i1526, 'texture')
-  i1526.aabb = i1527[3]
-  i1526.vertices = i1527[4]
-  i1526.triangles = i1527[5]
-  i1526.textureRect = UnityEngine.Rect.MinMaxRect(i1527[6], i1527[7], i1527[8], i1527[9])
-  i1526.packedRect = UnityEngine.Rect.MinMaxRect(i1527[10], i1527[11], i1527[12], i1527[13])
-  i1526.border = new pc.Vec4( i1527[14], i1527[15], i1527[16], i1527[17] )
-  i1526.transparency = i1527[18]
-  i1526.bounds = i1527[19]
-  i1526.pixelsPerUnit = i1527[20]
-  i1526.textureWidth = i1527[21]
-  i1526.textureHeight = i1527[22]
-  i1526.nativeSize = new pc.Vec2( i1527[23], i1527[24] )
-  i1526.pivot = new pc.Vec2( i1527[25], i1527[26] )
-  i1526.textureRectOffset = new pc.Vec2( i1527[27], i1527[28] )
-  return i1526
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.AudioClip"] = function (request, data, root) {
-  var i1528 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.AudioClip' )
-  var i1529 = data
-  i1528.name = i1529[0]
-  return i1528
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Font"] = function (request, data, root) {
-  var i1530 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Font' )
-  var i1531 = data
-  i1530.name = i1531[0]
-  i1530.ascent = i1531[1]
-  i1530.originalLineHeight = i1531[2]
-  i1530.fontSize = i1531[3]
-  var i1533 = i1531[4]
-  var i1532 = []
-  for(var i = 0; i < i1533.length; i += 1) {
-    i1532.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo', i1533[i + 0]) );
+  i1512.slots = i1514
+  var i1517 = i1513[28]
+  var i1516 = new (System.Collections.Generic.List$1(Bridge.ns('MelonAd.BombModel')))
+  for(var i = 0; i < i1517.length; i += 2) {
+  request.r(i1517[i + 0], i1517[i + 1], 1, i1516, '')
   }
-  i1530.characterInfo = i1532
-  request.r(i1531[5], i1531[6], 0, i1530, 'texture')
-  i1530.originalFontSize = i1531[7]
-  return i1530
+  i1512.bombModels = i1516
+  var i1519 = i1513[29]
+  var i1518 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.UI.Image')))
+  for(var i = 0; i < i1519.length; i += 2) {
+  request.r(i1519[i + 0], i1519[i + 1], 1, i1518, '')
+  }
+  i1512.slotIcons = i1518
+  request.r(i1513[30], i1513[31], 0, i1512, 'selectFrame')
+  request.r(i1513[32], i1513[33], 0, i1512, 'hintPill')
+  request.r(i1513[34], i1513[35], 0, i1512, 'hintLabel')
+  request.r(i1513[36], i1513[37], 0, i1512, 'hand')
+  request.r(i1513[38], i1513[39], 0, i1512, 'handImage')
+  request.r(i1513[40], i1513[41], 0, i1512, 'flash')
+  request.r(i1513[42], i1513[43], 0, i1512, 'waveText')
+  request.r(i1513[44], i1513[45], 0, i1512, 'endcard')
+  request.r(i1513[46], i1513[47], 0, i1512, 'playButton')
+  request.r(i1513[48], i1513[49], 0, i1512, 'endcardButton')
+  request.r(i1513[50], i1513[51], 0, i1512, 'bgmSource')
+  var i1521 = i1513[52]
+  var i1520 = new (System.Collections.Generic.List$1(Bridge.ns('MelonAd.ExplosiveTapPLA+RigPart')))
+  for(var i = 0; i < i1521.length; i += 1) {
+    i1520.add(request.d('MelonAd.ExplosiveTapPLA+RigPart', i1521[i + 0]));
+  }
+  i1512.rigParts = i1520
+  var i1523 = i1513[53]
+  var i1522 = new (System.Collections.Generic.List$1(Bridge.ns('MelonAd.ExplosiveTapPLA+RigSkin')))
+  for(var i = 0; i < i1523.length; i += 1) {
+    i1522.add(request.d('MelonAd.ExplosiveTapPLA+RigSkin', i1523[i + 0]));
+  }
+  i1512.rigSkins = i1522
+  var i1525 = i1513[54]
+  var i1524 = new (System.Collections.Generic.List$1(Bridge.ns('System.Int32')))
+  for(var i = 0; i < i1525.length; i += 1) {
+    i1524.add(i1525[i + 0]);
+  }
+  i1512.waveSkins = i1524
+  i1512.monstersPerWave = i1513[55]
+  var i1527 = i1513[56]
+  var i1526 = new (System.Collections.Generic.List$1(Bridge.ns('System.Single')))
+  for(var i = 0; i < i1527.length; i += 1) {
+    i1526.add(i1527[i + 0]);
+  }
+  i1512.laneX = i1526
+  var i1529 = i1513[57]
+  var i1528 = new (System.Collections.Generic.List$1(Bridge.ns('System.Single')))
+  for(var i = 0; i < i1529.length; i += 1) {
+    i1528.add(i1529[i + 0]);
+  }
+  i1512.laneXLandscape = i1528
+  i1512.heightPortrait = i1513[58]
+  i1512.heightLandscape = i1513[59]
+  i1512.idleWobble = i1513[60]
+  request.r(i1513[61], i1513[62], 0, i1512, 'circle')
+  request.r(i1513[63], i1513[64], 0, i1512, 'square')
+  var i1531 = i1513[65]
+  var i1530 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.AudioSource')))
+  for(var i = 0; i < i1531.length; i += 2) {
+  request.r(i1531[i + 0], i1531[i + 1], 1, i1530, '')
+  }
+  i1512.sfxSources = i1530
+  request.r(i1513[66], i1513[67], 0, i1512, 'selectSfx')
+  request.r(i1513[68], i1513[69], 0, i1512, 'clickSfx')
+  request.r(i1513[70], i1513[71], 0, i1512, 'boomSfx')
+  request.r(i1513[72], i1513[73], 0, i1512, 'hurtSfx')
+  i1512.bgmVolume = i1513[74]
+  i1512.sfxVolume = i1513[75]
+  i1512.hintDelay = i1513[76]
+  i1512.idleRepeat = i1513[77]
+  i1512.handStepTime = i1513[78]
+  i1512.gravity = i1513[79]
+  i1512.selectFrameOutset = i1513[80]
+  i1512.nameHeight = i1513[81]
+  return i1512
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo"] = function (request, data, root) {
-  var i1536 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo' )
-  var i1537 = data
-  i1536.index = i1537[0]
-  i1536.advance = i1537[1]
-  i1536.bearing = i1537[2]
-  i1536.glyphWidth = i1537[3]
-  i1536.glyphHeight = i1537[4]
-  i1536.minX = i1537[5]
-  i1536.maxX = i1537[6]
-  i1536.minY = i1537[7]
-  i1536.maxY = i1537[8]
-  i1536.uvBottomLeftX = i1537[9]
-  i1536.uvBottomLeftY = i1537[10]
-  i1536.uvBottomRightX = i1537[11]
-  i1536.uvBottomRightY = i1537[12]
-  i1536.uvTopLeftX = i1537[13]
-  i1536.uvTopLeftY = i1537[14]
-  i1536.uvTopRightX = i1537[15]
-  i1536.uvTopRightY = i1537[16]
-  return i1536
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.TextAsset"] = function (request, data, root) {
-  var i1538 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.TextAsset' )
-  var i1539 = data
-  i1538.name = i1539[0]
-  i1538.bytes64 = i1539[1]
-  i1538.data = i1539[2]
-  return i1538
-}
-
-Deserializers["TMPro.TMP_FontAsset"] = function (request, data, root) {
-  var i1540 = root || request.c( 'TMPro.TMP_FontAsset' )
+Deserializers["MelonAd.ExplosiveTapPLA+RigPart"] = function (request, data, root) {
+  var i1540 = root || request.c( 'MelonAd.ExplosiveTapPLA+RigPart' )
   var i1541 = data
-  i1540.normalStyle = i1541[0]
-  i1540.normalSpacingOffset = i1541[1]
-  i1540.boldStyle = i1541[2]
-  i1540.boldSpacing = i1541[3]
-  i1540.italicStyle = i1541[4]
-  i1540.tabSize = i1541[5]
-  request.r(i1541[6], i1541[7], 0, i1540, 'atlas')
-  i1540.m_SourceFontFileGUID = i1541[8]
-  i1540.m_CreationSettings = request.d('TMPro.FontAssetCreationSettings', i1541[9], i1540.m_CreationSettings)
-  request.r(i1541[10], i1541[11], 0, i1540, 'm_SourceFontFile')
-  i1540.m_SourceFontFilePath = i1541[12]
-  i1540.m_AtlasPopulationMode = i1541[13]
-  i1540.InternalDynamicOS = !!i1541[14]
-  var i1543 = i1541[15]
-  var i1542 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.Glyph')))
-  for(var i = 0; i < i1543.length; i += 1) {
-    i1542.add(request.d('UnityEngine.TextCore.Glyph', i1543[i + 0]));
-  }
-  i1540.m_GlyphTable = i1542
-  var i1545 = i1541[16]
-  var i1544 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Character')))
-  for(var i = 0; i < i1545.length; i += 1) {
-    i1544.add(request.d('TMPro.TMP_Character', i1545[i + 0]));
-  }
-  i1540.m_CharacterTable = i1544
-  var i1547 = i1541[17]
-  var i1546 = []
-  for(var i = 0; i < i1547.length; i += 2) {
-  request.r(i1547[i + 0], i1547[i + 1], 2, i1546, '')
-  }
-  i1540.m_AtlasTextures = i1546
-  i1540.m_AtlasTextureIndex = i1541[18]
-  i1540.m_IsMultiAtlasTexturesEnabled = !!i1541[19]
-  i1540.m_GetFontFeatures = !!i1541[20]
-  i1540.m_ClearDynamicDataOnBuild = !!i1541[21]
-  i1540.m_AtlasWidth = i1541[22]
-  i1540.m_AtlasHeight = i1541[23]
-  i1540.m_AtlasPadding = i1541[24]
-  i1540.m_AtlasRenderMode = i1541[25]
-  var i1549 = i1541[26]
-  var i1548 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.GlyphRect')))
-  for(var i = 0; i < i1549.length; i += 1) {
-    i1548.add(request.d('UnityEngine.TextCore.GlyphRect', i1549[i + 0]));
-  }
-  i1540.m_UsedGlyphRects = i1548
-  var i1551 = i1541[27]
-  var i1550 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.GlyphRect')))
-  for(var i = 0; i < i1551.length; i += 1) {
-    i1550.add(request.d('UnityEngine.TextCore.GlyphRect', i1551[i + 0]));
-  }
-  i1540.m_FreeGlyphRects = i1550
-  i1540.m_FontFeatureTable = request.d('TMPro.TMP_FontFeatureTable', i1541[28], i1540.m_FontFeatureTable)
-  i1540.m_ShouldReimportFontFeatures = !!i1541[29]
-  var i1553 = i1541[30]
-  var i1552 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_FontAsset')))
-  for(var i = 0; i < i1553.length; i += 2) {
-  request.r(i1553[i + 0], i1553[i + 1], 1, i1552, '')
-  }
-  i1540.m_FallbackFontAssetTable = i1552
-  var i1555 = i1541[31]
-  var i1554 = []
-  for(var i = 0; i < i1555.length; i += 1) {
-    i1554.push( request.d('TMPro.TMP_FontWeightPair', i1555[i + 0]) );
-  }
-  i1540.m_FontWeightTable = i1554
-  var i1557 = i1541[32]
-  var i1556 = []
-  for(var i = 0; i < i1557.length; i += 1) {
-    i1556.push( request.d('TMPro.TMP_FontWeightPair', i1557[i + 0]) );
-  }
-  i1540.fontWeights = i1556
-  i1540.m_fontInfo = request.d('TMPro.FaceInfo_Legacy', i1541[33], i1540.m_fontInfo)
-  var i1559 = i1541[34]
-  var i1558 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Glyph')))
-  for(var i = 0; i < i1559.length; i += 1) {
-    i1558.add(request.d('TMPro.TMP_Glyph', i1559[i + 0]));
-  }
-  i1540.m_glyphInfoList = i1558
-  i1540.m_KerningTable = request.d('TMPro.KerningTable', i1541[35], i1540.m_KerningTable)
-  var i1561 = i1541[36]
-  var i1560 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_FontAsset')))
-  for(var i = 0; i < i1561.length; i += 2) {
-  request.r(i1561[i + 0], i1561[i + 1], 1, i1560, '')
-  }
-  i1540.fallbackFontAssets = i1560
-  i1540.m_Version = i1541[37]
-  i1540.m_FaceInfo = request.d('UnityEngine.TextCore.FaceInfo', i1541[38], i1540.m_FaceInfo)
-  request.r(i1541[39], i1541[40], 0, i1540, 'm_Material')
+  i1540.skin = i1541[0]
+  i1540.group = i1541[1]
+  request.r(i1541[2], i1541[3], 0, i1540, 'sprite')
+  i1540.pos = new pc.Vec2( i1541[4], i1541[5] )
+  i1540.size = new pc.Vec2( i1541[6], i1541[7] )
+  i1540.flip = !!i1541[8]
+  i1540.order = i1541[9]
   return i1540
 }
 
-Deserializers["TMPro.FontAssetCreationSettings"] = function (request, data, root) {
-  var i1562 = root || request.c( 'TMPro.FontAssetCreationSettings' )
-  var i1563 = data
-  i1562.sourceFontFileName = i1563[0]
-  i1562.sourceFontFileGUID = i1563[1]
-  i1562.faceIndex = i1563[2]
-  i1562.pointSizeSamplingMode = i1563[3]
-  i1562.pointSize = i1563[4]
-  i1562.padding = i1563[5]
-  i1562.paddingMode = i1563[6]
-  i1562.packingMode = i1563[7]
-  i1562.atlasWidth = i1563[8]
-  i1562.atlasHeight = i1563[9]
-  i1562.characterSetSelectionMode = i1563[10]
-  i1562.characterSequence = i1563[11]
-  i1562.referencedFontAssetGUID = i1563[12]
-  i1562.referencedTextAssetGUID = i1563[13]
-  i1562.fontStyle = i1563[14]
-  i1562.fontStyleModifier = i1563[15]
-  i1562.renderMode = i1563[16]
-  i1562.includeFontFeatures = !!i1563[17]
-  return i1562
+Deserializers["MelonAd.ExplosiveTapPLA+RigSkin"] = function (request, data, root) {
+  var i1544 = root || request.c( 'MelonAd.ExplosiveTapPLA+RigSkin' )
+  var i1545 = data
+  i1544.hipY = i1545[0]
+  i1544.neckY = i1545[1]
+  i1544.shoulderY = i1545[2]
+  i1544.top = i1545[3]
+  i1544.width = i1545[4]
+  return i1544
 }
 
-Deserializers["UnityEngine.TextCore.Glyph"] = function (request, data, root) {
-  var i1566 = root || request.c( 'UnityEngine.TextCore.Glyph' )
-  var i1567 = data
-  i1566.m_Index = i1567[0]
-  i1566.m_Metrics = request.d('UnityEngine.TextCore.GlyphMetrics', i1567[1], i1566.m_Metrics)
-  i1566.m_GlyphRect = request.d('UnityEngine.TextCore.GlyphRect', i1567[2], i1566.m_GlyphRect)
-  i1566.m_Scale = i1567[3]
-  i1566.m_AtlasIndex = i1567[4]
-  i1566.m_ClassDefinitionType = i1567[5]
-  return i1566
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.RenderSettings"] = function (request, data, root) {
+  var i1552 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.RenderSettings' )
+  var i1553 = data
+  i1552.ambientIntensity = i1553[0]
+  i1552.reflectionIntensity = i1553[1]
+  i1552.ambientMode = i1553[2]
+  i1552.ambientLight = new pc.Color(i1553[3], i1553[4], i1553[5], i1553[6])
+  i1552.ambientSkyColor = new pc.Color(i1553[7], i1553[8], i1553[9], i1553[10])
+  i1552.ambientGroundColor = new pc.Color(i1553[11], i1553[12], i1553[13], i1553[14])
+  i1552.ambientEquatorColor = new pc.Color(i1553[15], i1553[16], i1553[17], i1553[18])
+  i1552.fogColor = new pc.Color(i1553[19], i1553[20], i1553[21], i1553[22])
+  i1552.fogEndDistance = i1553[23]
+  i1552.fogStartDistance = i1553[24]
+  i1552.fogDensity = i1553[25]
+  i1552.fog = !!i1553[26]
+  request.r(i1553[27], i1553[28], 0, i1552, 'skybox')
+  i1552.fogMode = i1553[29]
+  var i1555 = i1553[30]
+  var i1554 = []
+  for(var i = 0; i < i1555.length; i += 1) {
+    i1554.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap', i1555[i + 0]) );
+  }
+  i1552.lightmaps = i1554
+  i1552.lightProbes = request.d('Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+LightProbes', i1553[31], i1552.lightProbes)
+  i1552.lightmapsMode = i1553[32]
+  i1552.mixedBakeMode = i1553[33]
+  i1552.environmentLightingMode = i1553[34]
+  i1552.ambientProbe = new pc.SphericalHarmonicsL2(i1553[35])
+  request.r(i1553[36], i1553[37], 0, i1552, 'customReflection')
+  request.r(i1553[38], i1553[39], 0, i1552, 'defaultReflection')
+  i1552.defaultReflectionMode = i1553[40]
+  i1552.defaultReflectionResolution = i1553[41]
+  i1552.sunLightObjectId = i1553[42]
+  i1552.pixelLightCount = i1553[43]
+  i1552.defaultReflectionHDR = !!i1553[44]
+  i1552.hasLightDataAsset = !!i1553[45]
+  i1552.hasManualGenerate = !!i1553[46]
+  return i1552
 }
 
-Deserializers["UnityEngine.TextCore.GlyphMetrics"] = function (request, data, root) {
-  var i1568 = root || request.c( 'UnityEngine.TextCore.GlyphMetrics' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap"] = function (request, data, root) {
+  var i1558 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap' )
+  var i1559 = data
+  request.r(i1559[0], i1559[1], 0, i1558, 'lightmapColor')
+  request.r(i1559[2], i1559[3], 0, i1558, 'lightmapDirection')
+  request.r(i1559[4], i1559[5], 0, i1558, 'shadowMask')
+  return i1558
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+LightProbes"] = function (request, data, root) {
+  var i1560 = root || new UnityEngine.LightProbes()
+  var i1561 = data
+  return i1560
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader"] = function (request, data, root) {
+  var i1568 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader' )
   var i1569 = data
-  i1568.m_Width = i1569[0]
-  i1568.m_Height = i1569[1]
-  i1568.m_HorizontalBearingX = i1569[2]
-  i1568.m_HorizontalBearingY = i1569[3]
-  i1568.m_HorizontalAdvance = i1569[4]
+  var i1571 = i1569[0]
+  var i1570 = new (System.Collections.Generic.List$1(Bridge.ns('Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError')))
+  for(var i = 0; i < i1571.length; i += 1) {
+    i1570.add(request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError', i1571[i + 0]));
+  }
+  i1568.ShaderCompilationErrors = i1570
+  i1568.name = i1569[1]
+  i1568.guid = i1569[2]
+  var i1573 = i1569[3]
+  var i1572 = []
+  for(var i = 0; i < i1573.length; i += 1) {
+    i1572.push( i1573[i + 0] );
+  }
+  i1568.shaderDefinedKeywords = i1572
+  var i1575 = i1569[4]
+  var i1574 = []
+  for(var i = 0; i < i1575.length; i += 1) {
+    i1574.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass', i1575[i + 0]) );
+  }
+  i1568.passes = i1574
+  var i1577 = i1569[5]
+  var i1576 = []
+  for(var i = 0; i < i1577.length; i += 1) {
+    i1576.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass', i1577[i + 0]) );
+  }
+  i1568.usePasses = i1576
+  var i1579 = i1569[6]
+  var i1578 = []
+  for(var i = 0; i < i1579.length; i += 1) {
+    i1578.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue', i1579[i + 0]) );
+  }
+  i1568.defaultParameterValues = i1578
+  request.r(i1569[7], i1569[8], 0, i1568, 'unityFallbackShader')
+  i1568.readDepth = !!i1569[9]
+  i1568.hasDepthOnlyPass = !!i1569[10]
+  i1568.isCreatedByShaderGraph = !!i1569[11]
+  i1568.disableBatching = !!i1569[12]
+  i1568.compiled = !!i1569[13]
   return i1568
 }
 
-Deserializers["UnityEngine.TextCore.GlyphRect"] = function (request, data, root) {
-  var i1570 = root || request.c( 'UnityEngine.TextCore.GlyphRect' )
-  var i1571 = data
-  i1570.m_X = i1571[0]
-  i1570.m_Y = i1571[1]
-  i1570.m_Width = i1571[2]
-  i1570.m_Height = i1571[3]
-  return i1570
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError"] = function (request, data, root) {
+  var i1582 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError' )
+  var i1583 = data
+  i1582.shaderName = i1583[0]
+  i1582.errorMessage = i1583[1]
+  return i1582
 }
 
-Deserializers["TMPro.TMP_Character"] = function (request, data, root) {
-  var i1574 = root || request.c( 'TMPro.TMP_Character' )
-  var i1575 = data
-  i1574.m_ElementType = i1575[0]
-  i1574.m_Unicode = i1575[1]
-  i1574.m_GlyphIndex = i1575[2]
-  i1574.m_Scale = i1575[3]
-  return i1574
-}
-
-Deserializers["TMPro.TMP_FontFeatureTable"] = function (request, data, root) {
-  var i1580 = root || request.c( 'TMPro.TMP_FontFeatureTable' )
-  var i1581 = data
-  var i1583 = i1581[0]
-  var i1582 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.MultipleSubstitutionRecord')))
-  for(var i = 0; i < i1583.length; i += 1) {
-    i1582.add(request.d('TMPro.MultipleSubstitutionRecord', i1583[i + 0]));
-  }
-  i1580.m_MultipleSubstitutionRecords = i1582
-  var i1585 = i1581[1]
-  var i1584 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.LigatureSubstitutionRecord')))
-  for(var i = 0; i < i1585.length; i += 1) {
-    i1584.add(request.d('TMPro.LigatureSubstitutionRecord', i1585[i + 0]));
-  }
-  i1580.m_LigatureSubstitutionRecords = i1584
-  var i1587 = i1581[2]
-  var i1586 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord')))
-  for(var i = 0; i < i1587.length; i += 1) {
-    i1586.add(request.d('UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord', i1587[i + 0]));
-  }
-  i1580.m_GlyphPairAdjustmentRecords = i1586
-  var i1589 = i1581[3]
-  var i1588 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.MarkToBaseAdjustmentRecord')))
-  for(var i = 0; i < i1589.length; i += 1) {
-    i1588.add(request.d('TMPro.MarkToBaseAdjustmentRecord', i1589[i + 0]));
-  }
-  i1580.m_MarkToBaseAdjustmentRecords = i1588
-  var i1591 = i1581[4]
-  var i1590 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.MarkToMarkAdjustmentRecord')))
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass"] = function (request, data, root) {
+  var i1588 = root || new pc.UnityShaderPass()
+  var i1589 = data
+  i1588.id = i1589[0]
+  i1588.subShaderIndex = i1589[1]
+  i1588.name = i1589[2]
+  i1588.passType = i1589[3]
+  i1588.grabPassTextureName = i1589[4]
+  i1588.usePass = !!i1589[5]
+  i1588.zTest = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[6], i1588.zTest)
+  i1588.zWrite = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[7], i1588.zWrite)
+  i1588.culling = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[8], i1588.culling)
+  i1588.blending = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending', i1589[9], i1588.blending)
+  i1588.alphaBlending = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending', i1589[10], i1588.alphaBlending)
+  i1588.colorWriteMask = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[11], i1588.colorWriteMask)
+  i1588.offsetUnits = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[12], i1588.offsetUnits)
+  i1588.offsetFactor = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[13], i1588.offsetFactor)
+  i1588.stencilRef = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[14], i1588.stencilRef)
+  i1588.stencilReadMask = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[15], i1588.stencilReadMask)
+  i1588.stencilWriteMask = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1589[16], i1588.stencilWriteMask)
+  i1588.stencilOp = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp', i1589[17], i1588.stencilOp)
+  i1588.stencilOpFront = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp', i1589[18], i1588.stencilOpFront)
+  i1588.stencilOpBack = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp', i1589[19], i1588.stencilOpBack)
+  var i1591 = i1589[20]
+  var i1590 = []
   for(var i = 0; i < i1591.length; i += 1) {
-    i1590.add(request.d('TMPro.MarkToMarkAdjustmentRecord', i1591[i + 0]));
+    i1590.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag', i1591[i + 0]) );
   }
-  i1580.m_MarkToMarkAdjustmentRecords = i1590
-  return i1580
+  i1588.tags = i1590
+  var i1593 = i1589[21]
+  var i1592 = []
+  for(var i = 0; i < i1593.length; i += 1) {
+    i1592.push( i1593[i + 0] );
+  }
+  i1588.passDefinedKeywords = i1592
+  var i1595 = i1589[22]
+  var i1594 = []
+  for(var i = 0; i < i1595.length; i += 1) {
+    i1594.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup', i1595[i + 0]) );
+  }
+  i1588.passDefinedKeywordGroups = i1594
+  var i1597 = i1589[23]
+  var i1596 = []
+  for(var i = 0; i < i1597.length; i += 1) {
+    i1596.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant', i1597[i + 0]) );
+  }
+  i1588.variants = i1596
+  var i1599 = i1589[24]
+  var i1598 = []
+  for(var i = 0; i < i1599.length; i += 1) {
+    i1598.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant', i1599[i + 0]) );
+  }
+  i1588.excludedVariants = i1598
+  i1588.hasDepthReader = !!i1589[25]
+  return i1588
 }
 
-Deserializers["TMPro.MultipleSubstitutionRecord"] = function (request, data, root) {
-  var i1594 = root || request.c( 'TMPro.MultipleSubstitutionRecord' )
-  var i1595 = data
-  i1594.m_TargetGlyphID = i1595[0]
-  i1594.m_SubstituteGlyphIDs = i1595[1]
-  return i1594
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value"] = function (request, data, root) {
+  var i1600 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value' )
+  var i1601 = data
+  i1600.val = i1601[0]
+  i1600.name = i1601[1]
+  return i1600
 }
 
-Deserializers["TMPro.LigatureSubstitutionRecord"] = function (request, data, root) {
-  var i1598 = root || request.c( 'TMPro.LigatureSubstitutionRecord' )
-  var i1599 = data
-  i1598.m_ComponentGlyphIDs = i1599[0]
-  i1598.m_LigatureGlyphID = i1599[1]
-  return i1598
-}
-
-Deserializers["UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"] = function (request, data, root) {
-  var i1602 = root || request.c( 'UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending"] = function (request, data, root) {
+  var i1602 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending' )
   var i1603 = data
-  i1602.m_FirstAdjustmentRecord = request.d('UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord', i1603[0], i1602.m_FirstAdjustmentRecord)
-  i1602.m_SecondAdjustmentRecord = request.d('UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord', i1603[1], i1602.m_SecondAdjustmentRecord)
-  i1602.m_FeatureLookupFlags = i1603[2]
+  i1602.src = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1603[0], i1602.src)
+  i1602.dst = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1603[1], i1602.dst)
+  i1602.op = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1603[2], i1602.op)
   return i1602
 }
 
-Deserializers["TMPro.MarkToBaseAdjustmentRecord"] = function (request, data, root) {
-  var i1606 = root || request.c( 'TMPro.MarkToBaseAdjustmentRecord' )
-  var i1607 = data
-  i1606.m_BaseGlyphID = i1607[0]
-  i1606.m_BaseGlyphAnchorPoint = request.d('TMPro.GlyphAnchorPoint', i1607[1], i1606.m_BaseGlyphAnchorPoint)
-  i1606.m_MarkGlyphID = i1607[2]
-  i1606.m_MarkPositionAdjustment = request.d('TMPro.MarkPositionAdjustment', i1607[3], i1606.m_MarkPositionAdjustment)
-  return i1606
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp"] = function (request, data, root) {
+  var i1604 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp' )
+  var i1605 = data
+  i1604.pass = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1605[0], i1604.pass)
+  i1604.fail = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1605[1], i1604.fail)
+  i1604.zFail = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1605[2], i1604.zFail)
+  i1604.comp = request.d('Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value', i1605[3], i1604.comp)
+  return i1604
 }
 
-Deserializers["TMPro.MarkToMarkAdjustmentRecord"] = function (request, data, root) {
-  var i1610 = root || request.c( 'TMPro.MarkToMarkAdjustmentRecord' )
-  var i1611 = data
-  i1610.m_BaseMarkGlyphID = i1611[0]
-  i1610.m_BaseMarkGlyphAnchorPoint = request.d('TMPro.GlyphAnchorPoint', i1611[1], i1610.m_BaseMarkGlyphAnchorPoint)
-  i1610.m_CombiningMarkGlyphID = i1611[2]
-  i1610.m_CombiningMarkPositionAdjustment = request.d('TMPro.MarkPositionAdjustment', i1611[3], i1610.m_CombiningMarkPositionAdjustment)
-  return i1610
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag"] = function (request, data, root) {
+  var i1608 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag' )
+  var i1609 = data
+  i1608.name = i1609[0]
+  i1608.value = i1609[1]
+  return i1608
 }
 
-Deserializers["TMPro.TMP_FontWeightPair"] = function (request, data, root) {
-  var i1616 = root || request.c( 'TMPro.TMP_FontWeightPair' )
-  var i1617 = data
-  request.r(i1617[0], i1617[1], 0, i1616, 'regularTypeface')
-  request.r(i1617[2], i1617[3], 0, i1616, 'italicTypeface')
-  return i1616
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup"] = function (request, data, root) {
+  var i1612 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup' )
+  var i1613 = data
+  var i1615 = i1613[0]
+  var i1614 = []
+  for(var i = 0; i < i1615.length; i += 1) {
+    i1614.push( i1615[i + 0] );
+  }
+  i1612.keywords = i1614
+  i1612.hasDiscard = !!i1613[1]
+  return i1612
 }
 
-Deserializers["TMPro.FaceInfo_Legacy"] = function (request, data, root) {
-  var i1618 = root || request.c( 'TMPro.FaceInfo_Legacy' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant"] = function (request, data, root) {
+  var i1618 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant' )
   var i1619 = data
-  i1618.Name = i1619[0]
-  i1618.PointSize = i1619[1]
-  i1618.Scale = i1619[2]
-  i1618.CharacterCount = i1619[3]
-  i1618.LineHeight = i1619[4]
-  i1618.Baseline = i1619[5]
-  i1618.Ascender = i1619[6]
-  i1618.CapHeight = i1619[7]
-  i1618.Descender = i1619[8]
-  i1618.CenterLine = i1619[9]
-  i1618.SuperscriptOffset = i1619[10]
-  i1618.SubscriptOffset = i1619[11]
-  i1618.SubSize = i1619[12]
-  i1618.Underline = i1619[13]
-  i1618.UnderlineThickness = i1619[14]
-  i1618.strikethrough = i1619[15]
-  i1618.strikethroughThickness = i1619[16]
-  i1618.TabWidth = i1619[17]
-  i1618.Padding = i1619[18]
-  i1618.AtlasWidth = i1619[19]
-  i1618.AtlasHeight = i1619[20]
+  i1618.passId = i1619[0]
+  i1618.subShaderIndex = i1619[1]
+  var i1621 = i1619[2]
+  var i1620 = []
+  for(var i = 0; i < i1621.length; i += 1) {
+    i1620.push( i1621[i + 0] );
+  }
+  i1618.keywords = i1620
+  i1618.vertexProgram = i1619[3]
+  i1618.fragmentProgram = i1619[4]
+  i1618.exportedForWebGl2 = !!i1619[5]
+  i1618.readDepth = !!i1619[6]
   return i1618
 }
 
-Deserializers["TMPro.TMP_Glyph"] = function (request, data, root) {
-  var i1622 = root || request.c( 'TMPro.TMP_Glyph' )
-  var i1623 = data
-  i1622.id = i1623[0]
-  i1622.x = i1623[1]
-  i1622.y = i1623[2]
-  i1622.width = i1623[3]
-  i1622.height = i1623[4]
-  i1622.xOffset = i1623[5]
-  i1622.yOffset = i1623[6]
-  i1622.xAdvance = i1623[7]
-  i1622.scale = i1623[8]
-  return i1622
-}
-
-Deserializers["TMPro.KerningTable"] = function (request, data, root) {
-  var i1624 = root || request.c( 'TMPro.KerningTable' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass"] = function (request, data, root) {
+  var i1624 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass' )
   var i1625 = data
-  var i1627 = i1625[0]
-  var i1626 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.KerningPair')))
-  for(var i = 0; i < i1627.length; i += 1) {
-    i1626.add(request.d('TMPro.KerningPair', i1627[i + 0]));
-  }
-  i1624.kerningPairs = i1626
+  request.r(i1625[0], i1625[1], 0, i1624, 'shader')
+  i1624.pass = i1625[2]
   return i1624
 }
 
-Deserializers["TMPro.KerningPair"] = function (request, data, root) {
-  var i1630 = root || request.c( 'TMPro.KerningPair' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue"] = function (request, data, root) {
+  var i1628 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue' )
+  var i1629 = data
+  i1628.name = i1629[0]
+  i1628.type = i1629[1]
+  i1628.value = new pc.Vec4( i1629[2], i1629[3], i1629[4], i1629[5] )
+  i1628.textureValue = i1629[6]
+  i1628.shaderPropertyFlag = i1629[7]
+  return i1628
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Textures.Sprite"] = function (request, data, root) {
+  var i1630 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Textures.Sprite' )
   var i1631 = data
-  i1630.xOffset = i1631[0]
-  i1630.m_FirstGlyph = i1631[1]
-  i1630.m_FirstGlyphAdjustments = request.d('TMPro.GlyphValueRecord_Legacy', i1631[2], i1630.m_FirstGlyphAdjustments)
-  i1630.m_SecondGlyph = i1631[3]
-  i1630.m_SecondGlyphAdjustments = request.d('TMPro.GlyphValueRecord_Legacy', i1631[4], i1630.m_SecondGlyphAdjustments)
-  i1630.m_IgnoreSpacingAdjustments = !!i1631[5]
+  i1630.name = i1631[0]
+  request.r(i1631[1], i1631[2], 0, i1630, 'texture')
+  i1630.aabb = i1631[3]
+  i1630.vertices = i1631[4]
+  i1630.triangles = i1631[5]
+  i1630.textureRect = UnityEngine.Rect.MinMaxRect(i1631[6], i1631[7], i1631[8], i1631[9])
+  i1630.packedRect = UnityEngine.Rect.MinMaxRect(i1631[10], i1631[11], i1631[12], i1631[13])
+  i1630.border = new pc.Vec4( i1631[14], i1631[15], i1631[16], i1631[17] )
+  i1630.transparency = i1631[18]
+  i1630.bounds = i1631[19]
+  i1630.pixelsPerUnit = i1631[20]
+  i1630.textureWidth = i1631[21]
+  i1630.textureHeight = i1631[22]
+  i1630.nativeSize = new pc.Vec2( i1631[23], i1631[24] )
+  i1630.pivot = new pc.Vec2( i1631[25], i1631[26] )
+  i1630.textureRectOffset = new pc.Vec2( i1631[27], i1631[28] )
   return i1630
 }
 
-Deserializers["UnityEngine.TextCore.FaceInfo"] = function (request, data, root) {
-  var i1632 = root || request.c( 'UnityEngine.TextCore.FaceInfo' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.AudioClip"] = function (request, data, root) {
+  var i1632 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.AudioClip' )
   var i1633 = data
-  i1632.m_FaceIndex = i1633[0]
-  i1632.m_FamilyName = i1633[1]
-  i1632.m_StyleName = i1633[2]
-  i1632.m_PointSize = i1633[3]
-  i1632.m_Scale = i1633[4]
-  i1632.m_UnitsPerEM = i1633[5]
-  i1632.m_LineHeight = i1633[6]
-  i1632.m_AscentLine = i1633[7]
-  i1632.m_CapLine = i1633[8]
-  i1632.m_MeanLine = i1633[9]
-  i1632.m_Baseline = i1633[10]
-  i1632.m_DescentLine = i1633[11]
-  i1632.m_SuperscriptOffset = i1633[12]
-  i1632.m_SuperscriptSize = i1633[13]
-  i1632.m_SubscriptOffset = i1633[14]
-  i1632.m_SubscriptSize = i1633[15]
-  i1632.m_UnderlineOffset = i1633[16]
-  i1632.m_UnderlineThickness = i1633[17]
-  i1632.m_StrikethroughOffset = i1633[18]
-  i1632.m_StrikethroughThickness = i1633[19]
-  i1632.m_TabWidth = i1633[20]
+  i1632.name = i1633[0]
   return i1632
 }
 
-Deserializers["TMPro.TMP_Settings"] = function (request, data, root) {
-  var i1634 = root || request.c( 'TMPro.TMP_Settings' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Font"] = function (request, data, root) {
+  var i1634 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Font' )
   var i1635 = data
-  i1634.assetVersion = i1635[0]
-  i1634.m_TextWrappingMode = i1635[1]
-  i1634.m_enableKerning = !!i1635[2]
-  var i1637 = i1635[3]
-  var i1636 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.OTL_FeatureTag')))
+  i1634.name = i1635[0]
+  i1634.ascent = i1635[1]
+  i1634.originalLineHeight = i1635[2]
+  i1634.fontSize = i1635[3]
+  var i1637 = i1635[4]
+  var i1636 = []
   for(var i = 0; i < i1637.length; i += 1) {
-    i1636.add(i1637[i + 0]);
+    i1636.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo', i1637[i + 0]) );
   }
-  i1634.m_ActiveFontFeatures = i1636
-  i1634.m_enableExtraPadding = !!i1635[4]
-  i1634.m_enableTintAllSprites = !!i1635[5]
-  i1634.m_enableParseEscapeCharacters = !!i1635[6]
-  i1634.m_EnableRaycastTarget = !!i1635[7]
-  i1634.m_GetFontFeaturesAtRuntime = !!i1635[8]
-  i1634.m_missingGlyphCharacter = i1635[9]
-  i1634.m_ClearDynamicDataOnBuild = !!i1635[10]
-  i1634.m_warningsDisabled = !!i1635[11]
-  request.r(i1635[12], i1635[13], 0, i1634, 'm_defaultFontAsset')
-  i1634.m_defaultFontAssetPath = i1635[14]
-  i1634.m_defaultFontSize = i1635[15]
-  i1634.m_defaultAutoSizeMinRatio = i1635[16]
-  i1634.m_defaultAutoSizeMaxRatio = i1635[17]
-  i1634.m_defaultTextMeshProTextContainerSize = new pc.Vec2( i1635[18], i1635[19] )
-  i1634.m_defaultTextMeshProUITextContainerSize = new pc.Vec2( i1635[20], i1635[21] )
-  i1634.m_autoSizeTextContainer = !!i1635[22]
-  i1634.m_IsTextObjectScaleStatic = !!i1635[23]
-  var i1639 = i1635[24]
-  var i1638 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_FontAsset')))
-  for(var i = 0; i < i1639.length; i += 2) {
-  request.r(i1639[i + 0], i1639[i + 1], 1, i1638, '')
-  }
-  i1634.m_fallbackFontAssets = i1638
-  i1634.m_matchMaterialPreset = !!i1635[25]
-  i1634.m_HideSubTextObjects = !!i1635[26]
-  request.r(i1635[27], i1635[28], 0, i1634, 'm_defaultSpriteAsset')
-  i1634.m_defaultSpriteAssetPath = i1635[29]
-  i1634.m_enableEmojiSupport = !!i1635[30]
-  i1634.m_MissingCharacterSpriteUnicode = i1635[31]
-  var i1641 = i1635[32]
-  var i1640 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Asset')))
-  for(var i = 0; i < i1641.length; i += 2) {
-  request.r(i1641[i + 0], i1641[i + 1], 1, i1640, '')
-  }
-  i1634.m_EmojiFallbackTextAssets = i1640
-  i1634.m_defaultColorGradientPresetsPath = i1635[33]
-  request.r(i1635[34], i1635[35], 0, i1634, 'm_defaultStyleSheet')
-  i1634.m_StyleSheetsResourcePath = i1635[36]
-  request.r(i1635[37], i1635[38], 0, i1634, 'm_leadingCharacters')
-  request.r(i1635[39], i1635[40], 0, i1634, 'm_followingCharacters')
-  i1634.m_UseModernHangulLineBreakingRules = !!i1635[41]
+  i1634.characterInfo = i1636
+  request.r(i1635[5], i1635[6], 0, i1634, 'texture')
+  i1634.originalFontSize = i1635[7]
   return i1634
 }
 
-Deserializers["UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"] = function (request, data, root) {
-  var i1644 = root || request.c( 'UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord' )
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo"] = function (request, data, root) {
+  var i1640 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo' )
+  var i1641 = data
+  i1640.index = i1641[0]
+  i1640.advance = i1641[1]
+  i1640.bearing = i1641[2]
+  i1640.glyphWidth = i1641[3]
+  i1640.glyphHeight = i1641[4]
+  i1640.minX = i1641[5]
+  i1640.maxX = i1641[6]
+  i1640.minY = i1641[7]
+  i1640.maxY = i1641[8]
+  i1640.uvBottomLeftX = i1641[9]
+  i1640.uvBottomLeftY = i1641[10]
+  i1640.uvBottomRightX = i1641[11]
+  i1640.uvBottomRightY = i1641[12]
+  i1640.uvTopLeftX = i1641[13]
+  i1640.uvTopLeftY = i1641[14]
+  i1640.uvTopRightX = i1641[15]
+  i1640.uvTopRightY = i1641[16]
+  return i1640
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.TextAsset"] = function (request, data, root) {
+  var i1642 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.TextAsset' )
+  var i1643 = data
+  i1642.name = i1643[0]
+  i1642.bytes64 = i1643[1]
+  i1642.data = i1643[2]
+  return i1642
+}
+
+Deserializers["TMPro.TMP_FontAsset"] = function (request, data, root) {
+  var i1644 = root || request.c( 'TMPro.TMP_FontAsset' )
   var i1645 = data
-  i1644.m_GlyphIndex = i1645[0]
-  i1644.m_GlyphValueRecord = request.d('UnityEngine.TextCore.LowLevel.GlyphValueRecord', i1645[1], i1644.m_GlyphValueRecord)
+  i1644.normalStyle = i1645[0]
+  i1644.normalSpacingOffset = i1645[1]
+  i1644.boldStyle = i1645[2]
+  i1644.boldSpacing = i1645[3]
+  i1644.italicStyle = i1645[4]
+  i1644.tabSize = i1645[5]
+  request.r(i1645[6], i1645[7], 0, i1644, 'atlas')
+  i1644.m_SourceFontFileGUID = i1645[8]
+  i1644.m_CreationSettings = request.d('TMPro.FontAssetCreationSettings', i1645[9], i1644.m_CreationSettings)
+  request.r(i1645[10], i1645[11], 0, i1644, 'm_SourceFontFile')
+  i1644.m_SourceFontFilePath = i1645[12]
+  i1644.m_AtlasPopulationMode = i1645[13]
+  i1644.InternalDynamicOS = !!i1645[14]
+  var i1647 = i1645[15]
+  var i1646 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.Glyph')))
+  for(var i = 0; i < i1647.length; i += 1) {
+    i1646.add(request.d('UnityEngine.TextCore.Glyph', i1647[i + 0]));
+  }
+  i1644.m_GlyphTable = i1646
+  var i1649 = i1645[16]
+  var i1648 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Character')))
+  for(var i = 0; i < i1649.length; i += 1) {
+    i1648.add(request.d('TMPro.TMP_Character', i1649[i + 0]));
+  }
+  i1644.m_CharacterTable = i1648
+  var i1651 = i1645[17]
+  var i1650 = []
+  for(var i = 0; i < i1651.length; i += 2) {
+  request.r(i1651[i + 0], i1651[i + 1], 2, i1650, '')
+  }
+  i1644.m_AtlasTextures = i1650
+  i1644.m_AtlasTextureIndex = i1645[18]
+  i1644.m_IsMultiAtlasTexturesEnabled = !!i1645[19]
+  i1644.m_GetFontFeatures = !!i1645[20]
+  i1644.m_ClearDynamicDataOnBuild = !!i1645[21]
+  i1644.m_AtlasWidth = i1645[22]
+  i1644.m_AtlasHeight = i1645[23]
+  i1644.m_AtlasPadding = i1645[24]
+  i1644.m_AtlasRenderMode = i1645[25]
+  var i1653 = i1645[26]
+  var i1652 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.GlyphRect')))
+  for(var i = 0; i < i1653.length; i += 1) {
+    i1652.add(request.d('UnityEngine.TextCore.GlyphRect', i1653[i + 0]));
+  }
+  i1644.m_UsedGlyphRects = i1652
+  var i1655 = i1645[27]
+  var i1654 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.GlyphRect')))
+  for(var i = 0; i < i1655.length; i += 1) {
+    i1654.add(request.d('UnityEngine.TextCore.GlyphRect', i1655[i + 0]));
+  }
+  i1644.m_FreeGlyphRects = i1654
+  i1644.m_FontFeatureTable = request.d('TMPro.TMP_FontFeatureTable', i1645[28], i1644.m_FontFeatureTable)
+  i1644.m_ShouldReimportFontFeatures = !!i1645[29]
+  var i1657 = i1645[30]
+  var i1656 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_FontAsset')))
+  for(var i = 0; i < i1657.length; i += 2) {
+  request.r(i1657[i + 0], i1657[i + 1], 1, i1656, '')
+  }
+  i1644.m_FallbackFontAssetTable = i1656
+  var i1659 = i1645[31]
+  var i1658 = []
+  for(var i = 0; i < i1659.length; i += 1) {
+    i1658.push( request.d('TMPro.TMP_FontWeightPair', i1659[i + 0]) );
+  }
+  i1644.m_FontWeightTable = i1658
+  var i1661 = i1645[32]
+  var i1660 = []
+  for(var i = 0; i < i1661.length; i += 1) {
+    i1660.push( request.d('TMPro.TMP_FontWeightPair', i1661[i + 0]) );
+  }
+  i1644.fontWeights = i1660
+  i1644.m_fontInfo = request.d('TMPro.FaceInfo_Legacy', i1645[33], i1644.m_fontInfo)
+  var i1663 = i1645[34]
+  var i1662 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Glyph')))
+  for(var i = 0; i < i1663.length; i += 1) {
+    i1662.add(request.d('TMPro.TMP_Glyph', i1663[i + 0]));
+  }
+  i1644.m_glyphInfoList = i1662
+  i1644.m_KerningTable = request.d('TMPro.KerningTable', i1645[35], i1644.m_KerningTable)
+  var i1665 = i1645[36]
+  var i1664 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_FontAsset')))
+  for(var i = 0; i < i1665.length; i += 2) {
+  request.r(i1665[i + 0], i1665[i + 1], 1, i1664, '')
+  }
+  i1644.fallbackFontAssets = i1664
+  i1644.m_Version = i1645[37]
+  i1644.m_FaceInfo = request.d('UnityEngine.TextCore.FaceInfo', i1645[38], i1644.m_FaceInfo)
+  request.r(i1645[39], i1645[40], 0, i1644, 'm_Material')
   return i1644
 }
 
-Deserializers["UnityEngine.TextCore.LowLevel.GlyphValueRecord"] = function (request, data, root) {
-  var i1646 = root || request.c( 'UnityEngine.TextCore.LowLevel.GlyphValueRecord' )
-  var i1647 = data
-  i1646.m_XPlacement = i1647[0]
-  i1646.m_YPlacement = i1647[1]
-  i1646.m_XAdvance = i1647[2]
-  i1646.m_YAdvance = i1647[3]
-  return i1646
-}
-
-Deserializers["TMPro.TMP_SpriteAsset"] = function (request, data, root) {
-  var i1648 = root || request.c( 'TMPro.TMP_SpriteAsset' )
-  var i1649 = data
-  request.r(i1649[0], i1649[1], 0, i1648, 'spriteSheet')
-  var i1651 = i1649[2]
-  var i1650 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Sprite')))
-  for(var i = 0; i < i1651.length; i += 1) {
-    i1650.add(request.d('TMPro.TMP_Sprite', i1651[i + 0]));
-  }
-  i1648.spriteInfoList = i1650
-  var i1653 = i1649[3]
-  var i1652 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_SpriteAsset')))
-  for(var i = 0; i < i1653.length; i += 2) {
-  request.r(i1653[i + 0], i1653[i + 1], 1, i1652, '')
-  }
-  i1648.fallbackSpriteAssets = i1652
-  var i1655 = i1649[4]
-  var i1654 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_SpriteCharacter')))
-  for(var i = 0; i < i1655.length; i += 1) {
-    i1654.add(request.d('TMPro.TMP_SpriteCharacter', i1655[i + 0]));
-  }
-  i1648.m_SpriteCharacterTable = i1654
-  var i1657 = i1649[5]
-  var i1656 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_SpriteGlyph')))
-  for(var i = 0; i < i1657.length; i += 1) {
-    i1656.add(request.d('TMPro.TMP_SpriteGlyph', i1657[i + 0]));
-  }
-  i1648.m_GlyphTable = i1656
-  i1648.m_Version = i1649[6]
-  i1648.m_FaceInfo = request.d('UnityEngine.TextCore.FaceInfo', i1649[7], i1648.m_FaceInfo)
-  request.r(i1649[8], i1649[9], 0, i1648, 'm_Material')
-  return i1648
-}
-
-Deserializers["TMPro.TMP_Sprite"] = function (request, data, root) {
-  var i1660 = root || request.c( 'TMPro.TMP_Sprite' )
-  var i1661 = data
-  i1660.name = i1661[0]
-  i1660.hashCode = i1661[1]
-  i1660.unicode = i1661[2]
-  i1660.pivot = new pc.Vec2( i1661[3], i1661[4] )
-  request.r(i1661[5], i1661[6], 0, i1660, 'sprite')
-  i1660.id = i1661[7]
-  i1660.x = i1661[8]
-  i1660.y = i1661[9]
-  i1660.width = i1661[10]
-  i1660.height = i1661[11]
-  i1660.xOffset = i1661[12]
-  i1660.yOffset = i1661[13]
-  i1660.xAdvance = i1661[14]
-  i1660.scale = i1661[15]
-  return i1660
-}
-
-Deserializers["TMPro.TMP_SpriteCharacter"] = function (request, data, root) {
-  var i1666 = root || request.c( 'TMPro.TMP_SpriteCharacter' )
+Deserializers["TMPro.FontAssetCreationSettings"] = function (request, data, root) {
+  var i1666 = root || request.c( 'TMPro.FontAssetCreationSettings' )
   var i1667 = data
-  i1666.m_Name = i1667[0]
-  i1666.m_ElementType = i1667[1]
-  i1666.m_Unicode = i1667[2]
-  i1666.m_GlyphIndex = i1667[3]
-  i1666.m_Scale = i1667[4]
+  i1666.sourceFontFileName = i1667[0]
+  i1666.sourceFontFileGUID = i1667[1]
+  i1666.faceIndex = i1667[2]
+  i1666.pointSizeSamplingMode = i1667[3]
+  i1666.pointSize = i1667[4]
+  i1666.padding = i1667[5]
+  i1666.paddingMode = i1667[6]
+  i1666.packingMode = i1667[7]
+  i1666.atlasWidth = i1667[8]
+  i1666.atlasHeight = i1667[9]
+  i1666.characterSetSelectionMode = i1667[10]
+  i1666.characterSequence = i1667[11]
+  i1666.referencedFontAssetGUID = i1667[12]
+  i1666.referencedTextAssetGUID = i1667[13]
+  i1666.fontStyle = i1667[14]
+  i1666.fontStyleModifier = i1667[15]
+  i1666.renderMode = i1667[16]
+  i1666.includeFontFeatures = !!i1667[17]
   return i1666
 }
 
-Deserializers["TMPro.TMP_SpriteGlyph"] = function (request, data, root) {
-  var i1670 = root || request.c( 'TMPro.TMP_SpriteGlyph' )
+Deserializers["UnityEngine.TextCore.Glyph"] = function (request, data, root) {
+  var i1670 = root || request.c( 'UnityEngine.TextCore.Glyph' )
   var i1671 = data
-  request.r(i1671[0], i1671[1], 0, i1670, 'sprite')
-  i1670.m_Index = i1671[2]
-  i1670.m_Metrics = request.d('UnityEngine.TextCore.GlyphMetrics', i1671[3], i1670.m_Metrics)
-  i1670.m_GlyphRect = request.d('UnityEngine.TextCore.GlyphRect', i1671[4], i1670.m_GlyphRect)
-  i1670.m_Scale = i1671[5]
-  i1670.m_AtlasIndex = i1671[6]
-  i1670.m_ClassDefinitionType = i1671[7]
+  i1670.m_Index = i1671[0]
+  i1670.m_Metrics = request.d('UnityEngine.TextCore.GlyphMetrics', i1671[1], i1670.m_Metrics)
+  i1670.m_GlyphRect = request.d('UnityEngine.TextCore.GlyphRect', i1671[2], i1670.m_GlyphRect)
+  i1670.m_Scale = i1671[3]
+  i1670.m_AtlasIndex = i1671[4]
+  i1670.m_ClassDefinitionType = i1671[5]
   return i1670
 }
 
-Deserializers["TMPro.TMP_StyleSheet"] = function (request, data, root) {
-  var i1672 = root || request.c( 'TMPro.TMP_StyleSheet' )
+Deserializers["UnityEngine.TextCore.GlyphMetrics"] = function (request, data, root) {
+  var i1672 = root || request.c( 'UnityEngine.TextCore.GlyphMetrics' )
   var i1673 = data
-  var i1675 = i1673[0]
-  var i1674 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Style')))
-  for(var i = 0; i < i1675.length; i += 1) {
-    i1674.add(request.d('TMPro.TMP_Style', i1675[i + 0]));
-  }
-  i1672.m_StyleList = i1674
+  i1672.m_Width = i1673[0]
+  i1672.m_Height = i1673[1]
+  i1672.m_HorizontalBearingX = i1673[2]
+  i1672.m_HorizontalBearingY = i1673[3]
+  i1672.m_HorizontalAdvance = i1673[4]
   return i1672
 }
 
-Deserializers["TMPro.TMP_Style"] = function (request, data, root) {
-  var i1678 = root || request.c( 'TMPro.TMP_Style' )
+Deserializers["UnityEngine.TextCore.GlyphRect"] = function (request, data, root) {
+  var i1674 = root || request.c( 'UnityEngine.TextCore.GlyphRect' )
+  var i1675 = data
+  i1674.m_X = i1675[0]
+  i1674.m_Y = i1675[1]
+  i1674.m_Width = i1675[2]
+  i1674.m_Height = i1675[3]
+  return i1674
+}
+
+Deserializers["TMPro.TMP_Character"] = function (request, data, root) {
+  var i1678 = root || request.c( 'TMPro.TMP_Character' )
   var i1679 = data
-  i1678.m_Name = i1679[0]
-  i1678.m_HashCode = i1679[1]
-  i1678.m_OpeningDefinition = i1679[2]
-  i1678.m_ClosingDefinition = i1679[3]
-  i1678.m_OpeningTagArray = i1679[4]
-  i1678.m_ClosingTagArray = i1679[5]
+  i1678.m_ElementType = i1679[0]
+  i1678.m_Unicode = i1679[1]
+  i1678.m_GlyphIndex = i1679[2]
+  i1678.m_Scale = i1679[3]
   return i1678
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Resources"] = function (request, data, root) {
-  var i1680 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Resources' )
-  var i1681 = data
-  var i1683 = i1681[0]
-  var i1682 = []
-  for(var i = 0; i < i1683.length; i += 1) {
-    i1682.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Resources+File', i1683[i + 0]) );
+Deserializers["TMPro.TMP_FontFeatureTable"] = function (request, data, root) {
+  var i1684 = root || request.c( 'TMPro.TMP_FontFeatureTable' )
+  var i1685 = data
+  var i1687 = i1685[0]
+  var i1686 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.MultipleSubstitutionRecord')))
+  for(var i = 0; i < i1687.length; i += 1) {
+    i1686.add(request.d('TMPro.MultipleSubstitutionRecord', i1687[i + 0]));
   }
-  i1680.files = i1682
-  i1680.componentToPrefabIds = i1681[1]
-  return i1680
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Resources+File"] = function (request, data, root) {
-  var i1686 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Resources+File' )
-  var i1687 = data
-  i1686.path = i1687[0]
-  request.r(i1687[1], i1687[2], 0, i1686, 'unityObject')
-  return i1686
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings"] = function (request, data, root) {
-  var i1688 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings' )
-  var i1689 = data
-  var i1691 = i1689[0]
-  var i1690 = []
+  i1684.m_MultipleSubstitutionRecords = i1686
+  var i1689 = i1685[1]
+  var i1688 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.LigatureSubstitutionRecord')))
+  for(var i = 0; i < i1689.length; i += 1) {
+    i1688.add(request.d('TMPro.LigatureSubstitutionRecord', i1689[i + 0]));
+  }
+  i1684.m_LigatureSubstitutionRecords = i1688
+  var i1691 = i1685[2]
+  var i1690 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord')))
   for(var i = 0; i < i1691.length; i += 1) {
-    i1690.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder', i1691[i + 0]) );
+    i1690.add(request.d('UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord', i1691[i + 0]));
   }
-  i1688.scriptsExecutionOrder = i1690
-  var i1693 = i1689[1]
-  var i1692 = []
+  i1684.m_GlyphPairAdjustmentRecords = i1690
+  var i1693 = i1685[3]
+  var i1692 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.MarkToBaseAdjustmentRecord')))
   for(var i = 0; i < i1693.length; i += 1) {
-    i1692.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer', i1693[i + 0]) );
+    i1692.add(request.d('TMPro.MarkToBaseAdjustmentRecord', i1693[i + 0]));
   }
-  i1688.sortingLayers = i1692
-  var i1695 = i1689[2]
-  var i1694 = []
+  i1684.m_MarkToBaseAdjustmentRecords = i1692
+  var i1695 = i1685[4]
+  var i1694 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.MarkToMarkAdjustmentRecord')))
   for(var i = 0; i < i1695.length; i += 1) {
-    i1694.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer', i1695[i + 0]) );
+    i1694.add(request.d('TMPro.MarkToMarkAdjustmentRecord', i1695[i + 0]));
   }
-  i1688.cullingLayers = i1694
-  i1688.timeSettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings', i1689[3], i1688.timeSettings)
-  i1688.physicsSettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings', i1689[4], i1688.physicsSettings)
-  i1688.physics2DSettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings', i1689[5], i1688.physics2DSettings)
-  i1688.qualitySettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.QualitySettings', i1689[6], i1688.qualitySettings)
-  i1688.enableRealtimeShadows = !!i1689[7]
-  i1688.enableAutoInstancing = !!i1689[8]
-  i1688.enableStaticBatching = !!i1689[9]
-  i1688.enableDynamicBatching = !!i1689[10]
-  i1688.usePreservativeDynamicBatching = !!i1689[11]
-  i1688.lightmapEncodingQuality = i1689[12]
-  i1688.desiredColorSpace = i1689[13]
-  var i1697 = i1689[14]
-  var i1696 = []
-  for(var i = 0; i < i1697.length; i += 1) {
-    i1696.push( i1697[i + 0] );
-  }
-  i1688.allTags = i1696
-  return i1688
+  i1684.m_MarkToMarkAdjustmentRecords = i1694
+  return i1684
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder"] = function (request, data, root) {
-  var i1700 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder' )
-  var i1701 = data
-  i1700.name = i1701[0]
-  i1700.value = i1701[1]
-  return i1700
+Deserializers["TMPro.MultipleSubstitutionRecord"] = function (request, data, root) {
+  var i1698 = root || request.c( 'TMPro.MultipleSubstitutionRecord' )
+  var i1699 = data
+  i1698.m_TargetGlyphID = i1699[0]
+  i1698.m_SubstituteGlyphIDs = i1699[1]
+  return i1698
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer"] = function (request, data, root) {
-  var i1704 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer' )
-  var i1705 = data
-  i1704.id = i1705[0]
-  i1704.name = i1705[1]
-  i1704.value = i1705[2]
-  return i1704
+Deserializers["TMPro.LigatureSubstitutionRecord"] = function (request, data, root) {
+  var i1702 = root || request.c( 'TMPro.LigatureSubstitutionRecord' )
+  var i1703 = data
+  i1702.m_ComponentGlyphIDs = i1703[0]
+  i1702.m_LigatureGlyphID = i1703[1]
+  return i1702
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer"] = function (request, data, root) {
-  var i1708 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer' )
-  var i1709 = data
-  i1708.id = i1709[0]
-  i1708.name = i1709[1]
-  return i1708
+Deserializers["UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord"] = function (request, data, root) {
+  var i1706 = root || request.c( 'UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord' )
+  var i1707 = data
+  i1706.m_FirstAdjustmentRecord = request.d('UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord', i1707[0], i1706.m_FirstAdjustmentRecord)
+  i1706.m_SecondAdjustmentRecord = request.d('UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord', i1707[1], i1706.m_SecondAdjustmentRecord)
+  i1706.m_FeatureLookupFlags = i1707[2]
+  return i1706
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings"] = function (request, data, root) {
-  var i1710 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings' )
+Deserializers["TMPro.MarkToBaseAdjustmentRecord"] = function (request, data, root) {
+  var i1710 = root || request.c( 'TMPro.MarkToBaseAdjustmentRecord' )
   var i1711 = data
-  i1710.fixedDeltaTime = i1711[0]
-  i1710.maximumDeltaTime = i1711[1]
-  i1710.timeScale = i1711[2]
-  i1710.maximumParticleTimestep = i1711[3]
+  i1710.m_BaseGlyphID = i1711[0]
+  i1710.m_BaseGlyphAnchorPoint = request.d('TMPro.GlyphAnchorPoint', i1711[1], i1710.m_BaseGlyphAnchorPoint)
+  i1710.m_MarkGlyphID = i1711[2]
+  i1710.m_MarkPositionAdjustment = request.d('TMPro.MarkPositionAdjustment', i1711[3], i1710.m_MarkPositionAdjustment)
   return i1710
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings"] = function (request, data, root) {
-  var i1712 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings' )
-  var i1713 = data
-  i1712.gravity = new pc.Vec3( i1713[0], i1713[1], i1713[2] )
-  i1712.defaultSolverIterations = i1713[3]
-  i1712.bounceThreshold = i1713[4]
-  i1712.autoSyncTransforms = !!i1713[5]
-  i1712.autoSimulation = !!i1713[6]
-  var i1715 = i1713[7]
-  var i1714 = []
-  for(var i = 0; i < i1715.length; i += 1) {
-    i1714.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask', i1715[i + 0]) );
-  }
-  i1712.collisionMatrix = i1714
-  return i1712
+Deserializers["TMPro.MarkToMarkAdjustmentRecord"] = function (request, data, root) {
+  var i1714 = root || request.c( 'TMPro.MarkToMarkAdjustmentRecord' )
+  var i1715 = data
+  i1714.m_BaseMarkGlyphID = i1715[0]
+  i1714.m_BaseMarkGlyphAnchorPoint = request.d('TMPro.GlyphAnchorPoint', i1715[1], i1714.m_BaseMarkGlyphAnchorPoint)
+  i1714.m_CombiningMarkGlyphID = i1715[2]
+  i1714.m_CombiningMarkPositionAdjustment = request.d('TMPro.MarkPositionAdjustment', i1715[3], i1714.m_CombiningMarkPositionAdjustment)
+  return i1714
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask"] = function (request, data, root) {
-  var i1718 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask' )
-  var i1719 = data
-  i1718.enabled = !!i1719[0]
-  i1718.layerId = i1719[1]
-  i1718.otherLayerId = i1719[2]
-  return i1718
-}
-
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings"] = function (request, data, root) {
-  var i1720 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings' )
+Deserializers["TMPro.TMP_FontWeightPair"] = function (request, data, root) {
+  var i1720 = root || request.c( 'TMPro.TMP_FontWeightPair' )
   var i1721 = data
-  request.r(i1721[0], i1721[1], 0, i1720, 'material')
-  i1720.gravity = new pc.Vec2( i1721[2], i1721[3] )
-  i1720.positionIterations = i1721[4]
-  i1720.velocityIterations = i1721[5]
-  i1720.velocityThreshold = i1721[6]
-  i1720.maxLinearCorrection = i1721[7]
-  i1720.maxAngularCorrection = i1721[8]
-  i1720.maxTranslationSpeed = i1721[9]
-  i1720.maxRotationSpeed = i1721[10]
-  i1720.baumgarteScale = i1721[11]
-  i1720.baumgarteTOIScale = i1721[12]
-  i1720.timeToSleep = i1721[13]
-  i1720.linearSleepTolerance = i1721[14]
-  i1720.angularSleepTolerance = i1721[15]
-  i1720.defaultContactOffset = i1721[16]
-  i1720.autoSimulation = !!i1721[17]
-  i1720.queriesHitTriggers = !!i1721[18]
-  i1720.queriesStartInColliders = !!i1721[19]
-  i1720.callbacksOnDisable = !!i1721[20]
-  i1720.reuseCollisionCallbacks = !!i1721[21]
-  i1720.autoSyncTransforms = !!i1721[22]
-  var i1723 = i1721[23]
-  var i1722 = []
-  for(var i = 0; i < i1723.length; i += 1) {
-    i1722.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask', i1723[i + 0]) );
-  }
-  i1720.collisionMatrix = i1722
+  request.r(i1721[0], i1721[1], 0, i1720, 'regularTypeface')
+  request.r(i1721[2], i1721[3], 0, i1720, 'italicTypeface')
   return i1720
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask"] = function (request, data, root) {
-  var i1726 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask' )
+Deserializers["TMPro.FaceInfo_Legacy"] = function (request, data, root) {
+  var i1722 = root || request.c( 'TMPro.FaceInfo_Legacy' )
+  var i1723 = data
+  i1722.Name = i1723[0]
+  i1722.PointSize = i1723[1]
+  i1722.Scale = i1723[2]
+  i1722.CharacterCount = i1723[3]
+  i1722.LineHeight = i1723[4]
+  i1722.Baseline = i1723[5]
+  i1722.Ascender = i1723[6]
+  i1722.CapHeight = i1723[7]
+  i1722.Descender = i1723[8]
+  i1722.CenterLine = i1723[9]
+  i1722.SuperscriptOffset = i1723[10]
+  i1722.SubscriptOffset = i1723[11]
+  i1722.SubSize = i1723[12]
+  i1722.Underline = i1723[13]
+  i1722.UnderlineThickness = i1723[14]
+  i1722.strikethrough = i1723[15]
+  i1722.strikethroughThickness = i1723[16]
+  i1722.TabWidth = i1723[17]
+  i1722.Padding = i1723[18]
+  i1722.AtlasWidth = i1723[19]
+  i1722.AtlasHeight = i1723[20]
+  return i1722
+}
+
+Deserializers["TMPro.TMP_Glyph"] = function (request, data, root) {
+  var i1726 = root || request.c( 'TMPro.TMP_Glyph' )
   var i1727 = data
-  i1726.enabled = !!i1727[0]
-  i1726.layerId = i1727[1]
-  i1726.otherLayerId = i1727[2]
+  i1726.id = i1727[0]
+  i1726.x = i1727[1]
+  i1726.y = i1727[2]
+  i1726.width = i1727[3]
+  i1726.height = i1727[4]
+  i1726.xOffset = i1727[5]
+  i1726.yOffset = i1727[6]
+  i1726.xAdvance = i1727[7]
+  i1726.scale = i1727[8]
   return i1726
 }
 
-Deserializers["Luna.Unity.DTO.UnityEngine.Assets.QualitySettings"] = function (request, data, root) {
-  var i1728 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.QualitySettings' )
+Deserializers["TMPro.KerningTable"] = function (request, data, root) {
+  var i1728 = root || request.c( 'TMPro.KerningTable' )
   var i1729 = data
   var i1731 = i1729[0]
-  var i1730 = []
+  var i1730 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.KerningPair')))
   for(var i = 0; i < i1731.length; i += 1) {
-    i1730.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.QualitySettings', i1731[i + 0]) );
+    i1730.add(request.d('TMPro.KerningPair', i1731[i + 0]));
   }
-  i1728.qualityLevels = i1730
-  var i1733 = i1729[1]
-  var i1732 = []
-  for(var i = 0; i < i1733.length; i += 1) {
-    i1732.push( i1733[i + 0] );
-  }
-  i1728.names = i1732
-  i1728.shadows = i1729[2]
-  i1728.anisotropicFiltering = i1729[3]
-  i1728.antiAliasing = i1729[4]
-  i1728.lodBias = i1729[5]
-  i1728.shadowCascades = i1729[6]
-  i1728.shadowDistance = i1729[7]
-  i1728.shadowmaskMode = i1729[8]
-  i1728.shadowProjection = i1729[9]
-  i1728.shadowResolution = i1729[10]
-  i1728.softParticles = !!i1729[11]
-  i1728.softVegetation = !!i1729[12]
-  i1728.activeColorSpace = i1729[13]
-  i1728.desiredColorSpace = i1729[14]
-  i1728.masterTextureLimit = i1729[15]
-  i1728.maxQueuedFrames = i1729[16]
-  i1728.particleRaycastBudget = i1729[17]
-  i1728.pixelLightCount = i1729[18]
-  i1728.realtimeReflectionProbes = !!i1729[19]
-  i1728.shadowCascade2Split = i1729[20]
-  i1728.shadowCascade4Split = new pc.Vec3( i1729[21], i1729[22], i1729[23] )
-  i1728.streamingMipmapsActive = !!i1729[24]
-  i1728.vSyncCount = i1729[25]
-  i1728.asyncUploadBufferSize = i1729[26]
-  i1728.asyncUploadTimeSlice = i1729[27]
-  i1728.billboardsFaceCameraPosition = !!i1729[28]
-  i1728.shadowNearPlaneOffset = i1729[29]
-  i1728.streamingMipmapsMemoryBudget = i1729[30]
-  i1728.maximumLODLevel = i1729[31]
-  i1728.streamingMipmapsAddAllCameras = !!i1729[32]
-  i1728.streamingMipmapsMaxLevelReduction = i1729[33]
-  i1728.streamingMipmapsRenderersPerFrame = i1729[34]
-  i1728.resolutionScalingFixedDPIFactor = i1729[35]
-  i1728.streamingMipmapsMaxFileIORequests = i1729[36]
-  i1728.currentQualityLevel = i1729[37]
+  i1728.kerningPairs = i1730
   return i1728
 }
 
-Deserializers["UnityEngine.Events.ArgumentCache"] = function (request, data, root) {
-  var i1736 = root || request.c( 'UnityEngine.Events.ArgumentCache' )
+Deserializers["TMPro.KerningPair"] = function (request, data, root) {
+  var i1734 = root || request.c( 'TMPro.KerningPair' )
+  var i1735 = data
+  i1734.xOffset = i1735[0]
+  i1734.m_FirstGlyph = i1735[1]
+  i1734.m_FirstGlyphAdjustments = request.d('TMPro.GlyphValueRecord_Legacy', i1735[2], i1734.m_FirstGlyphAdjustments)
+  i1734.m_SecondGlyph = i1735[3]
+  i1734.m_SecondGlyphAdjustments = request.d('TMPro.GlyphValueRecord_Legacy', i1735[4], i1734.m_SecondGlyphAdjustments)
+  i1734.m_IgnoreSpacingAdjustments = !!i1735[5]
+  return i1734
+}
+
+Deserializers["UnityEngine.TextCore.FaceInfo"] = function (request, data, root) {
+  var i1736 = root || request.c( 'UnityEngine.TextCore.FaceInfo' )
   var i1737 = data
-  request.r(i1737[0], i1737[1], 0, i1736, 'm_ObjectArgument')
-  i1736.m_ObjectArgumentAssemblyTypeName = i1737[2]
-  i1736.m_IntArgument = i1737[3]
-  i1736.m_FloatArgument = i1737[4]
-  i1736.m_StringArgument = i1737[5]
-  i1736.m_BoolArgument = !!i1737[6]
+  i1736.m_FaceIndex = i1737[0]
+  i1736.m_FamilyName = i1737[1]
+  i1736.m_StyleName = i1737[2]
+  i1736.m_PointSize = i1737[3]
+  i1736.m_Scale = i1737[4]
+  i1736.m_UnitsPerEM = i1737[5]
+  i1736.m_LineHeight = i1737[6]
+  i1736.m_AscentLine = i1737[7]
+  i1736.m_CapLine = i1737[8]
+  i1736.m_MeanLine = i1737[9]
+  i1736.m_Baseline = i1737[10]
+  i1736.m_DescentLine = i1737[11]
+  i1736.m_SuperscriptOffset = i1737[12]
+  i1736.m_SuperscriptSize = i1737[13]
+  i1736.m_SubscriptOffset = i1737[14]
+  i1736.m_SubscriptSize = i1737[15]
+  i1736.m_UnderlineOffset = i1737[16]
+  i1736.m_UnderlineThickness = i1737[17]
+  i1736.m_StrikethroughOffset = i1737[18]
+  i1736.m_StrikethroughThickness = i1737[19]
+  i1736.m_TabWidth = i1737[20]
   return i1736
 }
 
-Deserializers["TMPro.GlyphAnchorPoint"] = function (request, data, root) {
-  var i1738 = root || request.c( 'TMPro.GlyphAnchorPoint' )
+Deserializers["MelonAd.BombModel"] = function (request, data, root) {
+  var i1738 = root || request.c( 'MelonAd.BombModel' )
   var i1739 = data
-  i1738.m_XCoordinate = i1739[0]
-  i1738.m_YCoordinate = i1739[1]
+  var i1741 = i1739[0]
+  var i1740 = []
+  for(var i = 0; i < i1741.length; i += 1) {
+    i1740.push( request.d('MelonAd.BombModel+Segment', i1741[i + 0]) );
+  }
+  i1738.segments = i1740
   return i1738
 }
 
+Deserializers["MelonAd.BombModel+Segment"] = function (request, data, root) {
+  var i1744 = root || request.c( 'MelonAd.BombModel+Segment' )
+  var i1745 = data
+  i1744.center = new pc.Vec3( i1745[0], i1745[1], i1745[2] )
+  i1744.size = new pc.Vec3( i1745[3], i1745[4], i1745[5] )
+  i1744.sides = i1745[6]
+  i1744.topRadius = i1745[7]
+  i1744.color = new pc.Color(i1745[8], i1745[9], i1745[10], i1745[11])
+  return i1744
+}
+
+Deserializers["TMPro.TMP_Settings"] = function (request, data, root) {
+  var i1746 = root || request.c( 'TMPro.TMP_Settings' )
+  var i1747 = data
+  i1746.assetVersion = i1747[0]
+  i1746.m_TextWrappingMode = i1747[1]
+  i1746.m_enableKerning = !!i1747[2]
+  var i1749 = i1747[3]
+  var i1748 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.TextCore.OTL_FeatureTag')))
+  for(var i = 0; i < i1749.length; i += 1) {
+    i1748.add(i1749[i + 0]);
+  }
+  i1746.m_ActiveFontFeatures = i1748
+  i1746.m_enableExtraPadding = !!i1747[4]
+  i1746.m_enableTintAllSprites = !!i1747[5]
+  i1746.m_enableParseEscapeCharacters = !!i1747[6]
+  i1746.m_EnableRaycastTarget = !!i1747[7]
+  i1746.m_GetFontFeaturesAtRuntime = !!i1747[8]
+  i1746.m_missingGlyphCharacter = i1747[9]
+  i1746.m_ClearDynamicDataOnBuild = !!i1747[10]
+  i1746.m_warningsDisabled = !!i1747[11]
+  request.r(i1747[12], i1747[13], 0, i1746, 'm_defaultFontAsset')
+  i1746.m_defaultFontAssetPath = i1747[14]
+  i1746.m_defaultFontSize = i1747[15]
+  i1746.m_defaultAutoSizeMinRatio = i1747[16]
+  i1746.m_defaultAutoSizeMaxRatio = i1747[17]
+  i1746.m_defaultTextMeshProTextContainerSize = new pc.Vec2( i1747[18], i1747[19] )
+  i1746.m_defaultTextMeshProUITextContainerSize = new pc.Vec2( i1747[20], i1747[21] )
+  i1746.m_autoSizeTextContainer = !!i1747[22]
+  i1746.m_IsTextObjectScaleStatic = !!i1747[23]
+  var i1751 = i1747[24]
+  var i1750 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_FontAsset')))
+  for(var i = 0; i < i1751.length; i += 2) {
+  request.r(i1751[i + 0], i1751[i + 1], 1, i1750, '')
+  }
+  i1746.m_fallbackFontAssets = i1750
+  i1746.m_matchMaterialPreset = !!i1747[25]
+  i1746.m_HideSubTextObjects = !!i1747[26]
+  request.r(i1747[27], i1747[28], 0, i1746, 'm_defaultSpriteAsset')
+  i1746.m_defaultSpriteAssetPath = i1747[29]
+  i1746.m_enableEmojiSupport = !!i1747[30]
+  i1746.m_MissingCharacterSpriteUnicode = i1747[31]
+  var i1753 = i1747[32]
+  var i1752 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Asset')))
+  for(var i = 0; i < i1753.length; i += 2) {
+  request.r(i1753[i + 0], i1753[i + 1], 1, i1752, '')
+  }
+  i1746.m_EmojiFallbackTextAssets = i1752
+  i1746.m_defaultColorGradientPresetsPath = i1747[33]
+  request.r(i1747[34], i1747[35], 0, i1746, 'm_defaultStyleSheet')
+  i1746.m_StyleSheetsResourcePath = i1747[36]
+  request.r(i1747[37], i1747[38], 0, i1746, 'm_leadingCharacters')
+  request.r(i1747[39], i1747[40], 0, i1746, 'm_followingCharacters')
+  i1746.m_UseModernHangulLineBreakingRules = !!i1747[41]
+  return i1746
+}
+
+Deserializers["UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord"] = function (request, data, root) {
+  var i1756 = root || request.c( 'UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord' )
+  var i1757 = data
+  i1756.m_GlyphIndex = i1757[0]
+  i1756.m_GlyphValueRecord = request.d('UnityEngine.TextCore.LowLevel.GlyphValueRecord', i1757[1], i1756.m_GlyphValueRecord)
+  return i1756
+}
+
+Deserializers["UnityEngine.TextCore.LowLevel.GlyphValueRecord"] = function (request, data, root) {
+  var i1758 = root || request.c( 'UnityEngine.TextCore.LowLevel.GlyphValueRecord' )
+  var i1759 = data
+  i1758.m_XPlacement = i1759[0]
+  i1758.m_YPlacement = i1759[1]
+  i1758.m_XAdvance = i1759[2]
+  i1758.m_YAdvance = i1759[3]
+  return i1758
+}
+
+Deserializers["TMPro.TMP_SpriteAsset"] = function (request, data, root) {
+  var i1760 = root || request.c( 'TMPro.TMP_SpriteAsset' )
+  var i1761 = data
+  request.r(i1761[0], i1761[1], 0, i1760, 'spriteSheet')
+  var i1763 = i1761[2]
+  var i1762 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Sprite')))
+  for(var i = 0; i < i1763.length; i += 1) {
+    i1762.add(request.d('TMPro.TMP_Sprite', i1763[i + 0]));
+  }
+  i1760.spriteInfoList = i1762
+  var i1765 = i1761[3]
+  var i1764 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_SpriteAsset')))
+  for(var i = 0; i < i1765.length; i += 2) {
+  request.r(i1765[i + 0], i1765[i + 1], 1, i1764, '')
+  }
+  i1760.fallbackSpriteAssets = i1764
+  var i1767 = i1761[4]
+  var i1766 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_SpriteCharacter')))
+  for(var i = 0; i < i1767.length; i += 1) {
+    i1766.add(request.d('TMPro.TMP_SpriteCharacter', i1767[i + 0]));
+  }
+  i1760.m_SpriteCharacterTable = i1766
+  var i1769 = i1761[5]
+  var i1768 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_SpriteGlyph')))
+  for(var i = 0; i < i1769.length; i += 1) {
+    i1768.add(request.d('TMPro.TMP_SpriteGlyph', i1769[i + 0]));
+  }
+  i1760.m_GlyphTable = i1768
+  i1760.m_Version = i1761[6]
+  i1760.m_FaceInfo = request.d('UnityEngine.TextCore.FaceInfo', i1761[7], i1760.m_FaceInfo)
+  request.r(i1761[8], i1761[9], 0, i1760, 'm_Material')
+  return i1760
+}
+
+Deserializers["TMPro.TMP_Sprite"] = function (request, data, root) {
+  var i1772 = root || request.c( 'TMPro.TMP_Sprite' )
+  var i1773 = data
+  i1772.name = i1773[0]
+  i1772.hashCode = i1773[1]
+  i1772.unicode = i1773[2]
+  i1772.pivot = new pc.Vec2( i1773[3], i1773[4] )
+  request.r(i1773[5], i1773[6], 0, i1772, 'sprite')
+  i1772.id = i1773[7]
+  i1772.x = i1773[8]
+  i1772.y = i1773[9]
+  i1772.width = i1773[10]
+  i1772.height = i1773[11]
+  i1772.xOffset = i1773[12]
+  i1772.yOffset = i1773[13]
+  i1772.xAdvance = i1773[14]
+  i1772.scale = i1773[15]
+  return i1772
+}
+
+Deserializers["TMPro.TMP_SpriteCharacter"] = function (request, data, root) {
+  var i1778 = root || request.c( 'TMPro.TMP_SpriteCharacter' )
+  var i1779 = data
+  i1778.m_Name = i1779[0]
+  i1778.m_ElementType = i1779[1]
+  i1778.m_Unicode = i1779[2]
+  i1778.m_GlyphIndex = i1779[3]
+  i1778.m_Scale = i1779[4]
+  return i1778
+}
+
+Deserializers["TMPro.TMP_SpriteGlyph"] = function (request, data, root) {
+  var i1782 = root || request.c( 'TMPro.TMP_SpriteGlyph' )
+  var i1783 = data
+  request.r(i1783[0], i1783[1], 0, i1782, 'sprite')
+  i1782.m_Index = i1783[2]
+  i1782.m_Metrics = request.d('UnityEngine.TextCore.GlyphMetrics', i1783[3], i1782.m_Metrics)
+  i1782.m_GlyphRect = request.d('UnityEngine.TextCore.GlyphRect', i1783[4], i1782.m_GlyphRect)
+  i1782.m_Scale = i1783[5]
+  i1782.m_AtlasIndex = i1783[6]
+  i1782.m_ClassDefinitionType = i1783[7]
+  return i1782
+}
+
+Deserializers["TMPro.TMP_StyleSheet"] = function (request, data, root) {
+  var i1784 = root || request.c( 'TMPro.TMP_StyleSheet' )
+  var i1785 = data
+  var i1787 = i1785[0]
+  var i1786 = new (System.Collections.Generic.List$1(Bridge.ns('TMPro.TMP_Style')))
+  for(var i = 0; i < i1787.length; i += 1) {
+    i1786.add(request.d('TMPro.TMP_Style', i1787[i + 0]));
+  }
+  i1784.m_StyleList = i1786
+  return i1784
+}
+
+Deserializers["TMPro.TMP_Style"] = function (request, data, root) {
+  var i1790 = root || request.c( 'TMPro.TMP_Style' )
+  var i1791 = data
+  i1790.m_Name = i1791[0]
+  i1790.m_HashCode = i1791[1]
+  i1790.m_OpeningDefinition = i1791[2]
+  i1790.m_ClosingDefinition = i1791[3]
+  i1790.m_OpeningTagArray = i1791[4]
+  i1790.m_ClosingTagArray = i1791[5]
+  return i1790
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Resources"] = function (request, data, root) {
+  var i1792 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Resources' )
+  var i1793 = data
+  var i1795 = i1793[0]
+  var i1794 = []
+  for(var i = 0; i < i1795.length; i += 1) {
+    i1794.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.Resources+File', i1795[i + 0]) );
+  }
+  i1792.files = i1794
+  i1792.componentToPrefabIds = i1793[1]
+  return i1792
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.Resources+File"] = function (request, data, root) {
+  var i1798 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.Resources+File' )
+  var i1799 = data
+  i1798.path = i1799[0]
+  request.r(i1799[1], i1799[2], 0, i1798, 'unityObject')
+  return i1798
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings"] = function (request, data, root) {
+  var i1800 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings' )
+  var i1801 = data
+  var i1803 = i1801[0]
+  var i1802 = []
+  for(var i = 0; i < i1803.length; i += 1) {
+    i1802.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder', i1803[i + 0]) );
+  }
+  i1800.scriptsExecutionOrder = i1802
+  var i1805 = i1801[1]
+  var i1804 = []
+  for(var i = 0; i < i1805.length; i += 1) {
+    i1804.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer', i1805[i + 0]) );
+  }
+  i1800.sortingLayers = i1804
+  var i1807 = i1801[2]
+  var i1806 = []
+  for(var i = 0; i < i1807.length; i += 1) {
+    i1806.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer', i1807[i + 0]) );
+  }
+  i1800.cullingLayers = i1806
+  i1800.timeSettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings', i1801[3], i1800.timeSettings)
+  i1800.physicsSettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings', i1801[4], i1800.physicsSettings)
+  i1800.physics2DSettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings', i1801[5], i1800.physics2DSettings)
+  i1800.qualitySettings = request.d('Luna.Unity.DTO.UnityEngine.Assets.QualitySettings', i1801[6], i1800.qualitySettings)
+  i1800.enableRealtimeShadows = !!i1801[7]
+  i1800.enableAutoInstancing = !!i1801[8]
+  i1800.enableStaticBatching = !!i1801[9]
+  i1800.enableDynamicBatching = !!i1801[10]
+  i1800.usePreservativeDynamicBatching = !!i1801[11]
+  i1800.lightmapEncodingQuality = i1801[12]
+  i1800.desiredColorSpace = i1801[13]
+  var i1809 = i1801[14]
+  var i1808 = []
+  for(var i = 0; i < i1809.length; i += 1) {
+    i1808.push( i1809[i + 0] );
+  }
+  i1800.allTags = i1808
+  return i1800
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder"] = function (request, data, root) {
+  var i1812 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder' )
+  var i1813 = data
+  i1812.name = i1813[0]
+  i1812.value = i1813[1]
+  return i1812
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer"] = function (request, data, root) {
+  var i1816 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer' )
+  var i1817 = data
+  i1816.id = i1817[0]
+  i1816.name = i1817[1]
+  i1816.value = i1817[2]
+  return i1816
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer"] = function (request, data, root) {
+  var i1820 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer' )
+  var i1821 = data
+  i1820.id = i1821[0]
+  i1820.name = i1821[1]
+  return i1820
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings"] = function (request, data, root) {
+  var i1822 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings' )
+  var i1823 = data
+  i1822.fixedDeltaTime = i1823[0]
+  i1822.maximumDeltaTime = i1823[1]
+  i1822.timeScale = i1823[2]
+  i1822.maximumParticleTimestep = i1823[3]
+  return i1822
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings"] = function (request, data, root) {
+  var i1824 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings' )
+  var i1825 = data
+  i1824.gravity = new pc.Vec3( i1825[0], i1825[1], i1825[2] )
+  i1824.defaultSolverIterations = i1825[3]
+  i1824.bounceThreshold = i1825[4]
+  i1824.autoSyncTransforms = !!i1825[5]
+  i1824.autoSimulation = !!i1825[6]
+  var i1827 = i1825[7]
+  var i1826 = []
+  for(var i = 0; i < i1827.length; i += 1) {
+    i1826.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask', i1827[i + 0]) );
+  }
+  i1824.collisionMatrix = i1826
+  return i1824
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask"] = function (request, data, root) {
+  var i1830 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask' )
+  var i1831 = data
+  i1830.enabled = !!i1831[0]
+  i1830.layerId = i1831[1]
+  i1830.otherLayerId = i1831[2]
+  return i1830
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings"] = function (request, data, root) {
+  var i1832 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings' )
+  var i1833 = data
+  request.r(i1833[0], i1833[1], 0, i1832, 'material')
+  i1832.gravity = new pc.Vec2( i1833[2], i1833[3] )
+  i1832.positionIterations = i1833[4]
+  i1832.velocityIterations = i1833[5]
+  i1832.velocityThreshold = i1833[6]
+  i1832.maxLinearCorrection = i1833[7]
+  i1832.maxAngularCorrection = i1833[8]
+  i1832.maxTranslationSpeed = i1833[9]
+  i1832.maxRotationSpeed = i1833[10]
+  i1832.baumgarteScale = i1833[11]
+  i1832.baumgarteTOIScale = i1833[12]
+  i1832.timeToSleep = i1833[13]
+  i1832.linearSleepTolerance = i1833[14]
+  i1832.angularSleepTolerance = i1833[15]
+  i1832.defaultContactOffset = i1833[16]
+  i1832.autoSimulation = !!i1833[17]
+  i1832.queriesHitTriggers = !!i1833[18]
+  i1832.queriesStartInColliders = !!i1833[19]
+  i1832.callbacksOnDisable = !!i1833[20]
+  i1832.reuseCollisionCallbacks = !!i1833[21]
+  i1832.autoSyncTransforms = !!i1833[22]
+  var i1835 = i1833[23]
+  var i1834 = []
+  for(var i = 0; i < i1835.length; i += 1) {
+    i1834.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask', i1835[i + 0]) );
+  }
+  i1832.collisionMatrix = i1834
+  return i1832
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask"] = function (request, data, root) {
+  var i1838 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask' )
+  var i1839 = data
+  i1838.enabled = !!i1839[0]
+  i1838.layerId = i1839[1]
+  i1838.otherLayerId = i1839[2]
+  return i1838
+}
+
+Deserializers["Luna.Unity.DTO.UnityEngine.Assets.QualitySettings"] = function (request, data, root) {
+  var i1840 = root || request.c( 'Luna.Unity.DTO.UnityEngine.Assets.QualitySettings' )
+  var i1841 = data
+  var i1843 = i1841[0]
+  var i1842 = []
+  for(var i = 0; i < i1843.length; i += 1) {
+    i1842.push( request.d('Luna.Unity.DTO.UnityEngine.Assets.QualitySettings', i1843[i + 0]) );
+  }
+  i1840.qualityLevels = i1842
+  var i1845 = i1841[1]
+  var i1844 = []
+  for(var i = 0; i < i1845.length; i += 1) {
+    i1844.push( i1845[i + 0] );
+  }
+  i1840.names = i1844
+  i1840.shadows = i1841[2]
+  i1840.anisotropicFiltering = i1841[3]
+  i1840.antiAliasing = i1841[4]
+  i1840.lodBias = i1841[5]
+  i1840.shadowCascades = i1841[6]
+  i1840.shadowDistance = i1841[7]
+  i1840.shadowmaskMode = i1841[8]
+  i1840.shadowProjection = i1841[9]
+  i1840.shadowResolution = i1841[10]
+  i1840.softParticles = !!i1841[11]
+  i1840.softVegetation = !!i1841[12]
+  i1840.activeColorSpace = i1841[13]
+  i1840.desiredColorSpace = i1841[14]
+  i1840.masterTextureLimit = i1841[15]
+  i1840.maxQueuedFrames = i1841[16]
+  i1840.particleRaycastBudget = i1841[17]
+  i1840.pixelLightCount = i1841[18]
+  i1840.realtimeReflectionProbes = !!i1841[19]
+  i1840.shadowCascade2Split = i1841[20]
+  i1840.shadowCascade4Split = new pc.Vec3( i1841[21], i1841[22], i1841[23] )
+  i1840.streamingMipmapsActive = !!i1841[24]
+  i1840.vSyncCount = i1841[25]
+  i1840.asyncUploadBufferSize = i1841[26]
+  i1840.asyncUploadTimeSlice = i1841[27]
+  i1840.billboardsFaceCameraPosition = !!i1841[28]
+  i1840.shadowNearPlaneOffset = i1841[29]
+  i1840.streamingMipmapsMemoryBudget = i1841[30]
+  i1840.maximumLODLevel = i1841[31]
+  i1840.streamingMipmapsAddAllCameras = !!i1841[32]
+  i1840.streamingMipmapsMaxLevelReduction = i1841[33]
+  i1840.streamingMipmapsRenderersPerFrame = i1841[34]
+  i1840.resolutionScalingFixedDPIFactor = i1841[35]
+  i1840.streamingMipmapsMaxFileIORequests = i1841[36]
+  i1840.currentQualityLevel = i1841[37]
+  return i1840
+}
+
+Deserializers["UnityEngine.Events.ArgumentCache"] = function (request, data, root) {
+  var i1848 = root || request.c( 'UnityEngine.Events.ArgumentCache' )
+  var i1849 = data
+  request.r(i1849[0], i1849[1], 0, i1848, 'm_ObjectArgument')
+  i1848.m_ObjectArgumentAssemblyTypeName = i1849[2]
+  i1848.m_IntArgument = i1849[3]
+  i1848.m_FloatArgument = i1849[4]
+  i1848.m_StringArgument = i1849[5]
+  i1848.m_BoolArgument = !!i1849[6]
+  return i1848
+}
+
+Deserializers["TMPro.GlyphAnchorPoint"] = function (request, data, root) {
+  var i1850 = root || request.c( 'TMPro.GlyphAnchorPoint' )
+  var i1851 = data
+  i1850.m_XCoordinate = i1851[0]
+  i1850.m_YCoordinate = i1851[1]
+  return i1850
+}
+
 Deserializers["TMPro.MarkPositionAdjustment"] = function (request, data, root) {
-  var i1740 = root || request.c( 'TMPro.MarkPositionAdjustment' )
-  var i1741 = data
-  i1740.m_XPositionAdjustment = i1741[0]
-  i1740.m_YPositionAdjustment = i1741[1]
-  return i1740
+  var i1852 = root || request.c( 'TMPro.MarkPositionAdjustment' )
+  var i1853 = data
+  i1852.m_XPositionAdjustment = i1853[0]
+  i1852.m_YPositionAdjustment = i1853[1]
+  return i1852
 }
 
 Deserializers["TMPro.GlyphValueRecord_Legacy"] = function (request, data, root) {
-  var i1742 = root || request.c( 'TMPro.GlyphValueRecord_Legacy' )
-  var i1743 = data
-  i1742.xPlacement = i1743[0]
-  i1742.yPlacement = i1743[1]
-  i1742.xAdvance = i1743[2]
-  i1742.yAdvance = i1743[3]
-  return i1742
+  var i1854 = root || request.c( 'TMPro.GlyphValueRecord_Legacy' )
+  var i1855 = data
+  i1854.xPlacement = i1855[0]
+  i1854.yPlacement = i1855[1]
+  i1854.xAdvance = i1855[2]
+  i1854.yAdvance = i1855[3]
+  return i1854
 }
 
 Deserializers.fields = {"Luna.Unity.DTO.UnityEngine.Textures.Texture2D":{"name":0,"width":1,"height":2,"mipmapCount":3,"anisoLevel":4,"filterMode":5,"hdr":6,"format":7,"wrapMode":8,"alphaIsTransparency":9,"alphaSource":10,"graphicsFormat":11,"sRGBTexture":12,"desiredColorSpace":13,"wrapU":14,"wrapV":15},"Luna.Unity.DTO.UnityEngine.Assets.Material":{"name":0,"shader":1,"renderQueue":3,"enableInstancing":4,"floatParameters":5,"colorParameters":6,"vectorParameters":7,"textureParameters":8,"materialFlags":9},"Luna.Unity.DTO.UnityEngine.Assets.Material+FloatParameter":{"name":0,"value":1},"Luna.Unity.DTO.UnityEngine.Assets.Material+ColorParameter":{"name":0,"value":1},"Luna.Unity.DTO.UnityEngine.Assets.Material+VectorParameter":{"name":0,"value":1},"Luna.Unity.DTO.UnityEngine.Assets.Material+TextureParameter":{"name":0,"value":1},"Luna.Unity.DTO.UnityEngine.Assets.Material+MaterialFlag":{"name":0,"enabled":1},"Luna.Unity.DTO.UnityEngine.Scene.Scene":{"name":0,"index":1,"startup":2},"Luna.Unity.DTO.UnityEngine.Components.Camera":{"aspect":0,"orthographic":1,"orthographicSize":2,"backgroundColor":3,"nearClipPlane":7,"farClipPlane":8,"fieldOfView":9,"depth":10,"clearFlags":11,"cullingMask":12,"rect":13,"targetTexture":14,"usePhysicalProperties":16,"focalLength":17,"sensorSize":18,"lensShift":20,"gateFit":22,"commandBufferCount":23,"cameraType":24,"enabled":25},"Luna.Unity.DTO.UnityEngine.Scene.GameObject":{"name":0,"tagId":1,"enabled":2,"isStatic":3,"layer":4},"Luna.Unity.DTO.UnityEngine.Components.RectTransform":{"pivot":0,"anchorMin":2,"anchorMax":4,"sizeDelta":6,"anchoredPosition3D":8,"rotation":11,"scale":15},"Luna.Unity.DTO.UnityEngine.Components.Canvas":{"planeDistance":0,"referencePixelsPerUnit":1,"isFallbackOverlay":2,"renderMode":3,"renderOrder":4,"sortingLayerName":5,"sortingOrder":6,"scaleFactor":7,"worldCamera":8,"overrideSorting":10,"pixelPerfect":11,"targetDisplay":12,"overridePixelPerfect":13,"enabled":14},"Luna.Unity.DTO.UnityEngine.Components.CanvasRenderer":{"cullTransparentMesh":0},"Luna.Unity.DTO.UnityEngine.Components.AudioSource":{"clip":0,"outputAudioMixerGroup":2,"playOnAwake":4,"loop":5,"time":6,"volume":7,"pitch":8,"enabled":9},"Luna.Unity.DTO.UnityEngine.Assets.RenderSettings":{"ambientIntensity":0,"reflectionIntensity":1,"ambientMode":2,"ambientLight":3,"ambientSkyColor":7,"ambientGroundColor":11,"ambientEquatorColor":15,"fogColor":19,"fogEndDistance":23,"fogStartDistance":24,"fogDensity":25,"fog":26,"skybox":27,"fogMode":29,"lightmaps":30,"lightProbes":31,"lightmapsMode":32,"mixedBakeMode":33,"environmentLightingMode":34,"ambientProbe":35,"customReflection":36,"defaultReflection":38,"defaultReflectionMode":40,"defaultReflectionResolution":41,"sunLightObjectId":42,"pixelLightCount":43,"defaultReflectionHDR":44,"hasLightDataAsset":45,"hasManualGenerate":46},"Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+Lightmap":{"lightmapColor":0,"lightmapDirection":2,"shadowMask":4},"Luna.Unity.DTO.UnityEngine.Assets.RenderSettings+LightProbes":{"bakedProbes":0,"positions":1,"hullRays":2,"tetrahedra":3,"neighbours":4,"matrices":5},"Luna.Unity.DTO.UnityEngine.Assets.Shader":{"ShaderCompilationErrors":0,"name":1,"guid":2,"shaderDefinedKeywords":3,"passes":4,"usePasses":5,"defaultParameterValues":6,"unityFallbackShader":7,"readDepth":9,"hasDepthOnlyPass":10,"isCreatedByShaderGraph":11,"disableBatching":12,"compiled":13},"Luna.Unity.DTO.UnityEngine.Assets.Shader+ShaderCompilationError":{"shaderName":0,"errorMessage":1},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass":{"id":0,"subShaderIndex":1,"name":2,"passType":3,"grabPassTextureName":4,"usePass":5,"zTest":6,"zWrite":7,"culling":8,"blending":9,"alphaBlending":10,"colorWriteMask":11,"offsetUnits":12,"offsetFactor":13,"stencilRef":14,"stencilReadMask":15,"stencilWriteMask":16,"stencilOp":17,"stencilOpFront":18,"stencilOpBack":19,"tags":20,"passDefinedKeywords":21,"passDefinedKeywordGroups":22,"variants":23,"excludedVariants":24,"hasDepthReader":25},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Value":{"val":0,"name":1},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Blending":{"src":0,"dst":1,"op":2},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+StencilOp":{"pass":0,"fail":1,"zFail":2,"comp":3},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Tag":{"name":0,"value":1},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+KeywordGroup":{"keywords":0,"hasDiscard":1},"Luna.Unity.DTO.UnityEngine.Assets.Shader+Pass+Variant":{"passId":0,"subShaderIndex":1,"keywords":2,"vertexProgram":3,"fragmentProgram":4,"exportedForWebGl2":5,"readDepth":6},"Luna.Unity.DTO.UnityEngine.Assets.Shader+UsePass":{"shader":0,"pass":2},"Luna.Unity.DTO.UnityEngine.Assets.Shader+DefaultParameterValue":{"name":0,"type":1,"value":2,"textureValue":6,"shaderPropertyFlag":7},"Luna.Unity.DTO.UnityEngine.Textures.Sprite":{"name":0,"texture":1,"aabb":3,"vertices":4,"triangles":5,"textureRect":6,"packedRect":10,"border":14,"transparency":18,"bounds":19,"pixelsPerUnit":20,"textureWidth":21,"textureHeight":22,"nativeSize":23,"pivot":25,"textureRectOffset":27},"Luna.Unity.DTO.UnityEngine.Assets.AudioClip":{"name":0},"Luna.Unity.DTO.UnityEngine.Assets.Font":{"name":0,"ascent":1,"originalLineHeight":2,"fontSize":3,"characterInfo":4,"texture":5,"originalFontSize":7},"Luna.Unity.DTO.UnityEngine.Assets.Font+CharacterInfo":{"index":0,"advance":1,"bearing":2,"glyphWidth":3,"glyphHeight":4,"minX":5,"maxX":6,"minY":7,"maxY":8,"uvBottomLeftX":9,"uvBottomLeftY":10,"uvBottomRightX":11,"uvBottomRightY":12,"uvTopLeftX":13,"uvTopLeftY":14,"uvTopRightX":15,"uvTopRightY":16},"Luna.Unity.DTO.UnityEngine.Assets.TextAsset":{"name":0,"bytes64":1,"data":2},"Luna.Unity.DTO.UnityEngine.Assets.Resources":{"files":0,"componentToPrefabIds":1},"Luna.Unity.DTO.UnityEngine.Assets.Resources+File":{"path":0,"unityObject":1},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings":{"scriptsExecutionOrder":0,"sortingLayers":1,"cullingLayers":2,"timeSettings":3,"physicsSettings":4,"physics2DSettings":5,"qualitySettings":6,"enableRealtimeShadows":7,"enableAutoInstancing":8,"enableStaticBatching":9,"enableDynamicBatching":10,"usePreservativeDynamicBatching":11,"lightmapEncodingQuality":12,"desiredColorSpace":13,"allTags":14},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+ScriptsExecutionOrder":{"name":0,"value":1},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+SortingLayer":{"id":0,"name":1,"value":2},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+CullingLayer":{"id":0,"name":1},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+TimeSettings":{"fixedDeltaTime":0,"maximumDeltaTime":1,"timeScale":2,"maximumParticleTimestep":3},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings":{"gravity":0,"defaultSolverIterations":3,"bounceThreshold":4,"autoSyncTransforms":5,"autoSimulation":6,"collisionMatrix":7},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+PhysicsSettings+CollisionMask":{"enabled":0,"layerId":1,"otherLayerId":2},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings":{"material":0,"gravity":2,"positionIterations":4,"velocityIterations":5,"velocityThreshold":6,"maxLinearCorrection":7,"maxAngularCorrection":8,"maxTranslationSpeed":9,"maxRotationSpeed":10,"baumgarteScale":11,"baumgarteTOIScale":12,"timeToSleep":13,"linearSleepTolerance":14,"angularSleepTolerance":15,"defaultContactOffset":16,"autoSimulation":17,"queriesHitTriggers":18,"queriesStartInColliders":19,"callbacksOnDisable":20,"reuseCollisionCallbacks":21,"autoSyncTransforms":22,"collisionMatrix":23},"Luna.Unity.DTO.UnityEngine.Assets.ProjectSettings+Physics2DSettings+CollisionMask":{"enabled":0,"layerId":1,"otherLayerId":2},"Luna.Unity.DTO.UnityEngine.Assets.QualitySettings":{"qualityLevels":0,"names":1,"shadows":2,"anisotropicFiltering":3,"antiAliasing":4,"lodBias":5,"shadowCascades":6,"shadowDistance":7,"shadowmaskMode":8,"shadowProjection":9,"shadowResolution":10,"softParticles":11,"softVegetation":12,"activeColorSpace":13,"desiredColorSpace":14,"masterTextureLimit":15,"maxQueuedFrames":16,"particleRaycastBudget":17,"pixelLightCount":18,"realtimeReflectionProbes":19,"shadowCascade2Split":20,"shadowCascade4Split":21,"streamingMipmapsActive":24,"vSyncCount":25,"asyncUploadBufferSize":26,"asyncUploadTimeSlice":27,"billboardsFaceCameraPosition":28,"shadowNearPlaneOffset":29,"streamingMipmapsMemoryBudget":30,"maximumLODLevel":31,"streamingMipmapsAddAllCameras":32,"streamingMipmapsMaxLevelReduction":33,"streamingMipmapsRenderersPerFrame":34,"resolutionScalingFixedDPIFactor":35,"streamingMipmapsMaxFileIORequests":36,"currentQualityLevel":37}}
 
-Deserializers.requiredComponents = {"32":[33],"34":[33],"35":[33],"36":[33],"37":[33],"38":[33],"39":[40],"41":[2],"42":[43],"44":[43],"45":[43],"46":[43],"47":[43],"48":[43],"49":[50],"51":[50],"52":[50],"53":[50],"54":[50],"55":[50],"56":[50],"57":[50],"58":[50],"59":[50],"60":[50],"61":[50],"62":[50],"63":[2],"64":[65],"66":[67],"68":[67],"8":[7],"69":[2],"70":[13],"71":[72],"73":[2],"74":[75],"76":[5],"77":[8],"78":[7],"79":[65,7],"17":[7,11],"80":[7],"81":[11,7],"82":[65],"83":[11,7],"84":[7],"85":[86],"87":[86],"88":[86],"89":[7],"90":[7],"10":[8],"13":[11,7],"91":[7],"9":[8],"92":[7],"93":[7],"94":[7],"95":[7],"96":[7],"97":[7],"98":[7],"20":[7],"99":[7],"12":[11,7],"100":[7],"101":[7],"15":[7],"102":[7],"103":[11,7],"104":[7],"105":[5],"106":[5],"6":[5],"107":[5],"108":[2],"109":[2]}
+Deserializers.requiredComponents = {"32":[33],"34":[33],"35":[33],"36":[33],"37":[33],"38":[33],"39":[40],"41":[2],"42":[43],"44":[43],"45":[43],"46":[43],"47":[43],"48":[43],"49":[50],"51":[50],"52":[50],"53":[50],"54":[50],"55":[50],"56":[50],"57":[50],"58":[50],"59":[50],"60":[50],"61":[50],"62":[50],"63":[2],"64":[65],"66":[67],"68":[67],"8":[7],"69":[2],"70":[7],"71":[13],"72":[73],"74":[2],"75":[76],"77":[5],"78":[8],"79":[7],"80":[65,7],"15":[7,11],"81":[7],"82":[11,7],"83":[65],"84":[11,7],"85":[7],"86":[87],"88":[87],"89":[87],"90":[7],"91":[7],"10":[8],"13":[11,7],"92":[7],"9":[8],"93":[7],"94":[7],"95":[7],"96":[7],"97":[7],"98":[7],"99":[7],"100":[7],"101":[7],"12":[11,7],"102":[7],"103":[7],"104":[7],"105":[7],"106":[11,7],"107":[7],"108":[5],"109":[5],"6":[5],"110":[5],"111":[2],"112":[2]}
 
-Deserializers.types = ["UnityEngine.Shader","UnityEngine.Texture2D","UnityEngine.Camera","UnityEngine.AudioListener","UnityEngine.EventSystems.UIBehaviour","UnityEngine.EventSystems.EventSystem","UnityEngine.EventSystems.StandaloneInputModule","UnityEngine.RectTransform","UnityEngine.Canvas","UnityEngine.UI.CanvasScaler","UnityEngine.UI.GraphicRaycaster","UnityEngine.CanvasRenderer","UnityEngine.UI.RawImage","UnityEngine.UI.Image","UnityEngine.Sprite","UnityEngine.UI.ScrollRect","UnityEngine.UI.Button","TMPro.TextMeshProUGUI","TMPro.TMP_FontAsset","UnityEngine.Material","UnityEngine.UI.Mask","UnityEngine.MonoBehaviour","EndcardLayout","UnityEngine.AudioSource","UnityEngine.AudioClip","MelonAd.WeaponInventoryPLA","UnityEngine.GameObject","TMPro.TMP_Settings","TMPro.TMP_SpriteAsset","TMPro.TMP_StyleSheet","UnityEngine.TextAsset","UnityEngine.Font","UnityEngine.AudioLowPassFilter","UnityEngine.AudioBehaviour","UnityEngine.AudioHighPassFilter","UnityEngine.AudioReverbFilter","UnityEngine.AudioDistortionFilter","UnityEngine.AudioEchoFilter","UnityEngine.AudioChorusFilter","UnityEngine.Cloth","UnityEngine.SkinnedMeshRenderer","UnityEngine.FlareLayer","UnityEngine.CharacterJoint","UnityEngine.Rigidbody","UnityEngine.ConfigurableJoint","UnityEngine.ConstantForce","UnityEngine.FixedJoint","UnityEngine.HingeJoint","UnityEngine.SpringJoint","UnityEngine.CompositeCollider2D","UnityEngine.Rigidbody2D","UnityEngine.Joint2D","UnityEngine.AnchoredJoint2D","UnityEngine.SpringJoint2D","UnityEngine.DistanceJoint2D","UnityEngine.FrictionJoint2D","UnityEngine.HingeJoint2D","UnityEngine.RelativeJoint2D","UnityEngine.SliderJoint2D","UnityEngine.TargetJoint2D","UnityEngine.FixedJoint2D","UnityEngine.WheelJoint2D","UnityEngine.ConstantForce2D","UnityEngine.StreamingController","UnityEngine.TextMesh","UnityEngine.MeshRenderer","UnityEngine.Tilemaps.TilemapRenderer","UnityEngine.Tilemaps.Tilemap","UnityEngine.Tilemaps.TilemapCollider2D","MelonAd.CameraFit","MelonAd.CtaOverlay","UnityEngine.U2D.Animation.SpriteSkin","UnityEngine.SpriteRenderer","UnityEngine.U2D.PixelPerfectCamera","UnityEngine.U2D.SpriteShapeController","UnityEngine.U2D.SpriteShapeRenderer","UnityEngine.InputSystem.UI.InputSystemUIInputModule","UnityEngine.InputSystem.UI.TrackedDeviceRaycaster","TMPro.TextContainer","TMPro.TextMeshPro","TMPro.TMP_Dropdown","TMPro.TMP_SelectionCaret","TMPro.TMP_SubMesh","TMPro.TMP_SubMeshUI","TMPro.TMP_Text","Unity.VisualScripting.SceneVariables","Unity.VisualScripting.Variables","Unity.VisualScripting.ScriptMachine","Unity.VisualScripting.StateMachine","UnityEngine.UI.Dropdown","UnityEngine.UI.Graphic","UnityEngine.UI.AspectRatioFitter","UnityEngine.UI.ContentSizeFitter","UnityEngine.UI.GridLayoutGroup","UnityEngine.UI.HorizontalLayoutGroup","UnityEngine.UI.HorizontalOrVerticalLayoutGroup","UnityEngine.UI.LayoutElement","UnityEngine.UI.LayoutGroup","UnityEngine.UI.VerticalLayoutGroup","UnityEngine.UI.MaskableGraphic","UnityEngine.UI.RectMask2D","UnityEngine.UI.Scrollbar","UnityEngine.UI.Slider","UnityEngine.UI.Text","UnityEngine.UI.Toggle","UnityEngine.EventSystems.BaseInputModule","UnityEngine.EventSystems.PointerInputModule","UnityEngine.EventSystems.TouchInputModule","UnityEngine.EventSystems.Physics2DRaycaster","UnityEngine.EventSystems.PhysicsRaycaster"]
+Deserializers.types = ["UnityEngine.Shader","UnityEngine.Texture2D","UnityEngine.Camera","UnityEngine.AudioListener","UnityEngine.EventSystems.UIBehaviour","UnityEngine.EventSystems.EventSystem","UnityEngine.EventSystems.StandaloneInputModule","UnityEngine.RectTransform","UnityEngine.Canvas","UnityEngine.UI.CanvasScaler","UnityEngine.UI.GraphicRaycaster","UnityEngine.CanvasRenderer","UnityEngine.UI.RawImage","UnityEngine.UI.Image","UnityEngine.Sprite","TMPro.TextMeshProUGUI","TMPro.TMP_FontAsset","UnityEngine.Material","UnityEngine.UI.Button","UnityEngine.MonoBehaviour","EndcardLayout","MelonAd.PulseScale","UnityEngine.AudioSource","UnityEngine.AudioClip","MelonAd.ExplosiveTapPLA","MelonAd.BombModel","UnityEngine.GameObject","TMPro.TMP_Settings","TMPro.TMP_SpriteAsset","TMPro.TMP_StyleSheet","UnityEngine.TextAsset","UnityEngine.Font","UnityEngine.AudioLowPassFilter","UnityEngine.AudioBehaviour","UnityEngine.AudioHighPassFilter","UnityEngine.AudioReverbFilter","UnityEngine.AudioDistortionFilter","UnityEngine.AudioEchoFilter","UnityEngine.AudioChorusFilter","UnityEngine.Cloth","UnityEngine.SkinnedMeshRenderer","UnityEngine.FlareLayer","UnityEngine.CharacterJoint","UnityEngine.Rigidbody","UnityEngine.ConfigurableJoint","UnityEngine.ConstantForce","UnityEngine.FixedJoint","UnityEngine.HingeJoint","UnityEngine.SpringJoint","UnityEngine.CompositeCollider2D","UnityEngine.Rigidbody2D","UnityEngine.Joint2D","UnityEngine.AnchoredJoint2D","UnityEngine.SpringJoint2D","UnityEngine.DistanceJoint2D","UnityEngine.FrictionJoint2D","UnityEngine.HingeJoint2D","UnityEngine.RelativeJoint2D","UnityEngine.SliderJoint2D","UnityEngine.TargetJoint2D","UnityEngine.FixedJoint2D","UnityEngine.WheelJoint2D","UnityEngine.ConstantForce2D","UnityEngine.StreamingController","UnityEngine.TextMesh","UnityEngine.MeshRenderer","UnityEngine.Tilemaps.TilemapRenderer","UnityEngine.Tilemaps.Tilemap","UnityEngine.Tilemaps.TilemapCollider2D","MelonAd.CameraFit","MelonAd.BombModelGraphic","MelonAd.CtaOverlay","UnityEngine.U2D.Animation.SpriteSkin","UnityEngine.SpriteRenderer","UnityEngine.U2D.PixelPerfectCamera","UnityEngine.U2D.SpriteShapeController","UnityEngine.U2D.SpriteShapeRenderer","UnityEngine.InputSystem.UI.InputSystemUIInputModule","UnityEngine.InputSystem.UI.TrackedDeviceRaycaster","TMPro.TextContainer","TMPro.TextMeshPro","TMPro.TMP_Dropdown","TMPro.TMP_SelectionCaret","TMPro.TMP_SubMesh","TMPro.TMP_SubMeshUI","TMPro.TMP_Text","Unity.VisualScripting.SceneVariables","Unity.VisualScripting.Variables","Unity.VisualScripting.ScriptMachine","Unity.VisualScripting.StateMachine","UnityEngine.UI.Dropdown","UnityEngine.UI.Graphic","UnityEngine.UI.AspectRatioFitter","UnityEngine.UI.ContentSizeFitter","UnityEngine.UI.GridLayoutGroup","UnityEngine.UI.HorizontalLayoutGroup","UnityEngine.UI.HorizontalOrVerticalLayoutGroup","UnityEngine.UI.LayoutElement","UnityEngine.UI.LayoutGroup","UnityEngine.UI.VerticalLayoutGroup","UnityEngine.UI.Mask","UnityEngine.UI.MaskableGraphic","UnityEngine.UI.RectMask2D","UnityEngine.UI.Scrollbar","UnityEngine.UI.ScrollRect","UnityEngine.UI.Slider","UnityEngine.UI.Text","UnityEngine.UI.Toggle","UnityEngine.EventSystems.BaseInputModule","UnityEngine.EventSystems.PointerInputModule","UnityEngine.EventSystems.TouchInputModule","UnityEngine.EventSystems.Physics2DRaycaster","UnityEngine.EventSystems.PhysicsRaycaster"]
 
 Deserializers.unityVersion = "6000.0.60f1";
 
@@ -1820,15 +1858,15 @@ Deserializers.productName = "SRP_V05";
 
 Deserializers.lunaInitializationTime = "10/12/2026 09:00:17";
 
-Deserializers.lunaDaysRunning = "58.1";
+Deserializers.lunaDaysRunning = "59.0";
 
 Deserializers.lunaVersion = "7.2.0";
 
 Deserializers.lunaSHA = "ea08d29afe2968efcb8d91d5624f033c6485cc68";
 
-Deserializers.creativeName = "C1_2612_HuyNQ_RSNM_V09_YenTTH";
+Deserializers.creativeName = "C1_2612_HuyNQ_OBP_V18_ThuLH";
 
-Deserializers.lunaAppID = "42071";
+Deserializers.lunaAppID = "43685";
 
 Deserializers.projectId = "83336d6262c2dbe44ad1c159a3170903";
 
@@ -1850,9 +1888,9 @@ Deserializers.isAntiAliasingEnabled = "False";
 
 Deserializers.isRuntimeAnalysisEnabledForCode = "False";
 
-Deserializers.runtimeAnalysisExcludedClassesCount = "1685";
+Deserializers.runtimeAnalysisExcludedClassesCount = "1684";
 
-Deserializers.runtimeAnalysisExcludedMethodsCount = "3750";
+Deserializers.runtimeAnalysisExcludedMethodsCount = "3741";
 
 Deserializers.runtimeAnalysisExcludedModules = "physics3d, particle-system, reflection, mecanim-wasm";
 
@@ -1874,7 +1912,7 @@ Deserializers.graphicsConstraint = 24;
 
 Deserializers.linearColorSpace = false;
 
-Deserializers.buildID = "cfc043aa-bfc0-415f-a82e-2ae594b24731";
+Deserializers.buildID = "c9d3d0a5-77b7-4961-a2f4-e7c748b6b422";
 
 Deserializers.runtimeInitializeOnLoadInfos = [[["UnityEngine","U2D","Animation","GpuDeformationSystem","CreateFallbackBuffer"],["UnityEngine","Experimental","Rendering","ScriptableRuntimeReflectionSystemSettings","ScriptingDirtyReflectionSystemInstance"]],[["Unity","VisualScripting","RuntimeVSUsageUtility","RuntimeInitializeOnLoadBeforeSceneLoad"],["UnityEngine","InputSystem","InputSystem","RunInitialUpdate"],["UnityEngine","AI","NavMesh","ClearPreUpdateListeners"]],[["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"]],[],[["UnityEngine","InputSystem","Plugins","InputForUI","InputSystemProvider","Bootstrap"],["UnityEngine","InputSystem","UI","InputSystemUIInputModule","ResetDefaultActions"],["UnityEngine","InputSystem","InputSystem","RunInitializeInPlayer"]]];
 

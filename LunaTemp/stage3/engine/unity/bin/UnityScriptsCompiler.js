@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["EndcardLayout#Position","EndcardLayout#init","EndcardLayout#OnEnable","EndcardLayout#LateUpdate","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#ApplyCharacter","LunaController#ClickCTA","LunaController#EndGame","MelonAd.Acid#init","MelonAd.Acid#OnTriggerEnter2D","MelonAd.Acid#OnTriggerExit2D","MelonAd.Acid#Update","MelonAd.Acid#ResetState","MelonAd.AudioManager#init","MelonAd.AudioManager#Awake","MelonAd.AudioManager#Play","MelonAd.AudioManager#PlayOverlap","MelonAd.AudioManager#PlayIfIdle","MelonAd.AudioManager#IsPlaying","MelonAd.AudioManager#Stop","MelonAd.Bullet#init","MelonAd.Bullet#Launch","MelonAd.Bullet#Update","MelonAd.Bullet#OnCollisionEnter2D","MelonAd.CharacterSelector#Current#get","MelonAd.CharacterSelector#Apply","MelonAd.CtaOverlay#Awake","MelonAd.CtaOverlay#Show","MelonAd.CtaOverlay#Hide","MelonAd.CtaOverlay#OnClick","MelonAd.FlameParticle#init","MelonAd.FlameParticle#Launch","MelonAd.FlameParticle#Update","MelonAd.FlameParticle#Apply","MelonAd.FlameThrower#init","MelonAd.FlameThrower#Start","MelonAd.FlameThrower#Update","MelonAd.FlameThrower#Emit","MelonAd.FlameThrower#ResetState","MelonAd.FxManager#SetAlpha","MelonAd.FxManager#RandOffset","MelonAd.FxManager#init","MelonAd.FxManager#Awake","MelonAd.FxManager#Create","MelonAd.FxManager#Take","MelonAd.FxManager#BurnPuff","MelonAd.FxManager#Debris","MelonAd.FxManager#Blood","MelonAd.FxManager#Bubble","MelonAd.FxManager#ClearAll","MelonAd.FxManager#Update","MelonAd.GameConfig#init","MelonAd.GameConfig#Awake","MelonAd.GameManager#IsDragging#get","MelonAd.GameManager#init","MelonAd.GameManager#Awake","MelonAd.GameManager#Start","MelonAd.GameManager#TutorialOn","MelonAd.GameManager#BeginRound","MelonAd.GameManager#WorldScale","MelonAd.GameManager#Update","MelonAd.GameManager#FixedUpdate","MelonAd.GameManager#ScreenToWorld","MelonAd.GameManager#OnPointerDown","MelonAd.GameManager#StartDrag","MelonAd.GameManager#RemovePin","MelonAd.GameManager#UpdateTutorial","MelonAd.GameManager#SetDragFingerAlpha","MelonAd.GameManager#HideFingers","MelonAd.GameManager#OnManDied","MelonAd.GameManager#ShowFailLater","MelonAd.GameManager#OnFailButton","MelonAd.GameManager#OnExitReached","MelonAd.GameManager#ConfirmWin","MelonAd.GameManager#DoWin","MelonAd.GameManager#ShowWinLater","MelonAd.GameManager#OnTimeUp","MelonAd.GameManager#ZoomToExit","MelonAd.Grabbable#CanGrab","MelonAd.LevelRefs#init","MelonAd.LevelRefs#Init","MelonAd.LevelRefs#Capture","MelonAd.LevelRefs#ResetLevel","MelonAd.LevelRefs.TState#init","MelonAd.LunaBridge#GameEnded","MelonAd.LunaBridge#InstallFullGame","MelonAd.LunaBridge#Event","MelonAd.MonsterPit#WaveArms","MelonAd.MonsterPit#Grab","MelonAd.MonsterPit#Hide","MelonAd.MonsterPit#init","MelonAd.MonsterPit#Awake","MelonAd.MonsterPit#Update","MelonAd.MonsterPit#Eat","MelonAd.MonsterPit#Closest","MelonAd.MonsterPit#Mouth","MelonAd.MonsterPit#EatRoutine","MelonAd.MonsterPit#Pull","MelonAd.MonsterPit#ResetState","MelonAd.MonsterPit.Mon#init","MelonAd.Pin#init","MelonAd.Pin#Remove","MelonAd.Pin#Fly","MelonAd.Pin#ResetState","MelonAd.Ragdoll#IsGround","MelonAd.Ragdoll#init","MelonAd.Ragdoll#FixedUpdate","MelonAd.Ragdoll#IsFoot","MelonAd.Ragdoll#OnPartCollisionExit","MelonAd.Ragdoll#Grounded","MelonAd.Ragdoll#InExit","MelonAd.Ragdoll#OnPartTriggerExit","MelonAd.Ragdoll#Update","MelonAd.Ragdoll#OnPartCollision","MelonAd.Ragdoll#Blocked","MelonAd.Ragdoll#OnPartTrigger","MelonAd.Ragdoll#Burn","MelonAd.Ragdoll#Melt","MelonAd.Ragdoll#Eaten","MelonAd.Ragdoll#Shot","MelonAd.Ragdoll#StartHole","MelonAd.Ragdoll#Die","MelonAd.Ragdoll#ResetState","MelonAd.RagdollPart#ShowBurnt","MelonAd.RagdollPart#ShowSkeleton","MelonAd.RagdollPart#OnCollisionEnter2D","MelonAd.RagdollPart#OnCollisionExit2D","MelonAd.RagdollPart#OnTriggerEnter2D","MelonAd.RagdollPart#OnTriggerExit2D","MelonAd.Rifle#init","MelonAd.Rifle#Start","MelonAd.Rifle#OnPinRemoved","MelonAd.Rifle#Update","MelonAd.Rifle#Shoot","MelonAd.Rifle#UpdateFlash","MelonAd.Rifle#Fall","MelonAd.Rifle#ResetState","MelonAd.Spike#Break","MelonAd.Spike#OnCollisionEnter2D","MelonAd.Spike#ResetState","MelonAd.StormFx#init","MelonAd.StormFx#Respawn","MelonAd.StormFx#Scale#get","MelonAd.StormFx#init","MelonAd.StormFx#Awake","MelonAd.StormFx#Start","MelonAd.StormFx#CamRect","MelonAd.StormFx#Begin","MelonAd.StormFx#Stop","MelonAd.StormFx#Update","MelonAd.StormFx#LateFlash","MelonAd.StormFx#InitRain","MelonAd.StormFx#UpdateRain","MelonAd.StormFx#Strike","MelonAd.StormFx#CreateBolt","MelonAd.StormFx#Build","MelonAd.StormFx#SetSegment","MelonAd.StormFx#Place","MelonAd.StormFx#Play","MelonAd.StormFx#Flash","MelonAd.StormFx#FlashRoutine","MelonAd.StormFx#SetFlash","MelonAd.StormFx#CreateSprite","MelonAd.StormFx.Bolt#init","MelonAd.UIController#Wiggle","MelonAd.UIController#IntroActive#get","MelonAd.UIController#init","MelonAd.UIController#Awake","MelonAd.UIController#DismissIntro","MelonAd.UIController#TickIntro","MelonAd.UIController#ApplyIntro","MelonAd.UIController#OnRetryClicked","MelonAd.UIController#OnNextClicked","MelonAd.UIController#ShowHint","MelonAd.UIController#ShowFail","MelonAd.UIController#HideFail","MelonAd.UIController#ShowWin","MelonAd.UIController#HideWin","MelonAd.UIController#Update","MelonAd.UIController#AnimateHead","MelonAd.UIController.Popup#Valid#get","MelonAd.UIController.Popup#init","MelonAd.UIController.Popup#Init","MelonAd.UIController.Popup#Show","MelonAd.UIController.Popup#Hide","MelonAd.UIController.Popup#Tick","MelonAd.UIController.Popup#Apply","MelonAd.UIController.Popup#AnimateButton","MelonAd.WeaponInventoryPLA#SetRect","MelonAd.WeaponInventoryPLA#Place","MelonAd.WeaponInventoryPLA#init","MelonAd.WeaponInventoryPLA#Awake","MelonAd.WeaponInventoryPLA#BindSlot","MelonAd.WeaponInventoryPLA#OnSlot","MelonAd.WeaponInventoryPLA#Select","MelonAd.WeaponInventoryPLA#ShowTab","MelonAd.WeaponInventoryPLA#ApplyTab","MelonAd.WeaponInventoryPLA#StyleTab","MelonAd.WeaponInventoryPLA#PlaySfx","MelonAd.WeaponInventoryPLA#Pop","MelonAd.WeaponInventoryPLA#Start","MelonAd.WeaponInventoryPLA#EndTimer","MelonAd.WeaponInventoryPLA#Update","MelonAd.WeaponInventoryPLA#LateUpdate","MelonAd.WeaponInventoryPLA#ApplySafeArea","MelonAd.WeaponInventoryPLA#CreateSafeRoot","MelonAd.WeaponInventoryPLA#ApplyLayout","MelonAd.WeaponInventoryPLA#RefreshGridNow","MelonAd.WeaponInventoryPLA#LayoutGrid","MelonAd.WeaponInventoryPLA#LayoutPage","MelonAd.WeaponInventoryPLA#FitBackground","MelonAd.WeaponInventoryPLA#ScrollHint","MelonAd.WeaponInventoryPLA#Anim","MelonAd.WeaponInventoryPLA#SetHandScale","MelonAd.WeaponInventoryPLA#SetContentY","MelonAd.WeaponInventoryPLA#SetHandAlpha","MelonAd.WeaponInventoryPLA#OnStart","MelonAd.WeaponInventoryPLA#ShowEndcard","MelonAd.WeaponInventoryPLA#OnPlay","MelonAd.WeaponInventoryPLA#OpenStore"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["EndcardLayout#Position","EndcardLayout#init","EndcardLayout#OnEnable","EndcardLayout#LateUpdate","LunaController#init","LunaController#Awake","LunaController#Start","LunaController#ApplyCharacter","LunaController#ClickCTA","LunaController#EndGame","MelonAd.Acid#init","MelonAd.Acid#OnTriggerEnter2D","MelonAd.Acid#OnTriggerExit2D","MelonAd.Acid#Update","MelonAd.Acid#ResetState","MelonAd.AudioManager#init","MelonAd.AudioManager#Awake","MelonAd.AudioManager#Play","MelonAd.AudioManager#PlayOverlap","MelonAd.AudioManager#PlayIfIdle","MelonAd.AudioManager#IsPlaying","MelonAd.AudioManager#Stop","MelonAd.BombModel.Segment#init","MelonAd.BombModelGraphic#Rim","MelonAd.BombModelGraphic#init","MelonAd.BombModelGraphic#Bind","MelonAd.BombModelGraphic#Add","MelonAd.BombModelGraphic#SetTurn","MelonAd.BombModelGraphic#OnPopulateMesh","MelonAd.BombModelGraphic.Triangle#getDefaultValue","MelonAd.BombModelGraphic.Triangle#Depth#get","MelonAd.BombModelGraphic.Triangle#init","MelonAd.BombModelGraphic.Triangle#ctor","MelonAd.BombModelGraphic.Triangle#getHashCode","MelonAd.BombModelGraphic.Triangle#equals","MelonAd.BombModelGraphic.Triangle#$clone","MelonAd.Bullet#init","MelonAd.Bullet#Launch","MelonAd.Bullet#Update","MelonAd.Bullet#OnCollisionEnter2D","MelonAd.CharacterSelector#Current#get","MelonAd.CharacterSelector#Apply","MelonAd.CtaOverlay#Awake","MelonAd.CtaOverlay#Show","MelonAd.CtaOverlay#Hide","MelonAd.CtaOverlay#OnClick","MelonAd.ExplosiveTapPLA#init","MelonAd.ExplosiveTapPLA#SetAlpha","MelonAd.ExplosiveTapPLA#init","MelonAd.ExplosiveTapPLA#Awake","MelonAd.ExplosiveTapPLA#Start","MelonAd.ExplosiveTapPLA#EndTimer","MelonAd.ExplosiveTapPLA#Update","MelonAd.ExplosiveTapPLA#CanTap","MelonAd.ExplosiveTapPLA#OnSlot","MelonAd.ExplosiveTapPLA#AliveTargets","MelonAd.ExplosiveTapPLA#CtaAfter","MelonAd.ExplosiveTapPLA#ThrowBomb","MelonAd.ExplosiveTapPLA#Explode","MelonAd.ExplosiveTapPLA#Kill","MelonAd.ExplosiveTapPLA#AddDecal","MelonAd.ExplosiveTapPLA#NextWave","MelonAd.ExplosiveTapPLA#SpawnWave","MelonAd.ExplosiveTapPLA#CreateMonster","MelonAd.ExplosiveTapPLA#PlaceMonster","MelonAd.ExplosiveTapPLA#LaneX","MelonAd.ExplosiveTapPLA#SetGroupRot","MelonAd.ExplosiveTapPLA#FloorTop","MelonAd.ExplosiveTapPLA#UpdateMonsters","MelonAd.ExplosiveTapPLA#NewParticle","MelonAd.ExplosiveTapPLA#Spawn","MelonAd.ExplosiveTapPLA#UpdateParticles","MelonAd.ExplosiveTapPLA#UpdateShake","MelonAd.ExplosiveTapPLA#HandTutorial","MelonAd.ExplosiveTapPLA#SlotPoint","MelonAd.ExplosiveTapPLA#HandAnim","MelonAd.ExplosiveTapPLA#HideHand","MelonAd.ExplosiveTapPLA#SetHandScale","MelonAd.ExplosiveTapPLA#SetHandAlpha","MelonAd.ExplosiveTapPLA#Select","MelonAd.ExplosiveTapPLA#Pop","MelonAd.ExplosiveTapPLA#CanvasSize","MelonAd.ExplosiveTapPLA#ApplyLayout","MelonAd.ExplosiveTapPLA#ApplySafeArea","MelonAd.ExplosiveTapPLA#FitBackground","MelonAd.ExplosiveTapPLA#FinishGame","MelonAd.ExplosiveTapPLA#PlaySfx","MelonAd.ExplosiveTapPLA.Monster#init","MelonAd.ExplosiveTapPLA.Particle#init","MelonAd.ExplosiveTapPLA.RigPart#init","MelonAd.FlameParticle#init","MelonAd.FlameParticle#Launch","MelonAd.FlameParticle#Update","MelonAd.FlameParticle#Apply","MelonAd.FlameThrower#init","MelonAd.FlameThrower#Start","MelonAd.FlameThrower#Update","MelonAd.FlameThrower#Emit","MelonAd.FlameThrower#ResetState","MelonAd.FxManager#SetAlpha","MelonAd.FxManager#RandOffset","MelonAd.FxManager#init","MelonAd.FxManager#Awake","MelonAd.FxManager#Create","MelonAd.FxManager#Take","MelonAd.FxManager#BurnPuff","MelonAd.FxManager#Debris","MelonAd.FxManager#Blood","MelonAd.FxManager#Bubble","MelonAd.FxManager#ClearAll","MelonAd.FxManager#Update","MelonAd.GameConfig#init","MelonAd.GameConfig#Awake","MelonAd.GameManager#IsDragging#get","MelonAd.GameManager#init","MelonAd.GameManager#Awake","MelonAd.GameManager#Start","MelonAd.GameManager#TutorialOn","MelonAd.GameManager#BeginRound","MelonAd.GameManager#WorldScale","MelonAd.GameManager#Update","MelonAd.GameManager#FixedUpdate","MelonAd.GameManager#ScreenToWorld","MelonAd.GameManager#OnPointerDown","MelonAd.GameManager#StartDrag","MelonAd.GameManager#RemovePin","MelonAd.GameManager#UpdateTutorial","MelonAd.GameManager#SetDragFingerAlpha","MelonAd.GameManager#HideFingers","MelonAd.GameManager#OnManDied","MelonAd.GameManager#ShowFailLater","MelonAd.GameManager#OnFailButton","MelonAd.GameManager#OnExitReached","MelonAd.GameManager#ConfirmWin","MelonAd.GameManager#DoWin","MelonAd.GameManager#ShowWinLater","MelonAd.GameManager#OnTimeUp","MelonAd.GameManager#ZoomToExit","MelonAd.Grabbable#CanGrab","MelonAd.LevelRefs#init","MelonAd.LevelRefs#Init","MelonAd.LevelRefs#Capture","MelonAd.LevelRefs#ResetLevel","MelonAd.LevelRefs.TState#init","MelonAd.LunaBridge#GameEnded","MelonAd.LunaBridge#InstallFullGame","MelonAd.LunaBridge#Event","MelonAd.MonsterPit#WaveArms","MelonAd.MonsterPit#Grab","MelonAd.MonsterPit#Hide","MelonAd.MonsterPit#init","MelonAd.MonsterPit#Awake","MelonAd.MonsterPit#Update","MelonAd.MonsterPit#Eat","MelonAd.MonsterPit#Closest","MelonAd.MonsterPit#Mouth","MelonAd.MonsterPit#EatRoutine","MelonAd.MonsterPit#Pull","MelonAd.MonsterPit#ResetState","MelonAd.MonsterPit.Mon#init","MelonAd.Pin#init","MelonAd.Pin#Remove","MelonAd.Pin#Fly","MelonAd.Pin#ResetState","MelonAd.PulseScale#init","MelonAd.PulseScale#Update","MelonAd.Ragdoll#IsGround","MelonAd.Ragdoll#init","MelonAd.Ragdoll#FixedUpdate","MelonAd.Ragdoll#IsFoot","MelonAd.Ragdoll#OnPartCollisionExit","MelonAd.Ragdoll#Grounded","MelonAd.Ragdoll#InExit","MelonAd.Ragdoll#OnPartTriggerExit","MelonAd.Ragdoll#Update","MelonAd.Ragdoll#OnPartCollision","MelonAd.Ragdoll#Blocked","MelonAd.Ragdoll#OnPartTrigger","MelonAd.Ragdoll#Burn","MelonAd.Ragdoll#Melt","MelonAd.Ragdoll#Eaten","MelonAd.Ragdoll#Shot","MelonAd.Ragdoll#StartHole","MelonAd.Ragdoll#Die","MelonAd.Ragdoll#ResetState","MelonAd.RagdollPart#ShowBurnt","MelonAd.RagdollPart#ShowSkeleton","MelonAd.RagdollPart#OnCollisionEnter2D","MelonAd.RagdollPart#OnCollisionExit2D","MelonAd.RagdollPart#OnTriggerEnter2D","MelonAd.RagdollPart#OnTriggerExit2D","MelonAd.Rifle#init","MelonAd.Rifle#Start","MelonAd.Rifle#OnPinRemoved","MelonAd.Rifle#Update","MelonAd.Rifle#Shoot","MelonAd.Rifle#UpdateFlash","MelonAd.Rifle#Fall","MelonAd.Rifle#ResetState","MelonAd.Spike#Break","MelonAd.Spike#OnCollisionEnter2D","MelonAd.Spike#ResetState","MelonAd.StormFx#init","MelonAd.StormFx#Respawn","MelonAd.StormFx#Scale#get","MelonAd.StormFx#init","MelonAd.StormFx#Awake","MelonAd.StormFx#Start","MelonAd.StormFx#CamRect","MelonAd.StormFx#Begin","MelonAd.StormFx#Stop","MelonAd.StormFx#Update","MelonAd.StormFx#LateFlash","MelonAd.StormFx#InitRain","MelonAd.StormFx#UpdateRain","MelonAd.StormFx#Strike","MelonAd.StormFx#CreateBolt","MelonAd.StormFx#Build","MelonAd.StormFx#SetSegment","MelonAd.StormFx#Place","MelonAd.StormFx#Play","MelonAd.StormFx#Flash","MelonAd.StormFx#FlashRoutine","MelonAd.StormFx#SetFlash","MelonAd.StormFx#CreateSprite","MelonAd.StormFx.Bolt#init","MelonAd.UIController#Wiggle","MelonAd.UIController#IntroActive#get","MelonAd.UIController#init","MelonAd.UIController#Awake","MelonAd.UIController#DismissIntro","MelonAd.UIController#TickIntro","MelonAd.UIController#ApplyIntro","MelonAd.UIController#OnRetryClicked","MelonAd.UIController#OnNextClicked","MelonAd.UIController#ShowHint","MelonAd.UIController#ShowFail","MelonAd.UIController#HideFail","MelonAd.UIController#ShowWin","MelonAd.UIController#HideWin","MelonAd.UIController#Update","MelonAd.UIController#AnimateHead","MelonAd.UIController.Popup#Valid#get","MelonAd.UIController.Popup#init","MelonAd.UIController.Popup#Init","MelonAd.UIController.Popup#Show","MelonAd.UIController.Popup#Hide","MelonAd.UIController.Popup#Tick","MelonAd.UIController.Popup#Apply","MelonAd.UIController.Popup#AnimateButton","MelonAd.WeaponInventoryPLA#SetRect","MelonAd.WeaponInventoryPLA#Place","MelonAd.WeaponInventoryPLA#init","MelonAd.WeaponInventoryPLA#Awake","MelonAd.WeaponInventoryPLA#BindSlot","MelonAd.WeaponInventoryPLA#OnSlot","MelonAd.WeaponInventoryPLA#Select","MelonAd.WeaponInventoryPLA#ShowTab","MelonAd.WeaponInventoryPLA#ApplyTab","MelonAd.WeaponInventoryPLA#StyleTab","MelonAd.WeaponInventoryPLA#PlaySfx","MelonAd.WeaponInventoryPLA#Pop","MelonAd.WeaponInventoryPLA#Start","MelonAd.WeaponInventoryPLA#EndTimer","MelonAd.WeaponInventoryPLA#Update","MelonAd.WeaponInventoryPLA#LateUpdate","MelonAd.WeaponInventoryPLA#ApplySafeArea","MelonAd.WeaponInventoryPLA#CreateSafeRoot","MelonAd.WeaponInventoryPLA#ApplyLayout","MelonAd.WeaponInventoryPLA#RefreshGridNow","MelonAd.WeaponInventoryPLA#LayoutGrid","MelonAd.WeaponInventoryPLA#LayoutPage","MelonAd.WeaponInventoryPLA#FitBackground","MelonAd.WeaponInventoryPLA#ScrollHint","MelonAd.WeaponInventoryPLA#Anim","MelonAd.WeaponInventoryPLA#SetHandScale","MelonAd.WeaponInventoryPLA#SetContentY","MelonAd.WeaponInventoryPLA#SetHandAlpha","MelonAd.WeaponInventoryPLA#OnStart","MelonAd.WeaponInventoryPLA#ShowEndcard","MelonAd.WeaponInventoryPLA#OnPlay","MelonAd.WeaponInventoryPLA#OpenStore"]' ) ); }
 /**
- * @version 1.0.9839.32255
+ * @version 1.0.9840.27224
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -438,6 +438,243 @@ if ( TRACE ) { TRACE( "MelonAd.AudioManager#Stop", this ); }
     });
     /*MelonAd.AudioManager end.*/
 
+    /*MelonAd.BombModel start.*/
+    Bridge.define("MelonAd.BombModel", {
+        inherits: [UnityEngine.ScriptableObject],
+        fields: {
+            segments: null
+        }
+    });
+    /*MelonAd.BombModel end.*/
+
+    /*MelonAd.BombModel+Segment start.*/
+    Bridge.define("MelonAd.BombModel.Segment", {
+        $kind: 1002,
+        fields: {
+            center: null,
+            size: null,
+            sides: 0,
+            topRadius: 0,
+            color: null
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModel.Segment#init", this ); }
+
+                this.center = new UnityEngine.Vector3();
+                this.size = new UnityEngine.Vector3();
+                this.color = new UnityEngine.Color();
+            }
+        }
+    });
+    /*MelonAd.BombModel+Segment end.*/
+
+    /*MelonAd.BombModelGraphic start.*/
+    Bridge.define("MelonAd.BombModelGraphic", {
+        inherits: [UnityEngine.UI.MaskableGraphic],
+        statics: {
+            methods: {
+                /*MelonAd.BombModelGraphic.Rim:static start.*/
+                Rim: function (s, index) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic#Rim", this ); }
+
+                    var angle = (index + 0.5) * UnityEngine.Mathf.PI * 2.0 / s.sides;
+                    return new pc.Vec3( Math.cos(angle) * s.size.x, 0.0, Math.sin(angle) * s.size.z );
+                },
+                /*MelonAd.BombModelGraphic.Rim:static end.*/
+
+
+            }
+        },
+        fields: {
+            mesh: null,
+            visible: null,
+            rotation: null
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic#init", this ); }
+
+                this.rotation = new UnityEngine.Quaternion();
+                this.mesh = new (System.Collections.Generic.List$1(MelonAd.BombModelGraphic.Triangle)).ctor();
+                this.visible = new (System.Collections.Generic.List$1(MelonAd.BombModelGraphic.Triangle)).ctor();
+            }
+        },
+        methods: {
+            /*MelonAd.BombModelGraphic.Bind start.*/
+            Bind: function (model) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic#Bind", this ); }
+
+                var $t;
+                this.mesh.clear();
+                $t = Bridge.getEnumerator(model.segments);
+                try {
+                    while ($t.moveNext()) {
+                        var s = $t.Current;
+                        var bottom = s.center.$clone().sub( pc.Vec3.UP.clone().clone().scale( s.size.y ).clone().scale( 0.5 ) );
+                        var top = s.center.$clone().add( pc.Vec3.UP.clone().clone().scale( s.size.y ).clone().scale( 0.5 ) );
+                        for (var i = 0; i < s.sides; i = (i + 1) | 0) {
+                            var p = MelonAd.BombModelGraphic.Rim(s, i), q = MelonAd.BombModelGraphic.Rim(s, ((i + 1) | 0));
+                            var a = bottom.$clone().add( p ), b = bottom.$clone().add( q );
+                            var c = top.$clone().add( q.$clone().clone().scale( s.topRadius ) ), d = top.$clone().add( p.$clone().clone().scale( s.topRadius ) );
+                            this.Add(a, d, c, s.color);
+                            this.Add(a, c, b, s.color);
+                            this.Add(bottom, a, b, s.color);
+                            this.Add(top, c, d, s.color);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                this.SetTurn(0.0);
+            },
+            /*MelonAd.BombModelGraphic.Bind end.*/
+
+            /*MelonAd.BombModelGraphic.Add start.*/
+            Add: function (a, b, c, tint) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic#Add", this ); }
+
+                var $t;
+                this.mesh.add(($t = new MelonAd.BombModelGraphic.Triangle(), $t.a = a.$clone(), $t.b = b.$clone(), $t.c = c.$clone(), $t.tint = tint.$clone(), $t));
+            },
+            /*MelonAd.BombModelGraphic.Add end.*/
+
+            /*MelonAd.BombModelGraphic.SetTurn start.*/
+            SetTurn: function (t) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic#SetTurn", this ); }
+
+                this.rotation = new pc.Quat().setFromEulerAngles_Unity( 18.0 + 150.0 * t, 32.0 + 360.0 * t, -24.0 - 270.0 * t );
+                this.SetVerticesDirty();
+            },
+            /*MelonAd.BombModelGraphic.SetTurn end.*/
+
+            /*MelonAd.BombModelGraphic.OnPopulateMesh start.*/
+            OnPopulateMesh: function (vh) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic#OnPopulateMesh", this ); }
+
+                var $t, $t1, $t2;
+                vh.Clear();
+                this.visible.clear();
+                var light = new pc.Vec3( -0.4, 0.65, -0.65 ).clone().normalize().$clone();
+                $t = Bridge.getEnumerator(this.mesh);
+                try {
+                    while ($t.moveNext()) {
+                        var source = $t.Current.$clone();
+                        var f = source.$clone();
+                        f.a = this.rotation.transformVector( f.a );
+                        f.b = this.rotation.transformVector( f.b );
+                        f.c = this.rotation.transformVector( f.c );
+                        var normal = new pc.Vec3().cross( f.b.$clone().sub( f.a ), f.c.$clone().sub( f.a ) ).clone().normalize().$clone();
+                        if (normal.z >= 0.0) {
+                            continue;
+                        }
+                        f.tint = ($t1 = 0.65 + 0.35 * UnityEngine.Mathf.Max(0.0, normal.dot( light )), new pc.Color( f.tint.$clone().r * $t1, f.tint.$clone().g * $t1, f.tint.$clone().b * $t1, f.tint.$clone().a * $t1 ));
+                        f.tint.a = 1.0;
+                        this.visible.add(f.$clone());
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                this.visible.Sort$2(function (x, y) {
+                    return Bridge.compare(y.Depth, x.Depth);
+                });
+                var scale = this.rectTransform.rect.width * 0.49;
+                $t2 = Bridge.getEnumerator(this.visible);
+                try {
+                    while ($t2.moveNext()) {
+                        var f1 = $t2.Current.$clone();
+                        var start = vh.currentVertCount;
+                        vh.AddVert$1(UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(f1.a).scale( scale )), UnityEngine.Color32.op_Implicit$1(f1.tint), pc.Vec2.ZERO.clone());
+                        vh.AddVert$1(UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(f1.b).scale( scale )), UnityEngine.Color32.op_Implicit$1(f1.tint), pc.Vec2.ZERO.clone());
+                        vh.AddVert$1(UnityEngine.Vector3.FromVector2(UnityEngine.Vector2.FromVector3(f1.c).scale( scale )), UnityEngine.Color32.op_Implicit$1(f1.tint), pc.Vec2.ZERO.clone());
+                        vh.AddTriangle(start, ((start + 1) | 0), ((start + 2) | 0));
+                    }
+                } finally {
+                    if (Bridge.is($t2, System.IDisposable)) {
+                        $t2.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*MelonAd.BombModelGraphic.OnPopulateMesh end.*/
+
+
+        }
+    });
+    /*MelonAd.BombModelGraphic end.*/
+
+    /*MelonAd.BombModelGraphic+Triangle start.*/
+    Bridge.define("MelonAd.BombModelGraphic.Triangle", {
+        $kind: 1004,
+        statics: {
+            methods: {
+                getDefaultValue: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#getDefaultValue", this ); }
+ return new MelonAd.BombModelGraphic.Triangle(); }
+            }
+        },
+        fields: {
+            a: null,
+            b: null,
+            c: null,
+            tint: null
+        },
+        props: {
+            Depth: {
+                get: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#Depth#get", this ); }
+
+                    return this.a.z + this.b.z + this.c.z;
+                }
+            }
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#init", this ); }
+
+                this.a = new UnityEngine.Vector3();
+                this.b = new UnityEngine.Vector3();
+                this.c = new UnityEngine.Vector3();
+                this.tint = new UnityEngine.Color();
+            },
+            ctor: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#ctor", this ); }
+
+                this.$initialize();
+            }
+        },
+        methods: {
+            getHashCode: function () {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#getHashCode", this ); }
+
+                var h = Bridge.addHash([3335903682, this.a, this.b, this.c, this.tint]);
+                return h;
+            },
+            equals: function (o) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#equals", this ); }
+
+                if (!Bridge.is(o, MelonAd.BombModelGraphic.Triangle)) {
+                    return false;
+                }
+                return Bridge.equals(this.a, o.a) && Bridge.equals(this.b, o.b) && Bridge.equals(this.c, o.c) && Bridge.equals(this.tint, o.tint);
+            },
+            $clone: function (to) {
+if ( TRACE ) { TRACE( "MelonAd.BombModelGraphic.Triangle#$clone", this ); }
+
+                var s = to || new MelonAd.BombModelGraphic.Triangle();
+                s.a = this.a.$clone();
+                s.b = this.b.$clone();
+                s.c = this.c.$clone();
+                s.tint = this.tint.$clone();
+                return s;
+            }
+        }
+    });
+    /*MelonAd.BombModelGraphic+Triangle end.*/
+
     /*MelonAd.Bullet start.*/
     /**
      * Pooled rifle bullet. Lives 0.75s, dies on first hit (deferred so the other side still gets its callback).
@@ -649,6 +886,2002 @@ if ( TRACE ) { TRACE( "MelonAd.CtaOverlay#OnClick", this ); }
         inherits: [UnityEngine.MonoBehaviour]
     });
     /*MelonAd.ExitZone end.*/
+
+    /*MelonAd.ExplosiveTapPLA start.*/
+    /**
+     * Explosive tap playable.
+     1. Tutorial: the hand visits each explosive slot in turn ("Tap to Choose").
+     2. Wave 1: every tap on a slot throws that explosive at the next monster -&gt; explosion; 3 taps clear the wave.
+     3. A new wave drops in, the tutorial resumes.
+     4. Wave 2: the first tap explodes the wave, then the store opens.
+     Hierarchy is built by Game/Explosive Tap/Build Scene (ExplosiveTapBuilder). Everything is Screen Space Overlay UI.
+     *
+     * @public
+     * @class MelonAd.ExplosiveTapPLA
+     * @augments UnityEngine.MonoBehaviour
+     */
+    Bridge.define("MelonAd.ExplosiveTapPLA", {
+        inherits: [UnityEngine.MonoBehaviour],
+        statics: {
+            fields: {
+                GLegL: 0,
+                GBody: 0,
+                GLegR: 0,
+                GArmR: 0,
+                GArmL: 0,
+                GHead: 0,
+                GroupCount: 0,
+                ModelNames: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#init", this ); }
+
+                    this.GLegL = 0;
+                    this.GBody = 1;
+                    this.GLegR = 2;
+                    this.GArmR = 3;
+                    this.GArmL = 4;
+                    this.GHead = 5;
+                    this.GroupCount = 6;
+                    this.ModelNames = System.Array.init([
+                        "Grenade", 
+                        "StickyBomb", 
+                        "TNT", 
+                        "Landmine", 
+                        "ClusterBomb", 
+                        "Nuke"
+                    ], System.String);
+                }
+            },
+            methods: {
+                /*MelonAd.ExplosiveTapPLA.SetAlpha:static start.*/
+                SetAlpha: function (g, a) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#SetAlpha", this ); }
+
+                    var c = g.color.$clone();
+                    c.a = a;
+                    g.color = c.$clone();
+                },
+                /*MelonAd.ExplosiveTapPLA.SetAlpha:static end.*/
+
+
+            }
+        },
+        fields: {
+            BGTexture: null,
+            BGM: null,
+            EndTime: 0,
+            tapsWave1: 0,
+            ctaDelay: 0,
+            scaler: null,
+            background: null,
+            canvasRect: null,
+            stage: null,
+            floor: null,
+            decalRoot: null,
+            monsterRoot: null,
+            fxRoot: null,
+            safeRoot: null,
+            panel: null,
+            slots: null,
+            bombModels: null,
+            slotIcons: null,
+            selectFrame: null,
+            hintPill: null,
+            hintLabel: null,
+            hand: null,
+            handImage: null,
+            flash: null,
+            waveText: null,
+            endcard: null,
+            playButton: null,
+            endcardButton: null,
+            bgmSource: null,
+            rigParts: null,
+            rigSkins: null,
+            waveSkins: null,
+            monstersPerWave: 0,
+            laneX: null,
+            laneXLandscape: null,
+            heightPortrait: 0,
+            heightLandscape: 0,
+            idleWobble: 0,
+            circle: null,
+            square: null,
+            sfxSources: null,
+            selectSfx: null,
+            clickSfx: null,
+            boomSfx: null,
+            hurtSfx: null,
+            bgmVolume: 0,
+            sfxVolume: 0,
+            hintDelay: 0,
+            idleRepeat: 0,
+            handStepTime: 0,
+            gravity: 0,
+            selectFrameOutset: 0,
+            nameHeight: 0,
+            phase: 0,
+            monsters: null,
+            particles: null,
+            decals: null,
+            taps: 0,
+            pendingBombs: 0,
+            nextSfx: 0,
+            landscape: false,
+            lastScreen: null,
+            lastTouchTime: 0,
+            handActive: false,
+            shake: 0,
+            handRoutine: null,
+            reserved: null,
+            finished: false
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#init", this ); }
+
+                this.lastScreen = new UnityEngine.Vector2();
+                this.EndTime = 40.0;
+                this.tapsWave1 = 3;
+                this.ctaDelay = 1.1;
+                this.slots = new (System.Collections.Generic.List$1(UnityEngine.RectTransform)).ctor();
+                this.bombModels = new (System.Collections.Generic.List$1(MelonAd.BombModel)).ctor();
+                this.slotIcons = new (System.Collections.Generic.List$1(UnityEngine.UI.Image)).ctor();
+                this.rigParts = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.RigPart)).ctor();
+                this.rigSkins = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.RigSkin)).ctor();
+                this.waveSkins = new (System.Collections.Generic.List$1(System.Int32)).ctor();
+                this.monstersPerWave = 4;
+                this.laneX = function (_o1) {
+                        _o1.add(0.2);
+                        _o1.add(0.33);
+                        _o1.add(0.46);
+                        _o1.add(0.8);
+                        return _o1;
+                    }(new (System.Collections.Generic.List$1(System.Single)).ctor());
+                this.laneXLandscape = function (_o2) {
+                        _o2.add(0.44);
+                        _o2.add(0.53);
+                        _o2.add(0.62);
+                        _o2.add(0.86);
+                        return _o2;
+                    }(new (System.Collections.Generic.List$1(System.Single)).ctor());
+                this.heightPortrait = 0.33;
+                this.heightLandscape = 0.5;
+                this.idleWobble = 0.8;
+                this.sfxSources = new (System.Collections.Generic.List$1(UnityEngine.AudioSource)).ctor();
+                this.bgmVolume = 0.5;
+                this.sfxVolume = 1.0;
+                this.hintDelay = 0.6;
+                this.idleRepeat = 2.5;
+                this.handStepTime = 0.75;
+                this.gravity = 4200.0;
+                this.selectFrameOutset = 8.0;
+                this.nameHeight = 40.0;
+                this.phase = MelonAd.ExplosiveTapPLA.Phase.Wave1;
+                this.monsters = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.Monster)).ctor();
+                this.particles = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.Particle)).ctor();
+                this.decals = new (System.Collections.Generic.List$1(UnityEngine.UI.Image)).ctor();
+                this.lastTouchTime = -100.0;
+                this.reserved = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.Monster)).ctor();
+            }
+        },
+        methods: {
+            /*MelonAd.ExplosiveTapPLA.Awake start.*/
+            Awake: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Awake", this ); }
+
+                for (var i = 0; i < this.slots.Count; i = (i + 1) | 0) {
+                    var k = { v : i };
+                    var b = this.slots.getItem(i).GetComponent(UnityEngine.UI.Button);
+                    if (UnityEngine.MonoBehaviour.op_Inequality(b, null)) {
+                        b.onClick.AddListener((function ($me, k) {
+                            return Bridge.fn.bind($me, function () {
+                                this.OnSlot(k.v);
+                            });
+                        })(this, k));
+                    }
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.selectFrame, null)) {
+                    this.selectFrame.gameObject.SetActive(false);
+                }
+                if (UnityEngine.Component.op_Inequality(this.hand, null)) {
+                    this.hand.gameObject.SetActive(false);
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.waveText, null)) {
+                    this.waveText.gameObject.SetActive(false);
+                }
+                if (UnityEngine.GameObject.op_Inequality(this.endcard, null)) {
+                    this.endcard.SetActive(false);
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.flash, null)) {
+                    MelonAd.ExplosiveTapPLA.SetAlpha(this.flash, 0.0);
+                }
+                for (var i1 = 0; i1 < 80; i1 = (i1 + 1) | 0) {
+                    this.particles.add(this.NewParticle());
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.Awake end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Start", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.background, null) && this.BGTexture != null) {
+                    this.background.texture = this.BGTexture;
+                }
+                if (UnityEngine.Component.op_Inequality(this.bgmSource, null)) {
+                    if (this.BGM != null) {
+                        this.bgmSource.clip = this.BGM;
+                    }
+                    this.bgmSource.loop = true;
+                    this.bgmSource.volume = this.bgmVolume;
+                    if (this.bgmSource.clip != null) {
+                        this.bgmSource.Play();
+                    }
+                }
+                this.ApplyLayout(true);
+                this.SpawnWave(0, false);
+                this.handRoutine = this.StartCoroutine$1(this.HandTutorial());
+                if (this.EndTime > 0.0) {
+                    this.StartCoroutine$1(this.EndTimer());
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.Start end.*/
+
+            /*MelonAd.ExplosiveTapPLA.EndTimer start.*/
+            EndTimer: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#EndTimer", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(this.EndTime);
+                                        $step = 1;
+                                        return true;
+                                }
+                                case 1: {
+                                    if (this.phase !== MelonAd.ExplosiveTapPLA.Phase.FinalBlast) {
+                                            this.FinishGame();
+                                        }
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.EndTimer end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Update", this ); }
+
+                if (!pc.Vec2.equals( new pc.Vec2( UnityEngine.Screen.width, UnityEngine.Screen.height ), this.lastScreen )) {
+                    this.ApplyLayout(false);
+                }
+                if (this.phase === MelonAd.ExplosiveTapPLA.Phase.Done) {
+                    return;
+                }
+
+                if (UnityEngine.Input.GetMouseButtonDown(0)) {
+                    this.lastTouchTime = UnityEngine.Time.time;
+                    this.HideHand();
+                }
+
+                var dt = UnityEngine.Mathf.Min(UnityEngine.Time.deltaTime, 0.05);
+                this.UpdateMonsters(dt);
+                this.UpdateParticles(dt);
+                this.UpdateShake(dt);
+
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.flash, null) && this.flash.color.a > 0.0) {
+                    MelonAd.ExplosiveTapPLA.SetAlpha(this.flash, UnityEngine.Mathf.Max(0.0, this.flash.color.a - dt * 3.0));
+                }
+
+                var waiting = this.CanTap() && this.pendingBombs === 0;
+                if (UnityEngine.Component.op_Inequality(this.hintPill, null)) {
+                    if (this.hintPill.gameObject.activeSelf !== waiting) {
+                        this.hintPill.gameObject.SetActive(waiting);
+                    }
+                    var p = 1.0 + 0.05 * Math.sin(UnityEngine.Time.time * 6.0);
+                    this.hintPill.localScale = new pc.Vec3( p, p, 1.0 );
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.selectFrame, null) && this.selectFrame.gameObject.activeSelf) {
+                    var fc = this.selectFrame.color.$clone();
+                    fc.a = 0.65 + 0.35 * Math.sin(UnityEngine.Time.time * 10.0);
+                    this.selectFrame.color = fc.$clone();
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.Update end.*/
+
+            /*MelonAd.ExplosiveTapPLA.CanTap start.*/
+            CanTap: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#CanTap", this ); }
+
+                return this.phase === MelonAd.ExplosiveTapPLA.Phase.Wave1 || this.phase === MelonAd.ExplosiveTapPLA.Phase.Wave2;
+            },
+            /*MelonAd.ExplosiveTapPLA.CanTap end.*/
+
+            /*MelonAd.ExplosiveTapPLA.OnSlot start.*/
+            OnSlot: function (index) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#OnSlot", this ); }
+
+                if (!this.CanTap()) {
+                    return;
+                }
+                this.lastTouchTime = UnityEngine.Time.time;
+                this.HideHand();
+                this.PlaySfx(this.selectSfx != null ? this.selectSfx : this.clickSfx, 1.0);
+                var slot = this.slots.getItem(index);
+                this.Select(slot);
+                this.StartCoroutine$1(this.Pop(slot));
+
+                var model = index < this.bombModels.Count ? this.bombModels.getItem(index) : null;
+                if (model == null && index < MelonAd.ExplosiveTapPLA.ModelNames.length) {
+                    model = UnityEngine.Resources.Load(MelonAd.BombModel, "BombModels/" + (MelonAd.ExplosiveTapPLA.ModelNames[index] || ""));
+                }
+                if (model == null) {
+                    UnityEngine.Debug.LogError$2("Missing bomb model for slot " + index, this);
+                    return;
+                }
+
+                if (this.phase === MelonAd.ExplosiveTapPLA.Phase.Wave1) {
+                    this.taps = (this.taps + 1) | 0;
+                    var targets = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.Monster)).ctor();
+                    var alive = this.AliveTargets();
+                    if (alive.Count === 0) {
+                        return;
+                    }
+                    if (this.taps >= this.tapsWave1) {
+                        targets.AddRange(alive);
+                    } else {
+                        targets.add(alive.getItem(0));
+                    }
+                    this.StartCoroutine$1(this.ThrowBomb(slot, model, targets));
+                    if (this.taps >= this.tapsWave1) {
+                        this.phase = MelonAd.ExplosiveTapPLA.Phase.Transition;
+                    }
+                } else if (this.phase === MelonAd.ExplosiveTapPLA.Phase.Wave2) {
+                    this.phase = MelonAd.ExplosiveTapPLA.Phase.FinalBlast;
+                    var alive1 = this.AliveTargets();
+                    this.StartCoroutine$1(this.ThrowBomb(slot, model, alive1));
+                    this.StartCoroutine$1(this.CtaAfter(this.ctaDelay));
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.OnSlot end.*/
+
+            /*MelonAd.ExplosiveTapPLA.AliveTargets start.*/
+            AliveTargets: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#AliveTargets", this ); }
+
+                var $t;
+                var list = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.Monster)).ctor();
+                $t = Bridge.getEnumerator(this.monsters);
+                try {
+                    while ($t.moveNext()) {
+                        var m = $t.Current;
+                        if (!m.dying && !m.gone && !this.reserved.contains(m)) {
+                            list.add(m);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                return list;
+            },
+            /*MelonAd.ExplosiveTapPLA.AliveTargets end.*/
+
+            /*MelonAd.ExplosiveTapPLA.CtaAfter start.*/
+            CtaAfter: function (delay) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#CtaAfter", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(UnityEngine.Mathf.Max(0.0, delay));
+                                        $step = 1;
+                                        return true;
+                                }
+                                case 1: {
+                                    if ( this.pendingBombs > 0 || this.monsters.Exists(function (m) {
+                                            return !m.gone;
+                                        }) ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    this.FinishGame();
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.CtaAfter end.*/
+
+            /*MelonAd.ExplosiveTapPLA.ThrowBomb start.*/
+            ThrowBomb: function (slot, model, targets) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#ThrowBomb", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    $t,
+                    m,
+                    aim,
+                    $t1,
+                    m1,
+                    go,
+                    r,
+                    $t2,
+                    size,
+                    graphic,
+                    from,
+                    to,
+                    peak,
+                    dur,
+                    t,
+                    k,
+                    x,
+                    a,
+                    b,
+                    y,
+                    s,
+                    $t3,
+                    m2,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    this.pendingBombs = (this.pendingBombs + 1) | 0;
+                                        $t = Bridge.getEnumerator(targets);
+                                        try {
+                                            while ($t.moveNext()) {
+                                                m = $t.Current;
+                                                this.reserved.add(m);
+                                            }
+                                        } finally {
+                                            if (Bridge.is($t, System.IDisposable)) {
+                                                $t.System$IDisposable$Dispose();
+                                            }
+                                        }
+
+                                        // aim at the middle of the targets' feet
+                                        aim = pc.Vec2.ZERO.clone();
+                                        $t1 = Bridge.getEnumerator(targets);
+                                        try {
+                                            while ($t1.moveNext()) {
+                                                m1 = $t1.Current;
+                                                aim = aim.$clone().add( m1.root.anchoredPosition.$clone() );
+                                            }
+                                        } finally {
+                                            if (Bridge.is($t1, System.IDisposable)) {
+                                                $t1.System$IDisposable$Dispose();
+                                            }
+                                        }
+                                        if (targets.Count > 0) {
+                                            aim = aim.$clone().scale( 1.0 / ( targets.Count ) );
+                                        }
+
+                                        go = new UnityEngine.GameObject.$ctor4(model.name, [UnityEngine.RectTransform, UnityEngine.CanvasRenderer, MelonAd.BombModelGraphic]);
+                                        go.layer = 5;
+                                        r = Bridge.cast(go.transform, UnityEngine.RectTransform);
+                                        r.SetParent(this.fxRoot, false);
+                                        r.anchorMin = ($t2 = pc.Vec2.ZERO.clone(), r.anchorMax = $t2.$clone(), $t2);
+                                        r.pivot = new pc.Vec2( 0.5, 0.5 );
+                                        size = this.landscape ? 120.0 : 150.0;
+                                        r.sizeDelta = new pc.Vec2( size, size );
+                                        graphic = go.GetComponent(MelonAd.BombModelGraphic);
+                                        graphic.raycastTarget = false;
+                                        graphic.Bind(model);
+
+                                        r.position = slot.position.$clone();
+                                        from = r.anchoredPosition.$clone();
+                                        to = aim.$clone().add( new pc.Vec2( 0.0, size * 0.4 ) );
+                                        peak = UnityEngine.Mathf.Max(from.y, to.y) + 260.0;
+                                        dur = 0.5;
+                                        t = 0.0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( t < dur ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        k = Math.max(0, Math.min(1, t / dur));
+                                        x = pc.math.lerp(from.x, to.x, k);
+                                        // quadratic arc through the peak
+                                        a = pc.math.lerp(from.y, peak, k);
+                                        b = pc.math.lerp(peak, to.y, k);
+                                        y = pc.math.lerp(a, b, k);
+                                        r.anchoredPosition = new pc.Vec2( x, y );
+                                        graphic.SetTurn(k);
+                                        s = 1.0 + 0.2 * Math.sin(k * UnityEngine.Mathf.PI);
+                                        r.localScale = new pc.Vec3( s, s, 1.0 );
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    UnityEngine.MonoBehaviour.Destroy(go);
+
+                                        this.Explode(aim.$clone().add( new pc.Vec2( 0.0, 40.0 ) ), targets);
+                                        $t3 = Bridge.getEnumerator(targets);
+                                        try {
+                                            while ($t3.moveNext()) {
+                                                m2 = $t3.Current;
+                                                this.reserved.remove(m2);
+                                            }
+                                        } finally {
+                                            if (Bridge.is($t3, System.IDisposable)) {
+                                                $t3.System$IDisposable$Dispose();
+                                            }
+                                        }
+                                        this.pendingBombs = (this.pendingBombs - 1) | 0;
+
+                                        if (this.phase === MelonAd.ExplosiveTapPLA.Phase.Transition && this.pendingBombs === 0) {
+                                            this.StartCoroutine$1(this.NextWave());
+                                        }
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.ThrowBomb end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Explode start.*/
+            Explode: function (at, targets) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Explode", this ); }
+
+                var $t, $t1;
+                this.PlaySfx(this.boomSfx, UnityEngine.Random.Range$1(0.9, 1.1));
+                if (this.hurtSfx != null) {
+                    this.PlaySfx(this.hurtSfx, UnityEngine.Random.Range$1(0.95, 1.15));
+                }
+                this.shake = 0.45;
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.flash, null)) {
+                    MelonAd.ExplosiveTapPLA.SetAlpha(this.flash, 0.55);
+                }
+
+                var unit = this.landscape ? 0.8 : 1.0;
+                // fireball core
+                this.Spawn(at, pc.Vec2.ZERO.clone(), 0.35, 60.0 * unit, 520.0 * unit, new pc.Color( 1.0, 1.0, 0.85, 1.0 ), new pc.Color( 1.0, 0.85, 0.2, 0.0 ), 0.0, 0.0, this.circle);
+                for (var i = 0; i < 7; i = (i + 1) | 0) {
+                    var off = UnityEngine.Random.insideUnitCircle.$clone().scale( 90.0 ).scale( unit );
+                    var v = off.clone().normalize().$clone().scale( UnityEngine.Random.Range$1(120.0, 320.0) ).scale( unit ).add( new pc.Vec2( 0.0, 120.0 ) );
+                    this.Spawn(at.$clone().add( off ), v, UnityEngine.Random.Range$1(0.45, 0.7), 80.0 * unit, UnityEngine.Random.Range$1(260.0, 380.0) * unit, new pc.Color( 1.0, UnityEngine.Random.Range$1(0.45, 0.7), 0.1, 1.0 ), new pc.Color( 0.6, 0.1, 0.05, 0.0 ), -200.0, 0.0, this.circle);
+                }
+                // smoke
+                for (var i1 = 0; i1 < 6; i1 = (i1 + 1) | 0) {
+                    var off1 = UnityEngine.Random.insideUnitCircle.$clone().scale( 120.0 ).scale( unit );
+                    this.Spawn(at.$clone().add( off1 ), new pc.Vec2( UnityEngine.Random.Range$1(-80.0, 80.0), UnityEngine.Random.Range$1(160.0, 320.0) ), UnityEngine.Random.Range$1(0.9, 1.3), 120.0 * unit, UnityEngine.Random.Range$1(300.0, 420.0) * unit, new pc.Color( 0.3, 0.3, 0.32, 0.75 ), new pc.Color( 0.2, 0.2, 0.22, 0.0 ), -150.0, 0.0, this.circle);
+                }
+                // sparks / debris
+                for (var i2 = 0; i2 < 16; i2 = (i2 + 1) | 0) {
+                    var ang = UnityEngine.Random.Range$1(10.0, 170.0) * UnityEngine.Mathf.Deg2Rad;
+                    var v1 = new pc.Vec2( Math.cos(ang), Math.sin(ang) ).scale( UnityEngine.Random.Range$1(700.0, 1500.0) ).scale( unit );
+                    this.Spawn(at, v1, UnityEngine.Random.Range$1(0.6, 1.0), 26.0 * unit, 14.0 * unit, new pc.Color( 1.0, 0.9, 0.4, 1.0 ), new pc.Color( 1.0, 0.3, 0.1, 0.0 ), this.gravity * 0.6, UnityEngine.Random.Range$1(-720.0, 720.0), this.square);
+                }
+
+                $t = Bridge.getEnumerator(targets);
+                try {
+                    while ($t.moveNext()) {
+                        var m = $t.Current;
+                        this.Kill(m, at.$clone());
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                // neighbours wobble
+                $t1 = Bridge.getEnumerator(this.monsters);
+                try {
+                    while ($t1.moveNext()) {
+                        var m1 = $t1.Current;
+                        if (!m1.dying && !m1.gone && !targets.contains(m1)) {
+                            m1.idlePhase += 2.0;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.Explode end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Kill start.*/
+            Kill: function (m, from) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Kill", this ); }
+
+                if (m.dying) {
+                    return;
+                }
+                m.dying = true;
+                m.entering = false;
+                var p = m.root.anchoredPosition.$clone();
+                var center = p.$clone().add( pc.Vec2.UP.clone().scale( (m.size * 0.5) ) );
+                m.fragmentVelocity = System.Array.init(m.parts.Count, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                m.fragmentSpin = System.Array.init(m.parts.Count, 0, System.Single);
+                for (var i = 0; i < m.parts.Count; i = (i + 1) | 0) {
+                    var part = m.partImgs.getItem(i).rectTransform;
+                    var origin = UnityEngine.Vector2.FromVector3(this.fxRoot.InverseTransformPoint(part.position)).sub( this.fxRoot.rect.min );
+                    var outward = (origin.$clone().sub( center )).clone().normalize().$clone();
+                    var impulse = outward.$clone().scale( UnityEngine.Random.Range$1(0.9, 1.7) ).add( UnityEngine.Random.insideUnitCircle.$clone().scale( 0.65 ) );
+                    impulse.x += Math.max(-0.6, Math.min((center.x - from.x) / m.size, 0.6));
+                    m.fragmentVelocity[i] = (impulse.$clone().add( pc.Vec2.UP.clone().scale( 1.6 ) )).scale( m.size );
+                    m.fragmentSpin[i] = UnityEngine.Random.Range$1(-540.0, 540.0);
+                    for (var drop = 0; drop < 3; drop = (drop + 1) | 0) {
+                        var spray = m.fragmentVelocity[i].$clone().add( UnityEngine.Random.insideUnitCircle.$clone().scale( m.size ).scale( 1.6 ) );
+                        this.Spawn(origin, spray, UnityEngine.Random.Range$1(0.45, 0.85), UnityEngine.Random.Range$1(0.018, 0.043) * m.size, 4.0, new pc.Color( 0.82, 0.035, 0.065, 1 ), new pc.Color( 0.44, 0.01, 0.02, 0.0 ), this.gravity * 0.65, UnityEngine.Random.Range$1(-320.0, 320.0), this.square);
+                    }
+                }
+                this.AddDecal(p.x);
+            },
+            /*MelonAd.ExplosiveTapPLA.Kill end.*/
+
+            /*MelonAd.ExplosiveTapPLA.AddDecal start.*/
+            AddDecal: function (x) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#AddDecal", this ); }
+
+                var $t;
+                if (UnityEngine.Component.op_Equality(this.decalRoot, null)) {
+                    return;
+                }
+                var go = new UnityEngine.GameObject.$ctor4("Blood", [UnityEngine.RectTransform, UnityEngine.UI.Image]);
+                go.layer = 5;
+                var r = Bridge.cast(go.transform, UnityEngine.RectTransform);
+                r.SetParent(this.decalRoot, false);
+                r.anchorMin = ($t = pc.Vec2.ZERO.clone(), r.anchorMax = $t.$clone(), $t);
+                r.pivot = new pc.Vec2( 0.5, 1.0 );
+                r.sizeDelta = new pc.Vec2( UnityEngine.Random.Range$1(160.0, 260.0), 18.0 );
+                r.anchoredPosition = new pc.Vec2( x + UnityEngine.Random.Range$1(-40.0, 40.0), this.FloorTop() + 6.0 );
+                var img = go.GetComponent(UnityEngine.UI.Image);
+                img.sprite = this.square;
+                img.color = new pc.Color( 0.45, 0.03, 0.03, 0.85 );
+                img.raycastTarget = false;
+                this.decals.add(img);
+            },
+            /*MelonAd.ExplosiveTapPLA.AddDecal end.*/
+
+            /*MelonAd.ExplosiveTapPLA.NextWave start.*/
+            NextWave: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#NextWave", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    wait,
+                    any,
+                    $t,
+                    m,
+                    w,
+                    t,
+                    k,
+                    s,
+                    $t1,
+                    d,
+                    landing,
+                    $t2,
+                    m1,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    // wait until the flung bodies are gone
+                                        wait = 0.0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( wait < 4.0 ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    any = false;
+                                        $t = Bridge.getEnumerator(this.monsters);
+                                        try {
+                                            while ($t.moveNext()) {
+                                                m = $t.Current;
+                                                if (!m.gone) {
+                                                    any = true;
+                                                }
+                                            }
+                                        } finally {
+                                            if (Bridge.is($t, System.IDisposable)) {
+                                                $t.System$IDisposable$Dispose();
+                                            }
+                                        }
+                                        if (!any) {
+                                            $step = 4;
+                                            continue;
+                                        }
+                                        wait += UnityEngine.Time.deltaTime;
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(0.2);
+                                        $step = 5;
+                                        return true;
+                                }
+                                case 5: {
+                                    // "NEW WAVE!" banner
+                                        if (UnityEngine.MonoBehaviour.op_Inequality(this.waveText, null)) {
+                                            $step = 6;
+                                            continue;
+                                        } 
+                                        $step = 11;
+                                        continue;
+                                }
+                                case 6: {
+                                    this.waveText.gameObject.SetActive(true);
+                                        w = this.waveText.rectTransform$1;
+                                        t = 0.0;
+                                    $step = 7;
+                                    continue;
+                                }
+                                case 7: {
+                                    if ( t < 1.1 ) {
+                                            $step = 8;
+                                            continue;
+                                        } 
+                                        $step = 10;
+                                        continue;
+                                }
+                                case 8: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        k = Math.max(0, Math.min(1, t / 0.25));
+                                        s = t < 0.25 ? pc.math.lerp(2.2, 1.0, k * k) : 1.0 + 0.04 * Math.sin(t * 14.0);
+                                        w.localScale = new pc.Vec3( s, s, 1.0 );
+                                        this.waveText.alpha = t > 0.85 ? Math.max(0, Math.min(1, 1.0 - (t - 0.85) / 0.25)) : 1.0;
+                                        $enumerator.current = null;
+                                        $step = 9;
+                                        return true;
+                                }
+                                case 9: {
+                                    
+                                        $step = 7;
+                                        continue;
+                                }
+                                case 10: {
+                                    this.waveText.gameObject.SetActive(false);
+                                    $step = 11;
+                                    continue;
+                                }
+                                case 11: {
+                                    $t1 = Bridge.getEnumerator(this.decals);
+                                        try {
+                                            while ($t1.moveNext()) {
+                                                d = $t1.Current;
+                                                if (UnityEngine.MonoBehaviour.op_Inequality(d, null)) {
+                                                    UnityEngine.MonoBehaviour.Destroy(d.gameObject);
+                                                }
+                                            }
+                                        } finally {
+                                            if (Bridge.is($t1, System.IDisposable)) {
+                                                $t1.System$IDisposable$Dispose();
+                                            }
+                                        }
+                                        this.decals.clear();
+                                        this.SpawnWave(1, true);
+                                        landing = true;
+                                    $step = 12;
+                                    continue;
+                                }
+                                case 12: {
+                                    if ( landing ) {
+                                            $step = 13;
+                                            continue;
+                                        } 
+                                        $step = 15;
+                                        continue;
+                                }
+                                case 13: {
+                                    landing = false;
+                                        $t2 = Bridge.getEnumerator(this.monsters);
+                                        try {
+                                            while ($t2.moveNext()) {
+                                                m1 = $t2.Current;
+                                                if (m1.entering) {
+                                                    landing = true;
+                                                }
+                                            }
+                                        } finally {
+                                            if (Bridge.is($t2, System.IDisposable)) {
+                                                $t2.System$IDisposable$Dispose();
+                                            }
+                                        }
+                                        $enumerator.current = null;
+                                        $step = 14;
+                                        return true;
+                                }
+                                case 14: {
+                                    
+                                        $step = 12;
+                                        continue;
+                                }
+                                case 15: {
+                                    $enumerator.current = new UnityEngine.WaitForSeconds(0.3);
+                                        $step = 16;
+                                        return true;
+                                }
+                                case 16: {
+                                    this.phase = MelonAd.ExplosiveTapPLA.Phase.Wave2;
+                                        this.lastTouchTime = UnityEngine.Time.time - this.idleRepeat + 0.2; // hand comes back almost at once
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.NextWave end.*/
+
+            /*MelonAd.ExplosiveTapPLA.SpawnWave start.*/
+            SpawnWave: function (wave, dropIn) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#SpawnWave", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this.monsters);
+                try {
+                    while ($t.moveNext()) {
+                        var m = $t.Current;
+                        if (UnityEngine.Component.op_Inequality(m.root, null)) {
+                            UnityEngine.MonoBehaviour.Destroy(m.root.gameObject);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                this.monsters.clear();
+                for (var i = 0; i < this.monstersPerWave; i = (i + 1) | 0) {
+                    var k = (Bridge.Int.mul(wave, this.monstersPerWave) + i) | 0;
+                    var skin = this.waveSkins.Count > 0 ? this.waveSkins.getItem(k % this.waveSkins.Count) : 0;
+                    var m1 = this.CreateMonster(skin);
+                    m1.slotX = i;
+                    m1.idlePhase = UnityEngine.Random.Range$1(0.0, 6.0);
+                    this.monsters.add(m1);
+                    this.PlaceMonster(m1);
+                    if (dropIn) {
+                        m1.entering = true;
+                        var p = m1.root.anchoredPosition.$clone();
+                        m1.root.anchoredPosition = new pc.Vec2( p.x, p.y + this.CanvasSize().y * 0.6 + i * 180.0 );
+                        m1.vel = pc.Vec2.ZERO.clone();
+                    }
+                }
+                // kill order: the lone one on the right first, then right to left through the group
+                this.monsters.Reverse();
+            },
+            /*MelonAd.ExplosiveTapPLA.SpawnWave end.*/
+
+            /*MelonAd.ExplosiveTapPLA.CreateMonster start.*/
+            /**
+             * Builds the UI rig: one container per body group (pivot = joint), parts sorted like the prefab.
+             *
+             * @instance
+             * @private
+             * @this MelonAd.ExplosiveTapPLA
+             * @memberof MelonAd.ExplosiveTapPLA
+             * @param   {number}                             skin
+             * @return  {MelonAd.ExplosiveTapPLA.Monster}
+             */
+            CreateMonster: function (skin) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#CreateMonster", this ); }
+
+                var $t, $t1, $t2, $t3, $t4, $t5, $t6;
+                var m = new MelonAd.ExplosiveTapPLA.Monster();
+                m.skin = skin;
+                var go = new UnityEngine.GameObject.$ctor3("Ragdoll_" + skin, UnityEngine.RectTransform);
+                go.layer = 5;
+                m.root = Bridge.cast(go.transform, UnityEngine.RectTransform);
+                m.root.SetParent(this.monsterRoot, false);
+                m.root.anchorMin = ($t = pc.Vec2.ZERO.clone(), m.root.anchorMax = $t.$clone(), $t);
+                m.root.pivot = new pc.Vec2( 0.5, 0.0 );
+
+                var parts = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.RigPart)).ctor();
+                $t1 = Bridge.getEnumerator(this.rigParts);
+                try {
+                    while ($t1.moveNext()) {
+                        var p = $t1.Current;
+                        if (p.skin === skin) {
+                            parts.add(p);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t1, System.IDisposable)) {
+                        $t1.System$IDisposable$Dispose();
+                    }
+                }
+                parts.Sort$2(function (a, b) {
+                    return Bridge.compare(a.order, b.order);
+                });
+
+                // group draw order = lowest part order inside it
+                var minOrder = System.Array.init(MelonAd.ExplosiveTapPLA.GroupCount, 0, System.Int32);
+                for (var g = 0; g < MelonAd.ExplosiveTapPLA.GroupCount; g = (g + 1) | 0) {
+                    minOrder[g] = 2147483647;
+                }
+                $t2 = Bridge.getEnumerator(parts);
+                try {
+                    while ($t2.moveNext()) {
+                        var p1 = $t2.Current;
+                        minOrder[p1.group] = UnityEngine.Mathf.Min(minOrder[p1.group], p1.order);
+                    }
+                } finally {
+                    if (Bridge.is($t2, System.IDisposable)) {
+                        $t2.System$IDisposable$Dispose();
+                    }
+                }
+                var groupOrder = new (System.Collections.Generic.List$1(System.Int32)).ctor();
+                for (var g1 = 0; g1 < MelonAd.ExplosiveTapPLA.GroupCount; g1 = (g1 + 1) | 0) {
+                    groupOrder.add(g1);
+                }
+                groupOrder.Sort$2(function (a, b) {
+                    return Bridge.compare(minOrder[a], minOrder[b]);
+                });
+                $t3 = Bridge.getEnumerator(groupOrder);
+                try {
+                    while ($t3.moveNext()) {
+                        var g2 = $t3.Current;
+                        var gg = new UnityEngine.GameObject.$ctor3("G" + g2, UnityEngine.RectTransform);
+                        gg.layer = 5;
+                        var r = Bridge.cast(gg.transform, UnityEngine.RectTransform);
+                        r.SetParent(m.root, false);
+                        r.anchorMin = ($t4 = new pc.Vec2( 0.5, 0.0 ), r.anchorMax = $t4.$clone(), $t4);
+                        r.sizeDelta = pc.Vec2.ZERO.clone();
+                        m.groups[g2] = r;
+                    }
+                } finally {
+                    if (Bridge.is($t3, System.IDisposable)) {
+                        $t3.System$IDisposable$Dispose();
+                    }
+                }
+                $t5 = Bridge.getEnumerator(parts);
+                try {
+                    while ($t5.moveNext()) {
+                        var p2 = $t5.Current;
+                        var pg = new UnityEngine.GameObject.$ctor4(p2.sprite != null ? p2.sprite.name : "part", [UnityEngine.RectTransform, UnityEngine.UI.Image]);
+                        pg.layer = 5;
+                        var r1 = Bridge.cast(pg.transform, UnityEngine.RectTransform);
+                        r1.SetParent(m.groups[p2.group], false);
+                        r1.anchorMin = ($t6 = new pc.Vec2( 0.5, 0.5 ), r1.anchorMax = $t6.$clone(), $t6);
+                        var img = pg.GetComponent(UnityEngine.UI.Image);
+                        img.sprite = p2.sprite;
+                        img.raycastTarget = false;
+                        img.preserveAspect = true;
+                        m.parts.add(p2);
+                        m.partImgs.add(img);
+                    }
+                } finally {
+                    if (Bridge.is($t5, System.IDisposable)) {
+                        $t5.System$IDisposable$Dispose();
+                    }
+                }
+                return m;
+            },
+            /*MelonAd.ExplosiveTapPLA.CreateMonster end.*/
+
+            /*MelonAd.ExplosiveTapPLA.PlaceMonster start.*/
+            /**
+             * Sizes the rig for the current layout and puts it on its lane spot.
+             *
+             * @instance
+             * @private
+             * @this MelonAd.ExplosiveTapPLA
+             * @memberof MelonAd.ExplosiveTapPLA
+             * @param   {MelonAd.ExplosiveTapPLA.Monster}    m
+             * @return  {void}
+             */
+            PlaceMonster: function (m) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#PlaceMonster", this ); }
+
+                var k = m.skin < this.rigSkins.Count ? this.rigSkins.getItem(m.skin) : null;
+                if (k == null) {
+                    return;
+                }
+                var c = this.CanvasSize();
+                var targetH = (this.landscape ? this.heightLandscape : this.heightPortrait) * c.y;
+                var scale = targetH / UnityEngine.Mathf.Max(0.01, k.top);
+                m.size = targetH;
+                m.root.sizeDelta = new pc.Vec2( k.width * scale, targetH );
+
+                // joint (pivot) of every group, in stretched units
+                var pivot = System.Array.init(MelonAd.ExplosiveTapPLA.GroupCount, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                var armX = System.Array.init(MelonAd.ExplosiveTapPLA.GroupCount, 0, System.Single);
+                var armN = System.Array.init(MelonAd.ExplosiveTapPLA.GroupCount, 0, System.Int32);
+                for (var i = 0; i < m.parts.Count; i = (i + 1) | 0) {
+                    var p = m.parts.getItem(i);
+                    armX[p.group] += p.pos.x;
+                    armN[p.group] = (armN[p.group] + 1) | 0;
+                }
+                for (var g = 0; g < MelonAd.ExplosiveTapPLA.GroupCount; g = (g + 1) | 0) {
+                    var x = armN[g] > 0 ? armX[g] / armN[g] : 0.0;
+                    var y = 0.0;
+                    if (g === MelonAd.ExplosiveTapPLA.GLegL || g === MelonAd.ExplosiveTapPLA.GLegR) {
+                        y = k.hipY;
+                    } else {
+                        if (g === MelonAd.ExplosiveTapPLA.GArmL || g === MelonAd.ExplosiveTapPLA.GArmR) {
+                            y = k.shoulderY;
+                        } else {
+                            if (g === MelonAd.ExplosiveTapPLA.GHead) {
+                                y = k.neckY;
+                                x = 0.0;
+                            } else {
+                                x = 0.0;
+                            }
+                        }
+                    }
+                    pivot[g] = new pc.Vec2( -x, y );
+                    if (UnityEngine.Component.op_Inequality(m.groups[g], null)) {
+                        m.groups[g].anchoredPosition = pivot[g].$clone().scale( scale );
+                    }
+                }
+
+                for (var i1 = 0; i1 < m.parts.Count; i1 = (i1 + 1) | 0) {
+                    var p1 = m.parts.getItem(i1);
+                    var r = m.partImgs.getItem(i1).rectTransform;
+                    var pos = new pc.Vec2( -p1.pos.x, p1.pos.y ).sub( pivot[p1.group] );
+                    r.anchoredPosition = pos.$clone().scale( scale );
+                    r.sizeDelta = p1.size.$clone().scale( scale );
+                    r.localScale = new pc.Vec3( p1.flip ? 1.0 : -1.0, 1.0, 1.0 );
+                }
+
+                if (!m.dying && !m.entering) {
+                    m.root.anchoredPosition = new pc.Vec2( this.LaneX(Bridge.Int.clip32(m.slotX)), this.FloorTop() );
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.PlaceMonster end.*/
+
+            /*MelonAd.ExplosiveTapPLA.LaneX start.*/
+            LaneX: function (i) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#LaneX", this ); }
+
+                var lanes = this.landscape ? this.laneXLandscape : this.laneX;
+                var k = lanes.Count > 0 ? lanes.getItem(Math.max(0, Math.min(i, ((lanes.Count - 1) | 0)))) : 0.5;
+                return k * this.CanvasSize().x;
+            },
+            /*MelonAd.ExplosiveTapPLA.LaneX end.*/
+
+            /*MelonAd.ExplosiveTapPLA.SetGroupRot start.*/
+            SetGroupRot: function (m, g, z) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#SetGroupRot", this ); }
+
+                if (UnityEngine.Component.op_Inequality(m.groups[g], null)) {
+                    m.groups[g].localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, z );
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.SetGroupRot end.*/
+
+            /*MelonAd.ExplosiveTapPLA.FloorTop start.*/
+            FloorTop: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#FloorTop", this ); }
+
+                return UnityEngine.Component.op_Inequality(this.floor, null) ? this.floor.rect.height : this.CanvasSize().y * 0.2;
+            },
+            /*MelonAd.ExplosiveTapPLA.FloorTop end.*/
+
+            /*MelonAd.ExplosiveTapPLA.UpdateMonsters start.*/
+            UpdateMonsters: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#UpdateMonsters", this ); }
+
+                var $t;
+                var ground = this.FloorTop();
+                $t = Bridge.getEnumerator(this.monsters);
+                try {
+                    while ($t.moveNext()) {
+                        var m = $t.Current;
+                        if (m.gone) {
+                            continue;
+                        }
+                        if (m.entering) {
+                            m.vel.y -= this.gravity * dt;
+                            var p = m.root.anchoredPosition.$clone().add( m.vel.$clone().scale( dt ) );
+                            if (p.y <= ground) {
+                                p.y = ground;
+                                m.entering = false;
+                                m.idlePhase = 0.0;
+                                this.PlaySfx(this.hurtSfx, 0.7);
+                            }
+                            m.root.anchoredPosition = p.$clone();
+                            continue;
+                        }
+                        if (!m.dying) {
+                            // stiff ragdoll stance: upright, arms straight down, only a tiny balance wobble
+                            m.idlePhase += dt;
+                            m.root.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, Math.sin(m.idlePhase * 1.7) * this.idleWobble );
+                            this.SetGroupRot(m, MelonAd.ExplosiveTapPLA.GHead, Math.sin(m.idlePhase * 1.3 + 0.5) * this.idleWobble * 1.5);
+                            this.SetGroupRot(m, MelonAd.ExplosiveTapPLA.GArmL, 0.0);
+                            this.SetGroupRot(m, MelonAd.ExplosiveTapPLA.GArmR, 0.0);
+                            this.SetGroupRot(m, MelonAd.ExplosiveTapPLA.GLegL, 0.0);
+                            this.SetGroupRot(m, MelonAd.ExplosiveTapPLA.GLegR, 0.0);
+                            continue;
+                        }
+
+                        m.deadTime += dt;
+                        var alpha = Math.max(0, Math.min(1, (1.45 - m.deadTime) / 0.45));
+                        for (var i = 0; i < m.partImgs.Count; i = (i + 1) | 0) {
+                            var img = m.partImgs.getItem(i);
+                            m.fragmentVelocity[i].y -= this.gravity * 0.65 * dt;
+                            img.rectTransform.anchoredPosition = img.rectTransform.anchoredPosition.$clone().add( m.fragmentVelocity[i].$clone().scale( dt ) );
+                            img.rectTransform.Rotate(0.0, 0.0, m.fragmentSpin[i] * dt);
+                            MelonAd.ExplosiveTapPLA.SetAlpha(img, alpha);
+                        }
+                        if (alpha <= 0.0) {
+                            m.gone = true;
+                            m.root.gameObject.SetActive(false);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.UpdateMonsters end.*/
+
+            /*MelonAd.ExplosiveTapPLA.NewParticle start.*/
+            NewParticle: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#NewParticle", this ); }
+
+                var $t;
+                var p = new MelonAd.ExplosiveTapPLA.Particle();
+                var go = new UnityEngine.GameObject.$ctor4("fx", [UnityEngine.RectTransform, UnityEngine.UI.Image]);
+                go.layer = 5;
+                p.r = Bridge.cast(go.transform, UnityEngine.RectTransform);
+                p.r.SetParent(this.fxRoot, false);
+                p.r.anchorMin = ($t = pc.Vec2.ZERO.clone(), p.r.anchorMax = $t.$clone(), $t);
+                p.r.pivot = new pc.Vec2( 0.5, 0.5 );
+                p.img = go.GetComponent(UnityEngine.UI.Image);
+                p.img.raycastTarget = false;
+                go.SetActive(false);
+                return p;
+            },
+            /*MelonAd.ExplosiveTapPLA.NewParticle end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Spawn start.*/
+            Spawn: function (pos, vel, dur, s0, s1, c0, c1, grav, spin, sp) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Spawn", this ); }
+
+                var $t;
+                var p = null;
+                $t = Bridge.getEnumerator(this.particles);
+                try {
+                    while ($t.moveNext()) {
+                        var q = $t.Current;
+                        if (!q.active) {
+                            p = q;
+                            break;
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+                if (p == null) {
+                    p = this.NewParticle();
+                    this.particles.add(p);
+                }
+                p.active = true;
+                p.t = 0.0;
+                p.dur = dur;
+                p.vel = vel.$clone();
+                p.s0 = s0;
+                p.s1 = s1;
+                p.c0 = c0.$clone();
+                p.c1 = c1.$clone();
+                p.grav = grav;
+                p.spin = spin;
+                p.img.sprite = sp;
+                p.r.anchoredPosition = pos.$clone();
+                p.r.sizeDelta = new pc.Vec2( s0, s0 );
+                p.r.localRotation = pc.Quat.IDENTITY.clone();
+                p.img.color = c0.$clone();
+                p.r.SetAsLastSibling();
+                p.r.gameObject.SetActive(true);
+            },
+            /*MelonAd.ExplosiveTapPLA.Spawn end.*/
+
+            /*MelonAd.ExplosiveTapPLA.UpdateParticles start.*/
+            UpdateParticles: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#UpdateParticles", this ); }
+
+                var $t;
+                $t = Bridge.getEnumerator(this.particles);
+                try {
+                    while ($t.moveNext()) {
+                        var p = $t.Current;
+                        if (!p.active) {
+                            continue;
+                        }
+                        p.t += dt;
+                        var k = p.t / p.dur;
+                        if (k >= 1.0) {
+                            p.active = false;
+                            p.r.gameObject.SetActive(false);
+                            continue;
+                        }
+                        p.vel.y -= p.grav * dt;
+                        p.vel = p.vel.$clone().scale( 1.0 - dt * 1.5 );
+                        p.r.anchoredPosition = p.r.anchoredPosition.$clone().add( p.vel.$clone().scale( dt ) );
+                        var s = pc.math.lerp(p.s0, p.s1, 1.0 - (1.0 - k) * (1.0 - k));
+                        p.r.sizeDelta = new pc.Vec2( s, s );
+                        p.r.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, p.spin * p.t );
+                        p.img.color = pc.Color.lerp( p.c0, p.c1, k * k );
+                    }
+                } finally {
+                    if (Bridge.is($t, System.IDisposable)) {
+                        $t.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.UpdateParticles end.*/
+
+            /*MelonAd.ExplosiveTapPLA.UpdateShake start.*/
+            UpdateShake: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#UpdateShake", this ); }
+
+                if (UnityEngine.Component.op_Equality(this.stage, null)) {
+                    return;
+                }
+                if (this.shake > 0.0) {
+                    this.shake -= dt;
+                    var a = UnityEngine.Mathf.Max(0.0, this.shake) * 60.0;
+                    this.stage.anchoredPosition = new pc.Vec2( UnityEngine.Random.Range$1(-a, a), UnityEngine.Random.Range$1(-a, a) );
+                } else if (!pc.Vec2.equals( this.stage.anchoredPosition, pc.Vec2.ZERO.clone() )) {
+                    this.stage.anchoredPosition = pc.Vec2.ZERO.clone();
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.UpdateShake end.*/
+
+            /*MelonAd.ExplosiveTapPLA.HandTutorial start.*/
+            /**
+             * While the player is idle and a tap is expected, the hand visits each explosive slot in turn:
+             moves on, presses (slot pops + white frame), moves to the next one.
+             *
+             * @instance
+             * @private
+             * @this MelonAd.ExplosiveTapPLA
+             * @memberof MelonAd.ExplosiveTapPLA
+             * @return  {System.Collections.IEnumerator}
+             */
+            HandTutorial: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#HandTutorial", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    index,
+                    slot,
+                    startTouch,
+                    from,
+                    to,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    this.lastTouchTime = UnityEngine.Time.time - this.idleRepeat + this.hintDelay;
+                                        index = 0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( true ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 16;
+                                        continue;
+                                }
+                                case 2: {
+                                    if ( !(this.CanTap() && this.pendingBombs === 0 && UnityEngine.Time.time - this.lastTouchTime >= this.idleRepeat) ) {
+                                            $step = 3;
+                                            continue;
+                                        } 
+                                        $step = 5;
+                                        continue;
+                                }
+                                case 3: {
+                                    $enumerator.current = null;
+                                        $step = 4;
+                                        return true;
+                                }
+                                case 4: {
+                                    
+                                        $step = 2;
+                                        continue;
+                                }
+                                case 5: {
+                                    if (UnityEngine.Component.op_Equality(this.hand, null) || this.slots.Count === 0) {
+                                            $step = 6;
+                                            continue;
+                                        } 
+                                        $step = 7;
+                                        continue;
+                                }
+                                case 6: {
+                                    return false;
+                                }
+                                case 7: {
+                                    slot = this.slots.getItem(index % this.slots.Count);
+                                        startTouch = this.lastTouchTime;
+                                        if (!this.handActive) {
+                                            $step = 8;
+                                            continue;
+                                        } else  {
+                                            $step = 10;
+                                            continue;
+                                        }
+                                }
+                                case 8: {
+                                    this.handActive = true;
+                                        this.hand.gameObject.SetActive(true);
+                                        this.hand.SetAsLastSibling();
+                                        this.hand.position = this.SlotPoint(slot);
+                                        this.SetHandAlpha(0.0);
+                                        $enumerator.current = this.HandAnim(0.2, startTouch, Bridge.fn.bind(this, function (k) {
+                                            this.SetHandAlpha(k);
+                                        }));
+                                        $step = 9;
+                                        return true;
+                                }
+                                case 9: {
+                                    $step = 12;
+                                    continue;
+                                }
+                                case 10: {
+                                    from = { v : this.hand.position.$clone() };
+                                        to = { v : this.SlotPoint(slot) };
+                                        $enumerator.current = this.HandAnim(0.35, startTouch, (function ($me, from, to) {
+                                            return Bridge.fn.bind($me, function (k) {
+                                                this.hand.position = new pc.Vec3().lerp( from.v, to.v, pc.math.smoothstep(0.0, 1.0, k) );
+                                            });
+                                        })(this, from, to));
+                                        $step = 11;
+                                        return true;
+                                }
+                                case 11: {
+                                    $step = 12;
+                                    continue;
+                                }
+                                case 12: {
+                                    if (this.lastTouchTime !== startTouch) {
+                                            $step = 1;
+                                            continue;
+                                        }
+                                        // press
+                                        $enumerator.current = this.HandAnim(0.12, startTouch, Bridge.fn.bind(this, function (k) {
+                                            this.SetHandScale(pc.math.lerp(1.0, 0.85, k));
+                                        }));
+                                        $step = 13;
+                                        return true;
+                                }
+                                case 13: {
+                                    if (this.lastTouchTime !== startTouch) {
+                                            $step = 1;
+                                            continue;
+                                        }
+                                        this.Select(slot);
+                                        this.StartCoroutine$1(this.Pop(slot));
+                                        $enumerator.current = this.HandAnim(0.12, startTouch, Bridge.fn.bind(this, function (k) {
+                                            this.SetHandScale(pc.math.lerp(0.85, 1.0, k));
+                                        }));
+                                        $step = 14;
+                                        return true;
+                                }
+                                case 14: {
+                                    if (this.lastTouchTime !== startTouch) {
+                                            $step = 1;
+                                            continue;
+                                        }
+                                        $enumerator.current = this.HandAnim(UnityEngine.Mathf.Max(0.0, this.handStepTime - 0.6), startTouch, function (k) { });
+                                        $step = 15;
+                                        return true;
+                                }
+                                case 15: {
+                                    index = (index + 1) | 0;
+
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 16: {
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.HandTutorial end.*/
+
+            /*MelonAd.ExplosiveTapPLA.SlotPoint start.*/
+            SlotPoint: function (slot) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#SlotPoint", this ); }
+
+                // fingertip on the icon center (the name label sits below)
+                var corners = System.Array.init(4, function (){
+                    return new UnityEngine.Vector3();
+                }, UnityEngine.Vector3);
+                slot.GetWorldCorners(corners);
+                var h = corners[1].y - corners[0].y;
+                var c = (corners[0].$clone().add( corners[2] )).clone().scale( 0.5 );
+                return c.$clone().add( new pc.Vec3( h * 0.08, h * 0.05, 0.0 ) );
+            },
+            /*MelonAd.ExplosiveTapPLA.SlotPoint end.*/
+
+            /*MelonAd.ExplosiveTapPLA.HandAnim start.*/
+            HandAnim: function (dur, startTouch, step) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#HandAnim", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    t,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    t = 0.0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( t < dur ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 6;
+                                        continue;
+                                }
+                                case 2: {
+                                    if (this.lastTouchTime !== startTouch || !this.CanTap()) {
+                                            $step = 3;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 3: {
+                                    return false;
+                                }
+                                case 4: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        step(Math.max(0, Math.min(1, t / dur)));
+                                        $enumerator.current = null;
+                                        $step = 5;
+                                        return true;
+                                }
+                                case 5: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 6: {
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.HandAnim end.*/
+
+            /*MelonAd.ExplosiveTapPLA.HideHand start.*/
+            HideHand: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#HideHand", this ); }
+
+                this.handActive = false;
+                if (UnityEngine.Component.op_Inequality(this.hand, null)) {
+                    this.hand.gameObject.SetActive(false);
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.HideHand end.*/
+
+            /*MelonAd.ExplosiveTapPLA.SetHandScale start.*/
+            SetHandScale: function (s) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#SetHandScale", this ); }
+
+                this.hand.localScale = new pc.Vec3( s, s, 1.0 );
+            },
+            /*MelonAd.ExplosiveTapPLA.SetHandScale end.*/
+
+            /*MelonAd.ExplosiveTapPLA.SetHandAlpha start.*/
+            SetHandAlpha: function (a) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#SetHandAlpha", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.handImage, null)) {
+                    MelonAd.ExplosiveTapPLA.SetAlpha(this.handImage, a);
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.SetHandAlpha end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Select start.*/
+            Select: function (r) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Select", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Equality(this.selectFrame, null) || UnityEngine.Component.op_Equality(r, null)) {
+                    return;
+                }
+                var f = this.selectFrame.rectTransform;
+                f.SetParent(r, false);
+                f.SetAsLastSibling();
+                f.anchorMin = pc.Vec2.ZERO.clone();
+                f.anchorMax = pc.Vec2.ONE.clone();
+                f.offsetMin = new pc.Vec2( -this.selectFrameOutset, this.nameHeight - this.selectFrameOutset );
+                f.offsetMax = new pc.Vec2( this.selectFrameOutset, this.selectFrameOutset );
+                f.localScale = new pc.Vec3( 1, 1, 1 );
+                this.selectFrame.gameObject.SetActive(true);
+            },
+            /*MelonAd.ExplosiveTapPLA.Select end.*/
+
+            /*MelonAd.ExplosiveTapPLA.Pop start.*/
+            Pop: function (r) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#Pop", this ); }
+
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    dur,
+                    t,
+                    k,
+                    s,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    dur = 0.28;
+                                        t = 0.0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( t < dur ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        k = Math.max(0, Math.min(1, t / dur));
+                                        s = 1.0 + 0.16 * Math.sin(k * UnityEngine.Mathf.PI) * (1.0 - k * 0.5);
+                                        r.localScale = new pc.Vec3( s, s, 1.0 );
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    r.localScale = new pc.Vec3( 1, 1, 1 );
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MelonAd.ExplosiveTapPLA.Pop end.*/
+
+            /*MelonAd.ExplosiveTapPLA.CanvasSize start.*/
+            CanvasSize: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#CanvasSize", this ); }
+
+                return UnityEngine.Component.op_Inequality(this.canvasRect, null) ? this.canvasRect.rect.size.$clone() : new pc.Vec2( 1080.0, 1920.0 );
+            },
+            /*MelonAd.ExplosiveTapPLA.CanvasSize end.*/
+
+            /*MelonAd.ExplosiveTapPLA.ApplyLayout start.*/
+            ApplyLayout: function (force) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#ApplyLayout", this ); }
+
+                var $t, $t1, $t2;
+                this.lastScreen = new pc.Vec2( UnityEngine.Screen.width, UnityEngine.Screen.height );
+                var land = UnityEngine.Screen.width > UnityEngine.Screen.height;
+                if (!force && land === this.landscape) {
+                    this.FitBackground();
+                    this.ApplySafeArea();
+                    return;
+                }
+                this.landscape = land;
+
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.scaler, null)) {
+                    this.scaler.uiScaleMode = UnityEngine.UI.CanvasScaler.ScaleMode.ScaleWithScreenSize;
+                    this.scaler.screenMatchMode = UnityEngine.UI.CanvasScaler.ScreenMatchMode.Expand;
+                    this.scaler.referenceResolution = this.landscape ? new pc.Vec2( 1920.0, 1080.0 ) : new pc.Vec2( 1080.0, 1920.0 );
+                    this.scaler.enabled = false;
+                    this.scaler.enabled = true;
+                }
+                UnityEngine.Canvas.ForceUpdateCanvases();
+                var c = this.CanvasSize();
+
+                if (UnityEngine.Component.op_Inequality(this.floor, null)) {
+                    this.floor.anchorMin = pc.Vec2.ZERO.clone();
+                    this.floor.anchorMax = new pc.Vec2( 1.0, 0.0 );
+                    this.floor.pivot = new pc.Vec2( 0.5, 0.0 );
+                    // 80 units wider than the screen on each side so the explosion shake never shows an edge
+                    this.floor.sizeDelta = new pc.Vec2( 160.0, c.y * (this.landscape ? 0.14 : 0.16) );
+                    this.floor.anchoredPosition = pc.Vec2.ZERO.clone();
+                }
+
+                if (UnityEngine.Component.op_Inequality(this.panel, null)) {
+                    this.panel.anchorMin = ($t = new pc.Vec2( 0.0, 1.0 ), this.panel.anchorMax = $t.$clone(), $t);
+                    this.panel.pivot = new pc.Vec2( 0.0, 1.0 );
+                    this.panel.anchoredPosition = this.landscape ? new pc.Vec2( 10.0, -10.0 ) : new pc.Vec2( 0.0, -10.0 );
+                    var s = this.landscape ? UnityEngine.Mathf.Min(1.0, (c.y - 140.0) / this.panel.sizeDelta.y) : 1.0;
+                    this.panel.localScale = new pc.Vec3( s, s, 1.0 );
+                }
+
+                if (UnityEngine.Component.op_Inequality(this.hintPill, null)) {
+                    this.hintPill.anchorMin = ($t1 = this.landscape ? new pc.Vec2( 0.69, 0.88 ) : new pc.Vec2( 0.5, 0.56 ), this.hintPill.anchorMax = $t1.$clone(), $t1);
+                    this.hintPill.anchoredPosition = pc.Vec2.ZERO.clone();
+                }
+
+                this.ApplySafeArea();
+                this.FitBackground();
+                $t2 = Bridge.getEnumerator(this.monsters);
+                try {
+                    while ($t2.moveNext()) {
+                        var m = $t2.Current;
+                        if (!m.dying) {
+                            this.PlaceMonster(m);
+                        }
+                    }
+                } finally {
+                    if (Bridge.is($t2, System.IDisposable)) {
+                        $t2.System$IDisposable$Dispose();
+                    }
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.ApplyLayout end.*/
+
+            /*MelonAd.ExplosiveTapPLA.ApplySafeArea start.*/
+            ApplySafeArea: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#ApplySafeArea", this ); }
+
+                if (UnityEngine.Component.op_Equality(this.safeRoot, null)) {
+                    return;
+                }
+                var canvas = this.safeRoot.GetComponentInParent(UnityEngine.Canvas);
+                var scale = UnityEngine.Component.op_Inequality(canvas, null) && canvas.scaleFactor > 0.0 ? canvas.scaleFactor : 1.0;
+                var sa = UnityEngine.Screen.safeArea.$clone();
+                var left = sa.xMin / scale, right = (UnityEngine.Screen.width - sa.xMax) / scale;
+                var bottom = sa.yMin / scale, top = (UnityEngine.Screen.height - sa.yMax) / scale;
+                if (this.landscape) {
+                    left = UnityEngine.Mathf.Max(left, 60.0);
+                    right = UnityEngine.Mathf.Max(right, 60.0);
+                    top = UnityEngine.Mathf.Max(top, 20.0);
+                } else {
+                    top = UnityEngine.Mathf.Max(top, 120.0);
+                    left = UnityEngine.Mathf.Max(left, 24.0);
+                    right = UnityEngine.Mathf.Max(right, 24.0);
+                }
+                bottom = UnityEngine.Mathf.Max(bottom, 20.0);
+                this.safeRoot.anchorMin = pc.Vec2.ZERO.clone();
+                this.safeRoot.anchorMax = pc.Vec2.ONE.clone();
+                this.safeRoot.offsetMin = new pc.Vec2( left, bottom );
+                this.safeRoot.offsetMax = new pc.Vec2( -right, -top );
+            },
+            /*MelonAd.ExplosiveTapPLA.ApplySafeArea end.*/
+
+            /*MelonAd.ExplosiveTapPLA.FitBackground start.*/
+            FitBackground: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#FitBackground", this ); }
+
+                if (UnityEngine.MonoBehaviour.op_Equality(this.background, null) || this.background.texture == null) {
+                    return;
+                }
+                var r = this.background.rectTransform;
+                r.anchorMin = pc.Vec2.ZERO.clone();
+                r.anchorMax = pc.Vec2.ONE.clone();
+                r.sizeDelta = pc.Vec2.ZERO.clone();
+                r.anchoredPosition = pc.Vec2.ZERO.clone();
+                var screenAspect = UnityEngine.Screen.width / UnityEngine.Mathf.Max(1, UnityEngine.Screen.height);
+                var texAspect = this.background.texture.width / UnityEngine.Mathf.Max(1, this.background.texture.height);
+                if (screenAspect > texAspect) {
+                    var h = texAspect / screenAspect;
+                    this.background.uvRect = new UnityEngine.Rect.$ctor1(0.0, (1.0 - h) * 0.5, 1.0, h);
+                } else {
+                    var w = screenAspect / texAspect;
+                    this.background.uvRect = new UnityEngine.Rect.$ctor1((1.0 - w) * 0.5, 0.0, w, 1.0);
+                }
+            },
+            /*MelonAd.ExplosiveTapPLA.FitBackground end.*/
+
+            /*MelonAd.ExplosiveTapPLA.FinishGame start.*/
+            FinishGame: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#FinishGame", this ); }
+
+                if (this.finished) {
+                    return;
+                }
+                this.finished = true;
+                this.phase = MelonAd.ExplosiveTapPLA.Phase.Done;
+                this.HideHand();
+                if (UnityEngine.Component.op_Inequality(this.hintPill, null)) {
+                    this.hintPill.gameObject.SetActive(false);
+                }
+                MelonAd.LunaBridge.GameEnded();
+                MelonAd.LunaBridge.InstallFullGame();
+            },
+            /*MelonAd.ExplosiveTapPLA.FinishGame end.*/
+
+            /*MelonAd.ExplosiveTapPLA.PlaySfx start.*/
+            PlaySfx: function (clip, pitch) {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA#PlaySfx", this ); }
+
+                if (clip == null || this.sfxSources.Count === 0) {
+                    return;
+                }
+                var s = this.sfxSources.getItem(this.nextSfx);
+                this.nextSfx = (((this.nextSfx + 1) | 0)) % this.sfxSources.Count;
+                s.Stop();
+                s.clip = clip;
+                s.pitch = pitch;
+                s.volume = this.sfxVolume;
+                s.Play();
+            },
+            /*MelonAd.ExplosiveTapPLA.PlaySfx end.*/
+
+
+        }
+    });
+    /*MelonAd.ExplosiveTapPLA end.*/
+
+    /*MelonAd.ExplosiveTapPLA+Monster start.*/
+    Bridge.define("MelonAd.ExplosiveTapPLA.Monster", {
+        $kind: 1002,
+        fields: {
+            root: null,
+            groups: null,
+            fragmentVelocity: null,
+            fragmentSpin: null,
+            parts: null,
+            partImgs: null,
+            skin: 0,
+            slotX: 0,
+            dying: false,
+            gone: false,
+            entering: false,
+            vel: null,
+            deadTime: 0,
+            idlePhase: 0,
+            size: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA.Monster#init", this ); }
+
+                this.vel = new UnityEngine.Vector2();
+                this.groups = System.Array.init(MelonAd.ExplosiveTapPLA.GroupCount, null, UnityEngine.RectTransform);
+                this.parts = new (System.Collections.Generic.List$1(MelonAd.ExplosiveTapPLA.RigPart)).ctor();
+                this.partImgs = new (System.Collections.Generic.List$1(UnityEngine.UI.Image)).ctor();
+            }
+        }
+    });
+    /*MelonAd.ExplosiveTapPLA+Monster end.*/
+
+    /*MelonAd.ExplosiveTapPLA+Particle start.*/
+    Bridge.define("MelonAd.ExplosiveTapPLA.Particle", {
+        $kind: 1002,
+        fields: {
+            r: null,
+            img: null,
+            active: false,
+            vel: null,
+            t: 0,
+            dur: 0,
+            s0: 0,
+            s1: 0,
+            grav: 0,
+            spin: 0,
+            c0: null,
+            c1: null
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA.Particle#init", this ); }
+
+                this.vel = new UnityEngine.Vector2();
+                this.c0 = new UnityEngine.Color();
+                this.c1 = new UnityEngine.Color();
+            }
+        }
+    });
+    /*MelonAd.ExplosiveTapPLA+Particle end.*/
+
+    /*MelonAd.ExplosiveTapPLA+Phase start.*/
+    Bridge.define("MelonAd.ExplosiveTapPLA.Phase", {
+        $kind: 1006,
+        statics: {
+            fields: {
+                Wave1: 0,
+                Transition: 1,
+                Wave2: 2,
+                FinalBlast: 3,
+                Done: 4
+            }
+        }
+    });
+    /*MelonAd.ExplosiveTapPLA+Phase end.*/
+
+    /*MelonAd.ExplosiveTapPLA+RigPart start.*/
+    /**
+     * One sprite of a segmented ragdoll, in prefab units relative to the feet (bottom center).
+     *
+     * @public
+     * @class MelonAd.ExplosiveTapPLA.RigPart
+     */
+    Bridge.define("MelonAd.ExplosiveTapPLA.RigPart", {
+        $kind: 1002,
+        fields: {
+            skin: 0,
+            group: 0,
+            sprite: null,
+            pos: null,
+            size: null,
+            flip: false,
+            order: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ExplosiveTapPLA.RigPart#init", this ); }
+
+                this.pos = new UnityEngine.Vector2();
+                this.size = new UnityEngine.Vector2();
+            }
+        }
+    });
+    /*MelonAd.ExplosiveTapPLA+RigPart end.*/
+
+    /*MelonAd.ExplosiveTapPLA+RigSkin start.*/
+    /**
+     * Joint heights of a ragdoll in prefab units above the feet.
+     *
+     * @public
+     * @class MelonAd.ExplosiveTapPLA.RigSkin
+     */
+    Bridge.define("MelonAd.ExplosiveTapPLA.RigSkin", {
+        $kind: 1002,
+        fields: {
+            hipY: 0,
+            neckY: 0,
+            shoulderY: 0,
+            top: 0,
+            width: 0
+        }
+    });
+    /*MelonAd.ExplosiveTapPLA+RigSkin end.*/
 
     /*MelonAd.FlameParticle start.*/
     /**
@@ -2848,6 +5081,43 @@ if ( TRACE ) { TRACE( "MelonAd.Pin#ResetState", this ); }
         }
     });
     /*MelonAd.PinEvent end.*/
+
+    /*MelonAd.PulseScale start.*/
+    /**
+     * Gentle looping scale pulse (CTA buttons). Unscaled time so it keeps running after GameEnded.
+     *
+     * @public
+     * @class MelonAd.PulseScale
+     * @augments UnityEngine.MonoBehaviour
+     */
+    Bridge.define("MelonAd.PulseScale", {
+        inherits: [UnityEngine.MonoBehaviour],
+        fields: {
+            amount: 0,
+            speed: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.PulseScale#init", this ); }
+
+                this.amount = 0.06;
+                this.speed = 6.0;
+            }
+        },
+        methods: {
+            /*MelonAd.PulseScale.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "MelonAd.PulseScale#Update", this ); }
+
+                var s = 1.0 + this.amount * Math.sin(UnityEngine.Time.unscaledTime * this.speed);
+                this.transform.localScale = new pc.Vec3( s, s, 1.0 );
+            },
+            /*MelonAd.PulseScale.Update end.*/
+
+
+        }
+    });
+    /*MelonAd.PulseScale end.*/
 
     /*MelonAd.Ragdoll start.*/
     /**
@@ -5966,6 +8236,50 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#OpenStore", this ); }
     /*MelonAd.GameManager start.*/
     $m("MelonAd.GameManager", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"BeginRound","t":8,"sn":"BeginRound","rt":$n[0].Void},{"a":1,"n":"ConfirmWin","t":8,"sn":"ConfirmWin","rt":$n[1].IEnumerator},{"a":1,"n":"DoWin","t":8,"sn":"DoWin","rt":$n[0].Void},{"a":1,"n":"FixedUpdate","t":8,"sn":"FixedUpdate","rt":$n[0].Void},{"a":1,"n":"HideFingers","t":8,"sn":"HideFingers","rt":$n[0].Void},{"a":2,"n":"OnExitReached","t":8,"sn":"OnExitReached","rt":$n[0].Void},{"a":2,"n":"OnFailButton","t":8,"sn":"OnFailButton","rt":$n[0].Void},{"a":2,"n":"OnManDied","t":8,"sn":"OnManDied","rt":$n[0].Void},{"a":1,"n":"OnPointerDown","t":8,"pi":[{"n":"p","pt":$n[3].Vector2,"ps":0}],"sn":"OnPointerDown","rt":$n[0].Void,"p":[$n[3].Vector2]},{"a":2,"n":"OnTimeUp","t":8,"sn":"OnTimeUp","rt":$n[0].Void},{"a":1,"n":"RemovePin","t":8,"pi":[{"n":"pin","pt":$n[5].Pin,"ps":0}],"sn":"RemovePin","rt":$n[0].Void,"p":[$n[5].Pin]},{"a":1,"n":"ScreenToWorld","t":8,"pi":[{"n":"sp","pt":$n[3].Vector3,"ps":0}],"sn":"ScreenToWorld","rt":$n[3].Vector2,"p":[$n[3].Vector3]},{"a":1,"n":"SetDragFingerAlpha","t":8,"pi":[{"n":"a","pt":$n[0].Single,"ps":0}],"sn":"SetDragFingerAlpha","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"ShowFailLater","t":8,"sn":"ShowFailLater","rt":$n[1].IEnumerator},{"a":1,"n":"ShowWinLater","t":8,"sn":"ShowWinLater","rt":$n[1].IEnumerator},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StartDrag","t":8,"pi":[{"n":"g","pt":$n[5].Grabbable,"ps":0},{"n":"p","pt":$n[3].Vector2,"ps":1}],"sn":"StartDrag","rt":$n[0].Void,"p":[$n[5].Grabbable,$n[3].Vector2]},{"a":1,"n":"TutorialOn","t":8,"sn":"TutorialOn","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateTutorial","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateTutorial","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"WorldScale","t":8,"sn":"WorldScale","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ZoomToExit","t":8,"sn":"ZoomToExit","rt":$n[1].IEnumerator},{"a":2,"n":"IsDragging","t":16,"rt":$n[0].Boolean,"g":{"a":2,"n":"get_IsDragging","t":8,"rt":$n[0].Boolean,"fg":"IsDragging","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},"fn":"IsDragging"},{"a":2,"n":"State","t":16,"rt":$n[5].GameState,"g":{"a":2,"n":"get_State","t":8,"rt":$n[5].GameState,"fg":"State","box":function ($v) { return Bridge.box($v, MelonAd.GameState, System.Enum.toStringFn(MelonAd.GameState));}},"s":{"a":1,"n":"set_State","t":8,"p":[$n[5].GameState],"rt":$n[0].Void,"fs":"State"},"fn":"State"},{"a":2,"n":"I","is":true,"t":4,"rt":$n[5].GameManager,"sn":"I"},{"a":2,"n":"cam","t":4,"rt":$n[3].Camera,"sn":"cam"},{"at":[new UnityEngine.TooltipAttribute("Invisible full-screen CTA shown on time-out / fail / win (no auto redirect).")],"a":2,"n":"cta","t":4,"rt":$n[5].CtaOverlay,"sn":"cta"},{"a":2,"n":"dragDamping","t":4,"rt":$n[0].Single,"sn":"dragDamping","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"dragFinger","t":4,"rt":$n[3].Transform,"sn":"dragFinger"},{"a":2,"n":"dragFingerSprite","t":4,"rt":$n[3].SpriteRenderer,"sn":"dragFingerSprite"},{"at":[new UnityEngine.HeaderAttribute("Drag spring (Box2D mouse joint defaults)")],"a":2,"n":"dragFrequency","t":4,"rt":$n[0].Single,"sn":"dragFrequency","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"dragGrab","t":4,"rt":$n[5].Grabbable,"sn":"dragGrab"},{"a":1,"n":"dragHintActive","t":4,"rt":$n[0].Boolean,"sn":"dragHintActive","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"dragMaxForce","t":4,"rt":$n[0].Single,"sn":"dragMaxForce","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"dragStart","t":4,"rt":$n[3].Vector3,"sn":"dragStart"},{"a":1,"n":"dragT","t":4,"rt":$n[0].Single,"sn":"dragT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"dragTarget","t":4,"rt":$n[3].Vector2,"sn":"dragTarget"},{"a":1,"n":"firstRound","t":4,"rt":$n[0].Boolean,"sn":"firstRound","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("Scene refs")],"a":2,"n":"level","t":4,"rt":$n[5].LevelRefs,"sn":"level"},{"a":1,"n":"musicStarted","t":4,"rt":$n[0].Boolean,"sn":"musicStarted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"pickMask","t":4,"rt":$n[3].LayerMask,"sn":"pickMask"},{"a":1,"n":"retriesUsed","t":4,"rt":$n[0].Int32,"sn":"retriesUsed","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"tapFinger","t":4,"rt":$n[3].Transform,"sn":"tapFinger"},{"at":[new UnityEngine.HeaderAttribute("Tutorial")],"a":2,"n":"tapFingerOffset","t":4,"rt":$n[3].Vector2,"sn":"tapFingerOffset"},{"a":1,"n":"tapT","t":4,"rt":$n[0].Single,"sn":"tapT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"ui","t":4,"rt":$n[5].UIController,"sn":"ui"},{"a":2,"n":"winFocus","t":4,"rt":$n[3].Vector2,"sn":"winFocus"},{"a":1,"n":"winPending","t":4,"rt":$n[0].Boolean,"sn":"winPending","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Seconds after reaching the exit before the WIN popup slides in.")],"a":2,"n":"winPopupDelay","t":4,"rt":$n[0].Single,"sn":"winPopupDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Win zoom (original: scale 0.38 -> 0.58 centred on the exit)")],"a":2,"n":"winZoom","t":4,"rt":$n[0].Single,"sn":"winZoom","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"winZoomDuration","t":4,"rt":$n[0].Single,"sn":"winZoomDuration","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"zoomPos0","t":4,"rt":$n[3].Vector2,"sn":"zoomPos0"},{"a":2,"n":"zoomRoot","t":4,"rt":$n[3].RectTransform,"sn":"zoomRoot"},{"a":1,"n":"zoomRoutine","t":4,"rt":$n[3].Coroutine,"sn":"zoomRoutine"},{"a":1,"n":"zoomScale0","t":4,"rt":$n[3].Vector3,"sn":"zoomScale0"},{"a":1,"backing":true,"n":"<State>k__BackingField","t":4,"rt":$n[5].GameState,"sn":"State","box":function ($v) { return Bridge.box($v, MelonAd.GameState, System.Enum.toStringFn(MelonAd.GameState));}}]}; }, $n);
     /*MelonAd.GameManager end.*/
+
+    /*MelonAd.BombModel start.*/
+    $m("MelonAd.BombModel", function () { return {"nested":[$n[5].BombModel.Segment],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"segments","t":4,"rt":System.Array.type(MelonAd.BombModel.Segment),"sn":"segments"}]}; }, $n);
+    /*MelonAd.BombModel end.*/
+
+    /*MelonAd.BombModel+Segment start.*/
+    $m("MelonAd.BombModel.Segment", function () { return {"td":$n[5].BombModel,"att":1056770,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"center","t":4,"rt":$n[3].Vector3,"sn":"center"},{"a":2,"n":"color","t":4,"rt":$n[3].Color,"sn":"color"},{"a":2,"n":"sides","t":4,"rt":$n[0].Int32,"sn":"sides","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"size","t":4,"rt":$n[3].Vector3,"sn":"size"},{"a":2,"n":"topRadius","t":4,"rt":$n[0].Single,"sn":"topRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*MelonAd.BombModel+Segment end.*/
+
+    /*MelonAd.BombModelGraphic start.*/
+    $m("MelonAd.BombModelGraphic", function () { return {"nested":[$n[5].BombModelGraphic.Triangle],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Add","t":8,"pi":[{"n":"a","pt":$n[3].Vector3,"ps":0},{"n":"b","pt":$n[3].Vector3,"ps":1},{"n":"c","pt":$n[3].Vector3,"ps":2},{"n":"tint","pt":$n[3].Color,"ps":3}],"sn":"Add","rt":$n[0].Void,"p":[$n[3].Vector3,$n[3].Vector3,$n[3].Vector3,$n[3].Color]},{"a":2,"n":"Bind","t":8,"pi":[{"n":"model","pt":$n[5].BombModel,"ps":0}],"sn":"Bind","rt":$n[0].Void,"p":[$n[5].BombModel]},{"ov":true,"a":3,"n":"OnPopulateMesh","t":8,"pi":[{"n":"vh","pt":$n[2].VertexHelper,"ps":0}],"sn":"OnPopulateMesh","rt":$n[0].Void,"p":[$n[2].VertexHelper]},{"a":1,"n":"Rim","is":true,"t":8,"pi":[{"n":"s","pt":$n[5].BombModel.Segment,"ps":0},{"n":"index","pt":$n[0].Int32,"ps":1}],"sn":"Rim","rt":$n[3].Vector3,"p":[$n[5].BombModel.Segment,$n[0].Int32]},{"a":2,"n":"SetTurn","t":8,"pi":[{"n":"t","pt":$n[0].Single,"ps":0}],"sn":"SetTurn","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"mesh","t":4,"rt":$n[4].List$1(MelonAd.BombModelGraphic.Triangle),"sn":"mesh","ro":true},{"a":1,"n":"rotation","t":4,"rt":$n[3].Quaternion,"sn":"rotation"},{"a":1,"n":"visible","t":4,"rt":$n[4].List$1(MelonAd.BombModelGraphic.Triangle),"sn":"visible","ro":true}]}; }, $n);
+    /*MelonAd.BombModelGraphic end.*/
+
+    /*MelonAd.BombModelGraphic+Triangle start.*/
+    $m("MelonAd.BombModelGraphic.Triangle", function () { return {"td":$n[5].BombModelGraphic,"att":1048843,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Depth","t":16,"rt":$n[0].Single,"g":{"a":2,"n":"get_Depth","t":8,"rt":$n[0].Single,"fg":"Depth","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},"fn":"Depth"},{"a":2,"n":"a","t":4,"rt":$n[3].Vector3,"sn":"a"},{"a":2,"n":"b","t":4,"rt":$n[3].Vector3,"sn":"b"},{"a":2,"n":"c","t":4,"rt":$n[3].Vector3,"sn":"c"},{"a":2,"n":"tint","t":4,"rt":$n[3].Color,"sn":"tint"}]}; }, $n);
+    /*MelonAd.BombModelGraphic+Triangle end.*/
+
+    /*MelonAd.ExplosiveTapPLA start.*/
+    $m("MelonAd.ExplosiveTapPLA", function () { return {"nested":[$n[5].ExplosiveTapPLA.Phase,$n[5].ExplosiveTapPLA.RigPart,$n[5].ExplosiveTapPLA.RigSkin,$n[5].ExplosiveTapPLA.Monster,$n[5].ExplosiveTapPLA.Particle],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AddDecal","t":8,"pi":[{"n":"x","pt":$n[0].Single,"ps":0}],"sn":"AddDecal","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"AliveTargets","t":8,"sn":"AliveTargets","rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster)},{"a":1,"n":"ApplyLayout","t":8,"pi":[{"n":"force","pt":$n[0].Boolean,"ps":0}],"sn":"ApplyLayout","rt":$n[0].Void,"p":[$n[0].Boolean]},{"a":1,"n":"ApplySafeArea","t":8,"sn":"ApplySafeArea","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"CanTap","t":8,"sn":"CanTap","rt":$n[0].Boolean,"box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"CanvasSize","t":8,"sn":"CanvasSize","rt":$n[3].Vector2},{"a":1,"n":"CreateMonster","t":8,"pi":[{"n":"skin","pt":$n[0].Int32,"ps":0}],"sn":"CreateMonster","rt":$n[5].ExplosiveTapPLA.Monster,"p":[$n[0].Int32]},{"a":1,"n":"CtaAfter","t":8,"pi":[{"n":"delay","pt":$n[0].Single,"ps":0}],"sn":"CtaAfter","rt":$n[1].IEnumerator,"p":[$n[0].Single]},{"a":1,"n":"EndTimer","t":8,"sn":"EndTimer","rt":$n[1].IEnumerator},{"a":1,"n":"Explode","t":8,"pi":[{"n":"at","pt":$n[3].Vector2,"ps":0},{"n":"targets","pt":$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster),"ps":1}],"sn":"Explode","rt":$n[0].Void,"p":[$n[3].Vector2,$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster)]},{"a":1,"n":"FinishGame","t":8,"sn":"FinishGame","rt":$n[0].Void},{"a":1,"n":"FitBackground","t":8,"sn":"FitBackground","rt":$n[0].Void},{"a":1,"n":"FloorTop","t":8,"sn":"FloorTop","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"HandAnim","t":8,"pi":[{"n":"dur","pt":$n[0].Single,"ps":0},{"n":"startTouch","pt":$n[0].Single,"ps":1},{"n":"step","pt":Function,"ps":2}],"sn":"HandAnim","rt":$n[1].IEnumerator,"p":[$n[0].Single,$n[0].Single,Function]},{"a":1,"n":"HandTutorial","t":8,"sn":"HandTutorial","rt":$n[1].IEnumerator},{"a":1,"n":"HideHand","t":8,"sn":"HideHand","rt":$n[0].Void},{"a":1,"n":"Kill","t":8,"pi":[{"n":"m","pt":$n[5].ExplosiveTapPLA.Monster,"ps":0},{"n":"from","pt":$n[3].Vector2,"ps":1}],"sn":"Kill","rt":$n[0].Void,"p":[$n[5].ExplosiveTapPLA.Monster,$n[3].Vector2]},{"a":1,"n":"LaneX","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"LaneX","rt":$n[0].Single,"p":[$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"NewParticle","t":8,"sn":"NewParticle","rt":$n[5].ExplosiveTapPLA.Particle},{"a":1,"n":"NextWave","t":8,"sn":"NextWave","rt":$n[1].IEnumerator},{"a":1,"n":"OnSlot","t":8,"pi":[{"n":"index","pt":$n[0].Int32,"ps":0}],"sn":"OnSlot","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"PlaceMonster","t":8,"pi":[{"n":"m","pt":$n[5].ExplosiveTapPLA.Monster,"ps":0}],"sn":"PlaceMonster","rt":$n[0].Void,"p":[$n[5].ExplosiveTapPLA.Monster]},{"a":2,"n":"PlaySfx","t":8,"pi":[{"n":"clip","pt":$n[3].AudioClip,"ps":0},{"n":"pitch","pt":$n[0].Single,"ps":1}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[3].AudioClip,$n[0].Single]},{"a":1,"n":"Pop","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"Pop","rt":$n[1].IEnumerator,"p":[$n[3].RectTransform]},{"a":1,"n":"Select","t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0}],"sn":"Select","rt":$n[0].Void,"p":[$n[3].RectTransform]},{"a":1,"n":"SetAlpha","is":true,"t":8,"pi":[{"n":"g","pt":$n[2].Graphic,"ps":0},{"n":"a","pt":$n[0].Single,"ps":1}],"sn":"SetAlpha","rt":$n[0].Void,"p":[$n[2].Graphic,$n[0].Single]},{"a":1,"n":"SetGroupRot","t":8,"pi":[{"n":"m","pt":$n[5].ExplosiveTapPLA.Monster,"ps":0},{"n":"g","pt":$n[0].Int32,"ps":1},{"n":"z","pt":$n[0].Single,"ps":2}],"sn":"SetGroupRot","rt":$n[0].Void,"p":[$n[5].ExplosiveTapPLA.Monster,$n[0].Int32,$n[0].Single]},{"a":1,"n":"SetHandAlpha","t":8,"pi":[{"n":"a","pt":$n[0].Single,"ps":0}],"sn":"SetHandAlpha","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SetHandScale","t":8,"pi":[{"n":"s","pt":$n[0].Single,"ps":0}],"sn":"SetHandScale","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SlotPoint","t":8,"pi":[{"n":"slot","pt":$n[3].RectTransform,"ps":0}],"sn":"SlotPoint","rt":$n[3].Vector3,"p":[$n[3].RectTransform]},{"a":1,"n":"Spawn","t":8,"pi":[{"n":"pos","pt":$n[3].Vector2,"ps":0},{"n":"vel","pt":$n[3].Vector2,"ps":1},{"n":"dur","pt":$n[0].Single,"ps":2},{"n":"s0","pt":$n[0].Single,"ps":3},{"n":"s1","pt":$n[0].Single,"ps":4},{"n":"c0","pt":$n[3].Color,"ps":5},{"n":"c1","pt":$n[3].Color,"ps":6},{"n":"grav","pt":$n[0].Single,"ps":7},{"n":"spin","pt":$n[0].Single,"ps":8},{"n":"sp","pt":$n[3].Sprite,"ps":9}],"sn":"Spawn","rt":$n[0].Void,"p":[$n[3].Vector2,$n[3].Vector2,$n[0].Single,$n[0].Single,$n[0].Single,$n[3].Color,$n[3].Color,$n[0].Single,$n[0].Single,$n[3].Sprite]},{"a":1,"n":"SpawnWave","t":8,"pi":[{"n":"wave","pt":$n[0].Int32,"ps":0},{"n":"dropIn","pt":$n[0].Boolean,"ps":1}],"sn":"SpawnWave","rt":$n[0].Void,"p":[$n[0].Int32,$n[0].Boolean]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"ThrowBomb","t":8,"pi":[{"n":"slot","pt":$n[3].RectTransform,"ps":0},{"n":"model","pt":$n[5].BombModel,"ps":1},{"n":"targets","pt":$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster),"ps":2}],"sn":"ThrowBomb","rt":$n[1].IEnumerator,"p":[$n[3].RectTransform,$n[5].BombModel,$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster)]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateMonsters","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateMonsters","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateParticles","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateParticles","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateShake","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateShake","rt":$n[0].Void,"p":[$n[0].Single]},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 1, "Explosive Tap")],"a":2,"n":"BGM","t":4,"rt":$n[3].AudioClip,"sn":"BGM"},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("Background", 0, "Explosive Tap")],"a":2,"n":"BGTexture","t":4,"rt":$n[3].Texture2D,"sn":"BGTexture"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("End Time (s, 0 = off)", 2, "Explosive Tap", false, null)],"a":2,"n":"EndTime","t":4,"rt":$n[0].Single,"sn":"EndTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"GArmL","is":true,"t":4,"rt":$n[0].Int32,"sn":"GArmL","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"GArmR","is":true,"t":4,"rt":$n[0].Int32,"sn":"GArmR","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"GBody","is":true,"t":4,"rt":$n[0].Int32,"sn":"GBody","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"GHead","is":true,"t":4,"rt":$n[0].Int32,"sn":"GHead","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"GLegL","is":true,"t":4,"rt":$n[0].Int32,"sn":"GLegL","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"GLegR","is":true,"t":4,"rt":$n[0].Int32,"sn":"GLegR","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"GroupCount","is":true,"t":4,"rt":$n[0].Int32,"sn":"GroupCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"ModelNames","is":true,"t":4,"rt":$n[0].Array.type(System.String),"sn":"ModelNames","ro":true},{"a":2,"n":"background","t":4,"rt":$n[2].RawImage,"sn":"background"},{"a":2,"n":"bgmSource","t":4,"rt":$n[3].AudioSource,"sn":"bgmSource"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"bgmVolume","t":4,"rt":$n[0].Single,"sn":"bgmVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"bombModels","t":4,"rt":$n[4].List$1(MelonAd.BombModel),"sn":"bombModels"},{"a":2,"n":"boomSfx","t":4,"rt":$n[3].AudioClip,"sn":"boomSfx"},{"a":2,"n":"canvasRect","t":4,"rt":$n[3].RectTransform,"sn":"canvasRect"},{"at":[new UnityEngine.HeaderAttribute("FX sprites")],"a":2,"n":"circle","t":4,"rt":$n[3].Sprite,"sn":"circle"},{"a":2,"n":"clickSfx","t":4,"rt":$n[3].AudioClip,"sn":"clickSfx"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("CTA delay after wave 2 tap (s)", 4, "Explosive Tap", false, null)],"a":2,"n":"ctaDelay","t":4,"rt":$n[0].Single,"sn":"ctaDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"decalRoot","t":4,"rt":$n[3].RectTransform,"sn":"decalRoot"},{"a":1,"n":"decals","t":4,"rt":$n[4].List$1(UnityEngine.UI.Image),"sn":"decals","ro":true},{"a":2,"n":"endcard","t":4,"rt":$n[3].GameObject,"sn":"endcard"},{"a":2,"n":"endcardButton","t":4,"rt":$n[2].Button,"sn":"endcardButton"},{"a":1,"n":"finished","t":4,"rt":$n[0].Boolean,"sn":"finished","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"flash","t":4,"rt":$n[2].Image,"sn":"flash"},{"a":2,"n":"floor","t":4,"rt":$n[3].RectTransform,"sn":"floor"},{"a":2,"n":"fxRoot","t":4,"rt":$n[3].RectTransform,"sn":"fxRoot"},{"at":[new UnityEngine.HeaderAttribute("Physics (canvas units)")],"a":2,"n":"gravity","t":4,"rt":$n[0].Single,"sn":"gravity","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hand","t":4,"rt":$n[3].RectTransform,"sn":"hand"},{"a":1,"n":"handActive","t":4,"rt":$n[0].Boolean,"sn":"handActive","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"handImage","t":4,"rt":$n[2].Image,"sn":"handImage"},{"a":1,"n":"handRoutine","t":4,"rt":$n[3].Coroutine,"sn":"handRoutine"},{"a":2,"n":"handStepTime","t":4,"rt":$n[0].Single,"sn":"handStepTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"heightLandscape","t":4,"rt":$n[0].Single,"sn":"heightLandscape","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Monster height as a fraction of the canvas height.")],"a":2,"n":"heightPortrait","t":4,"rt":$n[0].Single,"sn":"heightPortrait","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Tutorial")],"a":2,"n":"hintDelay","t":4,"rt":$n[0].Single,"sn":"hintDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hintLabel","t":4,"rt":$n[6].TMP_Text,"sn":"hintLabel"},{"a":2,"n":"hintPill","t":4,"rt":$n[3].RectTransform,"sn":"hintPill"},{"a":2,"n":"hurtSfx","t":4,"rt":$n[3].AudioClip,"sn":"hurtSfx"},{"a":2,"n":"idleRepeat","t":4,"rt":$n[0].Single,"sn":"idleRepeat","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.TooltipAttribute("Idle balance wobble in degrees (ragdolls stand stiff).")],"a":2,"n":"idleWobble","t":4,"rt":$n[0].Single,"sn":"idleWobble","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"landscape","t":4,"rt":$n[0].Boolean,"sn":"landscape","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.TooltipAttribute("Lane x (0..1 of the screen width) per monster, portrait. 3 grouped left + 1 alone right.")],"a":2,"n":"laneX","t":4,"rt":$n[4].List$1(System.Single),"sn":"laneX"},{"at":[new UnityEngine.TooltipAttribute("Same, landscape (monsters stand right of the inventory).")],"a":2,"n":"laneXLandscape","t":4,"rt":$n[4].List$1(System.Single),"sn":"laneXLandscape"},{"a":1,"n":"lastScreen","t":4,"rt":$n[3].Vector2,"sn":"lastScreen"},{"a":1,"n":"lastTouchTime","t":4,"rt":$n[0].Single,"sn":"lastTouchTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"monsterRoot","t":4,"rt":$n[3].RectTransform,"sn":"monsterRoot"},{"a":1,"n":"monsters","t":4,"rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster),"sn":"monsters","ro":true},{"a":2,"n":"monstersPerWave","t":4,"rt":$n[0].Int32,"sn":"monstersPerWave","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"nameHeight","t":4,"rt":$n[0].Single,"sn":"nameHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"nextSfx","t":4,"rt":$n[0].Int32,"sn":"nextSfx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"panel","t":4,"rt":$n[3].RectTransform,"sn":"panel"},{"a":1,"n":"particles","t":4,"rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.Particle),"sn":"particles","ro":true},{"a":1,"n":"pendingBombs","t":4,"rt":$n[0].Int32,"sn":"pendingBombs","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"phase","t":4,"rt":$n[5].ExplosiveTapPLA.Phase,"sn":"phase","box":function ($v) { return Bridge.box($v, MelonAd.ExplosiveTapPLA.Phase, System.Enum.toStringFn(MelonAd.ExplosiveTapPLA.Phase));}},{"a":2,"n":"playButton","t":4,"rt":$n[2].Button,"sn":"playButton"},{"a":1,"n":"reserved","t":4,"rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.Monster),"sn":"reserved","ro":true},{"at":[new UnityEngine.HeaderAttribute("Ragdolls (segmented, extracted from CharactersSSP prefabs by the builder)")],"a":2,"n":"rigParts","t":4,"rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.RigPart),"sn":"rigParts"},{"a":2,"n":"rigSkins","t":4,"rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.RigSkin),"sn":"rigSkins"},{"a":2,"n":"safeRoot","t":4,"rt":$n[3].RectTransform,"sn":"safeRoot"},{"at":[new UnityEngine.HeaderAttribute("Refs")],"a":2,"n":"scaler","t":4,"rt":$n[2].CanvasScaler,"sn":"scaler"},{"a":2,"n":"selectFrame","t":4,"rt":$n[2].Image,"sn":"selectFrame"},{"a":2,"n":"selectFrameOutset","t":4,"rt":$n[0].Single,"sn":"selectFrameOutset","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"selectSfx","t":4,"rt":$n[3].AudioClip,"sn":"selectSfx"},{"at":[new UnityEngine.HeaderAttribute("Sound")],"a":2,"n":"sfxSources","t":4,"rt":$n[4].List$1(UnityEngine.AudioSource),"sn":"sfxSources"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"sfxVolume","t":4,"rt":$n[0].Single,"sn":"sfxVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"shake","t":4,"rt":$n[0].Single,"sn":"shake","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"slotIcons","t":4,"rt":$n[4].List$1(UnityEngine.UI.Image),"sn":"slotIcons"},{"a":2,"n":"slots","t":4,"rt":$n[4].List$1(UnityEngine.RectTransform),"sn":"slots"},{"a":2,"n":"square","t":4,"rt":$n[3].Sprite,"sn":"square"},{"a":2,"n":"stage","t":4,"rt":$n[3].RectTransform,"sn":"stage"},{"a":1,"n":"taps","t":4,"rt":$n[0].Int32,"sn":"taps","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Taps to clear wave 1", 3, "Explosive Tap", false, null)],"a":2,"n":"tapsWave1","t":4,"rt":$n[0].Int32,"sn":"tapsWave1","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.TooltipAttribute("Skin index per monster: wave 1 first, then wave 2.")],"a":2,"n":"waveSkins","t":4,"rt":$n[4].List$1(System.Int32),"sn":"waveSkins"},{"a":2,"n":"waveText","t":4,"rt":$n[6].TMP_Text,"sn":"waveText"}]}; }, $n);
+    /*MelonAd.ExplosiveTapPLA end.*/
+
+    /*MelonAd.ExplosiveTapPLA+Phase start.*/
+    $m("MelonAd.ExplosiveTapPLA.Phase", function () { return {"td":$n[5].ExplosiveTapPLA,"att":259,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Done","is":true,"t":4,"rt":$n[5].ExplosiveTapPLA.Phase,"sn":"Done","box":function ($v) { return Bridge.box($v, MelonAd.ExplosiveTapPLA.Phase, System.Enum.toStringFn(MelonAd.ExplosiveTapPLA.Phase));}},{"a":2,"n":"FinalBlast","is":true,"t":4,"rt":$n[5].ExplosiveTapPLA.Phase,"sn":"FinalBlast","box":function ($v) { return Bridge.box($v, MelonAd.ExplosiveTapPLA.Phase, System.Enum.toStringFn(MelonAd.ExplosiveTapPLA.Phase));}},{"a":2,"n":"Transition","is":true,"t":4,"rt":$n[5].ExplosiveTapPLA.Phase,"sn":"Transition","box":function ($v) { return Bridge.box($v, MelonAd.ExplosiveTapPLA.Phase, System.Enum.toStringFn(MelonAd.ExplosiveTapPLA.Phase));}},{"a":2,"n":"Wave1","is":true,"t":4,"rt":$n[5].ExplosiveTapPLA.Phase,"sn":"Wave1","box":function ($v) { return Bridge.box($v, MelonAd.ExplosiveTapPLA.Phase, System.Enum.toStringFn(MelonAd.ExplosiveTapPLA.Phase));}},{"a":2,"n":"Wave2","is":true,"t":4,"rt":$n[5].ExplosiveTapPLA.Phase,"sn":"Wave2","box":function ($v) { return Bridge.box($v, MelonAd.ExplosiveTapPLA.Phase, System.Enum.toStringFn(MelonAd.ExplosiveTapPLA.Phase));}}]}; }, $n);
+    /*MelonAd.ExplosiveTapPLA+Phase end.*/
+
+    /*MelonAd.ExplosiveTapPLA+RigPart start.*/
+    $m("MelonAd.ExplosiveTapPLA.RigPart", function () { return {"td":$n[5].ExplosiveTapPLA,"att":1056770,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"flip","t":4,"rt":$n[0].Boolean,"sn":"flip","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"group","t":4,"rt":$n[0].Int32,"sn":"group","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"order","t":4,"rt":$n[0].Int32,"sn":"order","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"pos","t":4,"rt":$n[3].Vector2,"sn":"pos"},{"a":2,"n":"size","t":4,"rt":$n[3].Vector2,"sn":"size"},{"a":2,"n":"skin","t":4,"rt":$n[0].Int32,"sn":"skin","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"sprite","t":4,"rt":$n[3].Sprite,"sn":"sprite"}]}; }, $n);
+    /*MelonAd.ExplosiveTapPLA+RigPart end.*/
+
+    /*MelonAd.ExplosiveTapPLA+RigSkin start.*/
+    $m("MelonAd.ExplosiveTapPLA.RigSkin", function () { return {"td":$n[5].ExplosiveTapPLA,"att":1056770,"a":2,"at":[new System.SerializableAttribute()],"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"hipY","t":4,"rt":$n[0].Single,"sn":"hipY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"neckY","t":4,"rt":$n[0].Single,"sn":"neckY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"shoulderY","t":4,"rt":$n[0].Single,"sn":"shoulderY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"top","t":4,"rt":$n[0].Single,"sn":"top","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"width","t":4,"rt":$n[0].Single,"sn":"width","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*MelonAd.ExplosiveTapPLA+RigSkin end.*/
+
+    /*MelonAd.ExplosiveTapPLA+Monster start.*/
+    $m("MelonAd.ExplosiveTapPLA.Monster", function () { return {"td":$n[5].ExplosiveTapPLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"deadTime","t":4,"rt":$n[0].Single,"sn":"deadTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"dying","t":4,"rt":$n[0].Boolean,"sn":"dying","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"entering","t":4,"rt":$n[0].Boolean,"sn":"entering","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"fragmentSpin","t":4,"rt":$n[0].Array.type(System.Single),"sn":"fragmentSpin"},{"a":2,"n":"fragmentVelocity","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"fragmentVelocity"},{"a":2,"n":"gone","t":4,"rt":$n[0].Boolean,"sn":"gone","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"groups","t":4,"rt":System.Array.type(UnityEngine.RectTransform),"sn":"groups"},{"a":2,"n":"idlePhase","t":4,"rt":$n[0].Single,"sn":"idlePhase","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"partImgs","t":4,"rt":$n[4].List$1(UnityEngine.UI.Image),"sn":"partImgs"},{"a":2,"n":"parts","t":4,"rt":$n[4].List$1(MelonAd.ExplosiveTapPLA.RigPart),"sn":"parts"},{"a":2,"n":"root","t":4,"rt":$n[3].RectTransform,"sn":"root"},{"a":2,"n":"size","t":4,"rt":$n[0].Single,"sn":"size","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"skin","t":4,"rt":$n[0].Int32,"sn":"skin","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"slotX","t":4,"rt":$n[0].Single,"sn":"slotX","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"vel","t":4,"rt":$n[3].Vector2,"sn":"vel"}]}; }, $n);
+    /*MelonAd.ExplosiveTapPLA+Monster end.*/
+
+    /*MelonAd.ExplosiveTapPLA+Particle start.*/
+    $m("MelonAd.ExplosiveTapPLA.Particle", function () { return {"td":$n[5].ExplosiveTapPLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"active","t":4,"rt":$n[0].Boolean,"sn":"active","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"c0","t":4,"rt":$n[3].Color,"sn":"c0"},{"a":2,"n":"c1","t":4,"rt":$n[3].Color,"sn":"c1"},{"a":2,"n":"dur","t":4,"rt":$n[0].Single,"sn":"dur","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"grav","t":4,"rt":$n[0].Single,"sn":"grav","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"img","t":4,"rt":$n[2].Image,"sn":"img"},{"a":2,"n":"r","t":4,"rt":$n[3].RectTransform,"sn":"r"},{"a":2,"n":"s0","t":4,"rt":$n[0].Single,"sn":"s0","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"s1","t":4,"rt":$n[0].Single,"sn":"s1","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"spin","t":4,"rt":$n[0].Single,"sn":"spin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"t","t":4,"rt":$n[0].Single,"sn":"t","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"vel","t":4,"rt":$n[3].Vector2,"sn":"vel"}]}; }, $n);
+    /*MelonAd.ExplosiveTapPLA+Particle end.*/
+
+    /*MelonAd.PulseScale start.*/
+    $m("MelonAd.PulseScale", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":2,"n":"amount","t":4,"rt":$n[0].Single,"sn":"amount","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"speed","t":4,"rt":$n[0].Single,"sn":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*MelonAd.PulseScale end.*/
 
     /*MelonAd.FxKind start.*/
     $m("MelonAd.FxKind", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Bubble","is":true,"t":4,"rt":$n[5].FxKind,"sn":"Bubble","box":function ($v) { return Bridge.box($v, MelonAd.FxKind, System.Enum.toStringFn(MelonAd.FxKind));}},{"a":2,"n":"Debris","is":true,"t":4,"rt":$n[5].FxKind,"sn":"Debris","box":function ($v) { return Bridge.box($v, MelonAd.FxKind, System.Enum.toStringFn(MelonAd.FxKind));}},{"a":2,"n":"FlamePuff","is":true,"t":4,"rt":$n[5].FxKind,"sn":"FlamePuff","box":function ($v) { return Bridge.box($v, MelonAd.FxKind, System.Enum.toStringFn(MelonAd.FxKind));}},{"a":2,"n":"Smoke","is":true,"t":4,"rt":$n[5].FxKind,"sn":"Smoke","box":function ($v) { return Bridge.box($v, MelonAd.FxKind, System.Enum.toStringFn(MelonAd.FxKind));}}]}; }, $n);

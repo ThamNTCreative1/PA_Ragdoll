@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_Script: {fileID: 11500000, guid: fad22e96e91c48d4875eed759dfc0698, type: 3}
+  m_Name: StickyBomb
+  segments:
+  - center: {x: 0, y: 0, z: 0}
+    size: {x: 1, y: 0.67, z: 0.62}
+    sides: 4
+    topRadius: 1
+    color: {r: 0.2353, g: 0.2627, b: 0.2980, a: 1}
+  - center: {x: 0, y: 0.39, z: 0}
+    size: {x: 0.53, y: 0.12, z: 0.4}
+    sides: 4
+    topRadius: 1
+    color: {r: 0.3176, g: 0.7686, b: 0.7922, a: 1}
+  - center: {x: -0.5, y: 0, z: 0}
+    size: {x: 0.1, y: 0.74, z: 0.65}
+    sides: 4
+    topRadius: 1
+    color: {r: 1.0000, g: 0.7373, b: 0.2353, a: 1}
+  - center: {x: 0.5, y: 0, z: 0}
+    size: {x: 0.1, y: 0.74, z: 0.65}
+    sides: 4
+    topRadius: 1
+    color: {r: 1.0000, g: 0.7373, b: 0.2353, a: 1}

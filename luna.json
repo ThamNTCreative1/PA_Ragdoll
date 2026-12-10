@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "83336d6262c2dbe44ad1c159a3170903",
-    "applicationID": 42071,
-    "creativeName": "C1_2612_HuyNQ_RSNM_V09_YenTTH",
+    "applicationID": 43685,
+    "creativeName": "C1_2612_HuyNQ_OBP_V18_ThuLH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,11 +130,12 @@
             ]
         },
         "scenes": [
-            "Assets/_Game/Scenes/Main_WeaponInventory.unity"
+            "Assets/_Game/Scenes/Main_ExplosiveTap.unity"
         ],
         "disabledScenes": [
             "Assets/_Game/Scenes/Main.unity",
-            "Assets/_Game/Scenes/Main_SSP.unity"
+            "Assets/_Game/Scenes/Main_SSP.unity",
+            "Assets/_Game/Scenes/Main_WeaponInventory.unity"
         ],
         "startupScene": 0,
         "packages": {
@@ -6364,7 +6365,7 @@
             },
             {
                 "name": "UnityEngine.Space",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.SpriteAlignment",
@@ -8245,6 +8246,18 @@
             {
                 "name": "IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty",
                 "excluded": true
+            },
+            {
+                "name": "MelonAd.BombModel",
+                "excluded": false
+            },
+            {
+                "name": "MelonAd.ExplosiveTapPLA.Phase",
+                "excluded": false
+            },
+            {
+                "name": "MelonAd.ExplosiveTapPLA.RigSkin",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -15226,7 +15239,7 @@
                     },
                     {
                         "name": "min#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "min#set",
@@ -16752,7 +16765,7 @@
                     },
                     {
                         "name": "Rotate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Rotate$1",
@@ -16760,7 +16773,7 @@
                     },
                     {
                         "name": "Rotate$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RotateAround",
@@ -18718,7 +18731,7 @@
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -19026,7 +19039,7 @@
                     },
                     {
                         "name": "preserveAspect#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -19706,7 +19719,7 @@
                     },
                     {
                         "name": "alpha#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "enableVertexGradient#get",
@@ -21948,7 +21961,7 @@
                     },
                     {
                         "name": "insideUnitCircle#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "rotation#get",
@@ -23254,7 +23267,7 @@
                     },
                     {
                         "name": "name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "pixelsPerUnit#get",
@@ -24988,7 +25001,7 @@
                     },
                     {
                         "name": "currentVertCount#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -24996,15 +25009,15 @@
                     },
                     {
                         "name": "AddTriangle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddVert",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddVert$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddVert$2",
@@ -25016,7 +25029,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddUIVertexQuad",
@@ -27809,6 +27822,10 @@
                     {
                         "name": "OpenStore",
                         "excluded": false
+                    },
+                    {
+                        "name": "ShowEndcard",
+                        "excluded": true
                     }
                 ]
             },
@@ -30438,6 +30455,290 @@
                     },
                     {
                         "name": "LateUpdate",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.BombModel.Segment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ExplosiveTapPLA",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EndTimer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CanTap",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnSlot",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AliveTargets",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CtaAfter",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ThrowBomb",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Explode",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Kill",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddDecal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NextWave",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnWave",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CreateMonster",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaceMonster",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LaneX",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetGroupRot",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FloorTop",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateMonsters",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewParticle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Spawn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateParticles",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateShake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandTutorial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SlotPoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandAnim",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideHand",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetHandScale",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetHandAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Select",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Pop",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CanvasSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyLayout",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplySafeArea",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FitBackground",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FinishGame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaySfx",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ExplosiveTapPLA.Monster",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ExplosiveTapPLA.Particle",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ExplosiveTapPLA.RigPart",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PulseScale",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.BombModelGraphic",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Rim",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Bind",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Add",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetTurn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnPopulateMesh",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.BombModelGraphic.Triangle",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Depth#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
                         "excluded": false
                     }
                 ]
