@@ -7,10 +7,10 @@
           <value>
             <TabSessionState>
               <option name="projectPath" value="D:\ProjectGitHub\PA_Ragdoll" />
-              <option name="provider" value="codex" />
-              <option name="sessionId" value="01a25ed4-bb1c-76e3-ab57-afc95d7fd2ed" />
+              <option name="provider" value="claude" />
+              <option name="sessionId" value="3e440550-a5bd-4fc1-bb88-1df21cea7277" />
               <option name="cwd" value="D:\ProjectGitHub\PA_Ragdoll" />
-              <option name="model" value="gpt-6.2-astra" />
+              <option name="model" value="claude-opus-5-5[1m]" />
               <option name="permissionMode" value="bypassPermissions" />
             </TabSessionState>
           </value>

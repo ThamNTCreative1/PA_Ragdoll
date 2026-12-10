@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Game/Scenes/Main_PressToAim.unity
+    guid: df26d8b88a881f842891631558ba1f24
+  - enabled: 0
     path: Assets/_Game/Scenes/Main_ExplosiveTap.unity
     guid: 501f49423875c2b49b49c359d54ad7af
   - enabled: 0

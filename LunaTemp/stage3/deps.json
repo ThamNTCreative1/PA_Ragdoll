@@ -23,6 +23,8 @@
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/ExplosiveTap/BombModelGraphic.cs",
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/LunaController.cs",
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/Ragdoll/CharacterSelector.cs",
+      "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/PressToAim/PressToAimPLA.cs",
+      "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/ExplosiveTap/PulseScale.cs",
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/UI/CtaOverlay.cs",
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/UI/UIController.cs",
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/WeaponShowcase/WeaponInventoryPLA.cs",
@@ -35,9 +37,6 @@
     ],
     [
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/Core/ScreenBackground.cs"
-    ],
-    [
-      "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/ExplosiveTap/PulseScale.cs"
     ],
     [
       "D:/ProjectGitHub/PA_Ragdoll/LunaTemp/stage3/processed-scripts/Assets/_Game/Scripts/UI/UICover.cs"

@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "83336d6262c2dbe44ad1c159a3170903",
     "applicationID": 43685,
-    "creativeName": "C1_2612_HuyNQ_OBP_V18_ThuLH",
+    "creativeName": "C1_2612_HuyNQ_OBP_V19_ThuLH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,10 +130,11 @@
             ]
         },
         "scenes": [
-            "Assets/_Game/Scenes/Main_ExplosiveTap.unity"
+            "Assets/_Game/Scenes/Main_PressToAim.unity"
         ],
         "disabledScenes": [
             "Assets/_Game/Scenes/Main.unity",
+            "Assets/_Game/Scenes/Main_ExplosiveTap.unity",
             "Assets/_Game/Scenes/Main_SSP.unity",
             "Assets/_Game/Scenes/Main_WeaponInventory.unity"
         ],
@@ -8258,6 +8259,18 @@
             {
                 "name": "MelonAd.ExplosiveTapPLA.RigSkin",
                 "excluded": false
+            },
+            {
+                "name": "MelonAd.PressToAimPLA.HitType",
+                "excluded": false
+            },
+            {
+                "name": "MelonAd.PressToAimPLA.Part",
+                "excluded": false
+            },
+            {
+                "name": "MelonAd.PressToAimPLA.State",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -14979,7 +14992,7 @@
                     },
                     {
                         "name": "DeltaAngle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "NextPowerOfTwo",
@@ -16629,7 +16642,7 @@
                     },
                     {
                         "name": "localEulerAngles#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localEulerAngles#set",
@@ -16737,7 +16750,7 @@
                     },
                     {
                         "name": "TransformPoint$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformPoint",
@@ -29207,7 +29220,7 @@
                     },
                     {
                         "name": "Resize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Resize$1",
@@ -29409,7 +29422,7 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -29429,7 +29442,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -30438,28 +30451,6 @@
                 ]
             },
             {
-                "className": "EndcardLayout",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "Position",
-                        "excluded": false
-                    },
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnEnable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "LateUpdate",
-                        "excluded": false
-                    }
-                ]
-            },
-            {
                 "className": "MelonAd.BombModel.Segment",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -30675,7 +30666,7 @@
                     },
                     {
                         "name": "Update",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -30739,6 +30730,454 @@
                     },
                     {
                         "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Rot",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dir",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LerpHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RayBox",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "EndTimer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PointerY",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildScene",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildBody",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddPart",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewWeapon",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildHud",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyLayout",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandBase",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateBodies",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateBody",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HipJoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Shoulder",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShoulderUpright",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyPose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetJoint",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FreeArm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SolveArm",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadyHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CurrentHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaceHeld",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Attach",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DetachWeapon",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ToBody",
+                        "excluded": false
+                    },
+                    {
+                        "name": "P",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ToStage",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StageRect",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Muzzle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AimDir",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AimAtApple",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HeadTop",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplePos",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateApple",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SmashApple",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewApple",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAimLine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Fire",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MuzzleFlash",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateShots",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Resolve",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StickAxe",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AfterShot",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LockerHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PickAxe",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PickRocket",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ThrowAxe",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Raycast",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Damage",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ToBone",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddDecal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sparks",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Blast",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Fling",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Gib",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddLoose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddLoose$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateLooses",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateTutorial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetTutorialActive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HideTutorial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RefreshHud",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowEndcard",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PopIn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewParticle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Spawn",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateParticles",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateShake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewRect",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayRandom",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaySfx",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BeginMove",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StepMove",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Body",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Hit",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Hold",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Loose",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Particle",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Shot",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.PressToAimPLA.Weapon",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
                         "excluded": false
                     }
                 ]
