@@ -255,11 +255,11 @@ namespace MelonAd
             if (EndTime > 0f) StartCoroutine(EndTimer());
         }
 
-        /// <summary>Silent countdown (no UI): when it runs out the game ends and the store opens.</summary>
+        /// <summary>Silent countdown (no UI): when it runs out the endcard shows (store opens only via PLAY).</summary>
         IEnumerator EndTimer()
         {
             yield return new WaitForSeconds(EndTime);
-            OpenStore();
+            ShowEndcard();
         }
 
         void Update()
@@ -609,8 +609,15 @@ namespace MelonAd
         void OnStart()
         {
             if (endcardVisible) return;
-            endcardVisible = true;
             PlaySfx(clickSfx, 1f);
+            ShowEndcard();
+        }
+
+        /// <summary>Hides the inventory and shows the endcard. Used by START and by the end timer.</summary>
+        void ShowEndcard()
+        {
+            if (endcardVisible) return;
+            endcardVisible = true;
             StopAllCoroutines();
             safeRoot.gameObject.SetActive(false);
 
