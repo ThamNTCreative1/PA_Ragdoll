@@ -93,7 +93,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "OBP__V19",
+    "git-widget-placeholder": "OBP__V20",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -152,7 +152,7 @@
       <workItem from="1794306309871" duration="3013000" />
       <workItem from="1794362276168" duration="10758000" />
       <workItem from="1796269327793" duration="7842000" />
-      <workItem from="1796876726689" duration="8338000" />
+      <workItem from="1796876726689" duration="13098000" />
     </task>
     <servers />
   </component>

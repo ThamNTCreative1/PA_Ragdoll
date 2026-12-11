@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "83336d6262c2dbe44ad1c159a3170903",
     "applicationID": 43685,
-    "creativeName": "C1_2612_HuyNQ_OBP_V19_ThuLH",
+    "creativeName": "C1_2612_HuyNQ_OBP_V20_ThuLH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -130,11 +130,12 @@
             ]
         },
         "scenes": [
-            "Assets/_Game/Scenes/Main_PressToAim.unity"
+            "Assets/_Game/Scenes/Main_ControlWhale.unity"
         ],
         "disabledScenes": [
             "Assets/_Game/Scenes/Main.unity",
             "Assets/_Game/Scenes/Main_ExplosiveTap.unity",
+            "Assets/_Game/Scenes/Main_PressToAim.unity",
             "Assets/_Game/Scenes/Main_SSP.unity",
             "Assets/_Game/Scenes/Main_WeaponInventory.unity"
         ],
@@ -8271,6 +8272,14 @@
             {
                 "name": "MelonAd.PressToAimPLA.State",
                 "excluded": false
+            },
+            {
+                "name": "MelonAd.ControlWhalePLA.State",
+                "excluded": false
+            },
+            {
+                "name": "MelonAd.ControlWhalePLA.Weed",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -15008,7 +15017,7 @@
                     },
                     {
                         "name": "Exp",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PingPong",
@@ -15072,7 +15081,7 @@
                     },
                     {
                         "name": "MoveTowardsAngle",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -16834,7 +16843,7 @@
                     },
                     {
                         "name": "SetSiblingIndex",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetAsFirstSibling",
@@ -31174,6 +31183,256 @@
             },
             {
                 "className": "MelonAd.PressToAimPLA.Weapon",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ControlWhalePLA",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Roll",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Stick",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BackOut",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dir",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Rot",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewRect",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewImage",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAlphaTree",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LayoutWater",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScreenToUi",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HandleInput",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildWhale",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWhale",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RenderWhale",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PointAt",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildSkins",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewChar",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnInitial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnOffscreen",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateChars",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAlive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PoseAlive",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RV",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Pose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RenderChar",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TryHit",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Kill",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateDead",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildDecor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateFish",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWeeds",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAmbient",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateCamera",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateTutorial",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RefreshHud",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateHud",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyHudAlpha",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ShowUpgrade",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateUpgrade",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Splash",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Bubble",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Blood",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewParticle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SpawnParticle",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateParticles",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaySfx",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ControlWhalePLA.Char",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ControlWhalePLA.Fish",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ControlWhalePLA.Particle",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "MelonAd.ControlWhalePLA.Skin",
                 "staticMethods": [],
                 "instanceMethods": [
                     {

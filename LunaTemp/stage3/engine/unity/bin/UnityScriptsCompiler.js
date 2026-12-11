@@ -1,6 +1,6 @@
-if ( TRACE ) { TRACE( JSON.parse( '["LunaController#init","LunaController#Awake","LunaController#Start","LunaController#ApplyCharacter","LunaController#ClickCTA","LunaController#EndGame","MelonAd.Acid#init","MelonAd.Acid#OnTriggerEnter2D","MelonAd.Acid#OnTriggerExit2D","MelonAd.Acid#Update","MelonAd.Acid#ResetState","MelonAd.AudioManager#init","MelonAd.AudioManager#Awake","MelonAd.AudioManager#Play","MelonAd.AudioManager#PlayOverlap","MelonAd.AudioManager#PlayIfIdle","MelonAd.AudioManager#IsPlaying","MelonAd.AudioManager#Stop","MelonAd.BombModel.Segment#init","MelonAd.BombModelGraphic#Rim","MelonAd.BombModelGraphic#init","MelonAd.BombModelGraphic#Bind","MelonAd.BombModelGraphic#Add","MelonAd.BombModelGraphic#SetTurn","MelonAd.BombModelGraphic#OnPopulateMesh","MelonAd.BombModelGraphic.Triangle#getDefaultValue","MelonAd.BombModelGraphic.Triangle#Depth#get","MelonAd.BombModelGraphic.Triangle#init","MelonAd.BombModelGraphic.Triangle#ctor","MelonAd.BombModelGraphic.Triangle#getHashCode","MelonAd.BombModelGraphic.Triangle#equals","MelonAd.BombModelGraphic.Triangle#$clone","MelonAd.Bullet#init","MelonAd.Bullet#Launch","MelonAd.Bullet#Update","MelonAd.Bullet#OnCollisionEnter2D","MelonAd.CharacterSelector#Current#get","MelonAd.CharacterSelector#Apply","MelonAd.CtaOverlay#Awake","MelonAd.CtaOverlay#Show","MelonAd.CtaOverlay#Hide","MelonAd.CtaOverlay#OnClick","MelonAd.ExplosiveTapPLA#init","MelonAd.ExplosiveTapPLA#SetAlpha","MelonAd.ExplosiveTapPLA#init","MelonAd.ExplosiveTapPLA#Awake","MelonAd.ExplosiveTapPLA#Start","MelonAd.ExplosiveTapPLA#EndTimer","MelonAd.ExplosiveTapPLA#Update","MelonAd.ExplosiveTapPLA#CanTap","MelonAd.ExplosiveTapPLA#OnSlot","MelonAd.ExplosiveTapPLA#AliveTargets","MelonAd.ExplosiveTapPLA#CtaAfter","MelonAd.ExplosiveTapPLA#ThrowBomb","MelonAd.ExplosiveTapPLA#Explode","MelonAd.ExplosiveTapPLA#Kill","MelonAd.ExplosiveTapPLA#AddDecal","MelonAd.ExplosiveTapPLA#NextWave","MelonAd.ExplosiveTapPLA#SpawnWave","MelonAd.ExplosiveTapPLA#CreateMonster","MelonAd.ExplosiveTapPLA#PlaceMonster","MelonAd.ExplosiveTapPLA#LaneX","MelonAd.ExplosiveTapPLA#SetGroupRot","MelonAd.ExplosiveTapPLA#FloorTop","MelonAd.ExplosiveTapPLA#UpdateMonsters","MelonAd.ExplosiveTapPLA#NewParticle","MelonAd.ExplosiveTapPLA#Spawn","MelonAd.ExplosiveTapPLA#UpdateParticles","MelonAd.ExplosiveTapPLA#UpdateShake","MelonAd.ExplosiveTapPLA#HandTutorial","MelonAd.ExplosiveTapPLA#SlotPoint","MelonAd.ExplosiveTapPLA#HandAnim","MelonAd.ExplosiveTapPLA#HideHand","MelonAd.ExplosiveTapPLA#SetHandScale","MelonAd.ExplosiveTapPLA#SetHandAlpha","MelonAd.ExplosiveTapPLA#Select","MelonAd.ExplosiveTapPLA#Pop","MelonAd.ExplosiveTapPLA#CanvasSize","MelonAd.ExplosiveTapPLA#ApplyLayout","MelonAd.ExplosiveTapPLA#ApplySafeArea","MelonAd.ExplosiveTapPLA#FitBackground","MelonAd.ExplosiveTapPLA#FinishGame","MelonAd.ExplosiveTapPLA#PlaySfx","MelonAd.ExplosiveTapPLA.Monster#init","MelonAd.ExplosiveTapPLA.Particle#init","MelonAd.ExplosiveTapPLA.RigPart#init","MelonAd.FlameParticle#init","MelonAd.FlameParticle#Launch","MelonAd.FlameParticle#Update","MelonAd.FlameParticle#Apply","MelonAd.FlameThrower#init","MelonAd.FlameThrower#Start","MelonAd.FlameThrower#Update","MelonAd.FlameThrower#Emit","MelonAd.FlameThrower#ResetState","MelonAd.FxManager#SetAlpha","MelonAd.FxManager#RandOffset","MelonAd.FxManager#init","MelonAd.FxManager#Awake","MelonAd.FxManager#Create","MelonAd.FxManager#Take","MelonAd.FxManager#BurnPuff","MelonAd.FxManager#Debris","MelonAd.FxManager#Blood","MelonAd.FxManager#Bubble","MelonAd.FxManager#ClearAll","MelonAd.FxManager#Update","MelonAd.GameConfig#init","MelonAd.GameConfig#Awake","MelonAd.GameManager#IsDragging#get","MelonAd.GameManager#init","MelonAd.GameManager#Awake","MelonAd.GameManager#Start","MelonAd.GameManager#TutorialOn","MelonAd.GameManager#BeginRound","MelonAd.GameManager#WorldScale","MelonAd.GameManager#Update","MelonAd.GameManager#FixedUpdate","MelonAd.GameManager#ScreenToWorld","MelonAd.GameManager#OnPointerDown","MelonAd.GameManager#StartDrag","MelonAd.GameManager#RemovePin","MelonAd.GameManager#UpdateTutorial","MelonAd.GameManager#SetDragFingerAlpha","MelonAd.GameManager#HideFingers","MelonAd.GameManager#OnManDied","MelonAd.GameManager#ShowFailLater","MelonAd.GameManager#OnFailButton","MelonAd.GameManager#OnExitReached","MelonAd.GameManager#ConfirmWin","MelonAd.GameManager#DoWin","MelonAd.GameManager#ShowWinLater","MelonAd.GameManager#OnTimeUp","MelonAd.GameManager#ZoomToExit","MelonAd.Grabbable#CanGrab","MelonAd.LevelRefs#init","MelonAd.LevelRefs#Init","MelonAd.LevelRefs#Capture","MelonAd.LevelRefs#ResetLevel","MelonAd.LevelRefs.TState#init","MelonAd.LunaBridge#GameEnded","MelonAd.LunaBridge#InstallFullGame","MelonAd.LunaBridge#Event","MelonAd.MonsterPit#WaveArms","MelonAd.MonsterPit#Grab","MelonAd.MonsterPit#Hide","MelonAd.MonsterPit#init","MelonAd.MonsterPit#Awake","MelonAd.MonsterPit#Update","MelonAd.MonsterPit#Eat","MelonAd.MonsterPit#Closest","MelonAd.MonsterPit#Mouth","MelonAd.MonsterPit#EatRoutine","MelonAd.MonsterPit#Pull","MelonAd.MonsterPit#ResetState","MelonAd.MonsterPit.Mon#init","MelonAd.Pin#init","MelonAd.Pin#Remove","MelonAd.Pin#Fly","MelonAd.Pin#ResetState","MelonAd.PressToAimPLA#init","MelonAd.PressToAimPLA#Rot","MelonAd.PressToAimPLA#Dir","MelonAd.PressToAimPLA#LerpHold","MelonAd.PressToAimPLA#RayBox","MelonAd.PressToAimPLA#SetAlpha","MelonAd.PressToAimPLA#init","MelonAd.PressToAimPLA#Awake","MelonAd.PressToAimPLA#Start","MelonAd.PressToAimPLA#EndTimer","MelonAd.PressToAimPLA#Update","MelonAd.PressToAimPLA#PointerY","MelonAd.PressToAimPLA#HandleInput","MelonAd.PressToAimPLA#BuildScene","MelonAd.PressToAimPLA#BuildBody","MelonAd.PressToAimPLA#AddPart","MelonAd.PressToAimPLA#NewWeapon","MelonAd.PressToAimPLA#BuildHud","MelonAd.PressToAimPLA#ApplyLayout","MelonAd.PressToAimPLA#HandBase","MelonAd.PressToAimPLA#UpdateBodies","MelonAd.PressToAimPLA#UpdateBody","MelonAd.PressToAimPLA#HipJoint","MelonAd.PressToAimPLA#Shoulder","MelonAd.PressToAimPLA#ShoulderUpright","MelonAd.PressToAimPLA#ApplyPose","MelonAd.PressToAimPLA#SetJoint","MelonAd.PressToAimPLA#FreeArm","MelonAd.PressToAimPLA#SolveArm","MelonAd.PressToAimPLA#ReadyHold","MelonAd.PressToAimPLA#SetHold","MelonAd.PressToAimPLA#CurrentHold","MelonAd.PressToAimPLA#PlaceHeld","MelonAd.PressToAimPLA#Attach","MelonAd.PressToAimPLA#DetachWeapon","MelonAd.PressToAimPLA#ToBody","MelonAd.PressToAimPLA#P","MelonAd.PressToAimPLA#ToStage","MelonAd.PressToAimPLA#StageRect","MelonAd.PressToAimPLA#Muzzle","MelonAd.PressToAimPLA#AimDir","MelonAd.PressToAimPLA#AimAtApple","MelonAd.PressToAimPLA#HeadTop","MelonAd.PressToAimPLA#ApplePos","MelonAd.PressToAimPLA#UpdateApple","MelonAd.PressToAimPLA#SmashApple","MelonAd.PressToAimPLA#NewApple","MelonAd.PressToAimPLA#UpdateAimLine","MelonAd.PressToAimPLA#Fire","MelonAd.PressToAimPLA#MuzzleFlash","MelonAd.PressToAimPLA#UpdateShots","MelonAd.PressToAimPLA#Resolve","MelonAd.PressToAimPLA#StickAxe","MelonAd.PressToAimPLA#AfterShot","MelonAd.PressToAimPLA#BeginMove","MelonAd.PressToAimPLA#StepMove","MelonAd.PressToAimPLA#LockerHold","MelonAd.PressToAimPLA#PickAxe","MelonAd.PressToAimPLA#PickRocket","MelonAd.PressToAimPLA#ThrowAxe","MelonAd.PressToAimPLA#Raycast","MelonAd.PressToAimPLA#Damage","MelonAd.PressToAimPLA#ToBone","MelonAd.PressToAimPLA#AddDecal","MelonAd.PressToAimPLA#Sparks","MelonAd.PressToAimPLA#Blast","MelonAd.PressToAimPLA#Fling","MelonAd.PressToAimPLA#Gib","MelonAd.PressToAimPLA#AddLoose","MelonAd.PressToAimPLA#AddLoose$1","MelonAd.PressToAimPLA#UpdateLooses","MelonAd.PressToAimPLA#UpdateTutorial","MelonAd.PressToAimPLA#SetTutorialActive","MelonAd.PressToAimPLA#HideTutorial","MelonAd.PressToAimPLA#RefreshHud","MelonAd.PressToAimPLA#ShowEndcard","MelonAd.PressToAimPLA#PopIn","MelonAd.PressToAimPLA#NewParticle","MelonAd.PressToAimPLA#Spawn","MelonAd.PressToAimPLA#UpdateParticles","MelonAd.PressToAimPLA#UpdateShake","MelonAd.PressToAimPLA#NewRect","MelonAd.PressToAimPLA#PlayRandom","MelonAd.PressToAimPLA#PlaySfx","MelonAd.PressToAimPLA.Body#init","MelonAd.PressToAimPLA.Hit#getDefaultValue","MelonAd.PressToAimPLA.Hit#init","MelonAd.PressToAimPLA.Hit#ctor","MelonAd.PressToAimPLA.Hit#getHashCode","MelonAd.PressToAimPLA.Hit#equals","MelonAd.PressToAimPLA.Hit#$clone","MelonAd.PressToAimPLA.Hold#getDefaultValue","MelonAd.PressToAimPLA.Hold#init","MelonAd.PressToAimPLA.Hold#ctor","MelonAd.PressToAimPLA.Hold#getHashCode","MelonAd.PressToAimPLA.Hold#equals","MelonAd.PressToAimPLA.Hold#$clone","MelonAd.PressToAimPLA.Loose#init","MelonAd.PressToAimPLA.Particle#init","MelonAd.PressToAimPLA.Shot#init","MelonAd.PressToAimPLA.Weapon#init","MelonAd.PulseScale#init","MelonAd.PulseScale#Update","MelonAd.Ragdoll#IsGround","MelonAd.Ragdoll#init","MelonAd.Ragdoll#FixedUpdate","MelonAd.Ragdoll#IsFoot","MelonAd.Ragdoll#OnPartCollisionExit","MelonAd.Ragdoll#Grounded","MelonAd.Ragdoll#InExit","MelonAd.Ragdoll#OnPartTriggerExit","MelonAd.Ragdoll#Update","MelonAd.Ragdoll#OnPartCollision","MelonAd.Ragdoll#Blocked","MelonAd.Ragdoll#OnPartTrigger","MelonAd.Ragdoll#Burn","MelonAd.Ragdoll#Melt","MelonAd.Ragdoll#Eaten","MelonAd.Ragdoll#Shot","MelonAd.Ragdoll#StartHole","MelonAd.Ragdoll#Die","MelonAd.Ragdoll#ResetState","MelonAd.RagdollPart#ShowBurnt","MelonAd.RagdollPart#ShowSkeleton","MelonAd.RagdollPart#OnCollisionEnter2D","MelonAd.RagdollPart#OnCollisionExit2D","MelonAd.RagdollPart#OnTriggerEnter2D","MelonAd.RagdollPart#OnTriggerExit2D","MelonAd.Rifle#init","MelonAd.Rifle#Start","MelonAd.Rifle#OnPinRemoved","MelonAd.Rifle#Update","MelonAd.Rifle#Shoot","MelonAd.Rifle#UpdateFlash","MelonAd.Rifle#Fall","MelonAd.Rifle#ResetState","MelonAd.Spike#Break","MelonAd.Spike#OnCollisionEnter2D","MelonAd.Spike#ResetState","MelonAd.StormFx#init","MelonAd.StormFx#Respawn","MelonAd.StormFx#Scale#get","MelonAd.StormFx#init","MelonAd.StormFx#Awake","MelonAd.StormFx#Start","MelonAd.StormFx#CamRect","MelonAd.StormFx#Begin","MelonAd.StormFx#Stop","MelonAd.StormFx#Update","MelonAd.StormFx#LateFlash","MelonAd.StormFx#InitRain","MelonAd.StormFx#UpdateRain","MelonAd.StormFx#Strike","MelonAd.StormFx#CreateBolt","MelonAd.StormFx#Build","MelonAd.StormFx#SetSegment","MelonAd.StormFx#Place","MelonAd.StormFx#Play","MelonAd.StormFx#Flash","MelonAd.StormFx#FlashRoutine","MelonAd.StormFx#SetFlash","MelonAd.StormFx#CreateSprite","MelonAd.StormFx.Bolt#init","MelonAd.UIController#Wiggle","MelonAd.UIController#IntroActive#get","MelonAd.UIController#init","MelonAd.UIController#Awake","MelonAd.UIController#DismissIntro","MelonAd.UIController#TickIntro","MelonAd.UIController#ApplyIntro","MelonAd.UIController#OnRetryClicked","MelonAd.UIController#OnNextClicked","MelonAd.UIController#ShowHint","MelonAd.UIController#ShowFail","MelonAd.UIController#HideFail","MelonAd.UIController#ShowWin","MelonAd.UIController#HideWin","MelonAd.UIController#Update","MelonAd.UIController#AnimateHead","MelonAd.UIController.Popup#Valid#get","MelonAd.UIController.Popup#init","MelonAd.UIController.Popup#Init","MelonAd.UIController.Popup#Show","MelonAd.UIController.Popup#Hide","MelonAd.UIController.Popup#Tick","MelonAd.UIController.Popup#Apply","MelonAd.UIController.Popup#AnimateButton","MelonAd.WeaponInventoryPLA#SetRect","MelonAd.WeaponInventoryPLA#Place","MelonAd.WeaponInventoryPLA#init","MelonAd.WeaponInventoryPLA#Awake","MelonAd.WeaponInventoryPLA#BindSlot","MelonAd.WeaponInventoryPLA#OnSlot","MelonAd.WeaponInventoryPLA#Select","MelonAd.WeaponInventoryPLA#ShowTab","MelonAd.WeaponInventoryPLA#ApplyTab","MelonAd.WeaponInventoryPLA#StyleTab","MelonAd.WeaponInventoryPLA#PlaySfx","MelonAd.WeaponInventoryPLA#Pop","MelonAd.WeaponInventoryPLA#Start","MelonAd.WeaponInventoryPLA#EndTimer","MelonAd.WeaponInventoryPLA#Update","MelonAd.WeaponInventoryPLA#LateUpdate","MelonAd.WeaponInventoryPLA#ApplySafeArea","MelonAd.WeaponInventoryPLA#CreateSafeRoot","MelonAd.WeaponInventoryPLA#ApplyLayout","MelonAd.WeaponInventoryPLA#RefreshGridNow","MelonAd.WeaponInventoryPLA#LayoutGrid","MelonAd.WeaponInventoryPLA#LayoutPage","MelonAd.WeaponInventoryPLA#FitBackground","MelonAd.WeaponInventoryPLA#ScrollHint","MelonAd.WeaponInventoryPLA#Anim","MelonAd.WeaponInventoryPLA#SetHandScale","MelonAd.WeaponInventoryPLA#SetContentY","MelonAd.WeaponInventoryPLA#SetHandAlpha","MelonAd.WeaponInventoryPLA#OnStart","MelonAd.WeaponInventoryPLA#ShowEndcard","MelonAd.WeaponInventoryPLA#OnPlay","MelonAd.WeaponInventoryPLA#OpenStore"]' ) ); }
+if ( TRACE ) { TRACE( JSON.parse( '["LunaController#init","LunaController#Awake","LunaController#Start","LunaController#ApplyCharacter","LunaController#ClickCTA","LunaController#EndGame","MelonAd.Acid#init","MelonAd.Acid#OnTriggerEnter2D","MelonAd.Acid#OnTriggerExit2D","MelonAd.Acid#Update","MelonAd.Acid#ResetState","MelonAd.AudioManager#init","MelonAd.AudioManager#Awake","MelonAd.AudioManager#Play","MelonAd.AudioManager#PlayOverlap","MelonAd.AudioManager#PlayIfIdle","MelonAd.AudioManager#IsPlaying","MelonAd.AudioManager#Stop","MelonAd.BombModel.Segment#init","MelonAd.BombModelGraphic#Rim","MelonAd.BombModelGraphic#init","MelonAd.BombModelGraphic#Bind","MelonAd.BombModelGraphic#Add","MelonAd.BombModelGraphic#SetTurn","MelonAd.BombModelGraphic#OnPopulateMesh","MelonAd.BombModelGraphic.Triangle#getDefaultValue","MelonAd.BombModelGraphic.Triangle#Depth#get","MelonAd.BombModelGraphic.Triangle#init","MelonAd.BombModelGraphic.Triangle#ctor","MelonAd.BombModelGraphic.Triangle#getHashCode","MelonAd.BombModelGraphic.Triangle#equals","MelonAd.BombModelGraphic.Triangle#$clone","MelonAd.Bullet#init","MelonAd.Bullet#Launch","MelonAd.Bullet#Update","MelonAd.Bullet#OnCollisionEnter2D","MelonAd.CharacterSelector#Current#get","MelonAd.CharacterSelector#Apply","MelonAd.ControlWhalePLA#init","MelonAd.ControlWhalePLA#Roll","MelonAd.ControlWhalePLA#Stick","MelonAd.ControlWhalePLA#BackOut","MelonAd.ControlWhalePLA#Dir","MelonAd.ControlWhalePLA#Rot","MelonAd.ControlWhalePLA#NewRect","MelonAd.ControlWhalePLA#NewImage","MelonAd.ControlWhalePLA#SetAlpha","MelonAd.ControlWhalePLA#SetAlphaTree","MelonAd.ControlWhalePLA#init","MelonAd.ControlWhalePLA#Awake","MelonAd.ControlWhalePLA#Start","MelonAd.ControlWhalePLA#Update","MelonAd.ControlWhalePLA#LayoutWater","MelonAd.ControlWhalePLA#ScreenToUi","MelonAd.ControlWhalePLA#HandleInput","MelonAd.ControlWhalePLA#BuildWhale","MelonAd.ControlWhalePLA#UpdateWhale","MelonAd.ControlWhalePLA#RenderWhale","MelonAd.ControlWhalePLA#PointAt","MelonAd.ControlWhalePLA#BuildSkins","MelonAd.ControlWhalePLA#NewChar","MelonAd.ControlWhalePLA#SpawnInitial","MelonAd.ControlWhalePLA#SpawnOffscreen","MelonAd.ControlWhalePLA#UpdateChars","MelonAd.ControlWhalePLA#UpdateAlive","MelonAd.ControlWhalePLA#PoseAlive","MelonAd.ControlWhalePLA#RV","MelonAd.ControlWhalePLA#Pose","MelonAd.ControlWhalePLA#RenderChar","MelonAd.ControlWhalePLA#TryHit","MelonAd.ControlWhalePLA#Kill","MelonAd.ControlWhalePLA#UpdateDead","MelonAd.ControlWhalePLA#BuildDecor","MelonAd.ControlWhalePLA#UpdateFish","MelonAd.ControlWhalePLA#UpdateWeeds","MelonAd.ControlWhalePLA#UpdateAmbient","MelonAd.ControlWhalePLA#UpdateCamera","MelonAd.ControlWhalePLA#UpdateTutorial","MelonAd.ControlWhalePLA#RefreshHud","MelonAd.ControlWhalePLA#UpdateHud","MelonAd.ControlWhalePLA#ApplyHudAlpha","MelonAd.ControlWhalePLA#ShowUpgrade","MelonAd.ControlWhalePLA#UpdateUpgrade","MelonAd.ControlWhalePLA#Splash","MelonAd.ControlWhalePLA#Bubble","MelonAd.ControlWhalePLA#Blood","MelonAd.ControlWhalePLA#NewParticle","MelonAd.ControlWhalePLA#SpawnParticle","MelonAd.ControlWhalePLA#UpdateParticles","MelonAd.ControlWhalePLA#PlaySfx","MelonAd.ControlWhalePLA.Char#init","MelonAd.ControlWhalePLA.Fish#init","MelonAd.ControlWhalePLA.Particle#init","MelonAd.ControlWhalePLA.Skin#init","MelonAd.CtaOverlay#Awake","MelonAd.CtaOverlay#Show","MelonAd.CtaOverlay#Hide","MelonAd.CtaOverlay#OnClick","MelonAd.ExplosiveTapPLA#init","MelonAd.ExplosiveTapPLA#SetAlpha","MelonAd.ExplosiveTapPLA#init","MelonAd.ExplosiveTapPLA#Awake","MelonAd.ExplosiveTapPLA#Start","MelonAd.ExplosiveTapPLA#EndTimer","MelonAd.ExplosiveTapPLA#Update","MelonAd.ExplosiveTapPLA#CanTap","MelonAd.ExplosiveTapPLA#OnSlot","MelonAd.ExplosiveTapPLA#AliveTargets","MelonAd.ExplosiveTapPLA#CtaAfter","MelonAd.ExplosiveTapPLA#ThrowBomb","MelonAd.ExplosiveTapPLA#Explode","MelonAd.ExplosiveTapPLA#Kill","MelonAd.ExplosiveTapPLA#AddDecal","MelonAd.ExplosiveTapPLA#NextWave","MelonAd.ExplosiveTapPLA#SpawnWave","MelonAd.ExplosiveTapPLA#CreateMonster","MelonAd.ExplosiveTapPLA#PlaceMonster","MelonAd.ExplosiveTapPLA#LaneX","MelonAd.ExplosiveTapPLA#SetGroupRot","MelonAd.ExplosiveTapPLA#FloorTop","MelonAd.ExplosiveTapPLA#UpdateMonsters","MelonAd.ExplosiveTapPLA#NewParticle","MelonAd.ExplosiveTapPLA#Spawn","MelonAd.ExplosiveTapPLA#UpdateParticles","MelonAd.ExplosiveTapPLA#UpdateShake","MelonAd.ExplosiveTapPLA#HandTutorial","MelonAd.ExplosiveTapPLA#SlotPoint","MelonAd.ExplosiveTapPLA#HandAnim","MelonAd.ExplosiveTapPLA#HideHand","MelonAd.ExplosiveTapPLA#SetHandScale","MelonAd.ExplosiveTapPLA#SetHandAlpha","MelonAd.ExplosiveTapPLA#Select","MelonAd.ExplosiveTapPLA#Pop","MelonAd.ExplosiveTapPLA#CanvasSize","MelonAd.ExplosiveTapPLA#ApplyLayout","MelonAd.ExplosiveTapPLA#ApplySafeArea","MelonAd.ExplosiveTapPLA#FitBackground","MelonAd.ExplosiveTapPLA#FinishGame","MelonAd.ExplosiveTapPLA#PlaySfx","MelonAd.ExplosiveTapPLA.Monster#init","MelonAd.ExplosiveTapPLA.Particle#init","MelonAd.ExplosiveTapPLA.RigPart#init","MelonAd.FlameParticle#init","MelonAd.FlameParticle#Launch","MelonAd.FlameParticle#Update","MelonAd.FlameParticle#Apply","MelonAd.FlameThrower#init","MelonAd.FlameThrower#Start","MelonAd.FlameThrower#Update","MelonAd.FlameThrower#Emit","MelonAd.FlameThrower#ResetState","MelonAd.FxManager#SetAlpha","MelonAd.FxManager#RandOffset","MelonAd.FxManager#init","MelonAd.FxManager#Awake","MelonAd.FxManager#Create","MelonAd.FxManager#Take","MelonAd.FxManager#BurnPuff","MelonAd.FxManager#Debris","MelonAd.FxManager#Blood","MelonAd.FxManager#Bubble","MelonAd.FxManager#ClearAll","MelonAd.FxManager#Update","MelonAd.GameConfig#init","MelonAd.GameConfig#Awake","MelonAd.GameManager#IsDragging#get","MelonAd.GameManager#init","MelonAd.GameManager#Awake","MelonAd.GameManager#Start","MelonAd.GameManager#TutorialOn","MelonAd.GameManager#BeginRound","MelonAd.GameManager#WorldScale","MelonAd.GameManager#Update","MelonAd.GameManager#FixedUpdate","MelonAd.GameManager#ScreenToWorld","MelonAd.GameManager#OnPointerDown","MelonAd.GameManager#StartDrag","MelonAd.GameManager#RemovePin","MelonAd.GameManager#UpdateTutorial","MelonAd.GameManager#SetDragFingerAlpha","MelonAd.GameManager#HideFingers","MelonAd.GameManager#OnManDied","MelonAd.GameManager#ShowFailLater","MelonAd.GameManager#OnFailButton","MelonAd.GameManager#OnExitReached","MelonAd.GameManager#ConfirmWin","MelonAd.GameManager#DoWin","MelonAd.GameManager#ShowWinLater","MelonAd.GameManager#OnTimeUp","MelonAd.GameManager#ZoomToExit","MelonAd.Grabbable#CanGrab","MelonAd.LevelRefs#init","MelonAd.LevelRefs#Init","MelonAd.LevelRefs#Capture","MelonAd.LevelRefs#ResetLevel","MelonAd.LevelRefs.TState#init","MelonAd.LunaBridge#GameEnded","MelonAd.LunaBridge#InstallFullGame","MelonAd.LunaBridge#Event","MelonAd.MonsterPit#WaveArms","MelonAd.MonsterPit#Grab","MelonAd.MonsterPit#Hide","MelonAd.MonsterPit#init","MelonAd.MonsterPit#Awake","MelonAd.MonsterPit#Update","MelonAd.MonsterPit#Eat","MelonAd.MonsterPit#Closest","MelonAd.MonsterPit#Mouth","MelonAd.MonsterPit#EatRoutine","MelonAd.MonsterPit#Pull","MelonAd.MonsterPit#ResetState","MelonAd.MonsterPit.Mon#init","MelonAd.Pin#init","MelonAd.Pin#Remove","MelonAd.Pin#Fly","MelonAd.Pin#ResetState","MelonAd.PressToAimPLA#init","MelonAd.PressToAimPLA#Rot","MelonAd.PressToAimPLA#Dir","MelonAd.PressToAimPLA#LerpHold","MelonAd.PressToAimPLA#RayBox","MelonAd.PressToAimPLA#SetAlpha","MelonAd.PressToAimPLA#init","MelonAd.PressToAimPLA#Awake","MelonAd.PressToAimPLA#Start","MelonAd.PressToAimPLA#EndTimer","MelonAd.PressToAimPLA#Update","MelonAd.PressToAimPLA#PointerY","MelonAd.PressToAimPLA#HandleInput","MelonAd.PressToAimPLA#BuildScene","MelonAd.PressToAimPLA#BuildBody","MelonAd.PressToAimPLA#AddPart","MelonAd.PressToAimPLA#NewWeapon","MelonAd.PressToAimPLA#BuildHud","MelonAd.PressToAimPLA#ApplyLayout","MelonAd.PressToAimPLA#HandBase","MelonAd.PressToAimPLA#UpdateBodies","MelonAd.PressToAimPLA#UpdateBody","MelonAd.PressToAimPLA#HipJoint","MelonAd.PressToAimPLA#Shoulder","MelonAd.PressToAimPLA#ShoulderUpright","MelonAd.PressToAimPLA#ApplyPose","MelonAd.PressToAimPLA#SetJoint","MelonAd.PressToAimPLA#FreeArm","MelonAd.PressToAimPLA#SolveArm","MelonAd.PressToAimPLA#ReadyHold","MelonAd.PressToAimPLA#SetHold","MelonAd.PressToAimPLA#CurrentHold","MelonAd.PressToAimPLA#PlaceHeld","MelonAd.PressToAimPLA#Attach","MelonAd.PressToAimPLA#DetachWeapon","MelonAd.PressToAimPLA#ToBody","MelonAd.PressToAimPLA#P","MelonAd.PressToAimPLA#ToStage","MelonAd.PressToAimPLA#StageRect","MelonAd.PressToAimPLA#Muzzle","MelonAd.PressToAimPLA#AimDir","MelonAd.PressToAimPLA#AimAtApple","MelonAd.PressToAimPLA#HeadTop","MelonAd.PressToAimPLA#ApplePos","MelonAd.PressToAimPLA#UpdateApple","MelonAd.PressToAimPLA#SmashApple","MelonAd.PressToAimPLA#NewApple","MelonAd.PressToAimPLA#UpdateAimLine","MelonAd.PressToAimPLA#Fire","MelonAd.PressToAimPLA#MuzzleFlash","MelonAd.PressToAimPLA#UpdateShots","MelonAd.PressToAimPLA#Resolve","MelonAd.PressToAimPLA#StickAxe","MelonAd.PressToAimPLA#AfterShot","MelonAd.PressToAimPLA#BeginMove","MelonAd.PressToAimPLA#StepMove","MelonAd.PressToAimPLA#LockerHold","MelonAd.PressToAimPLA#PickAxe","MelonAd.PressToAimPLA#PickRocket","MelonAd.PressToAimPLA#ThrowAxe","MelonAd.PressToAimPLA#Raycast","MelonAd.PressToAimPLA#Damage","MelonAd.PressToAimPLA#ToBone","MelonAd.PressToAimPLA#AddDecal","MelonAd.PressToAimPLA#Sparks","MelonAd.PressToAimPLA#Blast","MelonAd.PressToAimPLA#Fling","MelonAd.PressToAimPLA#Gib","MelonAd.PressToAimPLA#AddLoose","MelonAd.PressToAimPLA#AddLoose$1","MelonAd.PressToAimPLA#UpdateLooses","MelonAd.PressToAimPLA#UpdateTutorial","MelonAd.PressToAimPLA#SetTutorialActive","MelonAd.PressToAimPLA#HideTutorial","MelonAd.PressToAimPLA#RefreshHud","MelonAd.PressToAimPLA#ShowEndcard","MelonAd.PressToAimPLA#PopIn","MelonAd.PressToAimPLA#NewParticle","MelonAd.PressToAimPLA#Spawn","MelonAd.PressToAimPLA#UpdateParticles","MelonAd.PressToAimPLA#UpdateShake","MelonAd.PressToAimPLA#NewRect","MelonAd.PressToAimPLA#PlayRandom","MelonAd.PressToAimPLA#PlaySfx","MelonAd.PressToAimPLA.Body#init","MelonAd.PressToAimPLA.Hit#getDefaultValue","MelonAd.PressToAimPLA.Hit#init","MelonAd.PressToAimPLA.Hit#ctor","MelonAd.PressToAimPLA.Hit#getHashCode","MelonAd.PressToAimPLA.Hit#equals","MelonAd.PressToAimPLA.Hit#$clone","MelonAd.PressToAimPLA.Hold#getDefaultValue","MelonAd.PressToAimPLA.Hold#init","MelonAd.PressToAimPLA.Hold#ctor","MelonAd.PressToAimPLA.Hold#getHashCode","MelonAd.PressToAimPLA.Hold#equals","MelonAd.PressToAimPLA.Hold#$clone","MelonAd.PressToAimPLA.Loose#init","MelonAd.PressToAimPLA.Particle#init","MelonAd.PressToAimPLA.Shot#init","MelonAd.PressToAimPLA.Weapon#init","MelonAd.PulseScale#init","MelonAd.PulseScale#Update","MelonAd.Ragdoll#IsGround","MelonAd.Ragdoll#init","MelonAd.Ragdoll#FixedUpdate","MelonAd.Ragdoll#IsFoot","MelonAd.Ragdoll#OnPartCollisionExit","MelonAd.Ragdoll#Grounded","MelonAd.Ragdoll#InExit","MelonAd.Ragdoll#OnPartTriggerExit","MelonAd.Ragdoll#Update","MelonAd.Ragdoll#OnPartCollision","MelonAd.Ragdoll#Blocked","MelonAd.Ragdoll#OnPartTrigger","MelonAd.Ragdoll#Burn","MelonAd.Ragdoll#Melt","MelonAd.Ragdoll#Eaten","MelonAd.Ragdoll#Shot","MelonAd.Ragdoll#StartHole","MelonAd.Ragdoll#Die","MelonAd.Ragdoll#ResetState","MelonAd.RagdollPart#ShowBurnt","MelonAd.RagdollPart#ShowSkeleton","MelonAd.RagdollPart#OnCollisionEnter2D","MelonAd.RagdollPart#OnCollisionExit2D","MelonAd.RagdollPart#OnTriggerEnter2D","MelonAd.RagdollPart#OnTriggerExit2D","MelonAd.Rifle#init","MelonAd.Rifle#Start","MelonAd.Rifle#OnPinRemoved","MelonAd.Rifle#Update","MelonAd.Rifle#Shoot","MelonAd.Rifle#UpdateFlash","MelonAd.Rifle#Fall","MelonAd.Rifle#ResetState","MelonAd.Spike#Break","MelonAd.Spike#OnCollisionEnter2D","MelonAd.Spike#ResetState","MelonAd.StormFx#init","MelonAd.StormFx#Respawn","MelonAd.StormFx#Scale#get","MelonAd.StormFx#init","MelonAd.StormFx#Awake","MelonAd.StormFx#Start","MelonAd.StormFx#CamRect","MelonAd.StormFx#Begin","MelonAd.StormFx#Stop","MelonAd.StormFx#Update","MelonAd.StormFx#LateFlash","MelonAd.StormFx#InitRain","MelonAd.StormFx#UpdateRain","MelonAd.StormFx#Strike","MelonAd.StormFx#CreateBolt","MelonAd.StormFx#Build","MelonAd.StormFx#SetSegment","MelonAd.StormFx#Place","MelonAd.StormFx#Play","MelonAd.StormFx#Flash","MelonAd.StormFx#FlashRoutine","MelonAd.StormFx#SetFlash","MelonAd.StormFx#CreateSprite","MelonAd.StormFx.Bolt#init","MelonAd.UIController#Wiggle","MelonAd.UIController#IntroActive#get","MelonAd.UIController#init","MelonAd.UIController#Awake","MelonAd.UIController#DismissIntro","MelonAd.UIController#TickIntro","MelonAd.UIController#ApplyIntro","MelonAd.UIController#OnRetryClicked","MelonAd.UIController#OnNextClicked","MelonAd.UIController#ShowHint","MelonAd.UIController#ShowFail","MelonAd.UIController#HideFail","MelonAd.UIController#ShowWin","MelonAd.UIController#HideWin","MelonAd.UIController#Update","MelonAd.UIController#AnimateHead","MelonAd.UIController.Popup#Valid#get","MelonAd.UIController.Popup#init","MelonAd.UIController.Popup#Init","MelonAd.UIController.Popup#Show","MelonAd.UIController.Popup#Hide","MelonAd.UIController.Popup#Tick","MelonAd.UIController.Popup#Apply","MelonAd.UIController.Popup#AnimateButton","MelonAd.WeaponInventoryPLA#SetRect","MelonAd.WeaponInventoryPLA#Place","MelonAd.WeaponInventoryPLA#init","MelonAd.WeaponInventoryPLA#Awake","MelonAd.WeaponInventoryPLA#BindSlot","MelonAd.WeaponInventoryPLA#OnSlot","MelonAd.WeaponInventoryPLA#Select","MelonAd.WeaponInventoryPLA#ShowTab","MelonAd.WeaponInventoryPLA#ApplyTab","MelonAd.WeaponInventoryPLA#StyleTab","MelonAd.WeaponInventoryPLA#PlaySfx","MelonAd.WeaponInventoryPLA#Pop","MelonAd.WeaponInventoryPLA#Start","MelonAd.WeaponInventoryPLA#EndTimer","MelonAd.WeaponInventoryPLA#Update","MelonAd.WeaponInventoryPLA#LateUpdate","MelonAd.WeaponInventoryPLA#ApplySafeArea","MelonAd.WeaponInventoryPLA#CreateSafeRoot","MelonAd.WeaponInventoryPLA#ApplyLayout","MelonAd.WeaponInventoryPLA#RefreshGridNow","MelonAd.WeaponInventoryPLA#LayoutGrid","MelonAd.WeaponInventoryPLA#LayoutPage","MelonAd.WeaponInventoryPLA#FitBackground","MelonAd.WeaponInventoryPLA#ScrollHint","MelonAd.WeaponInventoryPLA#Anim","MelonAd.WeaponInventoryPLA#SetHandScale","MelonAd.WeaponInventoryPLA#SetContentY","MelonAd.WeaponInventoryPLA#SetHandAlpha","MelonAd.WeaponInventoryPLA#OnStart","MelonAd.WeaponInventoryPLA#ShowEndcard","MelonAd.WeaponInventoryPLA#OnPlay","MelonAd.WeaponInventoryPLA#OpenStore"]' ) ); }
 /**
- * @version 1.0.9840.29526
+ * @version 1.0.9841.18417
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -727,6 +727,1865 @@ if ( TRACE ) { TRACE( "MelonAd.CharacterSelector#Apply", this ); }
         }
     });
     /*MelonAd.CharacterSelector end.*/
+
+    /*MelonAd.ControlWhalePLA start.*/
+    /**
+     * Control The Whale playable.
+     Tutorial: a hand circles the joystick ring ("CONTROL THE WHALE") and the whale follows it.
+     The player drags a floating joystick to steer the whale (head + 6 body segments following its own path).
+     Melons walk on the seabed, swim, or tread water at the surface; any touch with the whale knocks them
+     into a ragdoll that falls / sinks dead. Goal hint "CATCH 15 MELONS" (counter counts down).
+     At the 10th kill the UPGRADE card pops up -&gt; tap anywhere = CTA.
+     Hierarchy is built by Game/Control Whale/Build Scene (ControlWhaleBuilder). Screen Space Overlay UI only;
+     whale, characters, fish, weeds and FX are created at runtime from the sprite references below.
+     World space = canvas units, origin at the seabed (y = 0) in the middle of the level, y up.
+     *
+     * @public
+     * @class MelonAd.ControlWhalePLA
+     * @augments UnityEngine.MonoBehaviour
+     */
+    Bridge.define("MelonAd.ControlWhalePLA", {
+        inherits: [UnityEngine.MonoBehaviour],
+        statics: {
+            fields: {
+                K: 0,
+                NP: 0,
+                PHead: 0,
+                PShoulder: 0,
+                PHip: 0,
+                PElbowF: 0,
+                PHandF: 0,
+                PElbowB: 0,
+                PHandB: 0,
+                PKneeF: 0,
+                PAnkleF: 0,
+                PKneeB: 0,
+                PAnkleB: 0,
+                NBones: 0,
+                SpineY: 0,
+                BoneA: null,
+                BoneB: null,
+                ImgPart: null,
+                ImgBone: null,
+                ImgBack: null,
+                SegJointX: null,
+                SegRad: null,
+                BackTint: null,
+                BloodColor: null
+            },
+            ctors: {
+                init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#init", this ); }
+
+                    this.BackTint = new UnityEngine.Color();
+                    this.BloodColor = new UnityEngine.Color();
+                    this.K = 1.6875;
+                    this.NP = 11;
+                    this.PHead = 0;
+                    this.PShoulder = 1;
+                    this.PHip = 2;
+                    this.PElbowF = 3;
+                    this.PHandF = 4;
+                    this.PElbowB = 5;
+                    this.PHandB = 6;
+                    this.PKneeF = 7;
+                    this.PAnkleF = 8;
+                    this.PKneeB = 9;
+                    this.PAnkleB = 10;
+                    this.NBones = 10;
+                    this.SpineY = 306.0;
+                    this.BoneA = System.Array.init([
+                        2, 
+                        1, 
+                        1, 
+                        3, 
+                        1, 
+                        5, 
+                        2, 
+                        7, 
+                        2, 
+                        9
+                    ], System.Int32);
+                    this.BoneB = System.Array.init([
+                        1, 
+                        0, 
+                        3, 
+                        4, 
+                        5, 
+                        6, 
+                        7, 
+                        8, 
+                        9, 
+                        10
+                    ], System.Int32);
+                    this.ImgPart = System.Array.init([
+                        4, 
+                        5, 
+                        6, 
+                        7, 
+                        8, 
+                        3, 
+                        2, 
+                        1, 
+                        0, 
+                        6, 
+                        7, 
+                        8, 
+                        4, 
+                        5
+                    ], System.Int32);
+                    this.ImgBone = System.Array.init([
+                        4, 
+                        5, 
+                        8, 
+                        9, 
+                        9, 
+                        0, 
+                        0, 
+                        0, 
+                        1, 
+                        6, 
+                        7, 
+                        7, 
+                        2, 
+                        3
+                    ], System.Int32);
+                    this.ImgBack = System.Array.init([
+                        true, 
+                        true, 
+                        true, 
+                        true, 
+                        true, 
+                        false, 
+                        false, 
+                        false, 
+                        false, 
+                        false, 
+                        false, 
+                        false, 
+                        false, 
+                        false
+                    ], System.Boolean);
+                    this.SegJointX = System.Array.init([
+                        545.0, 
+                        838.0, 
+                        1062.0, 
+                        1330.0, 
+                        1624.0, 
+                        2080.0, 
+                        2392.0
+                    ], System.Single);
+                    this.SegRad = System.Array.init([
+                        205.0, 
+                        190.0, 
+                        175.0, 
+                        150.0, 
+                        110.0, 
+                        90.0
+                    ], System.Single);
+                    this.BackTint = new pc.Color( 0.68, 0.68, 0.68, 1.0 );
+                    this.BloodColor = UnityEngine.Color32.op_Implicit(new UnityEngine.Color32.$ctor1(196, 18, 24, 255));
+                }
+            },
+            methods: {
+                /*MelonAd.ControlWhalePLA.Roll:static start.*/
+                /**
+                 * Art faces left: belly down when heading left (+1), rolled over (-1) when heading right.
+                 *
+                 * @static
+                 * @private
+                 * @this MelonAd.ControlWhalePLA
+                 * @memberof MelonAd.ControlWhalePLA
+                 * @param   {number}    cur      
+                 * @param   {number}    angle    
+                 * @param   {number}    step
+                 * @return  {number}
+                 */
+                Roll: function (cur, angle, step) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Roll", this ); }
+
+                    var c = Math.cos(angle * UnityEngine.Mathf.Deg2Rad);
+                    var t = cur;
+                    if (c > 0.12) {
+                        t = -1.0;
+                    } else {
+                        if (c < -0.12) {
+                            t = 1.0;
+                        } else {
+                            t = cur >= 0.0 ? 1.0 : -1.0;
+                        }
+                    }
+                    if (step <= 0.0) {
+                        return t;
+                    }
+                    return UnityEngine.Mathf.MoveTowards(cur, t, step);
+                },
+                /*MelonAd.ControlWhalePLA.Roll:static end.*/
+
+                /*MelonAd.ControlWhalePLA.Stick:static start.*/
+                Stick: function (p, a, b, len) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Stick", this ); }
+
+                    var d = p[b].$clone().sub( p[a] );
+                    var m = d.length();
+                    if (m < 0.0001) {
+                        return;
+                    }
+                    var corr = d.$clone().scale( (0.5 * (m - len) / m) );
+                    p[a] = p[a].$clone().add( corr.$clone() );
+                    p[b] = p[b].$clone().sub( corr.$clone() );
+                },
+                /*MelonAd.ControlWhalePLA.Stick:static end.*/
+
+                /*MelonAd.ControlWhalePLA.BackOut:static start.*/
+                BackOut: function (t) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#BackOut", this ); }
+
+                    var c1 = 1.9, c3 = 2.9;
+                    var u = t - 1.0;
+                    return 1.0 + c3 * u * u * u + c1 * u * u;
+                },
+                /*MelonAd.ControlWhalePLA.BackOut:static end.*/
+
+                /*MelonAd.ControlWhalePLA.Dir:static start.*/
+                Dir: function (deg) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Dir", this ); }
+
+                    var r = deg * UnityEngine.Mathf.Deg2Rad;
+                    return new pc.Vec2( Math.cos(r), Math.sin(r) );
+                },
+                /*MelonAd.ControlWhalePLA.Dir:static end.*/
+
+                /*MelonAd.ControlWhalePLA.Rot:static start.*/
+                Rot: function (v, deg) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Rot", this ); }
+
+                    var r = deg * UnityEngine.Mathf.Deg2Rad;
+                    var cs = Math.cos(r), sn = Math.sin(r);
+                    return new pc.Vec2( v.x * cs - v.y * sn, v.x * sn + v.y * cs );
+                },
+                /*MelonAd.ControlWhalePLA.Rot:static end.*/
+
+                /*MelonAd.ControlWhalePLA.NewRect:static start.*/
+                NewRect: function (name, parent) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#NewRect", this ); }
+
+                    var $t;
+                    var go = new UnityEngine.GameObject.$ctor3(name, UnityEngine.RectTransform);
+                    go.layer = 5;
+                    var r = Bridge.cast(go.transform, UnityEngine.RectTransform);
+                    r.SetParent(parent, false);
+                    r.anchorMin = ($t = new pc.Vec2( 0.5, 0.5 ), r.anchorMax = $t.$clone(), $t);
+                    r.sizeDelta = pc.Vec2.ZERO.clone();
+                    return r;
+                },
+                /*MelonAd.ControlWhalePLA.NewRect:static end.*/
+
+                /*MelonAd.ControlWhalePLA.NewImage:static start.*/
+                NewImage: function (name, parent, sp) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#NewImage", this ); }
+
+                    var r = MelonAd.ControlWhalePLA.NewRect(name, parent);
+                    var img = r.gameObject.AddComponent(UnityEngine.UI.Image);
+                    img.sprite = sp;
+                    img.raycastTarget = false;
+                    if (sp != null) {
+                        r.sizeDelta = sp.rect.size.$clone();
+                    }
+                    return r;
+                },
+                /*MelonAd.ControlWhalePLA.NewImage:static end.*/
+
+                /*MelonAd.ControlWhalePLA.SetAlpha:static start.*/
+                SetAlpha: function (g, a) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#SetAlpha", this ); }
+
+                    if (UnityEngine.MonoBehaviour.op_Equality(g, null)) {
+                        return;
+                    }
+                    var c = g.color.$clone();
+                    c.a = a;
+                    g.color = c.$clone();
+                },
+                /*MelonAd.ControlWhalePLA.SetAlpha:static end.*/
+
+                /*MelonAd.ControlWhalePLA.SetAlphaTree:static start.*/
+                SetAlphaTree: function (r, a) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#SetAlphaTree", this ); }
+
+                    var g = r.GetComponent(UnityEngine.UI.Graphic);
+                    if (UnityEngine.MonoBehaviour.op_Inequality(g, null)) {
+                        MelonAd.ControlWhalePLA.SetAlpha(g, a);
+                    }
+                },
+                /*MelonAd.ControlWhalePLA.SetAlphaTree:static end.*/
+
+
+            }
+        },
+        fields: {
+            BGM: null,
+            targetCount: 0,
+            upgradeAt: 0,
+            whaleSpeed: 0,
+            turnSpeed: 0,
+            whaleScale: 0,
+            charScale: 0,
+            EndTime: 0,
+            canvasRect: null,
+            world: null,
+            skyStrip: null,
+            waterStrip: null,
+            surfaceLine: null,
+            weedBackRoot: null,
+            fishRoot: null,
+            whaleRoot: null,
+            charRoot: null,
+            fxRoot: null,
+            weedFrontRoot: null,
+            uiRoot: null,
+            hud: null,
+            hudIcon: null,
+            digitTens: null,
+            digitOnes: null,
+            hintControl: null,
+            hintCatch: null,
+            joyBase: null,
+            joyKnob: null,
+            tutRing: null,
+            tutKnob: null,
+            tutHand: null,
+            upgradePanel: null,
+            upgradeDim: null,
+            upgradeCard: null,
+            upgradeFinger: null,
+            bgmSource: null,
+            sfxSources: null,
+            skinSprites: null,
+            skinRects: null,
+            melonSkinChance: 0,
+            whaleSprites: null,
+            whaleRects: null,
+            digits: null,
+            bloodSprite: null,
+            bloodChunkSprite: null,
+            bubbleSprite: null,
+            fishSprite: null,
+            weedTall: null,
+            weedSmallA: null,
+            weedSmallB: null,
+            clickSfx: null,
+            hitSfx: null,
+            upgradeSfx: null,
+            deathSfx: null,
+            bgmVolume: 0,
+            sfxVolume: 0,
+            surfaceY: 0,
+            groundY: 0,
+            minWorldHalf: 0,
+            startMelons: 0,
+            minAlive: 0,
+            state: 0,
+            skins: null,
+            chars: null,
+            fishes: null,
+            weeds: null,
+            particles: null,
+            nextSfx: 0,
+            nextParticle: 0,
+            whaleHead: null,
+            whaleJaw: null,
+            whaleSeg: null,
+            segRoll: null,
+            joints: null,
+            circC: null,
+            circR: null,
+            trail: null,
+            whalePos: null,
+            whaleVel: null,
+            lastTrail: null,
+            mouthPos: null,
+            heading: 0,
+            spd: 0,
+            jawAngle: 0,
+            jawSnap: 0,
+            inAir: false,
+            pressing: false,
+            started: false,
+            joyCenter: null,
+            inDir: null,
+            inMag: 0,
+            joyRadius: 0,
+            lastInputTime: 0,
+            tutAngle: 0,
+            tutAlpha: 0,
+            hintCatchT: 0,
+            hudPop: 0,
+            hudAlpha: 0,
+            kills: 0,
+            upgradeDelay: 0,
+            upgradeT: 0,
+            timeScale: 0,
+            targetTimeScale: 0,
+            elapsed: 0,
+            spawnTimer: 0,
+            shake: 0,
+            bubbleTimer: 0,
+            cam: null,
+            canvasSize: null,
+            worldHalf: 0,
+            camInit: false,
+            baseSurfaceY: 0,
+            ambientT: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#init", this ); }
+
+                this.whalePos = new UnityEngine.Vector2();
+                this.whaleVel = new UnityEngine.Vector2();
+                this.lastTrail = new UnityEngine.Vector2();
+                this.mouthPos = new UnityEngine.Vector2();
+                this.joyCenter = new UnityEngine.Vector2();
+                this.inDir = new UnityEngine.Vector2();
+                this.cam = new UnityEngine.Vector2();
+                this.canvasSize = new UnityEngine.Vector2();
+                this.targetCount = 15;
+                this.upgradeAt = 10;
+                this.whaleSpeed = 850.0;
+                this.turnSpeed = 240.0;
+                this.whaleScale = 0.46;
+                this.charScale = 0.3;
+                this.EndTime = 45.0;
+                this.sfxSources = new (System.Collections.Generic.List$1(UnityEngine.AudioSource)).ctor();
+                this.skinSprites = new (System.Collections.Generic.List$1(UnityEngine.Sprite)).ctor();
+                this.skinRects = new (System.Collections.Generic.List$1(UnityEngine.Vector4)).ctor();
+                this.melonSkinChance = 0.55;
+                this.whaleSprites = new (System.Collections.Generic.List$1(UnityEngine.Sprite)).ctor();
+                this.whaleRects = new (System.Collections.Generic.List$1(UnityEngine.Vector4)).ctor();
+                this.digits = new (System.Collections.Generic.List$1(UnityEngine.Sprite)).ctor();
+                this.deathSfx = new (System.Collections.Generic.List$1(UnityEngine.AudioClip)).ctor();
+                this.bgmVolume = 0.5;
+                this.sfxVolume = 1.0;
+                this.surfaceY = 1150.0;
+                this.groundY = 0.0;
+                this.minWorldHalf = 1750.0;
+                this.startMelons = 14;
+                this.minAlive = 9;
+                this.state = MelonAd.ControlWhalePLA.State.Tutorial;
+                this.skins = new (System.Collections.Generic.List$1(MelonAd.ControlWhalePLA.Skin)).ctor();
+                this.chars = new (System.Collections.Generic.List$1(MelonAd.ControlWhalePLA.Char)).ctor();
+                this.fishes = new (System.Collections.Generic.List$1(MelonAd.ControlWhalePLA.Fish)).ctor();
+                this.weeds = new (System.Collections.Generic.List$1(MelonAd.ControlWhalePLA.Weed)).ctor();
+                this.particles = new (System.Collections.Generic.List$1(MelonAd.ControlWhalePLA.Particle)).ctor();
+                this.whaleSeg = System.Array.init(6, null, UnityEngine.RectTransform);
+                this.segRoll = System.Array.init(7, 0, System.Single);
+                this.joints = System.Array.init(7, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this.circC = System.Array.init(8, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this.circR = System.Array.init(8, 0, System.Single);
+                this.trail = new (System.Collections.Generic.List$1(UnityEngine.Vector2)).ctor();
+                this.heading = 180.0;
+                this.joyRadius = 130.0;
+                this.hintCatchT = -1.0;
+                this.upgradeDelay = -1.0;
+                this.timeScale = 1.0;
+                this.targetTimeScale = 1.0;
+            }
+        },
+        methods: {
+            /*MelonAd.ControlWhalePLA.Awake start.*/
+            Awake: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Awake", this ); }
+
+                this.baseSurfaceY = this.surfaceY;
+                if (UnityEngine.GameObject.op_Inequality(this.upgradePanel, null)) {
+                    this.upgradePanel.SetActive(false);
+                }
+                for (var i = 0; i < 180; i = (i + 1) | 0) {
+                    this.particles.add(this.NewParticle());
+                }
+            },
+            /*MelonAd.ControlWhalePLA.Awake end.*/
+
+            /*MelonAd.ControlWhalePLA.Start start.*/
+            Start: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Start", this ); }
+
+                if (UnityEngine.Component.op_Inequality(this.bgmSource, null)) {
+                    if (this.BGM != null) {
+                        this.bgmSource.clip = this.BGM;
+                    }
+                    this.bgmSource.loop = true;
+                    this.bgmSource.volume = this.bgmVolume;
+                    if (this.bgmSource.clip != null) {
+                        this.bgmSource.Play();
+                    }
+                }
+
+                this.canvasSize = this.canvasRect.rect.size.$clone();
+                this.worldHalf = UnityEngine.Mathf.Max(this.minWorldHalf, this.canvasSize.x * 0.5 + 500.0);
+                this.LayoutWater();
+                this.BuildSkins();
+                this.BuildWhale();
+                this.BuildDecor();
+                this.SpawnInitial();
+
+                if (UnityEngine.Component.op_Inequality(this.joyBase, null)) {
+                    this.joyBase.gameObject.SetActive(false);
+                }
+                if (UnityEngine.Component.op_Inequality(this.joyKnob, null)) {
+                    this.joyKnob.gameObject.SetActive(false);
+                }
+                MelonAd.ControlWhalePLA.SetAlpha(this.hintCatch, 0.0);
+                this.hudAlpha = 0.0;
+                this.ApplyHudAlpha();
+                this.RefreshHud();
+                this.tutAlpha = 1.0;
+            },
+            /*MelonAd.ControlWhalePLA.Start end.*/
+
+            /*MelonAd.ControlWhalePLA.Update start.*/
+            Update: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Update", this ); }
+
+                var rdt = UnityEngine.Mathf.Min(UnityEngine.Time.deltaTime, 0.0333333351);
+                var cs = this.canvasRect.rect.size.$clone();
+                if (!pc.Vec2.equals( cs, this.canvasSize )) {
+                    this.canvasSize = cs.$clone();
+                    this.LayoutWater();
+                }
+                this.worldHalf = UnityEngine.Mathf.Max(this.minWorldHalf, this.canvasSize.x * 0.5 + 500.0);
+                this.elapsed += rdt;
+                this.timeScale = UnityEngine.Mathf.MoveTowards(this.timeScale, this.targetTimeScale, rdt * 2.5);
+                var dt = rdt * this.timeScale;
+
+                this.HandleInput();
+                this.UpdateWhale(dt);
+                this.UpdateChars(dt);
+                this.UpdateFish(dt);
+                this.UpdateWeeds();
+                this.UpdateAmbient(dt);
+                this.UpdateParticles(dt);
+                this.UpdateCamera(rdt);
+                this.UpdateTutorial(rdt);
+                this.UpdateHud(rdt);
+                this.UpdateUpgrade(rdt);
+
+                if (this.upgradeDelay >= 0.0) {
+                    this.upgradeDelay -= rdt;
+                    if (this.upgradeDelay < 0.0) {
+                        this.ShowUpgrade();
+                    }
+                }
+                if (this.EndTime > 0.0 && this.elapsed > this.EndTime && this.state !== MelonAd.ControlWhalePLA.State.Upgrade && this.upgradeDelay < 0.0) {
+                    this.ShowUpgrade();
+                }
+            },
+            /*MelonAd.ControlWhalePLA.Update end.*/
+
+            /*MelonAd.ControlWhalePLA.LayoutWater start.*/
+            /**
+             * Tall portrait screens: raise the surface so the water fills the view (~560 units of sky stay visible).
+             *
+             * @instance
+             * @private
+             * @this MelonAd.ControlWhalePLA
+             * @memberof MelonAd.ControlWhalePLA
+             * @return  {void}
+             */
+            LayoutWater: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#LayoutWater", this ); }
+
+                this.surfaceY = UnityEngine.Mathf.Max(this.baseSurfaceY, this.canvasSize.y - 230.0 - 560.0);
+                if (UnityEngine.Component.op_Inequality(this.waterStrip, null)) {
+                    this.waterStrip.sizeDelta = new pc.Vec2( this.waterStrip.sizeDelta.x, this.surfaceY - this.groundY );
+                }
+                if (UnityEngine.Component.op_Inequality(this.skyStrip, null)) {
+                    this.skyStrip.anchoredPosition = new pc.Vec2( this.skyStrip.anchoredPosition.x, this.surfaceY );
+                }
+                if (UnityEngine.Component.op_Inequality(this.surfaceLine, null)) {
+                    this.surfaceLine.anchoredPosition = new pc.Vec2( this.surfaceLine.anchoredPosition.x, this.surfaceY );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.LayoutWater end.*/
+
+            /*MelonAd.ControlWhalePLA.ScreenToUi start.*/
+            ScreenToUi: function (sp) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#ScreenToUi", this ); }
+
+                return new pc.Vec2( sp.x / UnityEngine.Mathf.Max(1, UnityEngine.Screen.width) * this.canvasSize.x, sp.y / UnityEngine.Mathf.Max(1, UnityEngine.Screen.height) * this.canvasSize.y );
+            },
+            /*MelonAd.ControlWhalePLA.ScreenToUi end.*/
+
+            /*MelonAd.ControlWhalePLA.HandleInput start.*/
+            HandleInput: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#HandleInput", this ); }
+
+                var mp = this.ScreenToUi(UnityEngine.Input.mousePosition);
+                if (this.state === MelonAd.ControlWhalePLA.State.Upgrade) {
+                    this.pressing = false;
+                    this.inMag = 0.0;
+                    if (UnityEngine.Input.GetMouseButtonDown(0) && this.upgradeT > 0.35) {
+                        this.PlaySfx(this.clickSfx, 1.0);
+                        MelonAd.LunaBridge.InstallFullGame();
+                    }
+                    return;
+                }
+
+                if (UnityEngine.Input.GetMouseButtonDown(0)) {
+                    this.pressing = true;
+                    this.joyCenter = new pc.Vec2( Math.max(this.joyRadius, Math.min(mp.x, this.canvasSize.x - this.joyRadius)), Math.max(this.joyRadius, Math.min(mp.y, this.canvasSize.y - this.joyRadius)) );
+                    if (!this.started) {
+                        this.started = true;
+                        this.state = MelonAd.ControlWhalePLA.State.Play;
+                        this.hintCatchT = 0.0;
+                        this.PlaySfx(this.clickSfx, 1.0);
+                    }
+                    if (UnityEngine.Component.op_Inequality(this.joyBase, null)) {
+                        this.joyBase.gameObject.SetActive(true);
+                        this.joyBase.anchoredPosition = this.joyCenter.$clone();
+                    }
+                    if (UnityEngine.Component.op_Inequality(this.joyKnob, null)) {
+                        this.joyKnob.gameObject.SetActive(true);
+                        this.joyKnob.anchoredPosition = this.joyCenter.$clone();
+                    }
+                }
+
+                if (this.pressing && UnityEngine.Input.GetMouseButton(0)) {
+                    var d = mp.$clone().sub( this.joyCenter );
+                    var m = d.length();
+                    if (m > this.joyRadius) {
+                        // floating joystick: the base follows the finger
+                        this.joyCenter = this.joyCenter.$clone().add( d.$clone().scale( 1.0 / ( m ) ).scale( (m - this.joyRadius) ) );
+                        d = d.$clone().scale( 1.0 / ( m ) ).scale( this.joyRadius );
+                        m = this.joyRadius;
+                        if (UnityEngine.Component.op_Inequality(this.joyBase, null)) {
+                            this.joyBase.anchoredPosition = this.joyCenter.$clone();
+                        }
+                    }
+                    if (m > 0.01) {
+                        this.inDir = d.$clone().scale( 1.0 / ( m ) );
+                    }
+                    this.inMag = m / this.joyRadius;
+                    if (UnityEngine.Component.op_Inequality(this.joyKnob, null)) {
+                        this.joyKnob.anchoredPosition = this.joyCenter.$clone().add( d );
+                    }
+                    this.lastInputTime = this.elapsed;
+                } else if (this.pressing) {
+                    this.pressing = false;
+                    this.inMag = 0.0;
+                    this.lastInputTime = this.elapsed;
+                    if (UnityEngine.Component.op_Inequality(this.joyBase, null)) {
+                        this.joyBase.gameObject.SetActive(false);
+                    }
+                    if (UnityEngine.Component.op_Inequality(this.joyKnob, null)) {
+                        this.joyKnob.gameObject.SetActive(false);
+                    }
+                }
+            },
+            /*MelonAd.ControlWhalePLA.HandleInput end.*/
+
+            /*MelonAd.ControlWhalePLA.BuildWhale start.*/
+            BuildWhale: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#BuildWhale", this ); }
+
+                var ws = this.whaleScale;
+                // body: tail first so the head draws on top
+                for (var i = 5; i >= 0; i = (i - 1) | 0) {
+                    var r = this.whaleRects.getItem(((2 + i) | 0)).$clone();
+                    var seg = MelonAd.ControlWhalePLA.NewImage("Seg" + i, this.whaleRoot, this.whaleSprites.getItem(((2 + i) | 0)));
+                    seg.sizeDelta = new pc.Vec2( r.z, r.w );
+                    seg.pivot = new pc.Vec2( (MelonAd.ControlWhalePLA.SegJointX[i] - r.x) / r.z, (r.y + r.w - MelonAd.ControlWhalePLA.SpineY) / r.w );
+                    this.whaleSeg[i] = seg;
+                }
+                this.whaleHead = MelonAd.ControlWhalePLA.NewRect("Head", this.whaleRoot);
+                var jr = this.whaleRects.getItem(1).$clone();
+                this.whaleJaw = MelonAd.ControlWhalePLA.NewImage("Jaw", this.whaleHead, this.whaleSprites.getItem(1));
+                this.whaleJaw.sizeDelta = new pc.Vec2( jr.z, jr.w );
+                this.whaleJaw.pivot = new pc.Vec2( (MelonAd.ControlWhalePLA.SegJointX[0] - jr.x) / jr.z, (jr.y + jr.w - MelonAd.ControlWhalePLA.SpineY) / jr.w );
+                var ur = this.whaleRects.getItem(0).$clone();
+                var up = MelonAd.ControlWhalePLA.NewImage("Upper", this.whaleHead, this.whaleSprites.getItem(0));
+                up.sizeDelta = new pc.Vec2( ur.z, ur.w );
+                up.pivot = new pc.Vec2( (MelonAd.ControlWhalePLA.SegJointX[0] - ur.x) / ur.z, (ur.y + ur.w - MelonAd.ControlWhalePLA.SpineY) / ur.w );
+
+                this.whalePos = new pc.Vec2( 150.0, this.surfaceY * 0.5 );
+                this.heading = 180.0;
+                this.spd = this.whaleSpeed * 0.45;
+                this.whaleVel = MelonAd.ControlWhalePLA.Dir(this.heading).scale( this.spd );
+                this.trail.clear();
+                var len = (MelonAd.ControlWhalePLA.SegJointX[6] - MelonAd.ControlWhalePLA.SegJointX[0]) * ws + 200.0;
+                for (var d = 8.0; d < len; d += 8.0) {
+                    this.trail.add(this.whalePos.$clone().sub( MelonAd.ControlWhalePLA.Dir(this.heading).scale( d ) ));
+                }
+                this.lastTrail = this.whalePos.$clone();
+                for (var i1 = 0; i1 < this.segRoll.length; i1 = (i1 + 1) | 0) {
+                    this.segRoll[i1] = 1.0;
+                }
+                this.RenderWhale(0.0);
+            },
+            /*MelonAd.ControlWhalePLA.BuildWhale end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateWhale start.*/
+            UpdateWhale: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateWhale", this ); }
+
+                if (dt <= 0.0) {
+                    this.RenderWhale(0.0);
+                    return;
+                }
+                var steer = pc.Vec2.ZERO.clone();
+                var mag = 0.0;
+                if (this.state === MelonAd.ControlWhalePLA.State.Play && this.pressing && this.inMag > 0.2) {
+                    steer = this.inDir.$clone();
+                    mag = this.inMag;
+                } else if (this.state === MelonAd.ControlWhalePLA.State.Tutorial) {
+                    steer = new pc.Vec2( Math.cos(this.tutAngle), Math.sin(this.tutAngle) );
+                    mag = 0.5;
+                }
+
+                var water = this.whalePos.y < this.surfaceY;
+                if (water) {
+                    if (this.inAir) {
+                        this.inAir = false;
+                        this.Splash(new pc.Vec2( this.whalePos.x, this.surfaceY ), 1.2);
+                        this.PlaySfx(this.hitSfx, 0.7);
+                        this.spd = UnityEngine.Mathf.Min(this.whaleVel.length() * 0.8, this.whaleSpeed);
+                        this.heading = Math.atan2(this.whaleVel.y, this.whaleVel.x) * UnityEngine.Mathf.Rad2Deg;
+                    }
+                    if (mag > 0.0) {
+                        this.heading = UnityEngine.Mathf.MoveTowardsAngle(this.heading, Math.atan2(steer.y, steer.x) * UnityEngine.Mathf.Rad2Deg, this.turnSpeed * dt);
+                    }
+
+                    var hd = MelonAd.ControlWhalePLA.Dir(this.heading);
+                    var mouth = this.whalePos.$clone().add( hd.$clone().scale( (520.0 * this.whaleScale) ) );
+                    if (mouth.y < this.groundY + 140.0 && hd.y < 0.0) {
+                        this.heading = UnityEngine.Mathf.MoveTowardsAngle(this.heading, hd.x >= 0.0 ? 8.0 : 172.0, 420.0 * dt);
+                    }
+                    if (this.whalePos.x > this.worldHalf - 380.0 && hd.x > 0.0) {
+                        this.heading = UnityEngine.Mathf.MoveTowardsAngle(this.heading, hd.y >= 0.0 ? 175.0 : 185.0, 300.0 * dt);
+                    }
+                    if (this.whalePos.x < -this.worldHalf + 380.0 && hd.x < 0.0) {
+                        this.heading = UnityEngine.Mathf.MoveTowardsAngle(this.heading, hd.y >= 0.0 ? 5.0 : -5.0, 300.0 * dt);
+                    }
+
+                    var targetSpd = mag > 0.0 ? this.whaleSpeed * pc.math.lerp(0.6, 1.0, mag) : this.whaleSpeed * 0.42;
+                    this.spd = UnityEngine.Mathf.MoveTowards(this.spd, targetSpd, 1200.0 * dt);
+                    this.whaleVel = MelonAd.ControlWhalePLA.Dir(this.heading).scale( this.spd );
+                } else {
+                    if (!this.inAir) {
+                        this.inAir = true;
+                        this.whaleVel = this.whaleVel.$clone().scale( 1.2 );
+                        this.Splash(new pc.Vec2( this.whalePos.x, this.surfaceY ), 1.0);
+                        this.PlaySfx(this.hitSfx, 0.85);
+                    }
+                    this.whaleVel.y -= 1700.0 * dt;
+                    this.heading = Math.atan2(this.whaleVel.y, this.whaleVel.x) * UnityEngine.Mathf.Rad2Deg;
+                }
+
+                this.whalePos = this.whalePos.$clone().add( this.whaleVel.$clone().scale( dt ) );
+                this.whalePos.x = Math.max(-this.worldHalf + 150.0, Math.min(this.whalePos.x, this.worldHalf - 150.0));
+                if (this.whalePos.y < this.groundY + 140.0) {
+                    this.whalePos.y = this.groundY + 140.0;
+                }
+
+                if ((this.whalePos.$clone().sub( this.lastTrail )).lengthSq() > 64.0) {
+                    this.trail.insert(0, this.whalePos.$clone());
+                    this.lastTrail = this.whalePos.$clone();
+                    if (this.trail.Count > 600) {
+                        this.trail.removeAt(((this.trail.Count - 1) | 0));
+                    }
+                }
+
+                // bubbles from the blowhole while swimming fast
+                this.bubbleTimer -= dt;
+                if (!this.inAir && this.bubbleTimer <= 0.0) {
+                    this.bubbleTimer = UnityEngine.Random.Range$1(0.08, 0.2);
+                    var at = this.PointAt(UnityEngine.Random.Range$1(0.0, 900.0) * this.whaleScale).add( UnityEngine.Random.insideUnitCircle.$clone().scale( 40.0 ) );
+                    this.Bubble(at, UnityEngine.Random.Range$1(10.0, 22.0));
+                }
+
+                this.RenderWhale(dt);
+            },
+            /*MelonAd.ControlWhalePLA.UpdateWhale end.*/
+
+            /*MelonAd.ControlWhalePLA.RenderWhale start.*/
+            RenderWhale: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#RenderWhale", this ); }
+
+                var ws = this.whaleScale;
+                for (var i = 0; i < 7; i = (i + 1) | 0) {
+                    this.joints[i] = this.PointAt((MelonAd.ControlWhalePLA.SegJointX[i] - MelonAd.ControlWhalePLA.SegJointX[0]) * ws);
+                }
+
+                // head
+                var rollStep = dt * 4.5;
+                this.segRoll[6] = MelonAd.ControlWhalePLA.Roll(this.segRoll[6], this.heading, rollStep);
+                this.whaleHead.anchoredPosition = this.whalePos.$clone();
+                this.whaleHead.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, this.heading + 180.0 );
+                this.whaleHead.localScale = new pc.Vec3( ws, ws * this.segRoll[6], 1.0 );
+
+                for (var i1 = 0; i1 < 6; i1 = (i1 + 1) | 0) {
+                    var d = this.joints[i1].$clone().sub( this.joints[((i1 + 1) | 0)] );
+                    var a = Math.atan2(d.y, d.x) * UnityEngine.Mathf.Rad2Deg;
+                    this.segRoll[i1] = MelonAd.ControlWhalePLA.Roll(this.segRoll[i1], a, rollStep);
+                    this.whaleSeg[i1].anchoredPosition = this.joints[i1].$clone();
+                    this.whaleSeg[i1].localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, a + 180.0 );
+                    this.whaleSeg[i1].localScale = new pc.Vec3( ws, ws * this.segRoll[i1], 1.0 );
+                }
+
+                // collision circles
+                var hd = MelonAd.ControlWhalePLA.Dir(this.heading);
+                this.mouthPos = this.whalePos.$clone().add( hd.$clone().scale( (520.0 * ws) ) );
+                this.circC[0] = this.whalePos.$clone().add( hd.$clone().scale( (390.0 * ws) ) );
+                this.circR[0] = 160.0 * ws;
+                this.circC[1] = this.whalePos.$clone().add( hd.$clone().scale( (150.0 * ws) ) );
+                this.circR[1] = 200.0 * ws;
+                for (var i2 = 0; i2 < 6; i2 = (i2 + 1) | 0) {
+                    this.circC[((2 + i2) | 0)] = (this.joints[i2].$clone().add( this.joints[((i2 + 1) | 0)] )).scale( 0.5 );
+                    this.circR[((2 + i2) | 0)] = MelonAd.ControlWhalePLA.SegRad[i2] * ws;
+                }
+
+                // jaw: open towards nearby prey, snap shut after a hit
+                var target = 4.0 + 3.0 * Math.sin(this.elapsed * 2.0);
+                for (var i3 = 0; i3 < this.chars.Count; i3 = (i3 + 1) | 0) {
+                    var c = this.chars.getItem(i3);
+                    if (c.dead) {
+                        continue;
+                    }
+                    if ((c.p[MelonAd.ControlWhalePLA.PShoulder].$clone().sub( this.mouthPos )).lengthSq() < 176400.0) {
+                        target = 26.0;
+                        break;
+                    }
+                }
+                if (this.jawSnap > 0.0) {
+                    this.jawSnap -= dt;
+                    target = 0.0;
+                }
+                this.jawAngle = pc.math.lerp(this.jawAngle, target, 1.0 - UnityEngine.Mathf.Exp(-14.0 * dt));
+                this.whaleJaw.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, this.jawAngle );
+            },
+            /*MelonAd.ControlWhalePLA.RenderWhale end.*/
+
+            /*MelonAd.ControlWhalePLA.PointAt start.*/
+            PointAt: function (dist) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#PointAt", this ); }
+
+                var prev = this.whalePos.$clone();
+                var acc = 0.0;
+                for (var i = 0; i < this.trail.Count; i = (i + 1) | 0) {
+                    var q = this.trail.getItem(i).$clone();
+                    var seg = (q.$clone().sub( prev )).length();
+                    if (seg > 0.0001 && acc + seg >= dist) {
+                        return new pc.Vec2().lerp( prev, q, (dist - acc) / seg );
+                    }
+                    acc += seg;
+                    prev = q.$clone();
+                }
+                var dir = this.trail.Count >= 2 ? (this.trail.getItem(((this.trail.Count - 1) | 0)).$clone().sub( this.trail.getItem(((this.trail.Count - 2) | 0)) )).clone().normalize().$clone() : MelonAd.ControlWhalePLA.Dir(this.heading).scale( -1 );
+                return prev.$clone().add( dir.$clone().scale( (dist - acc) ) );
+            },
+            /*MelonAd.ControlWhalePLA.PointAt end.*/
+
+            /*MelonAd.ControlWhalePLA.BuildSkins start.*/
+            BuildSkins: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#BuildSkins", this ); }
+
+                var $t, $t1, $t2, $t3;
+                var n = (Bridge.Int.div(UnityEngine.Mathf.Min(this.skinSprites.Count, this.skinRects.Count), 9)) | 0;
+                for (var k = 0; k < n; k = (k + 1) | 0) {
+                    var sk = new MelonAd.ControlWhalePLA.Skin();
+                    sk.index = k;
+                    var rHead = this.skinRects.getItem(((Bridge.Int.mul(k, 9) + 0) | 0)).$clone();
+                    var rUpArm = this.skinRects.getItem(((Bridge.Int.mul(k, 9) + 4) | 0)).$clone();
+                    var rDownArm = this.skinRects.getItem(((Bridge.Int.mul(k, 9) + 5) | 0)).$clone();
+                    var rUpLeg = this.skinRects.getItem(((Bridge.Int.mul(k, 9) + 6) | 0)).$clone();
+                    var rDownLeg = this.skinRects.getItem(((Bridge.Int.mul(k, 9) + 7) | 0)).$clone();
+                    var rFoot = this.skinRects.getItem(((Bridge.Int.mul(k, 9) + 8) | 0)).$clone();
+                    sk.T[MelonAd.ControlWhalePLA.PHead] = new pc.Vec2( rHead.x + rHead.z * 0.5, rHead.y + rHead.w * 0.5 );
+                    sk.T[MelonAd.ControlWhalePLA.PShoulder] = new pc.Vec2( rUpArm.x + rUpArm.z * 0.5, rDownArm.y - 113.0 );
+                    sk.T[MelonAd.ControlWhalePLA.PHip] = new pc.Vec2( rUpLeg.x + rUpLeg.z * 0.5, rDownLeg.y - 114.0 );
+                    sk.T[MelonAd.ControlWhalePLA.PElbowF] = ($t = new pc.Vec2( rDownArm.x + rDownArm.z * 0.5, rDownArm.y + 12.0 ), sk.T[MelonAd.ControlWhalePLA.PElbowB] = $t.$clone(), $t);
+                    sk.T[MelonAd.ControlWhalePLA.PHandF] = ($t1 = new pc.Vec2( rDownArm.x + rDownArm.z * 0.5, rDownArm.y + rDownArm.w - 16.0 ), sk.T[MelonAd.ControlWhalePLA.PHandB] = $t1.$clone(), $t1);
+                    sk.T[MelonAd.ControlWhalePLA.PKneeF] = ($t2 = new pc.Vec2( rDownLeg.x + rDownLeg.z * 0.5, rDownLeg.y + 12.0 ), sk.T[MelonAd.ControlWhalePLA.PKneeB] = $t2.$clone(), $t2);
+                    sk.T[MelonAd.ControlWhalePLA.PAnkleF] = ($t3 = new pc.Vec2( rDownLeg.x + rDownLeg.z * 0.5, rFoot.y + rFoot.w * 0.5 ), sk.T[MelonAd.ControlWhalePLA.PAnkleB] = $t3.$clone(), $t3);
+                    for (var b = 0; b < MelonAd.ControlWhalePLA.NBones; b = (b + 1) | 0) {
+                        var a = sk.T[MelonAd.ControlWhalePLA.BoneA[b]].$clone(), e = sk.T[MelonAd.ControlWhalePLA.BoneB[b]].$clone();
+                        sk.rest[b] = new pc.Vec2( e.x - a.x, -(e.y - a.y) );
+                    }
+                    sk.stand = rFoot.y + rFoot.w - sk.T[MelonAd.ControlWhalePLA.PHip].y;
+                    sk.shoulderH = sk.T[MelonAd.ControlWhalePLA.PHip].y - sk.T[MelonAd.ControlWhalePLA.PShoulder].y;
+                    this.skins.add(sk);
+                }
+            },
+            /*MelonAd.ControlWhalePLA.BuildSkins end.*/
+
+            /*MelonAd.ControlWhalePLA.NewChar start.*/
+            NewChar: function (type, x, y) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#NewChar", this ); }
+
+                if (this.skins.Count === 0) {
+                    return null;
+                }
+                var sk = this.skins.getItem(UnityEngine.Random.value < this.melonSkinChance || this.skins.Count === 1 ? 0 : UnityEngine.Random.Range(1, this.skins.Count));
+                var c = new MelonAd.ControlWhalePLA.Char();
+                c.skin = sk;
+                c.s = this.charScale * UnityEngine.Random.Range$1(0.92, 1.08);
+                c.f = UnityEngine.Random.value < 0.5 ? -1.0 : 1.0;
+                c.type = type;
+                c.root = MelonAd.ControlWhalePLA.NewRect("Melon", this.charRoot);
+                for (var i = 0; i < 14; i = (i + 1) | 0) {
+                    var part = MelonAd.ControlWhalePLA.ImgPart[i];
+                    var r = this.skinRects.getItem(((Bridge.Int.mul(sk.index, 9) + part) | 0)).$clone();
+                    var im = MelonAd.ControlWhalePLA.NewImage(Bridge.toString(part), c.root, this.skinSprites.getItem(((Bridge.Int.mul(sk.index, 9) + part) | 0)));
+                    im.sizeDelta = new pc.Vec2( r.z, r.w );
+                    var a = sk.T[MelonAd.ControlWhalePLA.BoneA[MelonAd.ControlWhalePLA.ImgBone[i]]].$clone();
+                    im.pivot = new pc.Vec2( (a.x - r.x) / r.z, (r.y + r.w - a.y) / r.w );
+                    c.img[i] = im;
+                    c.gfx[i] = im.GetComponent(UnityEngine.UI.Image);
+                    if (MelonAd.ControlWhalePLA.ImgBack[i]) {
+                        c.gfx[i].color = MelonAd.ControlWhalePLA.BackTint.$clone();
+                    }
+                }
+                c.t = UnityEngine.Random.Range$1(0.0, 10.0);
+                c.phase = UnityEngine.Random.Range$1(0.0, 6.28);
+                c.turnT = UnityEngine.Random.Range$1(2.0, 6.0);
+                if (type === 0) {
+                    c.speed = UnityEngine.Random.Range$1(55.0, 95.0);
+                    c.pos = new pc.Vec2( x, this.groundY + sk.stand * c.s - 4.0 );
+                } else if (type === 1) {
+                    c.speed = UnityEngine.Random.Range$1(40.0, 80.0);
+                    c.baseY = y;
+                    c.pos = new pc.Vec2( x, y );
+                } else {
+                    c.speed = UnityEngine.Random.Range$1(15.0, 35.0);
+                    c.pos = new pc.Vec2( x, this.surfaceY - sk.shoulderH * c.s * 0.8 );
+                }
+                this.chars.add(c);
+                this.PoseAlive(c, 0.0);
+                this.RenderChar(c);
+                return c;
+            },
+            /*MelonAd.ControlWhalePLA.NewChar end.*/
+
+            /*MelonAd.ControlWhalePLA.SpawnInitial start.*/
+            SpawnInitial: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#SpawnInitial", this ); }
+
+                var half = this.worldHalf - 250.0;
+                for (var i = 0; i < this.startMelons; i = (i + 1) | 0) {
+                    var type = i % 3 === 0 ? 1 : (i % 5 === 4 ? 2 : 0);
+                    var x = pc.math.lerp(-half, half, (i + UnityEngine.Random.Range$1(0.2, 0.8)) / this.startMelons);
+                    if (Math.abs(x - this.whalePos.x) < 220.0) {
+                        x += 260.0;
+                    }
+                    this.NewChar(type, x, UnityEngine.Random.Range$1(280.0, this.surfaceY - 330.0));
+                }
+            },
+            /*MelonAd.ControlWhalePLA.SpawnInitial end.*/
+
+            /*MelonAd.ControlWhalePLA.SpawnOffscreen start.*/
+            SpawnOffscreen: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#SpawnOffscreen", this ); }
+
+                var side = UnityEngine.Random.value < 0.5 ? -1.0 : 1.0;
+                var x = this.cam.x + side * (this.canvasSize.x * 0.5 + UnityEngine.Random.Range$1(120.0, 320.0));
+                if (Math.abs(x) > this.worldHalf - 150.0) {
+                    x = this.cam.x - side * (this.canvasSize.x * 0.5 + UnityEngine.Random.Range$1(120.0, 320.0));
+                }
+                x = Math.max(-this.worldHalf + 150.0, Math.min(x, this.worldHalf - 150.0));
+                var r = UnityEngine.Random.value;
+                var type = r < 0.45 ? 0 : (r < 0.8 ? 1 : 2);
+                var c = this.NewChar(type, x, UnityEngine.Random.Range$1(280.0, this.surfaceY - 330.0));
+                if (c != null) {
+                    c.f = x > this.cam.x ? -1.0 : 1.0;
+                }
+            },
+            /*MelonAd.ControlWhalePLA.SpawnOffscreen end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateChars start.*/
+            UpdateChars: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateChars", this ); }
+
+                if (dt <= 0.0) {
+                    return;
+                }
+                var alive = 0, deadCount = 0;
+                for (var i = (this.chars.Count - 1) | 0; i >= 0; i = (i - 1) | 0) {
+                    var c = this.chars.getItem(i);
+                    if (c.dead) {
+                        deadCount = (deadCount + 1) | 0;
+                        this.UpdateDead(c, dt);
+                        if (c.fading) {
+                            c.alpha -= dt * 1.5;
+                            for (var k = 0; k < 14; k = (k + 1) | 0) {
+                                var col = c.gfx[k].color.$clone();
+                                col.a = UnityEngine.Mathf.Max(0.0, c.alpha);
+                                c.gfx[k].color = col.$clone();
+                            }
+                            if (c.alpha <= 0.0) {
+                                UnityEngine.MonoBehaviour.Destroy(c.root.gameObject);
+                                this.chars.removeAt(i);
+                                continue;
+                            }
+                        }
+                    } else {
+                        alive = (alive + 1) | 0;
+                        this.UpdateAlive(c, dt);
+                        if (!c.dead && this.state === MelonAd.ControlWhalePLA.State.Play) {
+                            this.TryHit(c);
+                        }
+                    }
+                    this.RenderChar(c);
+                }
+
+                // keep the seabed readable: fade the oldest corpses
+                if (deadCount > 12) {
+                    for (var i1 = 0; i1 < this.chars.Count; i1 = (i1 + 1) | 0) {
+                        if (this.chars.getItem(i1).dead && !this.chars.getItem(i1).fading) {
+                            this.chars.getItem(i1).fading = true;
+                            break;
+                        }
+                    }
+                }
+
+                if (this.state !== MelonAd.ControlWhalePLA.State.Upgrade) {
+                    this.spawnTimer -= dt;
+                    if (alive < this.minAlive && this.spawnTimer <= 0.0) {
+                        this.spawnTimer = 0.6;
+                        this.SpawnOffscreen();
+                    }
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateChars end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateAlive start.*/
+            UpdateAlive: function (c, dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateAlive", this ); }
+
+                c.t += dt;
+                var toWhale = c.pos.$clone().sub( this.mouthPos );
+                var fear = toWhale.lengthSq() < 313600.0 || (c.pos.$clone().sub( this.whalePos )).lengthSq() < 176400.0;
+                if (fear) {
+                    c.fearT = 0.8;
+                } else {
+                    c.fearT -= dt;
+                }
+                var scared = c.fearT > 0.0;
+                var edge = this.worldHalf - 160.0;
+
+                if (c.type === 0) {
+                    c.turnT -= dt;
+                    if (scared) {
+                        c.f = toWhale.x >= 0.0 ? 1.0 : -1.0;
+                    } else {
+                        if (c.turnT <= 0.0) {
+                            c.turnT = UnityEngine.Random.Range$1(2.5, 6.0);
+                            if (UnityEngine.Random.value < 0.5) {
+                                c.f = -c.f;
+                            }
+                        }
+                    }
+                    if (c.pos.x > edge) {
+                        c.f = -1.0;
+                    }
+                    if (c.pos.x < -edge) {
+                        c.f = 1.0;
+                    }
+                    var v = scared ? 230.0 : c.speed;
+                    c.pos.x += c.f * v * dt;
+                    c.phase += dt * (scared ? 13.0 : 6.5);
+                    c.pos.y = this.groundY + c.skin.stand * c.s - 4.0;
+                } else if (c.type === 1) {
+                    c.turnT -= dt;
+                    if (scared) {
+                        c.f = toWhale.x >= 0.0 ? 1.0 : -1.0;
+                    } else {
+                        if (c.turnT <= 0.0) {
+                            c.turnT = UnityEngine.Random.Range$1(3.0, 7.0);
+                            if (UnityEngine.Random.value < 0.4) {
+                                c.f = -c.f;
+                            }
+                        }
+                    }
+                    if (c.pos.x > edge) {
+                        c.f = -1.0;
+                    }
+                    if (c.pos.x < -edge) {
+                        c.f = 1.0;
+                    }
+                    c.pos.x += c.f * (scared ? 170.0 : c.speed) * dt;
+                    c.pos.y = c.baseY + Math.sin(c.t * 1.6) * 26.0;
+                    c.phase += dt * (scared ? 9.0 : 4.5);
+                } else {
+                    if (c.pos.x > edge) {
+                        c.f = -1.0;
+                    }
+                    if (c.pos.x < -edge) {
+                        c.f = 1.0;
+                    }
+                    if (scared) {
+                        c.f = toWhale.x >= 0.0 ? 1.0 : -1.0;
+                    }
+                    c.pos.x += c.f * (scared ? 90.0 : c.speed) * dt;
+                    c.pos.y = this.surfaceY - c.skin.shoulderH * c.s * 0.8 + Math.sin(c.t * 2.3) * 9.0;
+                    c.phase += dt * (scared ? 12.0 : 7.0);
+                }
+                this.PoseAlive(c, scared ? 1.0 : 0.0);
+            },
+            /*MelonAd.ControlWhalePLA.UpdateAlive end.*/
+
+            /*MelonAd.ControlWhalePLA.PoseAlive start.*/
+            PoseAlive: function (c, fear) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#PoseAlive", this ); }
+
+                var ph = c.phase;
+                var sn = Math.sin(ph);
+                if (c.type === 0) {
+                    var bob = Math.abs(Math.cos(ph)) * 5.0;
+                    var swing = fear > 0.0 ? 38.0 : 26.0;
+                    var armA = fear > 0.0 ? 150.0 + 25.0 * Math.sin(ph * 1.3) : -22.0 * sn;
+                    var armB = fear > 0.0 ? 140.0 - 25.0 * Math.sin(ph * 1.3 + 1.0) : 22.0 * sn;
+                    this.Pose(c, c.pos.$clone().add( new pc.Vec2( 0.0, bob ) ), fear > 0.0 ? 12.0 : 4.0, 0.0, armA, 18.0, armB, 18.0, swing * sn, UnityEngine.Mathf.Max(0.0, 45.0 * Math.sin(ph + 1.2)), -swing * sn, UnityEngine.Mathf.Max(0.0, 45.0 * Math.sin(ph + 1.2 + UnityEngine.Mathf.PI)));
+                } else if (c.type === 1) {
+                    // swimming forwards: body almost horizontal, windmill arms, flutter kick
+                    var stroke = ph * UnityEngine.Mathf.Rad2Deg;
+                    this.Pose(c, c.pos, 68.0 + 4.0 * sn, -25.0, stroke, 10.0, stroke + 180.0, 10.0, -68.0 + 16.0 * sn, 10.0, -68.0 - 16.0 * sn, 10.0);
+                } else {
+                    // treading water / panicking at the surface
+                    var wave = 30.0 * sn;
+                    this.Pose(c, c.pos, 6.0 * Math.sin(ph * 0.5), 0.0, 140.0 + wave, 20.0, 120.0 - wave, 20.0, 18.0 * sn, 20.0, -18.0 * sn, 20.0);
+                }
+            },
+            /*MelonAd.ControlWhalePLA.PoseAlive end.*/
+
+            /*MelonAd.ControlWhalePLA.RV start.*/
+            RV: function (c, bone) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#RV", this ); }
+
+                var $t;
+                var r = ($t = c.skin.rest)[bone].$clone();
+                return new pc.Vec2( r.x * c.f * c.s, r.y * c.s );
+            },
+            /*MelonAd.ControlWhalePLA.RV end.*/
+
+            /*MelonAd.ControlWhalePLA.Pose start.*/
+            Pose: function (c, hip, lean, nod, aF1, aF2, aB1, aB2, lF1, lF2, lB1, lB2) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Pose", this ); }
+
+                var f = c.f;
+                var p = c.p;
+                p[MelonAd.ControlWhalePLA.PHip] = hip.$clone();
+                p[MelonAd.ControlWhalePLA.PShoulder] = hip.$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 0), -f * lean) );
+                p[MelonAd.ControlWhalePLA.PHead] = p[MelonAd.ControlWhalePLA.PShoulder].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 1), -f * (lean + nod)) );
+                p[MelonAd.ControlWhalePLA.PElbowF] = p[MelonAd.ControlWhalePLA.PShoulder].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 2), f * aF1) );
+                p[MelonAd.ControlWhalePLA.PHandF] = p[MelonAd.ControlWhalePLA.PElbowF].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 3), f * (aF1 + aF2)) );
+                p[MelonAd.ControlWhalePLA.PElbowB] = p[MelonAd.ControlWhalePLA.PShoulder].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 4), f * aB1) );
+                p[MelonAd.ControlWhalePLA.PHandB] = p[MelonAd.ControlWhalePLA.PElbowB].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 5), f * (aB1 + aB2)) );
+                p[MelonAd.ControlWhalePLA.PKneeF] = hip.$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 6), f * lF1) );
+                p[MelonAd.ControlWhalePLA.PAnkleF] = p[MelonAd.ControlWhalePLA.PKneeF].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 7), f * (lF1 - lF2)) );
+                p[MelonAd.ControlWhalePLA.PKneeB] = hip.$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 8), f * lB1) );
+                p[MelonAd.ControlWhalePLA.PAnkleB] = p[MelonAd.ControlWhalePLA.PKneeB].$clone().add( MelonAd.ControlWhalePLA.Rot(this.RV(c, 9), f * (lB1 - lB2)) );
+            },
+            /*MelonAd.ControlWhalePLA.Pose end.*/
+
+            /*MelonAd.ControlWhalePLA.RenderChar start.*/
+            RenderChar: function (c) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#RenderChar", this ); }
+
+                var $t;
+                for (var i = 0; i < 14; i = (i + 1) | 0) {
+                    var b = MelonAd.ControlWhalePLA.ImgBone[i];
+                    var a = c.p[MelonAd.ControlWhalePLA.BoneA[b]].$clone();
+                    var cur = c.p[MelonAd.ControlWhalePLA.BoneB[b]].$clone().sub( a );
+                    var rest = ($t = c.skin.rest)[b].$clone();
+                    rest.x *= c.f;
+                    var ang = (Math.atan2(cur.y, cur.x) - Math.atan2(rest.y, rest.x)) * UnityEngine.Mathf.Rad2Deg;
+                    var r = c.img[i];
+                    r.anchoredPosition = a.$clone();
+                    r.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, ang );
+                    r.localScale = new pc.Vec3( c.f * c.s, c.s, 1.0 );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.RenderChar end.*/
+
+            /*MelonAd.ControlWhalePLA.TryHit start.*/
+            TryHit: function (c) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#TryHit", this ); }
+
+                for (var k = 0; k < this.circC.length; k = (k + 1) | 0) {
+                    var r = this.circR[k] + 18.0;
+                    var r2 = r * r;
+                    if ((c.p[MelonAd.ControlWhalePLA.PHead].$clone().sub( this.circC[k] )).lengthSq() < r2 || (c.p[MelonAd.ControlWhalePLA.PShoulder].$clone().sub( this.circC[k] )).lengthSq() < r2 || (c.p[MelonAd.ControlWhalePLA.PHip].$clone().sub( this.circC[k] )).lengthSq() < r2 || (c.p[MelonAd.ControlWhalePLA.PKneeF].$clone().sub( this.circC[k] )).lengthSq() < r2 || (c.p[MelonAd.ControlWhalePLA.PAnkleF].$clone().sub( this.circC[k] )).lengthSq() < r2) {
+                        this.Kill(c, this.circC[k]);
+                        return;
+                    }
+                }
+            },
+            /*MelonAd.ControlWhalePLA.TryHit end.*/
+
+            /*MelonAd.ControlWhalePLA.Kill start.*/
+            Kill: function (c, from) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Kill", this ); }
+
+                c.dead = true;
+                c.deadT = 0.0;
+                c.bleedT = 0.0;
+                var center = (c.p[MelonAd.ControlWhalePLA.PShoulder].$clone().add( c.p[MelonAd.ControlWhalePLA.PHip] )).scale( 0.5 );
+                var away = (center.$clone().sub( from ));
+                away = away.lengthSq() > 1.0 ? away.clone().normalize().$clone() : pc.Vec2.UP.clone();
+                var baseV = this.whaleVel.$clone().scale( 0.75 ).add( away.$clone().scale( 520.0 ) ).add( new pc.Vec2( 0.0, 260.0 ) );
+                var spin = UnityEngine.Random.Range$1(-1.0, 1.0) * 420.0;
+                for (var i = 0; i < MelonAd.ControlWhalePLA.NP; i = (i + 1) | 0) {
+                    var rel = c.p[i].$clone().sub( center );
+                    c.v[i] = baseV.$clone().add( new pc.Vec2( -rel.y, rel.x ).clone().normalize().$clone().scale( spin ).scale( (rel.length() / 120.0) ) ).add( UnityEngine.Random.insideUnitCircle.$clone().scale( 140.0 ) );
+                }
+                this.Blood(center, 1.0);
+                this.PlaySfx(this.hitSfx, UnityEngine.Random.Range$1(0.9, 1.1));
+                if (this.deathSfx.Count > 0) {
+                    this.PlaySfx(this.deathSfx.getItem(UnityEngine.Random.Range(0, this.deathSfx.Count)), UnityEngine.Random.Range$1(0.92, 1.1));
+                }
+                this.jawSnap = 0.18;
+                this.shake = UnityEngine.Mathf.Max(this.shake, 16.0);
+                c.root.SetSiblingIndex(0); // corpses behind the living
+
+                this.kills = (this.kills + 1) | 0;
+                this.hudPop = 1.0;
+                this.RefreshHud();
+                if (this.kills === this.upgradeAt && this.state !== MelonAd.ControlWhalePLA.State.Upgrade && this.upgradeDelay < 0.0) {
+                    this.upgradeDelay = 0.7;
+                    this.targetTimeScale = 0.35;
+                }
+            },
+            /*MelonAd.ControlWhalePLA.Kill end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateDead start.*/
+            UpdateDead: function (c, dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateDead", this ); }
+
+                var $t, $t1, $t2;
+                c.deadT += dt;
+                var sub = 2;
+                var h = dt / sub;
+                var p = c.p, v = c.v, prev = c.prev;
+                var headR = 60.0 * c.s, footR = 12.0;
+                for (var s = 0; s < sub; s = (s + 1) | 0) {
+                    for (var i = 0; i < MelonAd.ControlWhalePLA.NP; i = (i + 1) | 0) {
+                        prev[i] = p[i].$clone();
+                        var water = p[i].y < this.surfaceY;
+                        v[i].y -= (water ? 650.0 : 2300.0) * h;
+                        var damp = water ? 1.0 - 1.6 * h : 1.0 - 0.1 * h;
+                        v[i] = v[i].$clone().scale( damp );
+                        p[i] = p[i].$clone().add( v[i].$clone().scale( h ) );
+                    }
+                    for (var it = 0; it < 4; it = (it + 1) | 0) {
+                        for (var b = 0; b < MelonAd.ControlWhalePLA.NBones; b = (b + 1) | 0) {
+                            MelonAd.ControlWhalePLA.Stick(p, MelonAd.ControlWhalePLA.BoneA[b], MelonAd.ControlWhalePLA.BoneB[b], ($t = c.skin.rest)[b].length() * c.s);
+                        }
+                        MelonAd.ControlWhalePLA.Stick(p, MelonAd.ControlWhalePLA.PHead, MelonAd.ControlWhalePLA.PHip, (($t1 = c.skin.T)[MelonAd.ControlWhalePLA.PHip].$clone().sub( ($t2 = c.skin.T)[MelonAd.ControlWhalePLA.PHead] )).length() * c.s);
+                        for (var i1 = 0; i1 < MelonAd.ControlWhalePLA.NP; i1 = (i1 + 1) | 0) {
+                            var r = i1 === MelonAd.ControlWhalePLA.PHead ? headR : footR;
+                            if (p[i1].y < this.groundY + r) {
+                                p[i1].y = this.groundY + r;
+                            }
+                            // shoved by the whale body
+                            for (var k = 0; k < this.circC.length; k = (k + 1) | 0) {
+                                var d = p[i1].$clone().sub( this.circC[k] );
+                                var rr = this.circR[k] * 0.9;
+                                var m2 = d.lengthSq();
+                                if (m2 < rr * rr && m2 > 0.01) {
+                                    p[i1] = this.circC[k].$clone().add( d.$clone().scale( 1.0 / ( Math.sqrt(m2) ) ).scale( rr ) );
+                                }
+                            }
+                        }
+                    }
+                    for (var i2 = 0; i2 < MelonAd.ControlWhalePLA.NP; i2 = (i2 + 1) | 0) {
+                        v[i2] = (p[i2].$clone().sub( prev[i2] )).scale( 1.0 / ( h ) );
+                        var r1 = i2 === MelonAd.ControlWhalePLA.PHead ? headR : footR;
+                        if (p[i2].y <= this.groundY + r1 + 0.5) {
+                            v[i2].x *= 0.8;
+                        }
+                        if (v[i2].lengthSq() > 6760000.0) {
+                            v[i2] = v[i2].clone().normalize().$clone().scale( 2600.0 );
+                        }
+                    }
+                }
+
+                // bleeding clouds for a moment
+                if (c.deadT < 2.2) {
+                    c.bleedT -= dt;
+                    if (c.bleedT <= 0.0) {
+                        c.bleedT = 0.2;
+                        var at = c.p[UnityEngine.Random.value < 0.5 ? MelonAd.ControlWhalePLA.PShoulder : MelonAd.ControlWhalePLA.PHead].$clone();
+                        this.SpawnParticle(this.bubbleSprite, at.$clone().add( UnityEngine.Random.insideUnitCircle.$clone().scale( 10.0 ) ), UnityEngine.Random.insideUnitCircle.$clone().scale( 30.0 ).add( new pc.Vec2( 0.0, 20.0 ) ), UnityEngine.Random.Range$1(1.2, 2.0), UnityEngine.Random.Range$1(0.35, 0.6), UnityEngine.Random.Range$1(1.3, 2.1), 0.0, 2.0, new pc.Color( MelonAd.ControlWhalePLA.BloodColor.$clone().r, MelonAd.ControlWhalePLA.BloodColor.$clone().g, MelonAd.ControlWhalePLA.BloodColor.$clone().b, 0.6 ), new pc.Color( 0.45, 0.02, 0.04, 0.0 ), UnityEngine.Random.Range$1(-60.0, 60.0));
+                    }
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateDead end.*/
+
+            /*MelonAd.ControlWhalePLA.BuildDecor start.*/
+            BuildDecor: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#BuildDecor", this ); }
+
+                var half = 2600.0;
+                for (var x = -half; x < half; x += UnityEngine.Random.Range$1(260.0, 420.0)) {
+                    var tall = UnityEngine.Random.value < 0.45;
+                    var sp = tall ? this.weedTall : (UnityEngine.Random.value < 0.5 ? this.weedSmallA : this.weedSmallB);
+                    if (sp == null) {
+                        continue;
+                    }
+                    var front = !tall && UnityEngine.Random.value < 0.35;
+                    var r = MelonAd.ControlWhalePLA.NewImage("Weed", front ? this.weedFrontRoot : this.weedBackRoot, sp);
+                    var sc = MelonAd.ControlWhalePLA.K * (tall ? UnityEngine.Random.Range$1(0.75, 1.15) : UnityEngine.Random.Range$1(0.9, 1.4));
+                    r.sizeDelta = sp.rect.size.$clone();
+                    r.pivot = new pc.Vec2( 0.5, 0.02 );
+                    r.anchoredPosition = new pc.Vec2( x + UnityEngine.Random.Range$1(-60.0, 60.0), this.groundY - 6.0 );
+                    r.localScale = new pc.Vec3( UnityEngine.Random.value < 0.5 ? -sc : sc, sc, 1.0 );
+                    var w = new MelonAd.ControlWhalePLA.Weed();
+                    w.r = r;
+                    w.phase = UnityEngine.Random.Range$1(0.0, 6.28);
+                    w.amp = tall ? 4.0 : 7.0;
+                    this.weeds.add(w);
+                }
+
+                if (this.fishSprite != null) {
+                    for (var i = 0; i < 9; i = (i + 1) | 0) {
+                        var f = new MelonAd.ControlWhalePLA.Fish();
+                        f.r = MelonAd.ControlWhalePLA.NewImage("Fish", this.fishRoot, this.fishSprite);
+                        f.r.sizeDelta = this.fishSprite.rect.size.$clone();
+                        f.size = MelonAd.ControlWhalePLA.K * UnityEngine.Random.Range$1(0.9, 1.4);
+                        f.pos = new pc.Vec2( UnityEngine.Random.Range$1(-half, half), UnityEngine.Random.Range$1(200.0, this.surfaceY - 150.0) );
+                        f.baseY = f.pos.y;
+                        f.vx = UnityEngine.Random.Range$1(60.0, 120.0) * (UnityEngine.Random.value < 0.5 ? -1.0 : 1.0);
+                        f.t = UnityEngine.Random.Range$1(0.0, 10.0);
+                        this.fishes.add(f);
+                    }
+                }
+            },
+            /*MelonAd.ControlWhalePLA.BuildDecor end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateFish start.*/
+            UpdateFish: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateFish", this ); }
+
+                var $t;
+                var half = this.worldHalf + 300.0;
+                for (var i = 0; i < this.fishes.Count; i = (i + 1) | 0) {
+                    var f = this.fishes.getItem(i);
+                    f.t += dt;
+                    var d = f.pos.$clone().sub( this.whalePos );
+                    if (d.lengthSq() < 176400.0) {
+                        f.vx = ($t = d.x === 0.0 ? 1.0 : d.x, ($t === 0 ? 1 : Math.sign($t))) * 380.0;
+                        f.baseY = Math.max(150.0, Math.min(f.baseY + (d.y === 0 ? 1 : Math.sign(d.y)) * 120.0 * dt, this.surfaceY - 120.0));
+                    } else {
+                        f.vx = UnityEngine.Mathf.MoveTowards(f.vx, (f.vx === 0 ? 1 : Math.sign(f.vx)) * 90.0, 200.0 * dt);
+                    }
+                    f.pos.x += f.vx * dt;
+                    if (f.pos.x > half) {
+                        f.pos.x = -half;
+                    }
+                    if (f.pos.x < -half) {
+                        f.pos.x = half;
+                    }
+                    f.pos.y = f.baseY + Math.sin(f.t * 1.3) * 18.0;
+                    f.r.anchoredPosition = f.pos.$clone();
+                    // art faces left
+                    f.r.localScale = new pc.Vec3( f.vx > 0.0 ? -f.size : f.size, f.size, 1.0 );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateFish end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateWeeds start.*/
+            UpdateWeeds: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateWeeds", this ); }
+
+                for (var i = 0; i < this.weeds.Count; i = (i + 1) | 0) {
+                    var w = this.weeds.getItem(i);
+                    var a = Math.sin(this.elapsed * 1.3 + w.phase) * w.amp;
+                    var dx = w.r.anchoredPosition.x - this.whalePos.x;
+                    if (Math.abs(dx) < 300.0 && this.whalePos.y < 700.0) {
+                        a += (dx === 0 ? 1 : Math.sign(dx)) * -10.0 * (1.0 - Math.abs(dx) / 300.0);
+                    }
+                    w.r.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, a );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateWeeds end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateAmbient start.*/
+            UpdateAmbient: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateAmbient", this ); }
+
+                this.ambientT -= dt;
+                if (this.ambientT > 0.0) {
+                    return;
+                }
+                this.ambientT = UnityEngine.Random.Range$1(0.15, 0.35);
+                var at = new pc.Vec2( this.cam.x + UnityEngine.Random.Range$1(-0.5, 0.5) * this.canvasSize.x, this.groundY + UnityEngine.Random.Range$1(10.0, 80.0) );
+                this.Bubble(at, UnityEngine.Random.Range$1(6.0, 14.0));
+            },
+            /*MelonAd.ControlWhalePLA.UpdateAmbient end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateCamera start.*/
+            UpdateCamera: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateCamera", this ); }
+
+                var H = this.canvasSize.y, W = this.canvasSize.x;
+                var minY = this.groundY - 230.0 + H * 0.5;
+                var maxY = UnityEngine.Mathf.Max(minY, this.surfaceY + 1500.0 - H * 0.5);
+                var ty = Math.max(minY, Math.min(minY + UnityEngine.Mathf.Max(0.0, this.whalePos.y - (this.surfaceY - 200.0)) * 0.9, maxY));
+                var lim = UnityEngine.Mathf.Max(0.0, this.worldHalf - W * 0.5);
+                var tx = Math.max(-lim, Math.min(this.whalePos.x + MelonAd.ControlWhalePLA.Dir(this.heading).x * 160.0, lim));
+                if (!this.camInit) {
+                    this.cam = new pc.Vec2( tx, ty );
+                    this.camInit = true;
+                }
+                this.cam.x = pc.math.lerp(this.cam.x, tx, 1.0 - UnityEngine.Mathf.Exp(-3.0 * dt));
+                this.cam.y = pc.math.lerp(this.cam.y, ty, 1.0 - UnityEngine.Mathf.Exp(-4.0 * dt));
+
+                this.shake = UnityEngine.Mathf.MoveTowards(this.shake, 0.0, dt * 60.0);
+                var off = this.shake > 0.0 ? UnityEngine.Random.insideUnitCircle.$clone().scale( this.shake ) : pc.Vec2.ZERO.clone();
+                this.world.anchoredPosition = this.cam.$clone().scale( -1 ).add( off );
+            },
+            /*MelonAd.ControlWhalePLA.UpdateCamera end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateTutorial start.*/
+            UpdateTutorial: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateTutorial", this ); }
+
+                var show = this.state === MelonAd.ControlWhalePLA.State.Tutorial || (this.state === MelonAd.ControlWhalePLA.State.Play && !this.pressing && this.elapsed - this.lastInputTime > 3.5);
+                this.tutAlpha = UnityEngine.Mathf.MoveTowards(this.tutAlpha, show ? 1.0 : 0.0, dt * 4.0);
+                this.tutAngle += dt * 1.05;
+                var c = new pc.Vec2( this.canvasSize.x * 0.5, 470.0 );
+                var k = c.$clone().add( new pc.Vec2( Math.cos(this.tutAngle), Math.sin(this.tutAngle) ).scale( 95.0 ) );
+                if (UnityEngine.Component.op_Inequality(this.tutRing, null)) {
+                    this.tutRing.anchoredPosition = c.$clone();
+                    MelonAd.ControlWhalePLA.SetAlphaTree(this.tutRing, this.tutAlpha * 0.9);
+                }
+                if (UnityEngine.Component.op_Inequality(this.tutKnob, null)) {
+                    this.tutKnob.anchoredPosition = k.$clone();
+                    MelonAd.ControlWhalePLA.SetAlphaTree(this.tutKnob, this.tutAlpha);
+                }
+                if (UnityEngine.Component.op_Inequality(this.tutHand, null)) {
+                    this.tutHand.anchoredPosition = k.$clone();
+                    MelonAd.ControlWhalePLA.SetAlphaTree(this.tutHand, this.tutAlpha);
+                }
+
+                // hints: CONTROL THE WHALE -> CATCH 15 MELONS
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.hintControl, null)) {
+                    var a = this.hintControl.color.a;
+                    a = UnityEngine.Mathf.MoveTowards(a, this.state === MelonAd.ControlWhalePLA.State.Tutorial ? 1.0 : 0.0, dt * 3.0);
+                    MelonAd.ControlWhalePLA.SetAlpha(this.hintControl, a);
+                    this.hintControl.rectTransform.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( (1.0 + 0.04 * Math.sin(this.elapsed * 5.0)) );
+                }
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.hintCatch, null) && this.hintCatchT >= 0.0) {
+                    this.hintCatchT += dt;
+                    var a1 = this.hintCatchT < 0.3 ? this.hintCatchT / 0.3 : (this.hintCatchT < 3.0 ? 1.0 : UnityEngine.Mathf.Max(0.0, 1.0 - (this.hintCatchT - 3.0) / 0.4));
+                    if (this.state === MelonAd.ControlWhalePLA.State.Upgrade) {
+                        a1 = 0.0;
+                    }
+                    MelonAd.ControlWhalePLA.SetAlpha(this.hintCatch, a1);
+                    var pop = this.hintCatchT < 0.3 ? pc.math.lerp(1.4, 1.0, this.hintCatchT / 0.3) : 1.0;
+                    this.hintCatch.rectTransform.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( pop );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateTutorial end.*/
+
+            /*MelonAd.ControlWhalePLA.RefreshHud start.*/
+            RefreshHud: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#RefreshHud", this ); }
+
+                if (this.digits.Count < 10 || UnityEngine.MonoBehaviour.op_Equality(this.digitOnes, null)) {
+                    return;
+                }
+                var n = UnityEngine.Mathf.Max(0, ((this.targetCount - this.kills) | 0));
+                var tens = (Bridge.Int.div(n, 10)) | 0, ones = n % 10;
+                this.digitTens.gameObject.SetActive(tens > 0);
+                this.digitTens.sprite = this.digits.getItem(UnityEngine.Mathf.Min(9, tens));
+                this.digitOnes.sprite = this.digits.getItem(ones);
+                var st = this.digitTens.sprite.rect.size.$clone().scale( MelonAd.ControlWhalePLA.K ), so = this.digitOnes.sprite.rect.size.$clone().scale( MelonAd.ControlWhalePLA.K );
+                var si = this.hudIcon.sprite != null ? this.hudIcon.sprite.rect.size.$clone().scale( MelonAd.ControlWhalePLA.K ) : new pc.Vec2( 90.0, 160.0 );
+                this.digitTens.rectTransform.sizeDelta = st.$clone();
+                this.digitOnes.rectTransform.sizeDelta = so.$clone();
+                this.hudIcon.rectTransform.sizeDelta = si.$clone();
+                var gap = 22.0;
+                var w = si.x + gap + (tens > 0 ? st.x + 6.0 : 0.0) + so.x;
+                var x = -w * 0.5;
+                this.hudIcon.rectTransform.anchoredPosition = new pc.Vec2( x + si.x * 0.5, 0.0 );
+                x += si.x + gap;
+                if (tens > 0) {
+                    this.digitTens.rectTransform.anchoredPosition = new pc.Vec2( x + st.x * 0.5, -10.0 );
+                    x += st.x + 6.0;
+                }
+                this.digitOnes.rectTransform.anchoredPosition = new pc.Vec2( x + so.x * 0.5, -10.0 );
+            },
+            /*MelonAd.ControlWhalePLA.RefreshHud end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateHud start.*/
+            UpdateHud: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateHud", this ); }
+
+                this.hudAlpha = UnityEngine.Mathf.MoveTowards(this.hudAlpha, this.started && this.state !== MelonAd.ControlWhalePLA.State.Upgrade ? 1.0 : 0.0, dt * 4.0);
+                this.ApplyHudAlpha();
+                this.hudPop = UnityEngine.Mathf.MoveTowards(this.hudPop, 0.0, dt * 4.0);
+                if (UnityEngine.Component.op_Inequality(this.hud, null)) {
+                    this.hud.localScale = new pc.Vec3( 1, 1, 1 ).clone().scale( (1.0 + 0.35 * this.hudPop * this.hudPop) );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateHud end.*/
+
+            /*MelonAd.ControlWhalePLA.ApplyHudAlpha start.*/
+            ApplyHudAlpha: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#ApplyHudAlpha", this ); }
+
+                MelonAd.ControlWhalePLA.SetAlpha(this.hudIcon, this.hudAlpha);
+                MelonAd.ControlWhalePLA.SetAlpha(this.digitTens, this.hudAlpha);
+                MelonAd.ControlWhalePLA.SetAlpha(this.digitOnes, this.hudAlpha);
+            },
+            /*MelonAd.ControlWhalePLA.ApplyHudAlpha end.*/
+
+            /*MelonAd.ControlWhalePLA.ShowUpgrade start.*/
+            ShowUpgrade: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#ShowUpgrade", this ); }
+
+                if (this.state === MelonAd.ControlWhalePLA.State.Upgrade) {
+                    return;
+                }
+                this.upgradeDelay = -1.0;
+                this.state = MelonAd.ControlWhalePLA.State.Upgrade;
+                this.upgradeT = 0.0;
+                this.targetTimeScale = 0.25;
+                this.pressing = false;
+                if (UnityEngine.Component.op_Inequality(this.joyBase, null)) {
+                    this.joyBase.gameObject.SetActive(false);
+                }
+                if (UnityEngine.Component.op_Inequality(this.joyKnob, null)) {
+                    this.joyKnob.gameObject.SetActive(false);
+                }
+                if (UnityEngine.GameObject.op_Inequality(this.upgradePanel, null)) {
+                    this.upgradePanel.SetActive(true);
+                }
+                this.PlaySfx(this.upgradeSfx, 1.0);
+                MelonAd.LunaBridge.GameEnded();
+                this.UpdateUpgrade(0.0);
+            },
+            /*MelonAd.ControlWhalePLA.ShowUpgrade end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateUpgrade start.*/
+            UpdateUpgrade: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateUpgrade", this ); }
+
+                if (this.state !== MelonAd.ControlWhalePLA.State.Upgrade) {
+                    return;
+                }
+                this.upgradeT += dt;
+                if (UnityEngine.MonoBehaviour.op_Inequality(this.upgradeDim, null)) {
+                    MelonAd.ControlWhalePLA.SetAlpha(this.upgradeDim, Math.max(0, Math.min(1, this.upgradeT / 0.35)) * 0.62);
+                }
+                if (UnityEngine.Component.op_Inequality(this.upgradeCard, null)) {
+                    var t = Math.max(0, Math.min(1, this.upgradeT / 0.5));
+                    var s = MelonAd.ControlWhalePLA.BackOut(t);
+                    s *= 1.0 + 0.045 * Math.sin(UnityEngine.Mathf.Max(0.0, this.upgradeT - 0.5) * 5.5);
+                    this.upgradeCard.localScale = new pc.Vec3( s, s, 1.0 );
+                }
+                if (UnityEngine.Component.op_Inequality(this.upgradeFinger, null)) {
+                    var a = Math.max(0, Math.min(1, (this.upgradeT - 0.5) / 0.25));
+                    MelonAd.ControlWhalePLA.SetAlphaTree(this.upgradeFinger, a);
+                    var tap = Math.abs(Math.sin(this.upgradeT * 4.0));
+                    this.upgradeFinger.anchoredPosition = new pc.Vec2( 150.0 + tap * 26.0, -220.0 - tap * 30.0 );
+                    var fs = 1.0 - 0.12 * (1.0 - tap);
+                    this.upgradeFinger.localScale = new pc.Vec3( fs, fs, 1.0 );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateUpgrade end.*/
+
+            /*MelonAd.ControlWhalePLA.Splash start.*/
+            Splash: function (at, power) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Splash", this ); }
+
+                for (var i = 0; i < 22; i = (i + 1) | 0) {
+                    var v = new pc.Vec2( UnityEngine.Random.Range$1(-420.0, 420.0), UnityEngine.Random.Range$1(350.0, 1100.0) * power );
+                    this.SpawnParticle(this.bubbleSprite, at.$clone().add( new pc.Vec2( UnityEngine.Random.Range$1(-90.0, 90.0), 0.0 ) ), v, UnityEngine.Random.Range$1(0.6, 1.0), UnityEngine.Random.Range$1(0.35, 0.7), UnityEngine.Random.Range$1(0.15, 0.3), 2000.0, 0.4, new pc.Color( 1.0, 1.0, 1.0, 0.9 ), new pc.Color( 0.8, 0.95, 1.0, 0.0 ), 0.0);
+                }
+                for (var i1 = 0; i1 < 10; i1 = (i1 + 1) | 0) {
+                    this.Bubble(at.$clone().add( new pc.Vec2( UnityEngine.Random.Range$1(-120.0, 120.0), UnityEngine.Random.Range$1(-160.0, -20.0) ) ), UnityEngine.Random.Range$1(10.0, 26.0));
+                }
+            },
+            /*MelonAd.ControlWhalePLA.Splash end.*/
+
+            /*MelonAd.ControlWhalePLA.Bubble start.*/
+            Bubble: function (at, size) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Bubble", this ); }
+
+                var sc = size / 70.0;
+                this.SpawnParticle(this.bubbleSprite, at, new pc.Vec2( UnityEngine.Random.Range$1(-20.0, 20.0), UnityEngine.Random.Range$1(120.0, 220.0) ), UnityEngine.Random.Range$1(1.2, 2.2), sc, sc * 1.25, -60.0, 0.5, new pc.Color( 0.85, 1.0, 1.0, 0.45 ), new pc.Color( 0.85, 1.0, 1.0, 0.0 ), 0.0);
+            },
+            /*MelonAd.ControlWhalePLA.Bubble end.*/
+
+            /*MelonAd.ControlWhalePLA.Blood start.*/
+            Blood: function (at, power) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#Blood", this ); }
+
+                for (var i = 0; i < 12; i = (i + 1) | 0) {
+                    var v = UnityEngine.Random.insideUnitCircle.$clone().scale( 520.0 ).scale( power );
+                    this.SpawnParticle(this.bubbleSprite, at.$clone().add( UnityEngine.Random.insideUnitCircle.$clone().scale( 20.0 ) ), v, UnityEngine.Random.Range$1(0.9, 1.8), UnityEngine.Random.Range$1(0.45, 0.8), UnityEngine.Random.Range$1(1.6, 2.8), 80.0, 3.0, new pc.Color( MelonAd.ControlWhalePLA.BloodColor.$clone().r, MelonAd.ControlWhalePLA.BloodColor.$clone().g, MelonAd.ControlWhalePLA.BloodColor.$clone().b, 0.75 ), new pc.Color( 0.4, 0.02, 0.03, 0.0 ), UnityEngine.Random.Range$1(-90.0, 90.0));
+                }
+                for (var i1 = 0; i1 < 8; i1 = (i1 + 1) | 0) {
+                    var v1 = UnityEngine.Random.insideUnitCircle.$clone().scale( 700.0 ).add( new pc.Vec2( 0.0, 250.0 ) );
+                    this.SpawnParticle(i1 % 2 === 0 && this.bloodChunkSprite != null ? this.bloodChunkSprite : this.bloodSprite, at, v1, UnityEngine.Random.Range$1(0.7, 1.2), UnityEngine.Random.Range$1(1.2, 2.0), UnityEngine.Random.Range$1(0.6, 1.0), 900.0, 1.2, MelonAd.ControlWhalePLA.BloodColor, new pc.Color( MelonAd.ControlWhalePLA.BloodColor.$clone().r, MelonAd.ControlWhalePLA.BloodColor.$clone().g, MelonAd.ControlWhalePLA.BloodColor.$clone().b, 0.0 ), UnityEngine.Random.Range$1(-400.0, 400.0));
+                }
+            },
+            /*MelonAd.ControlWhalePLA.Blood end.*/
+
+            /*MelonAd.ControlWhalePLA.NewParticle start.*/
+            NewParticle: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#NewParticle", this ); }
+
+                var p = new MelonAd.ControlWhalePLA.Particle();
+                p.r = MelonAd.ControlWhalePLA.NewImage("P", this.fxRoot, null);
+                p.img = p.r.GetComponent(UnityEngine.UI.Image);
+                p.r.gameObject.SetActive(false);
+                return p;
+            },
+            /*MelonAd.ControlWhalePLA.NewParticle end.*/
+
+            /*MelonAd.ControlWhalePLA.SpawnParticle start.*/
+            SpawnParticle: function (sp, at, vel, dur, s0, s1, grav, drag, c0, c1, spin) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#SpawnParticle", this ); }
+
+                if (sp == null) {
+                    return;
+                }
+                var p = this.particles.getItem(this.nextParticle);
+                this.nextParticle = (((this.nextParticle + 1) | 0)) % this.particles.Count;
+                p.active = true;
+                p.img.sprite = sp;
+                p.r.sizeDelta = sp.rect.size.$clone();
+                p.r.anchoredPosition = at.$clone();
+                p.vel = vel.$clone();
+                p.t = 0.0;
+                p.dur = dur;
+                p.s0 = s0;
+                p.s1 = s1;
+                p.grav = grav;
+                p.drag = drag;
+                p.c0 = c0.$clone();
+                p.c1 = c1.$clone();
+                p.spin = spin;
+                p.rot = UnityEngine.Random.Range$1(0.0, 360.0);
+                p.r.SetAsLastSibling();
+                p.r.gameObject.SetActive(true);
+                p.img.color = c0.$clone();
+                p.r.localScale = new pc.Vec3( s0, s0, 1.0 );
+            },
+            /*MelonAd.ControlWhalePLA.SpawnParticle end.*/
+
+            /*MelonAd.ControlWhalePLA.UpdateParticles start.*/
+            UpdateParticles: function (dt) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#UpdateParticles", this ); }
+
+                for (var i = 0; i < this.particles.Count; i = (i + 1) | 0) {
+                    var p = this.particles.getItem(i);
+                    if (!p.active) {
+                        continue;
+                    }
+                    p.t += dt;
+                    var u = p.t / p.dur;
+                    if (u >= 1.0) {
+                        p.active = false;
+                        p.r.gameObject.SetActive(false);
+                        continue;
+                    }
+                    p.vel.y -= p.grav * dt;
+                    p.vel = p.vel.$clone().scale( UnityEngine.Mathf.Max(0.0, 1.0 - p.drag * dt) );
+                    var pos = p.r.anchoredPosition.$clone().add( p.vel.$clone().scale( dt ) );
+                    if (pos.y < this.groundY + 4.0) {
+                        pos.y = this.groundY + 4.0;
+                        p.vel = pc.Vec2.ZERO.clone();
+                    }
+                    p.r.anchoredPosition = pos.$clone();
+                    p.rot += p.spin * dt;
+                    p.r.localRotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, p.rot );
+                    var s = pc.math.lerp(p.s0, p.s1, 1.0 - (1.0 - u) * (1.0 - u));
+                    p.r.localScale = new pc.Vec3( s, s, 1.0 );
+                    p.img.color = pc.Color.lerp( p.c0, p.c1, u * u );
+                }
+            },
+            /*MelonAd.ControlWhalePLA.UpdateParticles end.*/
+
+            /*MelonAd.ControlWhalePLA.PlaySfx start.*/
+            PlaySfx: function (clip, pitch) {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA#PlaySfx", this ); }
+
+                if (clip == null || this.sfxSources.Count === 0) {
+                    return;
+                }
+                var s = this.sfxSources.getItem(this.nextSfx);
+                this.nextSfx = (((this.nextSfx + 1) | 0)) % this.sfxSources.Count;
+                s.pitch = pitch;
+                s.volume = this.sfxVolume;
+                s.clip = clip;
+                s.Play();
+            },
+            /*MelonAd.ControlWhalePLA.PlaySfx end.*/
+
+
+        }
+    });
+    /*MelonAd.ControlWhalePLA end.*/
+
+    /*MelonAd.ControlWhalePLA+Char start.*/
+    Bridge.define("MelonAd.ControlWhalePLA.Char", {
+        $kind: 1002,
+        fields: {
+            skin: null,
+            root: null,
+            img: null,
+            gfx: null,
+            p: null,
+            v: null,
+            prev: null,
+            s: 0,
+            f: 0,
+            type: 0,
+            pos: null,
+            speed: 0,
+            baseY: 0,
+            t: 0,
+            phase: 0,
+            turnT: 0,
+            fearT: 0,
+            dead: false,
+            fading: false,
+            deadT: 0,
+            alpha: 0,
+            bleedT: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA.Char#init", this ); }
+
+                this.pos = new UnityEngine.Vector2();
+                this.img = System.Array.init(14, null, UnityEngine.RectTransform);
+                this.gfx = System.Array.init(14, null, UnityEngine.UI.Image);
+                this.p = System.Array.init(MelonAd.ControlWhalePLA.NP, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this.v = System.Array.init(MelonAd.ControlWhalePLA.NP, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this.prev = System.Array.init(MelonAd.ControlWhalePLA.NP, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this.f = 1.0;
+                this.alpha = 1.0;
+            }
+        }
+    });
+    /*MelonAd.ControlWhalePLA+Char end.*/
+
+    /*MelonAd.ControlWhalePLA+Fish start.*/
+    Bridge.define("MelonAd.ControlWhalePLA.Fish", {
+        $kind: 1002,
+        fields: {
+            r: null,
+            pos: null,
+            vx: 0,
+            baseY: 0,
+            t: 0,
+            size: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA.Fish#init", this ); }
+
+                this.pos = new UnityEngine.Vector2();
+            }
+        }
+    });
+    /*MelonAd.ControlWhalePLA+Fish end.*/
+
+    /*MelonAd.ControlWhalePLA+Particle start.*/
+    Bridge.define("MelonAd.ControlWhalePLA.Particle", {
+        $kind: 1002,
+        fields: {
+            r: null,
+            img: null,
+            active: false,
+            vel: null,
+            t: 0,
+            dur: 0,
+            s0: 0,
+            s1: 0,
+            grav: 0,
+            drag: 0,
+            spin: 0,
+            rot: 0,
+            c0: null,
+            c1: null
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA.Particle#init", this ); }
+
+                this.vel = new UnityEngine.Vector2();
+                this.c0 = new UnityEngine.Color();
+                this.c1 = new UnityEngine.Color();
+            }
+        }
+    });
+    /*MelonAd.ControlWhalePLA+Particle end.*/
+
+    /*MelonAd.ControlWhalePLA+Skin start.*/
+    Bridge.define("MelonAd.ControlWhalePLA.Skin", {
+        $kind: 1002,
+        fields: {
+            index: 0,
+            T: null,
+            rest: null,
+            stand: 0,
+            shoulderH: 0
+        },
+        ctors: {
+            init: function () {
+if ( TRACE ) { TRACE( "MelonAd.ControlWhalePLA.Skin#init", this ); }
+
+                this.T = System.Array.init(MelonAd.ControlWhalePLA.NP, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+                this.rest = System.Array.init(MelonAd.ControlWhalePLA.NBones, function (){
+                    return new UnityEngine.Vector2();
+                }, UnityEngine.Vector2);
+            }
+        }
+    });
+    /*MelonAd.ControlWhalePLA+Skin end.*/
+
+    /*MelonAd.ControlWhalePLA+State start.*/
+    Bridge.define("MelonAd.ControlWhalePLA.State", {
+        $kind: 1006,
+        statics: {
+            fields: {
+                Tutorial: 0,
+                Play: 1,
+                Upgrade: 2
+            }
+        }
+    });
+    /*MelonAd.ControlWhalePLA+State end.*/
+
+    /*MelonAd.ControlWhalePLA+Weed start.*/
+    Bridge.define("MelonAd.ControlWhalePLA.Weed", {
+        $kind: 1002,
+        fields: {
+            r: null,
+            phase: 0,
+            amp: 0
+        }
+    });
+    /*MelonAd.ControlWhalePLA+Weed end.*/
 
     /*MelonAd.CtaOverlay start.*/
     /**
@@ -11482,6 +13341,34 @@ if ( TRACE ) { TRACE( "MelonAd.WeaponInventoryPLA#OpenStore", this ); }
     /*IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty start.*/
     $m("IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty", function () { return {"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"}]}; }, $n);
     /*IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty end.*/
+
+    /*MelonAd.ControlWhalePLA start.*/
+    $m("MelonAd.ControlWhalePLA", function () { return {"nested":[$n[5].ControlWhalePLA.Skin,$n[5].ControlWhalePLA.Char,$n[5].ControlWhalePLA.Fish,$n[5].ControlWhalePLA.Weed,$n[5].ControlWhalePLA.Particle,$n[5].ControlWhalePLA.State],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"ApplyHudAlpha","t":8,"sn":"ApplyHudAlpha","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"BackOut","is":true,"t":8,"pi":[{"n":"t","pt":$n[0].Single,"ps":0}],"sn":"BackOut","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Blood","t":8,"pi":[{"n":"at","pt":$n[3].Vector2,"ps":0},{"n":"power","pt":$n[0].Single,"ps":1}],"sn":"Blood","rt":$n[0].Void,"p":[$n[3].Vector2,$n[0].Single]},{"a":1,"n":"Bubble","t":8,"pi":[{"n":"at","pt":$n[3].Vector2,"ps":0},{"n":"size","pt":$n[0].Single,"ps":1}],"sn":"Bubble","rt":$n[0].Void,"p":[$n[3].Vector2,$n[0].Single]},{"a":1,"n":"BuildDecor","t":8,"sn":"BuildDecor","rt":$n[0].Void},{"a":1,"n":"BuildSkins","t":8,"sn":"BuildSkins","rt":$n[0].Void},{"a":1,"n":"BuildWhale","t":8,"sn":"BuildWhale","rt":$n[0].Void},{"a":1,"n":"Dir","is":true,"t":8,"pi":[{"n":"deg","pt":$n[0].Single,"ps":0}],"sn":"Dir","rt":$n[3].Vector2,"p":[$n[0].Single]},{"a":1,"n":"HandleInput","t":8,"sn":"HandleInput","rt":$n[0].Void},{"a":1,"n":"Kill","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0},{"n":"from","pt":$n[3].Vector2,"ps":1}],"sn":"Kill","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char,$n[3].Vector2]},{"a":1,"n":"LayoutWater","t":8,"sn":"LayoutWater","rt":$n[0].Void},{"a":1,"n":"NewChar","t":8,"pi":[{"n":"type","pt":$n[0].Int32,"ps":0},{"n":"x","pt":$n[0].Single,"ps":1},{"n":"y","pt":$n[0].Single,"ps":2}],"sn":"NewChar","rt":$n[5].ControlWhalePLA.Char,"p":[$n[0].Int32,$n[0].Single,$n[0].Single]},{"a":1,"n":"NewImage","is":true,"t":8,"pi":[{"n":"name","pt":$n[0].String,"ps":0},{"n":"parent","pt":$n[3].Transform,"ps":1},{"n":"sp","pt":$n[3].Sprite,"ps":2}],"sn":"NewImage","rt":$n[3].RectTransform,"p":[$n[0].String,$n[3].Transform,$n[3].Sprite]},{"a":1,"n":"NewParticle","t":8,"sn":"NewParticle","rt":$n[5].ControlWhalePLA.Particle},{"a":1,"n":"NewRect","is":true,"t":8,"pi":[{"n":"name","pt":$n[0].String,"ps":0},{"n":"parent","pt":$n[3].Transform,"ps":1}],"sn":"NewRect","rt":$n[3].RectTransform,"p":[$n[0].String,$n[3].Transform]},{"a":2,"n":"PlaySfx","t":8,"pi":[{"n":"clip","pt":$n[3].AudioClip,"ps":0},{"n":"pitch","pt":$n[0].Single,"ps":1}],"sn":"PlaySfx","rt":$n[0].Void,"p":[$n[3].AudioClip,$n[0].Single]},{"a":1,"n":"PointAt","t":8,"pi":[{"n":"dist","pt":$n[0].Single,"ps":0}],"sn":"PointAt","rt":$n[3].Vector2,"p":[$n[0].Single]},{"a":1,"n":"Pose","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0},{"n":"hip","pt":$n[3].Vector2,"ps":1},{"n":"lean","pt":$n[0].Single,"ps":2},{"n":"nod","pt":$n[0].Single,"ps":3},{"n":"aF1","pt":$n[0].Single,"ps":4},{"n":"aF2","pt":$n[0].Single,"ps":5},{"n":"aB1","pt":$n[0].Single,"ps":6},{"n":"aB2","pt":$n[0].Single,"ps":7},{"n":"lF1","pt":$n[0].Single,"ps":8},{"n":"lF2","pt":$n[0].Single,"ps":9},{"n":"lB1","pt":$n[0].Single,"ps":10},{"n":"lB2","pt":$n[0].Single,"ps":11}],"sn":"Pose","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char,$n[3].Vector2,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single]},{"a":1,"n":"PoseAlive","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0},{"n":"fear","pt":$n[0].Single,"ps":1}],"sn":"PoseAlive","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char,$n[0].Single]},{"a":1,"n":"RV","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0},{"n":"bone","pt":$n[0].Int32,"ps":1}],"sn":"RV","rt":$n[3].Vector2,"p":[$n[5].ControlWhalePLA.Char,$n[0].Int32]},{"a":1,"n":"RefreshHud","t":8,"sn":"RefreshHud","rt":$n[0].Void},{"a":1,"n":"RenderChar","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0}],"sn":"RenderChar","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char]},{"a":1,"n":"RenderWhale","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"RenderWhale","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"Roll","is":true,"t":8,"pi":[{"n":"cur","pt":$n[0].Single,"ps":0},{"n":"angle","pt":$n[0].Single,"ps":1},{"n":"step","pt":$n[0].Single,"ps":2}],"sn":"Roll","rt":$n[0].Single,"p":[$n[0].Single,$n[0].Single,$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"Rot","is":true,"t":8,"pi":[{"n":"v","pt":$n[3].Vector2,"ps":0},{"n":"deg","pt":$n[0].Single,"ps":1}],"sn":"Rot","rt":$n[3].Vector2,"p":[$n[3].Vector2,$n[0].Single]},{"a":1,"n":"ScreenToUi","t":8,"pi":[{"n":"sp","pt":$n[3].Vector3,"ps":0}],"sn":"ScreenToUi","rt":$n[3].Vector2,"p":[$n[3].Vector3]},{"a":1,"n":"SetAlpha","is":true,"t":8,"pi":[{"n":"g","pt":$n[2].Graphic,"ps":0},{"n":"a","pt":$n[0].Single,"ps":1}],"sn":"SetAlpha","rt":$n[0].Void,"p":[$n[2].Graphic,$n[0].Single]},{"a":1,"n":"SetAlphaTree","is":true,"t":8,"pi":[{"n":"r","pt":$n[3].RectTransform,"ps":0},{"n":"a","pt":$n[0].Single,"ps":1}],"sn":"SetAlphaTree","rt":$n[0].Void,"p":[$n[3].RectTransform,$n[0].Single]},{"a":1,"n":"ShowUpgrade","t":8,"sn":"ShowUpgrade","rt":$n[0].Void},{"a":1,"n":"SpawnInitial","t":8,"sn":"SpawnInitial","rt":$n[0].Void},{"a":1,"n":"SpawnOffscreen","t":8,"sn":"SpawnOffscreen","rt":$n[0].Void},{"a":1,"n":"SpawnParticle","t":8,"pi":[{"n":"sp","pt":$n[3].Sprite,"ps":0},{"n":"at","pt":$n[3].Vector2,"ps":1},{"n":"vel","pt":$n[3].Vector2,"ps":2},{"n":"dur","pt":$n[0].Single,"ps":3},{"n":"s0","pt":$n[0].Single,"ps":4},{"n":"s1","pt":$n[0].Single,"ps":5},{"n":"grav","pt":$n[0].Single,"ps":6},{"n":"drag","pt":$n[0].Single,"ps":7},{"n":"c0","pt":$n[3].Color,"ps":8},{"n":"c1","pt":$n[3].Color,"ps":9},{"n":"spin","pt":$n[0].Single,"ps":10}],"sn":"SpawnParticle","rt":$n[0].Void,"p":[$n[3].Sprite,$n[3].Vector2,$n[3].Vector2,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[0].Single,$n[3].Color,$n[3].Color,$n[0].Single]},{"a":1,"n":"Splash","t":8,"pi":[{"n":"at","pt":$n[3].Vector2,"ps":0},{"n":"power","pt":$n[0].Single,"ps":1}],"sn":"Splash","rt":$n[0].Void,"p":[$n[3].Vector2,$n[0].Single]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"Stick","is":true,"t":8,"pi":[{"n":"p","pt":System.Array.type(UnityEngine.Vector2),"ps":0},{"n":"a","pt":$n[0].Int32,"ps":1},{"n":"b","pt":$n[0].Int32,"ps":2},{"n":"len","pt":$n[0].Single,"ps":3}],"sn":"Stick","rt":$n[0].Void,"p":[System.Array.type(UnityEngine.Vector2),$n[0].Int32,$n[0].Int32,$n[0].Single]},{"a":1,"n":"TryHit","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0}],"sn":"TryHit","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"UpdateAlive","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"UpdateAlive","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char,$n[0].Single]},{"a":1,"n":"UpdateAmbient","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateAmbient","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateCamera","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateCamera","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateChars","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateChars","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateDead","t":8,"pi":[{"n":"c","pt":$n[5].ControlWhalePLA.Char,"ps":0},{"n":"dt","pt":$n[0].Single,"ps":1}],"sn":"UpdateDead","rt":$n[0].Void,"p":[$n[5].ControlWhalePLA.Char,$n[0].Single]},{"a":1,"n":"UpdateFish","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateFish","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateHud","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateHud","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateParticles","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateParticles","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateTutorial","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateTutorial","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateUpgrade","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateUpgrade","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"UpdateWeeds","t":8,"sn":"UpdateWeeds","rt":$n[0].Void},{"a":1,"n":"UpdateWhale","t":8,"pi":[{"n":"dt","pt":$n[0].Single,"ps":0}],"sn":"UpdateWhale","rt":$n[0].Void,"p":[$n[0].Single]},{"at":[new UnityEngine.LunaPlaygroundAssetAttribute("BGM", 0, "Control Whale")],"a":2,"n":"BGM","t":4,"rt":$n[3].AudioClip,"sn":"BGM"},{"a":1,"n":"BackTint","is":true,"t":4,"rt":$n[3].Color,"sn":"BackTint","ro":true},{"a":1,"n":"BloodColor","is":true,"t":4,"rt":$n[3].Color,"sn":"BloodColor","ro":true},{"a":1,"n":"BoneA","is":true,"t":4,"rt":$n[0].Array.type(System.Int32),"sn":"BoneA","ro":true},{"a":1,"n":"BoneB","is":true,"t":4,"rt":$n[0].Array.type(System.Int32),"sn":"BoneB","ro":true},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("End Time (s, 0 = off)", 7, "Control Whale", false, null)],"a":2,"n":"EndTime","t":4,"rt":$n[0].Single,"sn":"EndTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ImgBack","is":true,"t":4,"rt":$n[0].Array.type(System.Boolean),"sn":"ImgBack","ro":true},{"a":1,"n":"ImgBone","is":true,"t":4,"rt":$n[0].Array.type(System.Int32),"sn":"ImgBone","ro":true},{"a":1,"n":"ImgPart","is":true,"t":4,"rt":$n[0].Array.type(System.Int32),"sn":"ImgPart","ro":true},{"a":1,"n":"K","is":true,"t":4,"rt":$n[0].Single,"sn":"K","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"NBones","is":true,"t":4,"rt":$n[0].Int32,"sn":"NBones","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"NP","is":true,"t":4,"rt":$n[0].Int32,"sn":"NP","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PAnkleB","is":true,"t":4,"rt":$n[0].Int32,"sn":"PAnkleB","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PAnkleF","is":true,"t":4,"rt":$n[0].Int32,"sn":"PAnkleF","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PElbowB","is":true,"t":4,"rt":$n[0].Int32,"sn":"PElbowB","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PElbowF","is":true,"t":4,"rt":$n[0].Int32,"sn":"PElbowF","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PHandB","is":true,"t":4,"rt":$n[0].Int32,"sn":"PHandB","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PHandF","is":true,"t":4,"rt":$n[0].Int32,"sn":"PHandF","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PHead","is":true,"t":4,"rt":$n[0].Int32,"sn":"PHead","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PHip","is":true,"t":4,"rt":$n[0].Int32,"sn":"PHip","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PKneeB","is":true,"t":4,"rt":$n[0].Int32,"sn":"PKneeB","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PKneeF","is":true,"t":4,"rt":$n[0].Int32,"sn":"PKneeF","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"PShoulder","is":true,"t":4,"rt":$n[0].Int32,"sn":"PShoulder","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"SegJointX","is":true,"t":4,"rt":$n[0].Array.type(System.Single),"sn":"SegJointX","ro":true},{"a":1,"n":"SegRad","is":true,"t":4,"rt":$n[0].Array.type(System.Single),"sn":"SegRad","ro":true},{"a":1,"n":"SpineY","is":true,"t":4,"rt":$n[0].Single,"sn":"SpineY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"ambientT","t":4,"rt":$n[0].Single,"sn":"ambientT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"baseSurfaceY","t":4,"rt":$n[0].Single,"sn":"baseSurfaceY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"bgmSource","t":4,"rt":$n[3].AudioSource,"sn":"bgmSource"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"bgmVolume","t":4,"rt":$n[0].Single,"sn":"bgmVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"bloodChunkSprite","t":4,"rt":$n[3].Sprite,"sn":"bloodChunkSprite"},{"a":2,"n":"bloodSprite","t":4,"rt":$n[3].Sprite,"sn":"bloodSprite"},{"a":2,"n":"bubbleSprite","t":4,"rt":$n[3].Sprite,"sn":"bubbleSprite"},{"a":1,"n":"bubbleTimer","t":4,"rt":$n[0].Single,"sn":"bubbleTimer","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"cam","t":4,"rt":$n[3].Vector2,"sn":"cam"},{"a":1,"n":"camInit","t":4,"rt":$n[0].Boolean,"sn":"camInit","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("Refs")],"a":2,"n":"canvasRect","t":4,"rt":$n[3].RectTransform,"sn":"canvasRect"},{"a":1,"n":"canvasSize","t":4,"rt":$n[3].Vector2,"sn":"canvasSize"},{"a":2,"n":"charRoot","t":4,"rt":$n[3].RectTransform,"sn":"charRoot"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Melon size", 6, "Control Whale", false, null)],"a":2,"n":"charScale","t":4,"rt":$n[0].Single,"sn":"charScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"chars","t":4,"rt":$n[4].List$1(MelonAd.ControlWhalePLA.Char),"sn":"chars","ro":true},{"a":1,"n":"circC","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"circC","ro":true},{"a":1,"n":"circR","t":4,"rt":$n[0].Array.type(System.Single),"sn":"circR","ro":true},{"at":[new UnityEngine.HeaderAttribute("Sound")],"a":2,"n":"clickSfx","t":4,"rt":$n[3].AudioClip,"sn":"clickSfx"},{"a":2,"n":"deathSfx","t":4,"rt":$n[4].List$1(UnityEngine.AudioClip),"sn":"deathSfx"},{"a":2,"n":"digitOnes","t":4,"rt":$n[2].Image,"sn":"digitOnes"},{"a":2,"n":"digitTens","t":4,"rt":$n[2].Image,"sn":"digitTens"},{"at":[new UnityEngine.HeaderAttribute("Sprites")],"a":2,"n":"digits","t":4,"rt":$n[4].List$1(UnityEngine.Sprite),"sn":"digits"},{"a":1,"n":"elapsed","t":4,"rt":$n[0].Single,"sn":"elapsed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"fishRoot","t":4,"rt":$n[3].RectTransform,"sn":"fishRoot"},{"a":2,"n":"fishSprite","t":4,"rt":$n[3].Sprite,"sn":"fishSprite"},{"a":1,"n":"fishes","t":4,"rt":$n[4].List$1(MelonAd.ControlWhalePLA.Fish),"sn":"fishes","ro":true},{"a":2,"n":"fxRoot","t":4,"rt":$n[3].RectTransform,"sn":"fxRoot"},{"a":2,"n":"groundY","t":4,"rt":$n[0].Single,"sn":"groundY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"heading","t":4,"rt":$n[0].Single,"sn":"heading","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hintCatch","t":4,"rt":$n[2].Image,"sn":"hintCatch"},{"a":1,"n":"hintCatchT","t":4,"rt":$n[0].Single,"sn":"hintCatchT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hintControl","t":4,"rt":$n[2].Image,"sn":"hintControl"},{"a":2,"n":"hitSfx","t":4,"rt":$n[3].AudioClip,"sn":"hitSfx"},{"a":2,"n":"hud","t":4,"rt":$n[3].RectTransform,"sn":"hud"},{"a":1,"n":"hudAlpha","t":4,"rt":$n[0].Single,"sn":"hudAlpha","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hudIcon","t":4,"rt":$n[2].Image,"sn":"hudIcon"},{"a":1,"n":"hudPop","t":4,"rt":$n[0].Single,"sn":"hudPop","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"inAir","t":4,"rt":$n[0].Boolean,"sn":"inAir","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"inDir","t":4,"rt":$n[3].Vector2,"sn":"inDir"},{"a":1,"n":"inMag","t":4,"rt":$n[0].Single,"sn":"inMag","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"jawAngle","t":4,"rt":$n[0].Single,"sn":"jawAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"jawSnap","t":4,"rt":$n[0].Single,"sn":"jawSnap","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"joints","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"joints","ro":true},{"a":2,"n":"joyBase","t":4,"rt":$n[3].RectTransform,"sn":"joyBase"},{"a":1,"n":"joyCenter","t":4,"rt":$n[3].Vector2,"sn":"joyCenter"},{"a":2,"n":"joyKnob","t":4,"rt":$n[3].RectTransform,"sn":"joyKnob"},{"a":1,"n":"joyRadius","t":4,"rt":$n[0].Single,"sn":"joyRadius","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"kills","t":4,"rt":$n[0].Int32,"sn":"kills","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"lastInputTime","t":4,"rt":$n[0].Single,"sn":"lastInputTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"lastTrail","t":4,"rt":$n[3].Vector2,"sn":"lastTrail"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"melonSkinChance","t":4,"rt":$n[0].Single,"sn":"melonSkinChance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"minAlive","t":4,"rt":$n[0].Int32,"sn":"minAlive","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"minWorldHalf","t":4,"rt":$n[0].Single,"sn":"minWorldHalf","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"mouthPos","t":4,"rt":$n[3].Vector2,"sn":"mouthPos"},{"a":1,"n":"nextParticle","t":4,"rt":$n[0].Int32,"sn":"nextParticle","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"nextSfx","t":4,"rt":$n[0].Int32,"sn":"nextSfx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"particles","t":4,"rt":$n[4].List$1(MelonAd.ControlWhalePLA.Particle),"sn":"particles","ro":true},{"a":1,"n":"pressing","t":4,"rt":$n[0].Boolean,"sn":"pressing","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"segRoll","t":4,"rt":$n[0].Array.type(System.Single),"sn":"segRoll","ro":true},{"a":2,"n":"sfxSources","t":4,"rt":$n[4].List$1(UnityEngine.AudioSource),"sn":"sfxSources"},{"at":[new UnityEngine.RangeAttribute(0.0, 1.0)],"a":2,"n":"sfxVolume","t":4,"rt":$n[0].Single,"sn":"sfxVolume","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"shake","t":4,"rt":$n[0].Single,"sn":"shake","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"skinRects","t":4,"rt":$n[4].List$1(UnityEngine.Vector4),"sn":"skinRects"},{"at":[new UnityEngine.HeaderAttribute("Characters: 9 sprites + 9 template rects (x, y, w, h; y down) per skin"),new UnityEngine.TooltipAttribute("Part order: head, body, body_mid, body_down, up_arm, down_arm, up_leg, down_leg, foot")],"a":2,"n":"skinSprites","t":4,"rt":$n[4].List$1(UnityEngine.Sprite),"sn":"skinSprites"},{"a":1,"n":"skins","t":4,"rt":$n[4].List$1(MelonAd.ControlWhalePLA.Skin),"sn":"skins","ro":true},{"a":2,"n":"skyStrip","t":4,"rt":$n[3].RectTransform,"sn":"skyStrip"},{"a":1,"n":"spawnTimer","t":4,"rt":$n[0].Single,"sn":"spawnTimer","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"spd","t":4,"rt":$n[0].Single,"sn":"spd","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"startMelons","t":4,"rt":$n[0].Int32,"sn":"startMelons","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"started","t":4,"rt":$n[0].Boolean,"sn":"started","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"state","t":4,"rt":$n[5].ControlWhalePLA.State,"sn":"state","box":function ($v) { return Bridge.box($v, MelonAd.ControlWhalePLA.State, System.Enum.toStringFn(MelonAd.ControlWhalePLA.State));}},{"a":2,"n":"surfaceLine","t":4,"rt":$n[3].RectTransform,"sn":"surfaceLine"},{"at":[new UnityEngine.HeaderAttribute("Level")],"a":2,"n":"surfaceY","t":4,"rt":$n[0].Single,"sn":"surfaceY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Melons in the goal text", 1, "Control Whale", false, null)],"a":2,"n":"targetCount","t":4,"rt":$n[0].Int32,"sn":"targetCount","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"targetTimeScale","t":4,"rt":$n[0].Single,"sn":"targetTimeScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"timeScale","t":4,"rt":$n[0].Single,"sn":"timeScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"trail","t":4,"rt":$n[4].List$1(UnityEngine.Vector2),"sn":"trail","ro":true},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Whale turn speed (deg/s)", 4, "Control Whale", false, null)],"a":2,"n":"turnSpeed","t":4,"rt":$n[0].Single,"sn":"turnSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"tutAlpha","t":4,"rt":$n[0].Single,"sn":"tutAlpha","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"tutAngle","t":4,"rt":$n[0].Single,"sn":"tutAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"tutHand","t":4,"rt":$n[3].RectTransform,"sn":"tutHand"},{"a":2,"n":"tutKnob","t":4,"rt":$n[3].RectTransform,"sn":"tutKnob"},{"a":2,"n":"tutRing","t":4,"rt":$n[3].RectTransform,"sn":"tutRing"},{"a":2,"n":"uiRoot","t":4,"rt":$n[3].RectTransform,"sn":"uiRoot"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Show UPGRADE at kill #", 2, "Control Whale", false, null)],"a":2,"n":"upgradeAt","t":4,"rt":$n[0].Int32,"sn":"upgradeAt","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"upgradeCard","t":4,"rt":$n[3].RectTransform,"sn":"upgradeCard"},{"a":1,"n":"upgradeDelay","t":4,"rt":$n[0].Single,"sn":"upgradeDelay","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"upgradeDim","t":4,"rt":$n[2].Image,"sn":"upgradeDim"},{"a":2,"n":"upgradeFinger","t":4,"rt":$n[3].RectTransform,"sn":"upgradeFinger"},{"a":2,"n":"upgradePanel","t":4,"rt":$n[3].GameObject,"sn":"upgradePanel"},{"a":2,"n":"upgradeSfx","t":4,"rt":$n[3].AudioClip,"sn":"upgradeSfx"},{"a":1,"n":"upgradeT","t":4,"rt":$n[0].Single,"sn":"upgradeT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"waterStrip","t":4,"rt":$n[3].RectTransform,"sn":"waterStrip"},{"a":2,"n":"weedBackRoot","t":4,"rt":$n[3].RectTransform,"sn":"weedBackRoot"},{"a":2,"n":"weedFrontRoot","t":4,"rt":$n[3].RectTransform,"sn":"weedFrontRoot"},{"a":2,"n":"weedSmallA","t":4,"rt":$n[3].Sprite,"sn":"weedSmallA"},{"a":2,"n":"weedSmallB","t":4,"rt":$n[3].Sprite,"sn":"weedSmallB"},{"a":2,"n":"weedTall","t":4,"rt":$n[3].Sprite,"sn":"weedTall"},{"a":1,"n":"weeds","t":4,"rt":$n[4].List$1(MelonAd.ControlWhalePLA.Weed),"sn":"weeds","ro":true},{"a":1,"n":"whaleHead","t":4,"rt":$n[3].RectTransform,"sn":"whaleHead"},{"a":1,"n":"whaleJaw","t":4,"rt":$n[3].RectTransform,"sn":"whaleJaw"},{"a":1,"n":"whalePos","t":4,"rt":$n[3].Vector2,"sn":"whalePos"},{"a":2,"n":"whaleRects","t":4,"rt":$n[4].List$1(UnityEngine.Vector4),"sn":"whaleRects"},{"a":2,"n":"whaleRoot","t":4,"rt":$n[3].RectTransform,"sn":"whaleRoot"},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Whale size", 5, "Control Whale", false, null)],"a":2,"n":"whaleScale","t":4,"rt":$n[0].Single,"sn":"whaleScale","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"whaleSeg","t":4,"rt":System.Array.type(UnityEngine.RectTransform),"sn":"whaleSeg","ro":true},{"at":[new UnityEngine.LunaPlaygroundFieldAttribute("Whale speed", 3, "Control Whale", false, null)],"a":2,"n":"whaleSpeed","t":4,"rt":$n[0].Single,"sn":"whaleSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"at":[new UnityEngine.HeaderAttribute("Whale: head_up, head_down, b_0..b_5 + template rects")],"a":2,"n":"whaleSprites","t":4,"rt":$n[4].List$1(UnityEngine.Sprite),"sn":"whaleSprites"},{"a":1,"n":"whaleVel","t":4,"rt":$n[3].Vector2,"sn":"whaleVel"},{"a":2,"n":"world","t":4,"rt":$n[3].RectTransform,"sn":"world"},{"a":1,"n":"worldHalf","t":4,"rt":$n[0].Single,"sn":"worldHalf","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*MelonAd.ControlWhalePLA end.*/
+
+    /*MelonAd.ControlWhalePLA+Skin start.*/
+    $m("MelonAd.ControlWhalePLA.Skin", function () { return {"td":$n[5].ControlWhalePLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"T","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"T","ro":true},{"a":2,"n":"index","t":4,"rt":$n[0].Int32,"sn":"index","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"rest","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"rest","ro":true},{"a":2,"n":"shoulderH","t":4,"rt":$n[0].Single,"sn":"shoulderH","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"stand","t":4,"rt":$n[0].Single,"sn":"stand","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*MelonAd.ControlWhalePLA+Skin end.*/
+
+    /*MelonAd.ControlWhalePLA+Char start.*/
+    $m("MelonAd.ControlWhalePLA.Char", function () { return {"td":$n[5].ControlWhalePLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"alpha","t":4,"rt":$n[0].Single,"sn":"alpha","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"baseY","t":4,"rt":$n[0].Single,"sn":"baseY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"bleedT","t":4,"rt":$n[0].Single,"sn":"bleedT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"dead","t":4,"rt":$n[0].Boolean,"sn":"dead","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"deadT","t":4,"rt":$n[0].Single,"sn":"deadT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"f","t":4,"rt":$n[0].Single,"sn":"f","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"fading","t":4,"rt":$n[0].Boolean,"sn":"fading","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"fearT","t":4,"rt":$n[0].Single,"sn":"fearT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"gfx","t":4,"rt":System.Array.type(UnityEngine.UI.Image),"sn":"gfx","ro":true},{"a":2,"n":"img","t":4,"rt":System.Array.type(UnityEngine.RectTransform),"sn":"img","ro":true},{"a":2,"n":"p","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"p","ro":true},{"a":2,"n":"phase","t":4,"rt":$n[0].Single,"sn":"phase","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"pos","t":4,"rt":$n[3].Vector2,"sn":"pos"},{"a":2,"n":"prev","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"prev","ro":true},{"a":2,"n":"root","t":4,"rt":$n[3].RectTransform,"sn":"root"},{"a":2,"n":"s","t":4,"rt":$n[0].Single,"sn":"s","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"skin","t":4,"rt":$n[5].ControlWhalePLA.Skin,"sn":"skin"},{"a":2,"n":"speed","t":4,"rt":$n[0].Single,"sn":"speed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"t","t":4,"rt":$n[0].Single,"sn":"t","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"turnT","t":4,"rt":$n[0].Single,"sn":"turnT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"type","t":4,"rt":$n[0].Int32,"sn":"type","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"v","t":4,"rt":System.Array.type(UnityEngine.Vector2),"sn":"v","ro":true}]}; }, $n);
+    /*MelonAd.ControlWhalePLA+Char end.*/
+
+    /*MelonAd.ControlWhalePLA+Fish start.*/
+    $m("MelonAd.ControlWhalePLA.Fish", function () { return {"td":$n[5].ControlWhalePLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"baseY","t":4,"rt":$n[0].Single,"sn":"baseY","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"pos","t":4,"rt":$n[3].Vector2,"sn":"pos"},{"a":2,"n":"r","t":4,"rt":$n[3].RectTransform,"sn":"r"},{"a":2,"n":"size","t":4,"rt":$n[0].Single,"sn":"size","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"t","t":4,"rt":$n[0].Single,"sn":"t","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"vx","t":4,"rt":$n[0].Single,"sn":"vx","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}}]}; }, $n);
+    /*MelonAd.ControlWhalePLA+Fish end.*/
+
+    /*MelonAd.ControlWhalePLA+Weed start.*/
+    $m("MelonAd.ControlWhalePLA.Weed", function () { return {"td":$n[5].ControlWhalePLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"amp","t":4,"rt":$n[0].Single,"sn":"amp","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"phase","t":4,"rt":$n[0].Single,"sn":"phase","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"r","t":4,"rt":$n[3].RectTransform,"sn":"r"}]}; }, $n);
+    /*MelonAd.ControlWhalePLA+Weed end.*/
+
+    /*MelonAd.ControlWhalePLA+Particle start.*/
+    $m("MelonAd.ControlWhalePLA.Particle", function () { return {"td":$n[5].ControlWhalePLA,"att":1048579,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"active","t":4,"rt":$n[0].Boolean,"sn":"active","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"c0","t":4,"rt":$n[3].Color,"sn":"c0"},{"a":2,"n":"c1","t":4,"rt":$n[3].Color,"sn":"c1"},{"a":2,"n":"drag","t":4,"rt":$n[0].Single,"sn":"drag","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"dur","t":4,"rt":$n[0].Single,"sn":"dur","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"grav","t":4,"rt":$n[0].Single,"sn":"grav","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"img","t":4,"rt":$n[2].Image,"sn":"img"},{"a":2,"n":"r","t":4,"rt":$n[3].RectTransform,"sn":"r"},{"a":2,"n":"rot","t":4,"rt":$n[0].Single,"sn":"rot","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"s0","t":4,"rt":$n[0].Single,"sn":"s0","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"s1","t":4,"rt":$n[0].Single,"sn":"s1","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"spin","t":4,"rt":$n[0].Single,"sn":"spin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"t","t":4,"rt":$n[0].Single,"sn":"t","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"vel","t":4,"rt":$n[3].Vector2,"sn":"vel"}]}; }, $n);
+    /*MelonAd.ControlWhalePLA+Particle end.*/
+
+    /*MelonAd.ControlWhalePLA+State start.*/
+    $m("MelonAd.ControlWhalePLA.State", function () { return {"td":$n[5].ControlWhalePLA,"att":259,"a":1,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Play","is":true,"t":4,"rt":$n[5].ControlWhalePLA.State,"sn":"Play","box":function ($v) { return Bridge.box($v, MelonAd.ControlWhalePLA.State, System.Enum.toStringFn(MelonAd.ControlWhalePLA.State));}},{"a":2,"n":"Tutorial","is":true,"t":4,"rt":$n[5].ControlWhalePLA.State,"sn":"Tutorial","box":function ($v) { return Bridge.box($v, MelonAd.ControlWhalePLA.State, System.Enum.toStringFn(MelonAd.ControlWhalePLA.State));}},{"a":2,"n":"Upgrade","is":true,"t":4,"rt":$n[5].ControlWhalePLA.State,"sn":"Upgrade","box":function ($v) { return Bridge.box($v, MelonAd.ControlWhalePLA.State, System.Enum.toStringFn(MelonAd.ControlWhalePLA.State));}}]}; }, $n);
+    /*MelonAd.ControlWhalePLA+State end.*/
 
     /*MelonAd.Sfx start.*/
     $m("MelonAd.Sfx", function () { return {"att":257,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":2,"n":"Complete","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Complete","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Doc","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Doc","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Door","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Door","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Fail","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Fail","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Fire","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Fire","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Flame","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Flame","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Hurt","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Hurt","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Jar","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Jar","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Kis","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Kis","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Music","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Music","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Ohog","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Ohog","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Rain","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Rain","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}},{"a":2,"n":"Thunder","is":true,"t":4,"rt":$n[5].Sfx,"sn":"Thunder","box":function ($v) { return Bridge.box($v, MelonAd.Sfx, System.Enum.toStringFn(MelonAd.Sfx));}}]}; }, $n);
