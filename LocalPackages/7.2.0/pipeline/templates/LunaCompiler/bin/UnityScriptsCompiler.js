@@ -1,5 +1,5 @@
 /**
- * @version 1.0.9825.24608
+ * @version 1.0.9844.29285
  * @copyright anton
  * @compiler Bridge.NET 17.9.42-luna
  */
@@ -2107,6 +2107,14 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
             chestSprites: null,
             stageTitles: null,
             winWeaponIdx: 0,
+            winWeapons: null,
+            fixedHeroIdx: 0,
+            sleighWeaponIndex: 0,
+            sleigh: null,
+            sleighFrames: null,
+            giftBombs: null,
+            sleighHover: null,
+            sleighSpeed: 0,
             rocketWeaponIndex: 0,
             meleeWeaponIndex: 0,
             projectileSprites: null,
@@ -2128,6 +2136,10 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
             rocket: null,
             rocketExplodes: false,
             rocketSpin: 0,
+            rocketDrop: false,
+            rocketDropHeight: 0,
+            rocketDropTime: 0,
+            rocketDropRotation: 0,
             flameWeaponIndex: 0,
             flameFx: null,
             flameTime: 0,
@@ -2195,6 +2207,8 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
             w03: null,
             w04: null,
             w08: null,
+            sleighOn: false,
+            giftsFalling: 0,
             burnUntil: 0,
             burning: false
         },
@@ -2238,6 +2252,9 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                 this.fullHelmetLift = 0.05;
                 this.fixedMonsterIdx = -1;
                 this.winWeaponIdx = -1;
+                this.fixedHeroIdx = -1;
+                this.sleighWeaponIndex = -1;
+                this.sleighSpeed = 9.0;
                 this.rocketWeaponIndex = 1;
                 this.meleeWeaponIndex = 2;
                 this.monsterStopDistance = 2.0;
@@ -2248,6 +2265,9 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                 ], System.Single);
                 this.rocketExplodes = true;
                 this.rocketSpin = 0.0;
+                this.rocketDropHeight = 9.0;
+                this.rocketDropTime = 0.45;
+                this.rocketDropRotation = 180.0;
                 this.flameWeaponIndex = -1;
                 this.flameTime = 0.5;
                 this.extraMeleeWeaponIndex = -1;
@@ -2319,6 +2339,7 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
 
             /*MemeFlow.Start start.*/
             Start: function () {
+                var $t;
                 for (var i = 0; i < this.heroes.length; i = (i + 1) | 0) {
                     // pose vu khi / mu dang bat san trong Editor de chinh tay -> an khi chay
                     MemeFlow.HidePoses(this.heroes[i].weaponPoses);
@@ -2347,6 +2368,31 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                 }
                 this.popup.SetActive(false);
                 this.endCatcher.gameObject.SetActive(false);
+                if (UnityEngine.Component.op_Inequality(this.sleigh, null)) {
+                    this.sleigh.gameObject.SetActive(false);
+                }
+                if (this.giftBombs != null) {
+                    for (var i3 = 0; i3 < this.giftBombs.length; i3 = (i3 + 1) | 0) {
+                        this.giftBombs[i3].gameObject.SetActive(false);
+                    }
+                }
+                if (this.fixedHeroIdx >= 0) {
+                    // Santa: nhan vat dung san trong map, bat dau tu chon quai
+                    this.heroIdx = this.fixedHeroIdx;
+                    this.hero = this.heroes[this.heroIdx];
+                    this.heroStartPos = this.hero.root.position.$clone();
+                    this.heroColors = System.Array.init(this.hero.parts.length, function (){
+                        return new UnityEngine.Color();
+                    }, UnityEngine.Color);
+                    for (var i4 = 0; i4 < this.hero.parts.length; i4 = (i4 + 1) | 0) {
+                        this.heroColors[i4] = ($t = this.hero.parts)[i4].color.$clone();
+                    }
+                    this.hero.weapon.gameObject.SetActive(false);
+                    this.hero.helmet.gameObject.SetActive(false);
+                    this.hero.root.gameObject.SetActive(true);
+                    this.ShowChoices(MemeFlow.Stage.Monster);
+                    return;
+                }
                 this.ShowChoices(MemeFlow.Stage.Mod);
             },
             /*MemeFlow.Start end.*/
@@ -2524,6 +2570,10 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                             this.hero.helmet.gameObject.SetActive(false);
                                         }
                                         MemeFlow.HidePoses(this.hero.chestPoses);
+                                        this.sleighOn = false;
+                                        if (UnityEngine.Component.op_Inequality(this.sleigh, null)) {
+                                            this.sleigh.gameObject.SetActive(false);
+                                        }
                                         // monster hoi day mau, roi lai o vi tri xuat phat
                                         m = this.monsters[this.monsterIdx];
                                         m.transform.position = this.monsterStartPos.$clone();
@@ -2851,6 +2901,41 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                         for (;;) {
                             switch ($step) {
                                 case 0: {
+                                    if (this.weaponIdx === this.sleighWeaponIndex && UnityEngine.Component.op_Inequality(this.sleigh, null)) {
+                                            $step = 1;
+                                            continue;
+                                        } 
+                                        $step = 5;
+                                        continue;
+                                }
+                                case 1: {
+                                    // Santa: xe tuan loc bay vao dung cho tren troi, tay khong cam gi
+                                        this.hero.weapon.gameObject.SetActive(false);
+                                        this.sleigh.gameObject.SetActive(true);
+                                        $enumerator.current = this.StartCoroutine$1(this.SleighFly(this.SleighOffX(-1.0), this.sleighHover.position.x, this.SleighY()));
+                                        $step = 2;
+                                        return true;
+                                }
+                                case 2: {
+                                    this.sleighOn = true;
+                                        this.StartCoroutine$1(this.SleighIdle());
+                                        this.Play(this.equipClip);
+                                        $enumerator.current = this.StartCoroutine$1(this.Squash(this.hero.body));
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    $enumerator.current = this.w02;
+                                        $step = 4;
+                                        return true;
+                                }
+                                case 4: {
+                                    this.ShowChoices(MemeFlow.Stage.Armor);
+                                        return false;
+                                    $step = 5;
+                                    continue;
+                                }
+                                case 5: {
                                     // Uu tien pose da setup tay trong Editor (WeaponPose_i duoi ban tay)
                                         if (this.hero.weaponPoses != null && this.weaponIdx < this.hero.weaponPoses.length && UnityEngine.Component.op_Inequality(($t = this.hero.weaponPoses)[this.weaponIdx], null)) {
                                             this.hero.weapon.gameObject.SetActive(false);
@@ -2865,46 +2950,46 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                         baseRot = wt.localRotation.$clone();
                                         this.hero.weapon.gameObject.SetActive(true);
                                         t = 0.0;
-                                    $step = 1;
+                                    $step = 6;
                                     continue;
                                 }
-                                case 1: {
+                                case 6: {
                                     if ( t < 0.45 ) {
-                                            $step = 2;
+                                            $step = 7;
                                             continue;
                                         } 
-                                        $step = 4;
+                                        $step = 9;
                                         continue;
                                 }
-                                case 2: {
+                                case 7: {
                                     t += UnityEngine.Time.deltaTime;
                                         k = Math.max(0, Math.min(1, t / 0.45));
                                         wt.localPosition = basePos.$clone();
                                         wt.position = wt.position.$clone().add( new pc.Vec3( 0.0, (1.0 - k * k) * 7.0, 0.0 ) );
                                         wt.localRotation = baseRot.clone().mul( new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, (1.0 - k) * 360.0 ) );
                                         $enumerator.current = null;
-                                        $step = 3;
+                                        $step = 8;
                                         return true;
                                 }
-                                case 3: {
+                                case 8: {
                                     
-                                        $step = 1;
+                                        $step = 6;
                                         continue;
                                 }
-                                case 4: {
+                                case 9: {
                                     wt.localPosition = basePos.$clone();
                                         wt.localRotation = baseRot.$clone();
                                         this.Play(this.equipClip);
                                         $enumerator.current = this.StartCoroutine$1(this.Squash(this.hero.body));
-                                        $step = 5;
+                                        $step = 10;
                                         return true;
                                 }
-                                case 5: {
+                                case 10: {
                                     $enumerator.current = this.w02;
-                                        $step = 6;
+                                        $step = 11;
                                         return true;
                                 }
-                                case 6: {
+                                case 11: {
                                     this.ShowChoices(MemeFlow.Stage.Armor);
 
                                 }
@@ -3153,9 +3238,9 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                     counterW,
                     counterA,
                     meetHeroX,
-                    i,
-                    gap,
                     i1,
+                    gap,
+                    i2,
                     g,
                     $async_e;
 
@@ -3166,6 +3251,14 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                 case 0: {
                                     m = this.monsters[this.monsterIdx];
                                         counterW = this.winWeaponIdx >= 0 ? this.weaponIdx === this.winWeaponIdx : this.weaponIdx === this.counterWeapon[this.monsterIdx];
+                                        if (this.winWeapons != null && this.winWeapons.length > 0) {
+                                            counterW = false;
+                                            for (var i = 0; i < this.winWeapons.length; i = (i + 1) | 0) {
+                                                if (this.winWeapons[i] === this.weaponIdx) {
+                                                    counterW = true;
+                                                }
+                                            }
+                                        }
                                         counterA = this.armorIdx === this.counterArmor[this.monsterIdx];
                                         this.dmgTotal = ((counterW ? this.counterWeaponDamage : this.normalWeaponDamage) + (counterA ? this.counterArmorBonus : this.normalArmorBonus)) | 0;
                                         this.shotTotal = 3;
@@ -3217,12 +3310,12 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                         continue;
                                 }
                                 case 6: {
-                                    i = 0;
+                                    i1 = 0;
                                         $step = 7;
                                         continue;
                                 }
                                 case 7: {
-                                    if ( i < 3 && m.Hp > 0 ) {
+                                    if ( i1 < 3 && m.Hp > 0 ) {
                                             $step = 8;
                                             continue;
                                         }
@@ -3239,240 +3332,269 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                     continue;
                                 }
                                 case 10: {
-                                    i = (i + 1) | 0;
+                                    i1 = (i1 + 1) | 0;
                                     $step = 7;
                                     continue;
                                 }
                                 case 11: {
-                                    $step = 35;
+                                    $step = 40;
                                     continue;
                                 }
                                 case 12: {
+                                    if (this.weaponIdx === this.sleighWeaponIndex && UnityEngine.Component.op_Inequality(this.sleigh, null)) {
+                                            $step = 13;
+                                            continue;
+                                        } else  {
+                                            $step = 16;
+                                            continue;
+                                        }
+                                }
+                                case 13: {
+                                    this.StartCoroutine$1(m.WalkTo(this.hero.root.position.x + this.monsterStopDistance, this.monsterWalkTime));
+                                        this.shotTotal = this.PerWeaponInt(this.weaponShots, 3);
+                                        $enumerator.current = this.w03;
+                                        $step = 14;
+                                        return true;
+                                }
+                                case 14: {
+                                    $enumerator.current = this.StartCoroutine$1(this.SleighStrike(m));
+                                        $step = 15;
+                                        return true;
+                                }
+                                case 15: {
+                                    $step = 39;
+                                    continue;
+                                }
+                                case 16: {
                                     this.StartCoroutine$1(m.WalkTo(this.hero.root.position.x + this.monsterStopDistance, this.monsterWalkTime));
                                         // sung: nang tay 90 do quanh tam xoay vai (goc tren-trai sprite tay) de nong chia ngang ve quai
                                         $enumerator.current = this.StartCoroutine$1(this.RaiseArm(this.rangedAimAngle));
-                                        $step = 13;
-                                        return true;
-                                }
-                                case 13: {
-                                    this.shotTotal = this.PerWeaponInt(this.weaponShots, 3);
-                                        gap = this.PerWeapon(this.weaponShotGap, 0.2);
-                                        i1 = 0;
-                                        $step = 14;
-                                        continue;
-                                }
-                                case 14: {
-                                    if ( i1 < this.shotTotal && m.Hp > 0 ) {
-                                            $step = 15;
-                                            continue;
-                                        }
-                                    $step = 34;
-                                    continue;
-                                }
-                                case 15: {
-                                    if (this.weaponIdx === this.flameWeaponIndex && UnityEngine.Component.op_Inequality(this.flameFx, null)) {
-                                            $step = 16;
-                                            continue;
-                                        } else  {
-                                            $step = 18;
-                                            continue;
-                                        }
-                                }
-                                case 16: {
-                                    $enumerator.current = this.StartCoroutine$1(this.FireFlame(m));
                                         $step = 17;
                                         return true;
                                 }
                                 case 17: {
-                                    $step = 24;
-                                    continue;
+                                    this.shotTotal = this.PerWeaponInt(this.weaponShots, 3);
+                                        gap = this.PerWeapon(this.weaponShotGap, 0.2);
+                                        i2 = 0;
+                                        $step = 18;
+                                        continue;
                                 }
                                 case 18: {
-                                    if (this.weaponIdx === this.rocketWeaponIndex) {
+                                    if ( i2 < this.shotTotal && m.Hp > 0 ) {
                                             $step = 19;
                                             continue;
-                                        } else  {
-                                            $step = 21;
-                                            continue;
                                         }
+                                    $step = 38;
+                                    continue;
                                 }
                                 case 19: {
-                                    $enumerator.current = this.StartCoroutine$1(this.FireRocket(m));
-                                        $step = 20;
-                                        return true;
-                                }
-                                case 20: {
-                                    $step = 23;
-                                    continue;
-                                }
-                                case 21: {
-                                    $enumerator.current = this.StartCoroutine$1(this.FireGlove(m));
-                                        $step = 22;
-                                        return true;
-                                }
-                                case 22: {
-                                    $step = 23;
-                                    continue;
-                                }
-                                case 23: {
-                                    $step = 24;
-                                    continue;
-                                }
-                                case 24: {
-                                    if (gap === 0.2) {
-                                            $step = 25;
+                                    if (this.weaponIdx === this.flameWeaponIndex && UnityEngine.Component.op_Inequality(this.flameFx, null)) {
+                                            $step = 20;
                                             continue;
                                         } else  {
-                                            $step = 27;
+                                            $step = 22;
                                             continue;
                                         }
                                 }
+                                case 20: {
+                                    $enumerator.current = this.StartCoroutine$1(this.FireFlame(m));
+                                        $step = 21;
+                                        return true;
+                                }
+                                case 21: {
+                                    $step = 28;
+                                    continue;
+                                }
+                                case 22: {
+                                    if (this.weaponIdx === this.rocketWeaponIndex) {
+                                            $step = 23;
+                                            continue;
+                                        } else  {
+                                            $step = 25;
+                                            continue;
+                                        }
+                                }
+                                case 23: {
+                                    $enumerator.current = this.StartCoroutine$1(this.FireRocket(m));
+                                        $step = 24;
+                                        return true;
+                                }
+                                case 24: {
+                                    $step = 27;
+                                    continue;
+                                }
                                 case 25: {
-                                    $enumerator.current = this.w02;
+                                    $enumerator.current = this.StartCoroutine$1(this.FireGlove(m));
                                         $step = 26;
                                         return true;
                                 }
                                 case 26: {
-                                    $step = 32;
+                                    $step = 27;
                                     continue;
                                 }
                                 case 27: {
-                                    g = 0.0;
                                     $step = 28;
                                     continue;
                                 }
                                 case 28: {
-                                    if ( g < gap ) {
+                                    if (gap === 0.2) {
                                             $step = 29;
                                             continue;
-                                        } 
-                                        $step = 31;
-                                        continue;
+                                        } else  {
+                                            $step = 31;
+                                            continue;
+                                        }
                                 }
                                 case 29: {
-                                    g += UnityEngine.Time.deltaTime;
-                                        $enumerator.current = null;
+                                    $enumerator.current = this.w02;
                                         $step = 30;
                                         return true;
                                 }
                                 case 30: {
-                                    
-                                        $step = 28;
-                                        continue;
+                                    $step = 36;
+                                    continue;
                                 }
                                 case 31: {
+                                    g = 0.0;
                                     $step = 32;
                                     continue;
                                 }
                                 case 32: {
-                                    $step = 33;
-                                    continue;
+                                    if ( g < gap ) {
+                                            $step = 33;
+                                            continue;
+                                        } 
+                                        $step = 35;
+                                        continue;
                                 }
                                 case 33: {
-                                    i1 = (i1 + 1) | 0;
-                                    $step = 14;
-                                    continue;
-                                }
-                                case 34: {
-                                    $step = 35;
-                                    continue;
-                                }
-                                case 35: {
-                                    $enumerator.current = this.w03;
-                                        $step = 36;
+                                    g += UnityEngine.Time.deltaTime;
+                                        $enumerator.current = null;
+                                        $step = 34;
                                         return true;
                                 }
+                                case 34: {
+                                    
+                                        $step = 32;
+                                        continue;
+                                }
+                                case 35: {
+                                    $step = 36;
+                                    continue;
+                                }
                                 case 36: {
+                                    $step = 37;
+                                    continue;
+                                }
+                                case 37: {
+                                    i2 = (i2 + 1) | 0;
+                                    $step = 18;
+                                    continue;
+                                }
+                                case 38: {
+                                    $step = 39;
+                                    continue;
+                                }
+                                case 39: {
+                                    $step = 40;
+                                    continue;
+                                }
+                                case 40: {
+                                    $enumerator.current = this.w03;
+                                        $step = 41;
+                                        return true;
+                                }
+                                case 41: {
                                     if (m.Hp <= 0) {
-                                            $step = 37;
+                                            $step = 42;
                                             continue;
                                         } else  {
-                                            $step = 43;
+                                            $step = 48;
                                             continue;
                                         }
                                 }
-                                case 37: {
+                                case 42: {
                                     this.ShowEffect("SUPER EFFECTIVE!", new pc.Color( 0.35, 1.0, 0.35, 1 ));
                                         $enumerator.current = this.StartCoroutine$1(this.RaiseArm(this.armRestAngle));
-                                        $step = 38;
+                                        $step = 43;
                                         return true;
-                                }
-                                case 38: {
-                                    if ( m.gameObject.activeSelf ) {
-                                            $step = 39;
-                                            continue;
-                                        } 
-                                        $step = 41;
-                                        continue;
-                                }
-                                case 39: {
-                                    $enumerator.current = null;
-                                        $step = 40;
-                                        return true;
-                                }
-                                case 40: {
-                                    
-                                        $step = 38;
-                                        continue;
-                                }
-                                case 41: {
-                                    $enumerator.current = this.StartCoroutine$1(this.ShowResult(true));
-                                        $step = 42;
-                                        return true;
-                                }
-                                case 42: {
-                                    $step = 52;
-                                    continue;
                                 }
                                 case 43: {
-                                    this.ShowEffect("RESIST!", new pc.Color( 0.6, 0.8, 1.0, 1 ));
-                                    $step = 44;
-                                    continue;
-                                }
-                                case 44: {
-                                    if ( m.IsWalking ) {
-                                            $step = 45;
+                                    if ( m.gameObject.activeSelf ) {
+                                            $step = 44;
                                             continue;
                                         } 
-                                        $step = 47;
+                                        $step = 46;
                                         continue;
+                                }
+                                case 44: {
+                                    $enumerator.current = null;
+                                        $step = 45;
+                                        return true;
                                 }
                                 case 45: {
-                                    $enumerator.current = null;
-                                        $step = 46;
-                                        return true;
-                                }
-                                case 46: {
                                     
-                                        $step = 44;
+                                        $step = 43;
                                         continue;
                                 }
-                                case 47: {
-                                    this.StartCoroutine$1(m.AttackLunge());
-                                        $enumerator.current = this.w03;
-                                        $step = 48;
+                                case 46: {
+                                    $enumerator.current = this.StartCoroutine$1(this.ShowResult(true));
+                                        $step = 47;
                                         return true;
+                                }
+                                case 47: {
+                                    $step = 57;
+                                    continue;
                                 }
                                 case 48: {
-                                    $enumerator.current = this.StartCoroutine$1(this.HeroHurt());
-                                        $step = 49;
-                                        return true;
+                                    this.ShowEffect("RESIST!", new pc.Color( 0.6, 0.8, 1.0, 1 ));
+                                    $step = 49;
+                                    continue;
                                 }
                                 case 49: {
-                                    $enumerator.current = this.StartCoroutine$1(this.RaiseArm(this.armRestAngle));
-                                        $step = 50;
-                                        return true;
+                                    if ( m.IsWalking ) {
+                                            $step = 50;
+                                            continue;
+                                        } 
+                                        $step = 52;
+                                        continue;
                                 }
                                 case 50: {
-                                    $enumerator.current = this.StartCoroutine$1(this.ShowResult(false));
+                                    $enumerator.current = null;
                                         $step = 51;
                                         return true;
                                 }
                                 case 51: {
-                                    $step = 52;
-                                    continue;
+                                    
+                                        $step = 49;
+                                        continue;
                                 }
                                 case 52: {
+                                    this.StartCoroutine$1(m.AttackLunge());
+                                        $enumerator.current = this.w03;
+                                        $step = 53;
+                                        return true;
+                                }
+                                case 53: {
+                                    $enumerator.current = this.StartCoroutine$1(this.HeroHurt());
+                                        $step = 54;
+                                        return true;
+                                }
+                                case 54: {
+                                    $enumerator.current = this.StartCoroutine$1(this.RaiseArm(this.armRestAngle));
+                                        $step = 55;
+                                        return true;
+                                }
+                                case 55: {
+                                    $enumerator.current = this.StartCoroutine$1(this.ShowResult(false));
+                                        $step = 56;
+                                        return true;
+                                }
+                                case 56: {
+                                    $step = 57;
+                                    continue;
+                                }
+                                case 57: {
 
                                 }
                                 default: {
@@ -3636,6 +3758,22 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                         for (;;) {
                             switch ($step) {
                                 case 0: {
+                                    if (this.rocketDrop) {
+                                            $step = 1;
+                                            continue;
+                                        } 
+                                        $step = 3;
+                                        continue;
+                                }
+                                case 1: {
+                                    $enumerator.current = this.StartCoroutine$1(this.DropRocket(m));
+                                        $step = 2;
+                                        return true;
+                                }
+                                case 2: {
+                                    return false;
+                                }
+                                case 3: {
                                     this.Play(this.rpgClip);
                                         this.StartCoroutine$1(this.Flash());
                                         this.StartCoroutine$1(this.Recoil());
@@ -3645,18 +3783,18 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                         p.transform.position = from.$clone();
                                         to = this.TargetOf(m, pc.Vec3.ZERO.clone());
                                         t = 0.0;
-                                    $step = 1;
+                                    $step = 4;
                                     continue;
                                 }
-                                case 1: {
+                                case 4: {
                                     if ( t < 0.3 ) {
-                                            $step = 2;
+                                            $step = 5;
                                             continue;
                                         } 
-                                        $step = 4;
+                                        $step = 7;
                                         continue;
                                 }
-                                case 2: {
+                                case 5: {
                                     t += UnityEngine.Time.deltaTime;
                                         if (m.Hp > 0) {
                                             to = this.TargetOf(m, pc.Vec3.ZERO.clone());
@@ -3666,15 +3804,15 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                                             p.transform.Rotate(0.0, 0.0, -this.rocketSpin * UnityEngine.Time.deltaTime);
                                         }
                                         $enumerator.current = null;
-                                        $step = 3;
+                                        $step = 6;
                                         return true;
                                 }
-                                case 3: {
+                                case 6: {
                                     
-                                        $step = 1;
+                                        $step = 4;
                                         continue;
                                 }
-                                case 4: {
+                                case 7: {
                                     p.gameObject.SetActive(false);
                                         if (this.rocketExplodes) {
                                             this.Play(this.boomClip);
@@ -3696,6 +3834,413 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
                 return $enumerator;
             },
             /*MemeFlow.FireRocket end.*/
+
+            /*MemeFlow.SleighOffX start.*/
+            SleighOffX: function (side) {
+                var halfW = UnityEngine.Component.op_Inequality(this.cam, null) ? this.cam.orthographicSize * this.cam.aspect : 6.0;
+                var cx = UnityEngine.Component.op_Inequality(this.cam, null) ? this.cam.transform.position.x : 0.0;
+                return cx + side * (halfW + this.sleigh.bounds.halfExtents.x + 0.5);
+            },
+            /*MemeFlow.SleighOffX end.*/
+
+            /*MemeFlow.SleighFrame start.*/
+            SleighFrame: function (t) {
+                if (this.sleighFrames != null && this.sleighFrames.length > 1) {
+                    this.sleigh.sprite = this.sleighFrames[(Bridge.Int.clip32(t / 0.14)) % this.sleighFrames.length];
+                }
+            },
+            /*MemeFlow.SleighFrame end.*/
+
+            /*MemeFlow.SleighFly start.*/
+            SleighFly: function (fromX, toX, y) {
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    dur,
+                    t,
+                    p,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    this.sleigh.gameObject.SetActive(true);
+                                        dur = Math.abs(toX - fromX) / this.sleighSpeed;
+                                        t = 0.0;
+                                        p = new pc.Vec3( fromX, y, this.sleigh.transform.position.z );
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( t < dur ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        p.x = pc.math.lerp(fromX, toX, Math.max(0, Math.min(1, t / dur)));
+                                        p.y = y + Math.sin(t * 6.0) * 0.08;
+                                        this.sleigh.transform.position = p.$clone();
+                                        this.SleighFrame(t);
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    p.x = toX;
+                                        p.y = y;
+                                        this.sleigh.transform.position = p.$clone();
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MemeFlow.SleighFly end.*/
+
+            /*MemeFlow.SleighY start.*/
+            SleighY: function () {
+                var y = this.sleighHover.position.y;
+                if (UnityEngine.Component.op_Inequality(this.cam, null) && this.cam.orthographic) {
+                    var half = this.sleigh.sprite != null ? this.sleigh.sprite.bounds.halfExtents.y * Math.abs(this.sleigh.transform.lossyScale.y) : 0.5;
+                    var top = this.cam.transform.position.y + this.cam.orthographicSize - half - 0.35;
+                    if (top < y) {
+                        y = top;
+                    }
+                }
+                return y;
+            },
+            /*MemeFlow.SleighY end.*/
+
+            /*MemeFlow.SleighIdle start.*/
+            SleighIdle: function () {
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    t,
+                    basePos,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    t = 0.0;
+                                        basePos = this.sleigh.transform.position.$clone();
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( this.sleighOn ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        basePos.y = this.SleighY(); // xoay man hinh -> cap nhat do cao
+                                        this.sleigh.transform.position = basePos.$clone().add( new pc.Vec3( 0.0, Math.sin(t * 3.0) * 0.12, 0.0 ) );
+                                        this.SleighFrame(t);
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MemeFlow.SleighIdle end.*/
+
+            /*MemeFlow.SleighStrike start.*/
+            SleighStrike: function (m) {
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    y,
+                    x,
+                    i,
+                    dropX,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    this.sleighOn = false;
+                                        $enumerator.current = null;
+                                        $step = 1;
+                                        return true;
+                                }
+                                case 1: {
+                                    this.Play(this.rpgClip);
+                                        y = this.SleighY();
+                                        x = this.sleigh.transform.position.x;
+                                        i = 0;
+                                        $step = 2;
+                                        continue;
+                                }
+                                case 2: {
+                                    if ( i < this.shotTotal ) {
+                                            $step = 3;
+                                            continue;
+                                        }
+                                    $step = 9;
+                                    continue;
+                                }
+                                case 3: {
+                                    dropX = m.transform.position.x - 1.2 + i * 0.9;
+                                        if (dropX > x) {
+                                            $step = 4;
+                                            continue;
+                                        } 
+                                        $step = 6;
+                                        continue;
+                                }
+                                case 4: {
+                                    $enumerator.current = this.StartCoroutine$1(this.SleighFly(x, dropX, y));
+                                        $step = 5;
+                                        return true;
+                                }
+                                case 5: {
+                                    x = dropX;
+                                    $step = 6;
+                                    continue;
+                                }
+                                case 6: {
+                                    this.StartCoroutine$1(this.GiftDrop(m, this.giftBombs[i % this.giftBombs.length], new pc.Vec3( x, y - this.sleigh.bounds.halfExtents.y * 0.5, 0.0 )));
+                                        $enumerator.current = this.w015;
+                                        $step = 7;
+                                        return true;
+                                }
+                                case 7: {
+                                    $step = 8;
+                                    continue;
+                                }
+                                case 8: {
+                                    i = (i + 1) | 0;
+                                    $step = 2;
+                                    continue;
+                                }
+                                case 9: {
+                                    this.StartCoroutine$1(this.SleighFly(x, this.SleighOffX(1.0), y));
+                                    $step = 10;
+                                    continue;
+                                }
+                                case 10: {
+                                    if ( this.giftsFalling > 0 ) {
+                                            $step = 11;
+                                            continue;
+                                        } 
+                                        $step = 13;
+                                        continue;
+                                }
+                                case 11: {
+                                    $enumerator.current = null;
+                                        $step = 12;
+                                        return true;
+                                }
+                                case 12: {
+                                    
+                                        $step = 10;
+                                        continue;
+                                }
+                                case 13: {
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MemeFlow.SleighStrike end.*/
+
+            /*MemeFlow.GiftDrop start.*/
+            GiftDrop: function (m, g, from) {
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    to,
+                    dur,
+                    t,
+                    k,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    this.giftsFalling = (this.giftsFalling + 1) | 0;
+                                        g.gameObject.SetActive(true);
+                                        to = this.TargetOf(m, new pc.Vec3( from.x - m.transform.position.x, 0.0, 0.0 ).clone().scale( 0.3 ));
+                                        dur = 0.4;
+                                        t = 0.0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( t < dur ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        k = Math.max(0, Math.min(1, t / dur));
+                                        g.transform.position = new pc.Vec3( pc.math.lerp(from.x, to.x, k), pc.math.lerp(from.y, to.y, k * k), from.z );
+                                        g.transform.rotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, -200.0 * t );
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    g.gameObject.SetActive(false);
+                                        this.Play(this.boomClip);
+                                        this.StartCoroutine$1(this.Explode(to));
+                                        this.Hit(m, this.NextShotDamage(), to, true);
+                                        this.giftsFalling = (this.giftsFalling - 1) | 0;
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MemeFlow.GiftDrop end.*/
+
+            /*MemeFlow.DropRocket start.*/
+            DropRocket: function (m) {
+                var $step = 0,
+                    $jumpFromFinally,
+                    $returnValue,
+                    p,
+                    rot0,
+                    to,
+                    t,
+                    k,
+                    $async_e;
+
+                var $enumerator = new Bridge.GeneratorEnumerator(Bridge.fn.bind(this, function () {
+                    try {
+                        for (;;) {
+                            switch ($step) {
+                                case 0: {
+                                    this.Play(this.rpgClip);
+                                        p = this.rocket;
+                                        rot0 = p.transform.rotation.$clone();
+                                        p.transform.rotation = new pc.Quat().setFromEulerAngles_Unity( 0.0, 0.0, this.rocketDropRotation );
+                                        to = this.TargetOf(m, pc.Vec3.ZERO.clone());
+                                        p.gameObject.SetActive(true);
+                                        t = 0.0;
+                                    $step = 1;
+                                    continue;
+                                }
+                                case 1: {
+                                    if ( t < this.rocketDropTime ) {
+                                            $step = 2;
+                                            continue;
+                                        } 
+                                        $step = 4;
+                                        continue;
+                                }
+                                case 2: {
+                                    t += UnityEngine.Time.deltaTime;
+                                        if (m.Hp > 0) {
+                                            to = this.TargetOf(m, pc.Vec3.ZERO.clone());
+                                        }
+                                        k = Math.max(0, Math.min(1, t / this.rocketDropTime));
+                                        p.transform.position = to.$clone().add( new pc.Vec3( 0.0, (1.0 - k * k) * this.rocketDropHeight, 0.0 ) );
+                                        $enumerator.current = null;
+                                        $step = 3;
+                                        return true;
+                                }
+                                case 3: {
+                                    
+                                        $step = 1;
+                                        continue;
+                                }
+                                case 4: {
+                                    p.gameObject.SetActive(false);
+                                        p.transform.rotation = rot0.$clone();
+                                        if (this.rocketExplodes) {
+                                            this.Play(this.boomClip);
+                                            this.StartCoroutine$1(this.Explode(to));
+                                        }
+                                        this.Hit(m, this.NextShotDamage(), to, true);
+
+                                }
+                                default: {
+                                    return false;
+                                }
+                            }
+                        }
+                    } catch($async_e1) {
+                        $async_e = System.Exception.create($async_e1);
+                        throw $async_e;
+                    }
+                }));
+                return $enumerator;
+            },
+            /*MemeFlow.DropRocket end.*/
 
             /*MemeFlow.FireFlame start.*/
             FireFlame: function (m) {
@@ -5501,7 +6046,7 @@ Bridge.assembly("UnityScriptsCompiler", function ($asm, globals) {
     /*HeroRig end.*/
 
     /*MemeFlow start.*/
-    $m("MemeFlow", function () { return {"nested":[MemeFlow.Stage],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AnimateHand","t":8,"sn":"AnimateHand","rt":$n[0].Void},{"a":1,"n":"ApplyBackground","t":8,"sn":"ApplyBackground","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"Battle","t":8,"sn":"Battle","rt":$n[2].IEnumerator},{"a":1,"n":"BurnLoop","t":8,"sn":"BurnLoop","rt":$n[2].IEnumerator},{"a":1,"n":"BusyChoices","t":8,"sn":"BusyChoices","rt":$n[0].Void},{"a":2,"n":"Cta","t":8,"sn":"Cta","rt":$n[0].Void},{"a":1,"n":"DropIn","t":8,"pi":[{"n":"t","pt":$n[1].Transform,"ps":0},{"n":"endLocal","pt":$n[1].Vector3,"ps":1},{"n":"height","pt":$n[0].Single,"ps":2},{"n":"dur","pt":$n[0].Single,"ps":3}],"sn":"DropIn","rt":$n[2].IEnumerator,"p":[$n[1].Transform,$n[1].Vector3,$n[0].Single,$n[0].Single]},{"a":1,"n":"EffectRoutine","t":8,"sn":"EffectRoutine","rt":$n[2].IEnumerator},{"a":1,"n":"EndGame","t":8,"sn":"EndGame","rt":$n[0].Void},{"a":1,"n":"EquipArmorThenBattle","t":8,"sn":"EquipArmorThenBattle","rt":$n[2].IEnumerator},{"a":1,"n":"EquipChestThenBattle","t":8,"sn":"EquipChestThenBattle","rt":$n[2].IEnumerator},{"a":1,"n":"EquipWeapon","t":8,"sn":"EquipWeapon","rt":$n[2].IEnumerator},{"a":1,"n":"Explode","t":8,"pi":[{"n":"pos","pt":$n[1].Vector3,"ps":0}],"sn":"Explode","rt":$n[2].IEnumerator,"p":[$n[1].Vector3]},{"a":1,"n":"FireFlame","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"FireFlame","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"FireGlove","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"FireGlove","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"FireRocket","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"FireRocket","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"FireworksRoutine","t":8,"sn":"FireworksRoutine","rt":$n[2].IEnumerator},{"a":1,"n":"FirstInput","t":8,"sn":"FirstInput","rt":$n[0].Void},{"a":1,"n":"Flash","t":8,"sn":"Flash","rt":$n[2].IEnumerator},{"a":1,"n":"FloatText","t":8,"pi":[{"n":"tx","pt":$n[3].Text,"ps":0},{"n":"screenPos","pt":$n[1].Vector3,"ps":1}],"sn":"FloatText","rt":$n[2].IEnumerator,"p":[$n[3].Text,$n[1].Vector3]},{"a":1,"n":"HeadWorldBounds","t":8,"sn":"HeadWorldBounds","rt":$n[1].Bounds},{"a":1,"n":"HeroHurt","t":8,"sn":"HeroHurt","rt":$n[2].IEnumerator},{"a":1,"n":"HeroWalkTo","t":8,"pi":[{"n":"worldX","pt":$n[0].Single,"ps":0},{"n":"dur","pt":$n[0].Single,"ps":1}],"sn":"HeroWalkTo","rt":$n[2].IEnumerator,"p":[$n[0].Single,$n[0].Single]},{"a":1,"n":"HideHand","t":8,"sn":"HideHand","rt":$n[0].Void},{"a":1,"n":"HidePoses","is":true,"t":8,"pi":[{"n":"poses","pt":System.Array.type(UnityEngine.SpriteRenderer),"ps":0}],"sn":"HidePoses","rt":$n[0].Void,"p":[System.Array.type(UnityEngine.SpriteRenderer)]},{"a":1,"n":"Hit","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0},{"n":"dmg","pt":$n[0].Int32,"ps":1},{"n":"pos","pt":$n[1].Vector3,"ps":2},{"n":"big","pt":$n[0].Boolean,"ps":3}],"sn":"Hit","rt":$n[0].Void,"p":[MonsterView,$n[0].Int32,$n[1].Vector3,$n[0].Boolean]},{"a":1,"n":"NextShotDamage","t":8,"sn":"NextShotDamage","rt":$n[0].Int32,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"OnPopupButton","t":8,"sn":"OnPopupButton","rt":$n[0].Void},{"a":1,"n":"OnSlot","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"OnSlot","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"PerWeapon","t":8,"pi":[{"n":"arr","pt":$n[0].Array.type(System.Single),"ps":0},{"n":"def","pt":$n[0].Single,"ps":1}],"sn":"PerWeapon","rt":$n[0].Single,"p":[$n[0].Array.type(System.Single),$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PerWeaponInt","t":8,"pi":[{"n":"arr","pt":$n[0].Array.type(System.Int32),"ps":0},{"n":"def","pt":$n[0].Int32,"ps":1}],"sn":"PerWeaponInt","rt":$n[0].Int32,"p":[$n[0].Array.type(System.Int32),$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"Play","t":8,"pi":[{"n":"c","pt":$n[1].AudioClip,"ps":0}],"sn":"Play","rt":$n[0].Void,"p":[$n[1].AudioClip]},{"a":1,"n":"PopIn","t":8,"pi":[{"n":"tr","pt":$n[1].Transform,"ps":0}],"sn":"PopIn","rt":$n[2].IEnumerator,"p":[$n[1].Transform]},{"a":1,"n":"Pulse","t":8,"pi":[{"n":"tr","pt":$n[1].Transform,"ps":0}],"sn":"Pulse","rt":$n[2].IEnumerator,"p":[$n[1].Transform]},{"a":1,"n":"RaiseArm","t":8,"pi":[{"n":"angle","pt":$n[0].Single,"ps":0}],"sn":"RaiseArm","rt":$n[2].IEnumerator,"p":[$n[0].Single]},{"a":1,"n":"Recoil","t":8,"sn":"Recoil","rt":$n[2].IEnumerator},{"a":1,"n":"RetryRound","t":8,"sn":"RetryRound","rt":$n[2].IEnumerator},{"a":1,"n":"SetupWeaponSprite","t":8,"pi":[{"n":"w","pt":$n[0].Int32,"ps":0}],"sn":"SetupWeaponSprite","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Shake","t":8,"pi":[{"n":"dur","pt":$n[0].Single,"ps":0},{"n":"amp","pt":$n[0].Single,"ps":1}],"sn":"Shake","rt":$n[2].IEnumerator,"p":[$n[0].Single,$n[0].Single]},{"a":1,"n":"ShowChoices","t":8,"pi":[{"n":"s","pt":MemeFlow.Stage,"ps":0}],"sn":"ShowChoices","rt":$n[0].Void,"p":[MemeFlow.Stage]},{"a":1,"n":"ShowDamage","t":8,"pi":[{"n":"dmg","pt":$n[0].Int32,"ps":0},{"n":"worldPos","pt":$n[1].Vector3,"ps":1}],"sn":"ShowDamage","rt":$n[0].Void,"p":[$n[0].Int32,$n[1].Vector3]},{"a":1,"n":"ShowEffect","t":8,"pi":[{"n":"s","pt":$n[0].String,"ps":0},{"n":"c","pt":$n[1].Color,"ps":1}],"sn":"ShowEffect","rt":$n[0].Void,"p":[$n[0].String,$n[1].Color]},{"a":1,"n":"ShowResult","t":8,"pi":[{"n":"win","pt":$n[0].Boolean,"ps":0}],"sn":"ShowResult","rt":$n[2].IEnumerator,"p":[$n[0].Boolean]},{"a":1,"n":"SlotPoint","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"SlotPoint","rt":$n[1].Vector2,"p":[$n[0].Int32]},{"a":1,"n":"SpawnHero","t":8,"sn":"SpawnHero","rt":$n[2].IEnumerator},{"a":1,"n":"SpawnMonster","t":8,"sn":"SpawnMonster","rt":$n[2].IEnumerator},{"a":1,"n":"Squash","t":8,"pi":[{"n":"t","pt":$n[1].Transform,"ps":0}],"sn":"Squash","rt":$n[2].IEnumerator,"p":[$n[1].Transform]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StartBurn","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"StartBurn","rt":$n[0].Void,"p":[MonsterView]},{"a":1,"n":"Swing","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"Swing","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"TargetOf","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0},{"n":"offset","pt":$n[1].Vector3,"ps":1}],"sn":"TargetOf","rt":$n[1].Vector3,"p":[MonsterView,$n[1].Vector3]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"HAND_MOVE","is":true,"t":4,"rt":$n[0].Single,"sn":"HAND_MOVE","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"HAND_PRESS","is":true,"t":4,"rt":$n[0].Single,"sn":"HAND_PRESS","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"HAND_WAIT","is":true,"t":4,"rt":$n[0].Single,"sn":"HAND_WAIT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"armRestAngle","t":4,"rt":$n[0].Single,"sn":"armRestAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"armorIdx","t":4,"rt":$n[0].Int32,"sn":"armorIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"armorSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"armorSprites"},{"a":2,"n":"background","t":4,"rt":$n[1].SpriteRenderer,"sn":"background"},{"a":2,"n":"backgroundSprite","t":4,"rt":$n[1].Sprite,"sn":"backgroundSprite"},{"a":2,"n":"bigText","t":4,"rt":$n[3].Text,"sn":"bigText"},{"a":2,"n":"boomClip","t":4,"rt":$n[1].AudioClip,"sn":"boomClip"},{"a":2,"n":"burnFlames","t":4,"rt":System.Array.type(UnityEngine.SpriteRenderer),"sn":"burnFlames"},{"a":2,"n":"burnFps","t":4,"rt":$n[0].Single,"sn":"burnFps","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"burnFrames","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"burnFrames"},{"a":2,"n":"burnPartNames","t":4,"rt":$n[0].Array.type(System.String),"sn":"burnPartNames"},{"a":2,"n":"burnTime","t":4,"rt":$n[0].Single,"sn":"burnTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"burnUntil","t":4,"rt":$n[0].Single,"sn":"burnUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"burnWorldHeight","t":4,"rt":$n[0].Single,"sn":"burnWorldHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"burning","t":4,"rt":$n[0].Boolean,"sn":"burning","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("World")],"a":2,"n":"cam","t":4,"rt":$n[1].Camera,"sn":"cam"},{"a":1,"n":"chestIdx","t":4,"rt":$n[0].Int32,"sn":"chestIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"chestSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"chestSprites"},{"a":2,"n":"chestStage","t":4,"rt":$n[0].Boolean,"sn":"chestStage","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("UI")],"a":2,"n":"choicePanel","t":4,"rt":$n[1].GameObject,"sn":"choicePanel"},{"a":2,"n":"clickClip","t":4,"rt":$n[1].AudioClip,"sn":"clickClip"},{"a":2,"n":"counterArmor","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"counterArmor"},{"a":2,"n":"counterArmorBonus","t":4,"rt":$n[0].Int32,"sn":"counterArmorBonus","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"counterWeapon","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"counterWeapon"},{"a":2,"n":"counterWeaponDamage","t":4,"rt":$n[0].Int32,"sn":"counterWeaponDamage","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"damageTexts","t":4,"rt":System.Array.type(UnityEngine.UI.Text),"sn":"damageTexts"},{"a":1,"n":"dmgTextIdx","t":4,"rt":$n[0].Int32,"sn":"dmgTextIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"dmgTotal","t":4,"rt":$n[0].Int32,"sn":"dmgTotal","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"effectText","t":4,"rt":$n[3].Text,"sn":"effectText"},{"a":2,"n":"endCatcher","t":4,"rt":$n[3].Button,"sn":"endCatcher"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"equipClip","t":4,"rt":$n[1].AudioClip,"sn":"equipClip"},{"a":2,"n":"explosion","t":4,"rt":$n[1].SpriteRenderer,"sn":"explosion"},{"a":2,"n":"extraMeleeWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"extraMeleeWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"failClip","t":4,"rt":$n[1].AudioClip,"sn":"failClip"},{"a":2,"n":"fireworks","t":4,"rt":System.Array.type(UnityEngine.ParticleSystem),"sn":"fireworks"},{"a":2,"n":"fistProjectile","t":4,"rt":$n[1].SpriteRenderer,"sn":"fistProjectile"},{"at":[new UnityEngine.HeaderAttribute("Buddy KB (tuy chon, mac dinh = hanh vi Meme)")],"a":2,"n":"fixedMonsterIdx","t":4,"rt":$n[0].Int32,"sn":"fixedMonsterIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"flameFx","t":4,"rt":$n[1].ParticleSystem,"sn":"flameFx"},{"a":2,"n":"flameTime","t":4,"rt":$n[0].Single,"sn":"flameTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"flameWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"flameWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"fullHelmetIndex","t":4,"rt":$n[0].Int32,"sn":"fullHelmetIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"fullHelmetLift","t":4,"rt":$n[0].Single,"sn":"fullHelmetLift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"fullHelmetWidthMul","t":4,"rt":$n[0].Single,"sn":"fullHelmetWidthMul","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"hand","t":4,"rt":$n[1].RectTransform,"sn":"hand"},{"a":1,"n":"handT","t":4,"rt":$n[0].Single,"sn":"handT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"helmetWidthMul","t":4,"rt":$n[0].Single,"sn":"helmetWidthMul","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"hero","t":4,"rt":HeroRig,"sn":"hero"},{"a":1,"n":"heroColors","t":4,"rt":System.Array.type(UnityEngine.Color),"sn":"heroColors"},{"a":1,"n":"heroIdx","t":4,"rt":$n[0].Int32,"sn":"heroIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"heroMeleeAdvance","t":4,"rt":$n[0].Single,"sn":"heroMeleeAdvance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"heroStartPos","t":4,"rt":$n[1].Vector3,"sn":"heroStartPos"},{"a":2,"n":"heroes","t":4,"rt":System.Array.type(HeroRig),"sn":"heroes"},{"a":2,"n":"hitClip","t":4,"rt":$n[1].AudioClip,"sn":"hitClip"},{"a":1,"n":"killStarted","t":4,"rt":$n[0].Boolean,"sn":"killStarted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"lastWin","t":4,"rt":$n[0].Boolean,"sn":"lastWin","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"luna","t":4,"rt":LunaController,"sn":"luna"},{"a":2,"n":"meleeWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"meleeWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"modIcons","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"modIcons"},{"a":2,"n":"monsterHP","t":4,"rt":$n[0].Int32,"sn":"monsterHP","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"monsterIcons","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"monsterIcons"},{"a":1,"n":"monsterIdx","t":4,"rt":$n[0].Int32,"sn":"monsterIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"monsterStartPos","t":4,"rt":$n[1].Vector3,"sn":"monsterStartPos"},{"a":2,"n":"monsterStopDistance","t":4,"rt":$n[0].Single,"sn":"monsterStopDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"monsterWalkTime","t":4,"rt":$n[0].Single,"sn":"monsterWalkTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"monsters","t":4,"rt":System.Array.type(MonsterView),"sn":"monsters"},{"a":2,"n":"muzzleFlash","t":4,"rt":$n[1].SpriteRenderer,"sn":"muzzleFlash"},{"a":2,"n":"normalArmorBonus","t":4,"rt":$n[0].Int32,"sn":"normalArmorBonus","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"normalWeaponDamage","t":4,"rt":$n[0].Int32,"sn":"normalWeaponDamage","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"popup","t":4,"rt":$n[1].GameObject,"sn":"popup"},{"a":2,"n":"popupButton","t":4,"rt":$n[3].Button,"sn":"popupButton"},{"a":2,"n":"popupButtonLabel","t":4,"rt":$n[3].Text,"sn":"popupButtonLabel"},{"a":2,"n":"popupTitle","t":4,"rt":$n[3].Text,"sn":"popupTitle"},{"a":2,"n":"projectileFlightTime","t":4,"rt":$n[0].Array.type(System.Single),"sn":"projectileFlightTime"},{"a":2,"n":"projectileSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"projectileSprites"},{"a":2,"n":"projectileWorldSize","t":4,"rt":$n[0].Array.type(System.Single),"sn":"projectileWorldSize"},{"a":2,"n":"rangedAimAngle","t":4,"rt":$n[0].Single,"sn":"rangedAimAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"recoilAngle","t":4,"rt":$n[0].Single,"sn":"recoilAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"retried","t":4,"rt":$n[0].Boolean,"sn":"retried","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"rocket","t":4,"rt":$n[1].SpriteRenderer,"sn":"rocket"},{"a":2,"n":"rocketExplodes","t":4,"rt":$n[0].Boolean,"sn":"rocketExplodes","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"rocketSpin","t":4,"rt":$n[0].Single,"sn":"rocketSpin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"rocketWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"rocketWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"rpgClip","t":4,"rt":$n[1].AudioClip,"sn":"rpgClip"},{"at":[new UnityEngine.HeaderAttribute("Audio")],"a":2,"n":"sfx","t":4,"rt":$n[1].AudioSource,"sn":"sfx"},{"a":1,"n":"shotIndex","t":4,"rt":$n[0].Int32,"sn":"shotIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"shotTotal","t":4,"rt":$n[0].Int32,"sn":"shotTotal","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"slotButtons","t":4,"rt":System.Array.type(UnityEngine.UI.Button),"sn":"slotButtons"},{"a":2,"n":"slotIcons","t":4,"rt":System.Array.type(UnityEngine.UI.Image),"sn":"slotIcons"},{"a":1,"n":"stage","t":4,"rt":MemeFlow.Stage,"sn":"stage","box":function ($v) { return Bridge.box($v, MemeFlow.Stage, System.Enum.toStringFn(MemeFlow.Stage));}},{"a":2,"n":"stageTitles","t":4,"rt":$n[0].Array.type(System.String),"sn":"stageTitles"},{"a":1,"n":"started","t":4,"rt":$n[0].Boolean,"sn":"started","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"swingClip","t":4,"rt":$n[1].AudioClip,"sn":"swingClip"},{"a":2,"n":"titleBar","t":4,"rt":$n[1].GameObject,"sn":"titleBar"},{"a":2,"n":"titleText","t":4,"rt":$n[3].Text,"sn":"titleText"},{"a":1,"n":"w005","t":4,"rt":$n[1].WaitForSeconds,"sn":"w005"},{"a":1,"n":"w015","t":4,"rt":$n[1].WaitForSeconds,"sn":"w015"},{"a":1,"n":"w02","t":4,"rt":$n[1].WaitForSeconds,"sn":"w02"},{"a":1,"n":"w03","t":4,"rt":$n[1].WaitForSeconds,"sn":"w03"},{"a":1,"n":"w04","t":4,"rt":$n[1].WaitForSeconds,"sn":"w04"},{"a":1,"n":"w08","t":4,"rt":$n[1].WaitForSeconds,"sn":"w08"},{"a":2,"n":"weaponGrip","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponGrip"},{"a":1,"n":"weaponIdx","t":4,"rt":$n[0].Int32,"sn":"weaponIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"weaponRotation","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponRotation"},{"a":2,"n":"weaponShotGap","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponShotGap"},{"a":2,"n":"weaponShots","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"weaponShots"},{"a":2,"n":"weaponSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"weaponSprites"},{"a":2,"n":"weaponWorldSize","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponWorldSize"},{"a":2,"n":"winClip","t":4,"rt":$n[1].AudioClip,"sn":"winClip"},{"a":2,"n":"winWeaponIdx","t":4,"rt":$n[0].Int32,"sn":"winWeaponIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"world","t":4,"rt":$n[1].Transform,"sn":"world"},{"a":1,"n":"worldBase","t":4,"rt":$n[1].Vector3,"sn":"worldBase"}]}; }, $n);
+    $m("MemeFlow", function () { return {"nested":[MemeFlow.Stage],"att":1048577,"a":2,"m":[{"a":2,"isSynthetic":true,"n":".ctor","t":1,"sn":"ctor"},{"a":1,"n":"AnimateHand","t":8,"sn":"AnimateHand","rt":$n[0].Void},{"a":1,"n":"ApplyBackground","t":8,"sn":"ApplyBackground","rt":$n[0].Void},{"a":1,"n":"Awake","t":8,"sn":"Awake","rt":$n[0].Void},{"a":1,"n":"Battle","t":8,"sn":"Battle","rt":$n[2].IEnumerator},{"a":1,"n":"BurnLoop","t":8,"sn":"BurnLoop","rt":$n[2].IEnumerator},{"a":1,"n":"BusyChoices","t":8,"sn":"BusyChoices","rt":$n[0].Void},{"a":2,"n":"Cta","t":8,"sn":"Cta","rt":$n[0].Void},{"a":1,"n":"DropIn","t":8,"pi":[{"n":"t","pt":$n[1].Transform,"ps":0},{"n":"endLocal","pt":$n[1].Vector3,"ps":1},{"n":"height","pt":$n[0].Single,"ps":2},{"n":"dur","pt":$n[0].Single,"ps":3}],"sn":"DropIn","rt":$n[2].IEnumerator,"p":[$n[1].Transform,$n[1].Vector3,$n[0].Single,$n[0].Single]},{"a":1,"n":"DropRocket","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"DropRocket","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"EffectRoutine","t":8,"sn":"EffectRoutine","rt":$n[2].IEnumerator},{"a":1,"n":"EndGame","t":8,"sn":"EndGame","rt":$n[0].Void},{"a":1,"n":"EquipArmorThenBattle","t":8,"sn":"EquipArmorThenBattle","rt":$n[2].IEnumerator},{"a":1,"n":"EquipChestThenBattle","t":8,"sn":"EquipChestThenBattle","rt":$n[2].IEnumerator},{"a":1,"n":"EquipWeapon","t":8,"sn":"EquipWeapon","rt":$n[2].IEnumerator},{"a":1,"n":"Explode","t":8,"pi":[{"n":"pos","pt":$n[1].Vector3,"ps":0}],"sn":"Explode","rt":$n[2].IEnumerator,"p":[$n[1].Vector3]},{"a":1,"n":"FireFlame","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"FireFlame","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"FireGlove","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"FireGlove","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"FireRocket","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"FireRocket","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"FireworksRoutine","t":8,"sn":"FireworksRoutine","rt":$n[2].IEnumerator},{"a":1,"n":"FirstInput","t":8,"sn":"FirstInput","rt":$n[0].Void},{"a":1,"n":"Flash","t":8,"sn":"Flash","rt":$n[2].IEnumerator},{"a":1,"n":"FloatText","t":8,"pi":[{"n":"tx","pt":$n[3].Text,"ps":0},{"n":"screenPos","pt":$n[1].Vector3,"ps":1}],"sn":"FloatText","rt":$n[2].IEnumerator,"p":[$n[3].Text,$n[1].Vector3]},{"a":1,"n":"GiftDrop","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0},{"n":"g","pt":$n[1].SpriteRenderer,"ps":1},{"n":"from","pt":$n[1].Vector3,"ps":2}],"sn":"GiftDrop","rt":$n[2].IEnumerator,"p":[MonsterView,$n[1].SpriteRenderer,$n[1].Vector3]},{"a":1,"n":"HeadWorldBounds","t":8,"sn":"HeadWorldBounds","rt":$n[1].Bounds},{"a":1,"n":"HeroHurt","t":8,"sn":"HeroHurt","rt":$n[2].IEnumerator},{"a":1,"n":"HeroWalkTo","t":8,"pi":[{"n":"worldX","pt":$n[0].Single,"ps":0},{"n":"dur","pt":$n[0].Single,"ps":1}],"sn":"HeroWalkTo","rt":$n[2].IEnumerator,"p":[$n[0].Single,$n[0].Single]},{"a":1,"n":"HideHand","t":8,"sn":"HideHand","rt":$n[0].Void},{"a":1,"n":"HidePoses","is":true,"t":8,"pi":[{"n":"poses","pt":System.Array.type(UnityEngine.SpriteRenderer),"ps":0}],"sn":"HidePoses","rt":$n[0].Void,"p":[System.Array.type(UnityEngine.SpriteRenderer)]},{"a":1,"n":"Hit","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0},{"n":"dmg","pt":$n[0].Int32,"ps":1},{"n":"pos","pt":$n[1].Vector3,"ps":2},{"n":"big","pt":$n[0].Boolean,"ps":3}],"sn":"Hit","rt":$n[0].Void,"p":[MonsterView,$n[0].Int32,$n[1].Vector3,$n[0].Boolean]},{"a":1,"n":"NextShotDamage","t":8,"sn":"NextShotDamage","rt":$n[0].Int32,"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"OnPopupButton","t":8,"sn":"OnPopupButton","rt":$n[0].Void},{"a":1,"n":"OnSlot","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"OnSlot","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"PerWeapon","t":8,"pi":[{"n":"arr","pt":$n[0].Array.type(System.Single),"ps":0},{"n":"def","pt":$n[0].Single,"ps":1}],"sn":"PerWeapon","rt":$n[0].Single,"p":[$n[0].Array.type(System.Single),$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"PerWeaponInt","t":8,"pi":[{"n":"arr","pt":$n[0].Array.type(System.Int32),"ps":0},{"n":"def","pt":$n[0].Int32,"ps":1}],"sn":"PerWeaponInt","rt":$n[0].Int32,"p":[$n[0].Array.type(System.Int32),$n[0].Int32],"box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"Play","t":8,"pi":[{"n":"c","pt":$n[1].AudioClip,"ps":0}],"sn":"Play","rt":$n[0].Void,"p":[$n[1].AudioClip]},{"a":1,"n":"PopIn","t":8,"pi":[{"n":"tr","pt":$n[1].Transform,"ps":0}],"sn":"PopIn","rt":$n[2].IEnumerator,"p":[$n[1].Transform]},{"a":1,"n":"Pulse","t":8,"pi":[{"n":"tr","pt":$n[1].Transform,"ps":0}],"sn":"Pulse","rt":$n[2].IEnumerator,"p":[$n[1].Transform]},{"a":1,"n":"RaiseArm","t":8,"pi":[{"n":"angle","pt":$n[0].Single,"ps":0}],"sn":"RaiseArm","rt":$n[2].IEnumerator,"p":[$n[0].Single]},{"a":1,"n":"Recoil","t":8,"sn":"Recoil","rt":$n[2].IEnumerator},{"a":1,"n":"RetryRound","t":8,"sn":"RetryRound","rt":$n[2].IEnumerator},{"a":1,"n":"SetupWeaponSprite","t":8,"pi":[{"n":"w","pt":$n[0].Int32,"ps":0}],"sn":"SetupWeaponSprite","rt":$n[0].Void,"p":[$n[0].Int32]},{"a":1,"n":"Shake","t":8,"pi":[{"n":"dur","pt":$n[0].Single,"ps":0},{"n":"amp","pt":$n[0].Single,"ps":1}],"sn":"Shake","rt":$n[2].IEnumerator,"p":[$n[0].Single,$n[0].Single]},{"a":1,"n":"ShowChoices","t":8,"pi":[{"n":"s","pt":MemeFlow.Stage,"ps":0}],"sn":"ShowChoices","rt":$n[0].Void,"p":[MemeFlow.Stage]},{"a":1,"n":"ShowDamage","t":8,"pi":[{"n":"dmg","pt":$n[0].Int32,"ps":0},{"n":"worldPos","pt":$n[1].Vector3,"ps":1}],"sn":"ShowDamage","rt":$n[0].Void,"p":[$n[0].Int32,$n[1].Vector3]},{"a":1,"n":"ShowEffect","t":8,"pi":[{"n":"s","pt":$n[0].String,"ps":0},{"n":"c","pt":$n[1].Color,"ps":1}],"sn":"ShowEffect","rt":$n[0].Void,"p":[$n[0].String,$n[1].Color]},{"a":1,"n":"ShowResult","t":8,"pi":[{"n":"win","pt":$n[0].Boolean,"ps":0}],"sn":"ShowResult","rt":$n[2].IEnumerator,"p":[$n[0].Boolean]},{"a":1,"n":"SleighFly","t":8,"pi":[{"n":"fromX","pt":$n[0].Single,"ps":0},{"n":"toX","pt":$n[0].Single,"ps":1},{"n":"y","pt":$n[0].Single,"ps":2}],"sn":"SleighFly","rt":$n[2].IEnumerator,"p":[$n[0].Single,$n[0].Single,$n[0].Single]},{"a":1,"n":"SleighFrame","t":8,"pi":[{"n":"t","pt":$n[0].Single,"ps":0}],"sn":"SleighFrame","rt":$n[0].Void,"p":[$n[0].Single]},{"a":1,"n":"SleighIdle","t":8,"sn":"SleighIdle","rt":$n[2].IEnumerator},{"a":1,"n":"SleighOffX","t":8,"pi":[{"n":"side","pt":$n[0].Single,"ps":0}],"sn":"SleighOffX","rt":$n[0].Single,"p":[$n[0].Single],"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SleighStrike","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"SleighStrike","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"SleighY","t":8,"sn":"SleighY","rt":$n[0].Single,"box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"SlotPoint","t":8,"pi":[{"n":"i","pt":$n[0].Int32,"ps":0}],"sn":"SlotPoint","rt":$n[1].Vector2,"p":[$n[0].Int32]},{"a":1,"n":"SpawnHero","t":8,"sn":"SpawnHero","rt":$n[2].IEnumerator},{"a":1,"n":"SpawnMonster","t":8,"sn":"SpawnMonster","rt":$n[2].IEnumerator},{"a":1,"n":"Squash","t":8,"pi":[{"n":"t","pt":$n[1].Transform,"ps":0}],"sn":"Squash","rt":$n[2].IEnumerator,"p":[$n[1].Transform]},{"a":1,"n":"Start","t":8,"sn":"Start","rt":$n[0].Void},{"a":1,"n":"StartBurn","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"StartBurn","rt":$n[0].Void,"p":[MonsterView]},{"a":1,"n":"Swing","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0}],"sn":"Swing","rt":$n[2].IEnumerator,"p":[MonsterView]},{"a":1,"n":"TargetOf","t":8,"pi":[{"n":"m","pt":MonsterView,"ps":0},{"n":"offset","pt":$n[1].Vector3,"ps":1}],"sn":"TargetOf","rt":$n[1].Vector3,"p":[MonsterView,$n[1].Vector3]},{"a":1,"n":"Update","t":8,"sn":"Update","rt":$n[0].Void},{"a":1,"n":"HAND_MOVE","is":true,"t":4,"rt":$n[0].Single,"sn":"HAND_MOVE","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"HAND_PRESS","is":true,"t":4,"rt":$n[0].Single,"sn":"HAND_PRESS","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"HAND_WAIT","is":true,"t":4,"rt":$n[0].Single,"sn":"HAND_WAIT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"armRestAngle","t":4,"rt":$n[0].Single,"sn":"armRestAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"armorIdx","t":4,"rt":$n[0].Int32,"sn":"armorIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"armorSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"armorSprites"},{"a":2,"n":"background","t":4,"rt":$n[1].SpriteRenderer,"sn":"background"},{"a":2,"n":"backgroundSprite","t":4,"rt":$n[1].Sprite,"sn":"backgroundSprite"},{"a":2,"n":"bigText","t":4,"rt":$n[3].Text,"sn":"bigText"},{"a":2,"n":"boomClip","t":4,"rt":$n[1].AudioClip,"sn":"boomClip"},{"a":2,"n":"burnFlames","t":4,"rt":System.Array.type(UnityEngine.SpriteRenderer),"sn":"burnFlames"},{"a":2,"n":"burnFps","t":4,"rt":$n[0].Single,"sn":"burnFps","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"burnFrames","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"burnFrames"},{"a":2,"n":"burnPartNames","t":4,"rt":$n[0].Array.type(System.String),"sn":"burnPartNames"},{"a":2,"n":"burnTime","t":4,"rt":$n[0].Single,"sn":"burnTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"burnUntil","t":4,"rt":$n[0].Single,"sn":"burnUntil","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"burnWorldHeight","t":4,"rt":$n[0].Single,"sn":"burnWorldHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"burning","t":4,"rt":$n[0].Boolean,"sn":"burning","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("World")],"a":2,"n":"cam","t":4,"rt":$n[1].Camera,"sn":"cam"},{"a":1,"n":"chestIdx","t":4,"rt":$n[0].Int32,"sn":"chestIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"chestSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"chestSprites"},{"a":2,"n":"chestStage","t":4,"rt":$n[0].Boolean,"sn":"chestStage","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"at":[new UnityEngine.HeaderAttribute("UI")],"a":2,"n":"choicePanel","t":4,"rt":$n[1].GameObject,"sn":"choicePanel"},{"a":2,"n":"clickClip","t":4,"rt":$n[1].AudioClip,"sn":"clickClip"},{"a":2,"n":"counterArmor","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"counterArmor"},{"a":2,"n":"counterArmorBonus","t":4,"rt":$n[0].Int32,"sn":"counterArmorBonus","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"counterWeapon","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"counterWeapon"},{"a":2,"n":"counterWeaponDamage","t":4,"rt":$n[0].Int32,"sn":"counterWeaponDamage","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"damageTexts","t":4,"rt":System.Array.type(UnityEngine.UI.Text),"sn":"damageTexts"},{"a":1,"n":"dmgTextIdx","t":4,"rt":$n[0].Int32,"sn":"dmgTextIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"dmgTotal","t":4,"rt":$n[0].Int32,"sn":"dmgTotal","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"effectText","t":4,"rt":$n[3].Text,"sn":"effectText"},{"a":2,"n":"endCatcher","t":4,"rt":$n[3].Button,"sn":"endCatcher"},{"a":1,"n":"ended","t":4,"rt":$n[0].Boolean,"sn":"ended","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"equipClip","t":4,"rt":$n[1].AudioClip,"sn":"equipClip"},{"a":2,"n":"explosion","t":4,"rt":$n[1].SpriteRenderer,"sn":"explosion"},{"a":2,"n":"extraMeleeWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"extraMeleeWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"failClip","t":4,"rt":$n[1].AudioClip,"sn":"failClip"},{"a":2,"n":"fireworks","t":4,"rt":System.Array.type(UnityEngine.ParticleSystem),"sn":"fireworks"},{"a":2,"n":"fistProjectile","t":4,"rt":$n[1].SpriteRenderer,"sn":"fistProjectile"},{"a":2,"n":"fixedHeroIdx","t":4,"rt":$n[0].Int32,"sn":"fixedHeroIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"at":[new UnityEngine.HeaderAttribute("Buddy KB (tuy chon, mac dinh = hanh vi Meme)")],"a":2,"n":"fixedMonsterIdx","t":4,"rt":$n[0].Int32,"sn":"fixedMonsterIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"flameFx","t":4,"rt":$n[1].ParticleSystem,"sn":"flameFx"},{"a":2,"n":"flameTime","t":4,"rt":$n[0].Single,"sn":"flameTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"flameWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"flameWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"fullHelmetIndex","t":4,"rt":$n[0].Int32,"sn":"fullHelmetIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"fullHelmetLift","t":4,"rt":$n[0].Single,"sn":"fullHelmetLift","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"fullHelmetWidthMul","t":4,"rt":$n[0].Single,"sn":"fullHelmetWidthMul","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"giftBombs","t":4,"rt":System.Array.type(UnityEngine.SpriteRenderer),"sn":"giftBombs"},{"a":1,"n":"giftsFalling","t":4,"rt":$n[0].Int32,"sn":"giftsFalling","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"hand","t":4,"rt":$n[1].RectTransform,"sn":"hand"},{"a":1,"n":"handT","t":4,"rt":$n[0].Single,"sn":"handT","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"helmetWidthMul","t":4,"rt":$n[0].Single,"sn":"helmetWidthMul","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"hero","t":4,"rt":HeroRig,"sn":"hero"},{"a":1,"n":"heroColors","t":4,"rt":System.Array.type(UnityEngine.Color),"sn":"heroColors"},{"a":1,"n":"heroIdx","t":4,"rt":$n[0].Int32,"sn":"heroIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"heroMeleeAdvance","t":4,"rt":$n[0].Single,"sn":"heroMeleeAdvance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"heroStartPos","t":4,"rt":$n[1].Vector3,"sn":"heroStartPos"},{"a":2,"n":"heroes","t":4,"rt":System.Array.type(HeroRig),"sn":"heroes"},{"a":2,"n":"hitClip","t":4,"rt":$n[1].AudioClip,"sn":"hitClip"},{"a":1,"n":"killStarted","t":4,"rt":$n[0].Boolean,"sn":"killStarted","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":1,"n":"lastWin","t":4,"rt":$n[0].Boolean,"sn":"lastWin","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"luna","t":4,"rt":LunaController,"sn":"luna"},{"a":2,"n":"meleeWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"meleeWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"modIcons","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"modIcons"},{"a":2,"n":"monsterHP","t":4,"rt":$n[0].Int32,"sn":"monsterHP","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"monsterIcons","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"monsterIcons"},{"a":1,"n":"monsterIdx","t":4,"rt":$n[0].Int32,"sn":"monsterIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"monsterStartPos","t":4,"rt":$n[1].Vector3,"sn":"monsterStartPos"},{"a":2,"n":"monsterStopDistance","t":4,"rt":$n[0].Single,"sn":"monsterStopDistance","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"monsterWalkTime","t":4,"rt":$n[0].Single,"sn":"monsterWalkTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"monsters","t":4,"rt":System.Array.type(MonsterView),"sn":"monsters"},{"a":2,"n":"muzzleFlash","t":4,"rt":$n[1].SpriteRenderer,"sn":"muzzleFlash"},{"a":2,"n":"normalArmorBonus","t":4,"rt":$n[0].Int32,"sn":"normalArmorBonus","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"normalWeaponDamage","t":4,"rt":$n[0].Int32,"sn":"normalWeaponDamage","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"popup","t":4,"rt":$n[1].GameObject,"sn":"popup"},{"a":2,"n":"popupButton","t":4,"rt":$n[3].Button,"sn":"popupButton"},{"a":2,"n":"popupButtonLabel","t":4,"rt":$n[3].Text,"sn":"popupButtonLabel"},{"a":2,"n":"popupTitle","t":4,"rt":$n[3].Text,"sn":"popupTitle"},{"a":2,"n":"projectileFlightTime","t":4,"rt":$n[0].Array.type(System.Single),"sn":"projectileFlightTime"},{"a":2,"n":"projectileSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"projectileSprites"},{"a":2,"n":"projectileWorldSize","t":4,"rt":$n[0].Array.type(System.Single),"sn":"projectileWorldSize"},{"a":2,"n":"rangedAimAngle","t":4,"rt":$n[0].Single,"sn":"rangedAimAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"recoilAngle","t":4,"rt":$n[0].Single,"sn":"recoilAngle","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":1,"n":"retried","t":4,"rt":$n[0].Boolean,"sn":"retried","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"rocket","t":4,"rt":$n[1].SpriteRenderer,"sn":"rocket"},{"a":2,"n":"rocketDrop","t":4,"rt":$n[0].Boolean,"sn":"rocketDrop","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"rocketDropHeight","t":4,"rt":$n[0].Single,"sn":"rocketDropHeight","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"rocketDropRotation","t":4,"rt":$n[0].Single,"sn":"rocketDropRotation","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"rocketDropTime","t":4,"rt":$n[0].Single,"sn":"rocketDropTime","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"rocketExplodes","t":4,"rt":$n[0].Boolean,"sn":"rocketExplodes","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"rocketSpin","t":4,"rt":$n[0].Single,"sn":"rocketSpin","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"rocketWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"rocketWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"rpgClip","t":4,"rt":$n[1].AudioClip,"sn":"rpgClip"},{"at":[new UnityEngine.HeaderAttribute("Audio")],"a":2,"n":"sfx","t":4,"rt":$n[1].AudioSource,"sn":"sfx"},{"a":1,"n":"shotIndex","t":4,"rt":$n[0].Int32,"sn":"shotIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":1,"n":"shotTotal","t":4,"rt":$n[0].Int32,"sn":"shotTotal","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"sleigh","t":4,"rt":$n[1].SpriteRenderer,"sn":"sleigh"},{"a":2,"n":"sleighFrames","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"sleighFrames"},{"a":2,"n":"sleighHover","t":4,"rt":$n[1].Transform,"sn":"sleighHover"},{"a":1,"n":"sleighOn","t":4,"rt":$n[0].Boolean,"sn":"sleighOn","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"sleighSpeed","t":4,"rt":$n[0].Single,"sn":"sleighSpeed","box":function ($v) { return Bridge.box($v, System.Single, System.Single.format, System.Single.getHashCode);}},{"a":2,"n":"sleighWeaponIndex","t":4,"rt":$n[0].Int32,"sn":"sleighWeaponIndex","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"slotButtons","t":4,"rt":System.Array.type(UnityEngine.UI.Button),"sn":"slotButtons"},{"a":2,"n":"slotIcons","t":4,"rt":System.Array.type(UnityEngine.UI.Image),"sn":"slotIcons"},{"a":1,"n":"stage","t":4,"rt":MemeFlow.Stage,"sn":"stage","box":function ($v) { return Bridge.box($v, MemeFlow.Stage, System.Enum.toStringFn(MemeFlow.Stage));}},{"a":2,"n":"stageTitles","t":4,"rt":$n[0].Array.type(System.String),"sn":"stageTitles"},{"a":1,"n":"started","t":4,"rt":$n[0].Boolean,"sn":"started","box":function ($v) { return Bridge.box($v, System.Boolean, System.Boolean.toString);}},{"a":2,"n":"swingClip","t":4,"rt":$n[1].AudioClip,"sn":"swingClip"},{"a":2,"n":"titleBar","t":4,"rt":$n[1].GameObject,"sn":"titleBar"},{"a":2,"n":"titleText","t":4,"rt":$n[3].Text,"sn":"titleText"},{"a":1,"n":"w005","t":4,"rt":$n[1].WaitForSeconds,"sn":"w005"},{"a":1,"n":"w015","t":4,"rt":$n[1].WaitForSeconds,"sn":"w015"},{"a":1,"n":"w02","t":4,"rt":$n[1].WaitForSeconds,"sn":"w02"},{"a":1,"n":"w03","t":4,"rt":$n[1].WaitForSeconds,"sn":"w03"},{"a":1,"n":"w04","t":4,"rt":$n[1].WaitForSeconds,"sn":"w04"},{"a":1,"n":"w08","t":4,"rt":$n[1].WaitForSeconds,"sn":"w08"},{"a":2,"n":"weaponGrip","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponGrip"},{"a":1,"n":"weaponIdx","t":4,"rt":$n[0].Int32,"sn":"weaponIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"weaponRotation","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponRotation"},{"a":2,"n":"weaponShotGap","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponShotGap"},{"a":2,"n":"weaponShots","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"weaponShots"},{"a":2,"n":"weaponSprites","t":4,"rt":System.Array.type(UnityEngine.Sprite),"sn":"weaponSprites"},{"a":2,"n":"weaponWorldSize","t":4,"rt":$n[0].Array.type(System.Single),"sn":"weaponWorldSize"},{"a":2,"n":"winClip","t":4,"rt":$n[1].AudioClip,"sn":"winClip"},{"a":2,"n":"winWeaponIdx","t":4,"rt":$n[0].Int32,"sn":"winWeaponIdx","box":function ($v) { return Bridge.box($v, System.Int32);}},{"a":2,"n":"winWeapons","t":4,"rt":$n[0].Array.type(System.Int32),"sn":"winWeapons"},{"a":2,"n":"world","t":4,"rt":$n[1].Transform,"sn":"world"},{"a":1,"n":"worldBase","t":4,"rt":$n[1].Vector3,"sn":"worldBase"}]}; }, $n);
     /*MemeFlow end.*/
 
     /*MemeFlow+Stage start.*/

@@ -1,0 +1,4914 @@
+fileFormatVersion: 2
+guid: 35bddaa5edd6bac4a9caea51c01885f9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 454753983865971570
+    second: SnowForest_SkyDetails_0
+  - first:
+      213: 3809782631657651274
+    second: SnowForest_SkyDetails_1
+  - first:
+      213: 1800637501011517645
+    second: SnowForest_SkyDetails_2
+  - first:
+      213: 6951725764264723355
+    second: SnowForest_SkyDetails_3
+  - first:
+      213: -2442703007726420814
+    second: SnowForest_SkyDetails_4
+  - first:
+      213: -5922057379672287958
+    second: SnowForest_SkyDetails_5
+  - first:
+      213: -3239440248531324582
+    second: SnowForest_SkyDetails_6
+  - first:
+      213: -1319370107135922430
+    second: SnowForest_SkyDetails_7
+  - first:
+      213: -5131742975601452440
+    second: SnowForest_SkyDetails_8
+  - first:
+      213: -7785637361521526201
+    second: SnowForest_SkyDetails_9
+  - first:
+      213: 7410098642287081849
+    second: SnowForest_SkyDetails_10
+  - first:
+      213: 8628401435806883432
+    second: SnowForest_SkyDetails_11
+  - first:
+      213: -338733417152473916
+    second: SnowForest_SkyDetails_12
+  - first:
+      213: 6400454689756205490
+    second: SnowForest_SkyDetails_13
+  - first:
+      213: -3237602546015451183
+    second: SnowForest_SkyDetails_14
+  - first:
+      213: 4202579803303202289
+    second: SnowForest_SkyDetails_15
+  - first:
+      213: -2680733876458768601
+    second: SnowForest_SkyDetails_16
+  - first:
+      213: -2823816755119034976
+    second: SnowForest_SkyDetails_17
+  - first:
+      213: -7524110978206989807
+    second: SnowForest_SkyDetails_18
+  - first:
+      213: -7586862125081711351
+    second: SnowForest_SkyDetails_19
+  - first:
+      213: 5936504505806792790
+    second: SnowForest_SkyDetails_20
+  - first:
+      213: -1510843689463309039
+    second: SnowForest_SkyDetails_21
+  - first:
+      213: 6771136199637615000
+    second: SnowForest_SkyDetails_22
+  - first:
+      213: 1150397206261450404
+    second: SnowForest_SkyDetails_23
+  - first:
+      213: -3842583891856473014
+    second: SnowForest_SkyDetails_24
+  - first:
+      213: -7848560815817123609
+    second: SnowForest_SkyDetails_25
+  - first:
+      213: 2610928494361388132
+    second: SnowForest_SkyDetails_26
+  - first:
+      213: -97070006046057248
+    second: SnowForest_SkyDetails_27
+  - first:
+      213: -344110950585780813
+    second: SnowForest_SkyDetails_28
+  - first:
+      213: -2589027564442787880
+    second: SnowForest_SkyDetails_29
+  - first:
+      213: -7141239980406497615
+    second: SnowForest_SkyDetails_30
+  - first:
+      213: -7231109039506411521
+    second: SnowForest_SkyDetails_31
+  - first:
+      213: 4073452882663884010
+    second: SnowForest_SkyDetails_32
+  - first:
+      213: -1683711362571664757
+    second: SnowForest_SkyDetails_33
+  - first:
+      213: 1422759413250368669
+    second: SnowForest_SkyDetails_34
+  - first:
+      213: -4592394713508604317
+    second: SnowForest_SkyDetails_35
+  - first:
+      213: -7829270918775169689
+    second: SnowForest_SkyDetails_36
+  - first:
+      213: 4455021004570591489
+    second: SnowForest_SkyDetails_37
+  - first:
+      213: -8766458016100464267
+    second: SnowForest_SkyDetails_38
+  - first:
+      213: -1195934763499440989
+    second: SnowForest_SkyDetails_39
+  - first:
+      213: 7140602742623516607
+    second: SnowForest_SkyDetails_40
+  - first:
+      213: 6231147654573418425
+    second: SnowForest_SkyDetails_41
+  - first:
+      213: 5900055554509072984
+    second: SnowForest_SkyDetails_42
+  - first:
+      213: 2087981800841816665
+    second: SnowForest_SkyDetails_43
+  - first:
+      213: 2527560324762707379
+    second: SnowForest_SkyDetails_44
+  - first:
+      213: -1102515621152021131
+    second: SnowForest_SkyDetails_45
+  - first:
+      213: 4537914386351859090
+    second: SnowForest_SkyDetails_46
+  - first:
+      213: -6287096295070976539
+    second: SnowForest_SkyDetails_47
+  - first:
+      213: 6005769276714958995
+    second: SnowForest_SkyDetails_48
+  - first:
+      213: -8101290535241387528
+    second: SnowForest_SkyDetails_49
+  - first:
+      213: -719662924762527106
+    second: SnowForest_SkyDetails_50
+  - first:
+      213: 587858017436142428
+    second: SnowForest_SkyDetails_51
+  - first:
+      213: -6208245896253561114
+    second: SnowForest_SkyDetails_52
+  - first:
+      213: 3173975174555165471
+    second: SnowForest_SkyDetails_53
+  - first:
+      213: -6036422378073120547
+    second: SnowForest_SkyDetails_54
+  - first:
+      213: 5989273588341189598
+    second: SnowForest_SkyDetails_55
+  - first:
+      213: 2028351562520294834
+    second: SnowForest_SkyDetails_56
+  - first:
+      213: 3343123431857404701
+    second: SnowForest_SkyDetails_57
+  - first:
+      213: -2738952319898965896
+    second: SnowForest_SkyDetails_58
+  - first:
+      213: -5483217160744277261
+    second: SnowForest_SkyDetails_59
+  - first:
+      213: 8609556137812383533
+    second: SnowForest_SkyDetails_60
+  - first:
+      213: -7571724430067309764
+    second: SnowForest_SkyDetails_61
+  - first:
+      213: -794173454664819893
+    second: SnowForest_SkyDetails_62
+  - first:
+      213: -1466950326288646637
+    second: SnowForest_SkyDetails_63
+  - first:
+      213: -1098266710692949182
+    second: SnowForest_SkyDetails_64
+  - first:
+      213: -9200085310360627667
+    second: SnowForest_SkyDetails_65
+  - first:
+      213: -9047422068088875351
+    second: SnowForest_SkyDetails_66
+  - first:
+      213: -1287560615280860054
+    second: SnowForest_SkyDetails_67
+  - first:
+      213: -1073619935260736211
+    second: SnowForest_SkyDetails_68
+  - first:
+      213: -178351547763438150
+    second: SnowForest_SkyDetails_69
+  - first:
+      213: -4572761669795321966
+    second: SnowForest_SkyDetails_70
+  - first:
+      213: -7211126927847989067
+    second: SnowForest_SkyDetails_71
+  - first:
+      213: 1748630811804658341
+    second: SnowForest_SkyDetails_72
+  - first:
+      213: -2607795157761090608
+    second: SnowForest_SkyDetails_73
+  - first:
+      213: 8266114964663056947
+    second: SnowForest_SkyDetails_74
+  - first:
+      213: 5295371817927144880
+    second: SnowForest_SkyDetails_75
+  - first:
+      213: 6666678651866324685
+    second: SnowForest_SkyDetails_76
+  - first:
+      213: 8952780677665616618
+    second: SnowForest_SkyDetails_77
+  - first:
+      213: 5543570317910888552
+    second: SnowForest_SkyDetails_78
+  - first:
+      213: -3538275022190277422
+    second: SnowForest_SkyDetails_79
+  - first:
+      213: -356381193420933786
+    second: SnowForest_SkyDetails_80
+  - first:
+      213: 1330410031930257114
+    second: SnowForest_SkyDetails_81
+  - first:
+      213: 329814085843368974
+    second: SnowForest_SkyDetails_82
+  - first:
+      213: -8263088747845601304
+    second: SnowForest_SkyDetails_83
+  - first:
+      213: 3802717845131130245
+    second: SnowForest_SkyDetails_84
+  - first:
+      213: 5908878396688509204
+    second: SnowForest_SkyDetails_85
+  - first:
+      213: 2947447698942055443
+    second: SnowForest_SkyDetails_86
+  - first:
+      213: -8441070073134647281
+    second: SnowForest_SkyDetails_87
+  - first:
+      213: -1031862246852997566
+    second: SnowForest_SkyDetails_88
+  - first:
+      213: 2401476185708520068
+    second: SnowForest_SkyDetails_89
+  - first:
+      213: 2161418745260132614
+    second: SnowForest_SkyDetails_90
+  - first:
+      213: 9027876006376758863
+    second: SnowForest_SkyDetails_91
+  - first:
+      213: 5085441608888298836
+    second: SnowForest_SkyDetails_92
+  - first:
+      213: -6123096625635138024
+    second: SnowForest_SkyDetails_93
+  - first:
+      213: 623283795065935214
+    second: SnowForest_SkyDetails_94
+  - first:
+      213: -435516198288112422
+    second: SnowForest_SkyDetails_95
+  - first:
+      213: 6759301731981131966
+    second: SnowForest_SkyDetails_96
+  - first:
+      213: -4054799828481658651
+    second: SnowForest_SkyDetails_97
+  - first:
+      213: 1014176255478843194
+    second: SnowForest_SkyDetails_98
+  - first:
+      213: -4207679136242439392
+    second: SnowForest_SkyDetails_99
+  - first:
+      213: 105448892093970965
+    second: SnowForest_SkyDetails_100
+  - first:
+      213: -4149500745725909236
+    second: SnowForest_SkyDetails_101
+  - first:
+      213: 2498742071885774693
+    second: SnowForest_SkyDetails_102
+  - first:
+      213: 8917616226825108421
+    second: SnowForest_SkyDetails_103
+  - first:
+      213: -4837087063206879102
+    second: SnowForest_SkyDetails_104
+  - first:
+      213: 7381190711502772996
+    second: SnowForest_SkyDetails_105
+  - first:
+      213: -8813449481492580560
+    second: SnowForest_SkyDetails_106
+  - first:
+      213: -3978925266206839836
+    second: SnowForest_SkyDetails_107
+  - first:
+      213: -460095961824690149
+    second: SnowForest_SkyDetails_108
+  - first:
+      213: 7322563177224990004
+    second: SnowForest_SkyDetails_109
+  - first:
+      213: 3250266106107494822
+    second: SnowForest_SkyDetails_110
+  - first:
+      213: -5190923548664974764
+    second: SnowForest_SkyDetails_111
+  - first:
+      213: -5018439513988103591
+    second: SnowForest_SkyDetails_112
+  - first:
+      213: -732597939774863739
+    second: SnowForest_SkyDetails_113
+  - first:
+      213: -4987893889120443460
+    second: SnowForest_SkyDetails_114
+  - first:
+      213: 2081118580717278423
+    second: SnowForest_SkyDetails_115
+  - first:
+      213: 931603847225010445
+    second: SnowForest_SkyDetails_116
+  - first:
+      213: 2740216805905922162
+    second: SnowForest_SkyDetails_117
+  - first:
+      213: -565965257033673178
+    second: SnowForest_SkyDetails_118
+  - first:
+      213: 7794355513804258611
+    second: SnowForest_SkyDetails_119
+  - first:
+      213: 6877762234639425123
+    second: SnowForest_SkyDetails_120
+  - first:
+      213: 4236416042288724290
+    second: SnowForest_SkyDetails_121
+  - first:
+      213: -3228047943919301017
+    second: SnowForest_SkyDetails_122
+  - first:
+      213: 1315126124079566525
+    second: SnowForest_SkyDetails_123
+  - first:
+      213: 5905962371990202601
+    second: SnowForest_SkyDetails_124
+  - first:
+      213: 3056418739365896034
+    second: SnowForest_SkyDetails_125
+  - first:
+      213: 4002409782866034919
+    second: SnowForest_SkyDetails_126
+  - first:
+      213: 1354844481159361140
+    second: SnowForest_SkyDetails_127
+  - first:
+      213: -6058214920670448961
+    second: SnowForest_SkyDetails_128
+  - first:
+      213: 7288075967266870221
+    second: SnowForest_SkyDetails_129
+  - first:
+      213: 8464207035143588012
+    second: SnowForest_SkyDetails_130
+  - first:
+      213: -3041247477676952329
+    second: SnowForest_SkyDetails_131
+  - first:
+      213: 2679299036704823338
+    second: SnowForest_SkyDetails_132
+  - first:
+      213: -8652439933540335661
+    second: SnowForest_SkyDetails_133
+  - first:
+      213: -3841482690422682609
+    second: SnowForest_SkyDetails_134
+  - first:
+      213: 3920328100583547491
+    second: SnowForest_SkyDetails_135
+  - first:
+      213: 6893098719954812787
+    second: SnowForest_SkyDetails_136
+  - first:
+      213: -1245495236197130681
+    second: SnowForest_SkyDetails_137
+  - first:
+      213: 2952760525024524799
+    second: SnowForest_SkyDetails_138
+  - first:
+      213: 8206357674194926155
+    second: SnowForest_SkyDetails_139
+  - first:
+      213: -6410967132225360566
+    second: SnowForest_SkyDetails_140
+  - first:
+      213: 627233331141477855
+    second: SnowForest_SkyDetails_141
+  - first:
+      213: -4821638932219317955
+    second: SnowForest_SkyDetails_142
+  - first:
+      213: -7059404789054843498
+    second: SnowForest_SkyDetails_143
+  - first:
+      213: -4577672819053937327
+    second: SnowForest_SkyDetails_144
+  - first:
+      213: -675066004638349480
+    second: SnowForest_SkyDetails_145
+  - first:
+      213: 6976060559603527628
+    second: SnowForest_SkyDetails_146
+  - first:
+      213: 7152044550633773695
+    second: SnowForest_SkyDetails_147
+  - first:
+      213: 4321346556178125751
+    second: SnowForest_SkyDetails_148
+  - first:
+      213: -747245819364093292
+    second: SnowForest_SkyDetails_149
+  - first:
+      213: 3074225340559041416
+    second: SnowForest_SkyDetails_150
+  - first:
+      213: 3683537345043794330
+    second: SnowForest_SkyDetails_151
+  - first:
+      213: -8025562395997525657
+    second: SnowForest_SkyDetails_152
+  - first:
+      213: 5976269493135456764
+    second: SnowForest_SkyDetails_153
+  - first:
+      213: -7502680373969511751
+    second: SnowForest_SkyDetails_154
+  - first:
+      213: -7192642149719787300
+    second: SnowForest_SkyDetails_155
+  - first:
+      213: -6339863233964391177
+    second: SnowForest_SkyDetails_156
+  - first:
+      213: 604285746221502968
+    second: SnowForest_SkyDetails_157
+  - first:
+      213: 5361658449461247319
+    second: SnowForest_SkyDetails_158
+  - first:
+      213: -825683878673553896
+    second: SnowForest_SkyDetails_159
+  - first:
+      213: -3758707370955440096
+    second: SnowForest_SkyDetails_160
+  - first:
+      213: 188281415621565432
+    second: SnowForest_SkyDetails_161
+  - first:
+      213: -130495914090859610
+    second: SnowForest_SkyDetails_162
+  - first:
+      213: -664673360645022671
+    second: SnowForest_SkyDetails_163
+  - first:
+      213: -7536693933861342454
+    second: SnowForest_SkyDetails_164
+  - first:
+      213: -6366222705941355457
+    second: SnowForest_SkyDetails_165
+  - first:
+      213: -5289524012091526328
+    second: SnowForest_SkyDetails_166
+  - first:
+      213: 7520785656437198381
+    second: SnowForest_SkyDetails_167
+  - first:
+      213: 7233458371507840738
+    second: SnowForest_SkyDetails_168
+  - first:
+      213: -7912171503141798680
+    second: SnowForest_SkyDetails_169
+  - first:
+      213: 5673287875405361398
+    second: SnowForest_SkyDetails_170
+  - first:
+      213: 8490728060699946716
+    second: SnowForest_SkyDetails_171
+  - first:
+      213: 8147130799075349748
+    second: SnowForest_SkyDetails_172
+  - first:
+      213: -8871755145778415563
+    second: SnowForest_SkyDetails_173
+  - first:
+      213: -612143118223560667
+    second: SnowForest_SkyDetails_174
+  - first:
+      213: -2044450105211041710
+    second: SnowForest_SkyDetails_175
+  - first:
+      213: -2519384241011982407
+    second: SnowForest_SkyDetails_176
+  - first:
+      213: -3266503061737018645
+    second: SnowForest_SkyDetails_177
+  - first:
+      213: -7638856431761543300
+    second: SnowForest_SkyDetails_178
+  - first:
+      213: -1071057733202406087
+    second: SnowForest_SkyDetails_179
+  - first:
+      213: -1502202665877801270
+    second: SnowForest_SkyDetails_180
+  - first:
+      213: -5805813173339006299
+    second: SnowForest_SkyDetails_181
+  - first:
+      213: 1128131658042181694
+    second: SnowForest_SkyDetails_182
+  - first:
+      213: 8707527801631105971
+    second: SnowForest_SkyDetails_183
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1661
+        width: 402
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2736684c65c9f4600800000000000000
+      internalID: 454753983865971570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 1661
+        width: 398
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c386f4e111fd430800000000000000
+      internalID: 3809782631657651274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_2
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 1661
+        width: 342
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0e90954462df810800000000000000
+      internalID: 1800637501011517645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_3
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 1661
+        width: 398
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b930ee230cd797060800000000000000
+      internalID: 6951725764264723355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_4
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 1661
+        width: 398
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc30b47e86c91ed0800000000000000
+      internalID: -2442703007726420814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_5
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1271
+        width: 400
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2517298030a0dda0800000000000000
+      internalID: -5922057379672287958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_6
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1271
+        width: 398
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51ff2bd1423b03d0800000000000000
+      internalID: -3239440248531324582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_7
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1271
+        width: 400
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fe4ecb0e7a0bde0800000000000000
+      internalID: -1319370107135922430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_8
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 1363
+        width: 236
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a5bace3f268c8b0800000000000000
+      internalID: -5131742975601452440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_9
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 1365
+        width: 244
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74aff7cd11cd3f390800000000000000
+      internalID: -7785637361521526201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 991
+        width: 342
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 979302c6475f5d660800000000000000
+      internalID: 7410098642287081849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_11
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 993
+        width: 342
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e5db0046d3eb770800000000000000
+      internalID: 8628401435806883432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_12
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 993
+        width: 342
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4921570c39c4bf0800000000000000
+      internalID: -338733417152473916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_13
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 993
+        width: 344
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1d6e711abf2d850800000000000000
+      internalID: 6400454689756205490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_14
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 995
+        width: 344
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d749d053a9b113d0800000000000000
+      internalID: -3237602546015451183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 715
+        width: 342
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd4e1c9010925a30800000000000000
+      internalID: 4202579803303202289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_16
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 715
+        width: 342
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 727b1541ebe1ccad0800000000000000
+      internalID: -2680733876458768601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_17
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 751
+        width: 216
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad65585f99cfc8d0800000000000000
+      internalID: -2823816755119034976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_18
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 751
+        width: 210
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1120b550eecf49790800000000000000
+      internalID: -7524110978206989807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_19
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 755
+        width: 216
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90da3aa181d06b690800000000000000
+      internalID: -7586862125081711351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_20
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 755
+        width: 218
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658ae142563b26250800000000000000
+      internalID: 5936504505806792790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_21
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 755
+        width: 210
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d16625ba7680be0800000000000000
+      internalID: -1510843689463309039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_22
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 755
+        width: 210
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8914031af78e7fd50800000000000000
+      internalID: 6771136199637615000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_23
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 479
+        width: 212
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6c0ddf92807ff00800000000000000
+      internalID: 1150397206261450404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_24
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 479
+        width: 212
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44c14a2f466caac0800000000000000
+      internalID: -3842583891856473014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_25
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 479
+        width: 212
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e89b2f758f441390800000000000000
+      internalID: -7848560815817123609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_26
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 479
+        width: 212
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4642b50e1a1eb3420800000000000000
+      internalID: 2610928494361388132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_27
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 563
+        width: 118
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec9743085327aef0800000000000000
+      internalID: -97070006046057248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_28
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 563
+        width: 122
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b53303e9e8793bf0800000000000000
+      internalID: -344110950585780813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_29
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 565
+        width: 116
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df51bbb52de11cd0800000000000000
+      internalID: -2589027564442787880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_30
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 567
+        width: 114
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be9d00e21835ec90800000000000000
+      internalID: -7141239980406497615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_31
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 567
+        width: 114
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffaa1004a0f5ab90800000000000000
+      internalID: -7231109039506411521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_32
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 567
+        width: 114
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4c87090dfc78830800000000000000
+      internalID: 4073452882663884010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_33
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 567
+        width: 56
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8280a9bf6142a8e0800000000000000
+      internalID: -1683711362571664757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_34
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 567
+        width: 116
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94a1a3f528aeb310800000000000000
+      internalID: 1422759413250368669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_35
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 567
+        width: 114
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36610f0f6598440c0800000000000000
+      internalID: -4592394713508604317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_36
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 591
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d1c14a497d85390800000000000000
+      internalID: -7829270918775169689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_37
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101855cfff963dd30800000000000000
+      internalID: 4455021004570591489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_38
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579c4fb81e8475680800000000000000
+      internalID: -8766458016100464267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_39
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 355
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4331f3baf276fe0800000000000000
+      internalID: -1195934763499440989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_40
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 355
+        width: 104
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb73144ac54881360800000000000000
+      internalID: 7140602742623516607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_41
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b76bdd17cb797650800000000000000
+      internalID: 6231147654573418425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_42
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 355
+        width: 104
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a6599544531e150800000000000000
+      internalID: 5900055554509072984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_43
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 355
+        width: 104
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a28a0a2600afc10800000000000000
+      internalID: 2087981800841816665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_44
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b52ad949b2b31320800000000000000
+      internalID: 2527560324762707379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_45
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5752ae942e313b0f0800000000000000
+      internalID: -1102515621152021131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_46
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29523ab6719e9fe30800000000000000
+      internalID: 4537914386351859090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_47
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5be97ea3fbfb8a0800000000000000
+      internalID: -6287096295070976539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_48
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 390cc855657c85350800000000000000
+      internalID: 6005769276714958995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_49
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1f3b04e2f629f80800000000000000
+      internalID: -8101290535241387528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_50
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 355
+        width: 104
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ac283026e3306f0800000000000000
+      internalID: -719662924762527106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_51
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 355
+        width: 106
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b85a390cd782800800000000000000
+      internalID: 587858017436142428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_52
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 357
+        width: 106
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6a7830041e7d9a0800000000000000
+      internalID: -6208245896253561114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_53
+      rect:
+        serializedVersion: 2
+        x: 1779
+        y: 357
+        width: 106
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13e445da993c0c20800000000000000
+      internalID: 3173975174555165471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_54
+      rect:
+        serializedVersion: 2
+        x: 1891
+        y: 357
+        width: 108
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0abb854d15a3ca0800000000000000
+      internalID: -6036422378073120547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_55
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edba4b7989c2e1350800000000000000
+      internalID: 5989273588341189598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_56
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b571abdff6262c10800000000000000
+      internalID: 2028351562520294834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_57
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b35247c09256e20800000000000000
+      internalID: 3343123431857404701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_58
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878a0bb60694df9d0800000000000000
+      internalID: -2738952319898965896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_59
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fae28b2b03b7e3b0800000000000000
+      internalID: -5483217160744277261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_60
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27571421b94b7770800000000000000
+      internalID: 8609556137812383533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_61
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 253
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33e0b06fb4dbe690800000000000000
+      internalID: -7571724430067309764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_62
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 255
+        width: 92
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b98a063778af4f0800000000000000
+      internalID: -794173454664819893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_63
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 265
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31efb62537854abe0800000000000000
+      internalID: -1466950326288646637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_64
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 265
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2439288de3c22c0f0800000000000000
+      internalID: -1098266710692949182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_65
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 265
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d265aa4872bb25080800000000000000
+      internalID: -9200085310360627667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_66
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 265
+        width: 60
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6588a7099117280800000000000000
+      internalID: -9047422068088875351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_67
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 265
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64a663317aa12ee0800000000000000
+      internalID: -1287560615280860054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_68
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 267
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25810f6b5cb911f0800000000000000
+      internalID: -1073619935260736211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_69
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 267
+        width: 60
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd4b66563e568df0800000000000000
+      internalID: -178351547763438150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_70
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 267
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297e3552d794a80c0800000000000000
+      internalID: -4572761669795321966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_71
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 269
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0ed5be34eeceb90800000000000000
+      internalID: -7211126927847989067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_72
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 269
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa6bec6572644810800000000000000
+      internalID: 1748630811804658341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_73
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 269
+        width: 58
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db9aa6ee104fcbd0800000000000000
+      internalID: -2607795157761090608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_74
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 281
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a384db3c327b270800000000000000
+      internalID: 8266114964663056947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_75
+      rect:
+        serializedVersion: 2
+        x: 1565
+        y: 281
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b57921cc90fc7940800000000000000
+      internalID: 5295371817927144880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_76
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 281
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce1c2c89ecc48c50800000000000000
+      internalID: 6666678651866324685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_77
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 281
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae27d3ca79aae3c70800000000000000
+      internalID: 8952780677665616618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_78
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 281
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8605a7245d7beec40800000000000000
+      internalID: 5543570317910888552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_79
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 281
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc06b82d9585eec0800000000000000
+      internalID: -3538275022190277422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_80
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 281
+        width: 66
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665f3895131ed0bf0800000000000000
+      internalID: -356381193420933786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_81
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 179
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adea1de00e0967210800000000000000
+      internalID: 1330410031930257114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_82
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 181
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c3d94e92cb39400800000000000000
+      internalID: 329814085843368974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_83
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 187
+        width: 32
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7b225409c935d80800000000000000
+      internalID: -8263088747845601304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_84
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 187
+        width: 30
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58574148bb7f5c430800000000000000
+      internalID: 3802717845131130245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_85
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 187
+        width: 34
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419299f589d800250800000000000000
+      internalID: 5908878396688509204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_86
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314db71e01077e820800000000000000
+      internalID: 2947447698942055443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_87
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08f0aebd7b4bda80800000000000000
+      internalID: -8441070073134647281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_88
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 189
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ec037e0c61ea1f0800000000000000
+      internalID: -1031862246852997566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_89
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48267b90ed1c35120800000000000000
+      internalID: 2401476185708520068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_90
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609c91aa5e6eefd10800000000000000
+      internalID: 2161418745260132614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_91
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 189
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4edb546565794d70800000000000000
+      internalID: 9027876006376758863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_92
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 189
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d27cf033e139640800000000000000
+      internalID: 5085441608888298836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_93
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816ef9f7f04660ba0800000000000000
+      internalID: -6123096625635138024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_94
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 189
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65992f2f4956a800800000000000000
+      internalID: 623283795065935214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_95
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4cb1b335cb4f9f0800000000000000
+      internalID: -435516198288112422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_96
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 189
+        width: 30
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb00b68ec1dddcd50800000000000000
+      internalID: 6759301731981131966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_97
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 191
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0390c0a057ab7c0800000000000000
+      internalID: -4054799828481658651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_98
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 191
+        width: 30
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37c3775ee3131e00800000000000000
+      internalID: 1014176255478843194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_99
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 191
+        width: 32
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b627b6e125b95c0800000000000000
+      internalID: -4207679136242439392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_100
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 191
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a383b6531a67100800000000000000
+      internalID: 105448892093970965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_101
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 191
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07e9c78e030a66c0800000000000000
+      internalID: -4149500745725909236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_102
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 191
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f331ceca05da220800000000000000
+      internalID: 2498742071885774693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_103
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 191
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb7b23f5bcb1cb70800000000000000
+      internalID: 8917616226825108421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_104
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 191
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280aae9a1f63fdcb0800000000000000
+      internalID: -4837087063206879102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_105
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 191
+        width: 48
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b198a48d14f6660800000000000000
+      internalID: 7381190711502772996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_106
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 193
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037b8c9646650b580800000000000000
+      internalID: -8813449481492580560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_107
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 193
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb2ae73d8408c8c0800000000000000
+      internalID: -3978925266206839836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_108
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 193
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1009d019296d99f0800000000000000
+      internalID: -460095961824690149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_109
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 193
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43de9dfb968fe9560800000000000000
+      internalID: 7322563177224990004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_110
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 193
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a187088dc34b1d20800000000000000
+      internalID: 3250266106107494822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_111
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4523d91098226f7b0800000000000000
+      internalID: -5190923548664974764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_112
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95284f1d9dbea5ab0800000000000000
+      internalID: -5018439513988103591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_113
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58649842e0a45d5f0800000000000000
+      internalID: -732597939774863739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_114
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb362a15fe077cab0800000000000000
+      internalID: -4987893889120443460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_115
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 195
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d45e1ba25e91ec10800000000000000
+      internalID: 2081118580717278423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_116
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 195
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09eb3163c8bdec00800000000000000
+      internalID: 931603847225010445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_117
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278f39baaa4370620800000000000000
+      internalID: 2740216805905922162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_118
+      rect:
+        serializedVersion: 2
+        x: 1645
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6269b4be8994528f0800000000000000
+      internalID: -565965257033673178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_119
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 195
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33df8652b0d1b2c60800000000000000
+      internalID: 7794355513804258611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_120
+      rect:
+        serializedVersion: 2
+        x: 1737
+        y: 201
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36e974dff48b27f50800000000000000
+      internalID: 6877762234639425123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_121
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 201
+        width: 44
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 249b269e1f5caca30800000000000000
+      internalID: 4236416042288724290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_122
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 203
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e82c87f7ba333d0800000000000000
+      internalID: -3228047943919301017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_123
+      rect:
+        serializedVersion: 2
+        x: 1867
+        y: 203
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe4994fd34404210800000000000000
+      internalID: 1315126124079566525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_124
+      rect:
+        serializedVersion: 2
+        x: 1915
+        y: 205
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8ac477c7136f150800000000000000
+      internalID: 5905962371990202601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_125
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 205
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f50cc56a49a6a20800000000000000
+      internalID: 3056418739365896034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_126
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 131
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e04749ed7a6b8730800000000000000
+      internalID: 4002409782866034919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_127
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 133
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472f66990ef5dc210800000000000000
+      internalID: 1354844481159361140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_128
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 133
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb27770a0a5eceba0800000000000000
+      internalID: -6058214920670448961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_129
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 133
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc3d0057a72742560800000000000000
+      internalID: 7288075967266870221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_130
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 133
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca888130477e67570800000000000000
+      internalID: 8464207035143588012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_131
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 133
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4330348815bc5d0800000000000000
+      internalID: -3041247477676952329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_132
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 133
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2856d14748ce2520800000000000000
+      internalID: 2679299036704823338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_133
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 133
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df7ce819bb5ce780800000000000000
+      internalID: -8652439933540335661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_134
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 133
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c4b8a98df40bac0800000000000000
+      internalID: -3841482690422682609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_135
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 133
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362a34ef2adc76630800000000000000
+      internalID: 3920328100583547491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_136
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 133
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f3b9cb3c439af50800000000000000
+      internalID: 6893098719954812787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_137
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 133
+        width: 46
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e570d7eac17bee0800000000000000
+      internalID: -1245495236197130681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_138
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 135
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9f1e89d005af820800000000000000
+      internalID: 2952760525024524799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_139
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 135
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a703653d6d2e170800000000000000
+      internalID: 8206357674194926155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_140
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 135
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4da0092c5ba707a0800000000000000
+      internalID: -6410967132225360566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_141
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 135
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd509f5346164b800800000000000000
+      internalID: 627233331141477855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_142
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 135
+        width: 46
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31bfd1ffe8161db0800000000000000
+      internalID: -4821638932219317955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_143
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 135
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695d1b62fb4f70e90800000000000000
+      internalID: -7059404789054843498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_144
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 137
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d345a13d6d870c0800000000000000
+      internalID: -4577672819053937327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_145
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 137
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857c691ab0fa1a6f0800000000000000
+      internalID: -675066004638349480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_146
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 137
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfe7c24e12ffc060800000000000000
+      internalID: 6976060559603527628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_147
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 137
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a5b4a20aa214360800000000000000
+      internalID: 7152044550633773695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_148
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 141
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b3da502cc188fb30800000000000000
+      internalID: 4321346556178125751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_149
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 141
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49258e8e2ef31a5f0800000000000000
+      internalID: -747245819364093292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_150
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883a687c8a7d9aa20800000000000000
+      internalID: 3074225340559041416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_151
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a998838f2bd8e1330800000000000000
+      internalID: 3683537345043794330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_152
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 143
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769a5d7a5897f9090800000000000000
+      internalID: -8025562395997525657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_153
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9b75cb079ffe250800000000000000
+      internalID: 5976269493135456764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_154
+      rect:
+        serializedVersion: 2
+        x: 1253
+        y: 143
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba904663ff11e790800000000000000
+      internalID: -7502680373969511751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_155
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd83375b21a9e2c90800000000000000
+      internalID: -7192642149719787300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_156
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f44efe8af74408a0800000000000000
+      internalID: -6339863233964391177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_157
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f15d5e3faad26800800000000000000
+      internalID: 604285746221502968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_158
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 143
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dfb17d3ff686a40800000000000000
+      internalID: 5361658449461247319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_159
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81665e213e49a84f0800000000000000
+      internalID: -825683878673553896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_160
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 143
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0200f838f8366dbc0800000000000000
+      internalID: -3758707370955440096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_161
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 143
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb5eef23f8ec9200800000000000000
+      internalID: 188281415621565432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_162
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a379f358a2603ef0800000000000000
+      internalID: -130495914090859610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_163
+      rect:
+        serializedVersion: 2
+        x: 1559
+        y: 143
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c961f991b96c6f0800000000000000
+      internalID: -664673360645022671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_164
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 143
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a037a5b5cc8486790800000000000000
+      internalID: -7536693933861342454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_165
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34e65bbd22a6a7a0800000000000000
+      internalID: -6366222705941355457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_166
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 143
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843b264afe5d796b0800000000000000
+      internalID: -5289524012091526328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_167
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 143
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ecacb25b23f5860800000000000000
+      internalID: 7520785656437198381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_168
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 143
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6ec4b7018626460800000000000000
+      internalID: 7233458371507840738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_169
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 143
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecb34930f1523290800000000000000
+      internalID: -7912171503141798680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_170
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 149
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0311aa3419bbe40800000000000000
+      internalID: 5673287875405361398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_171
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 149
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde26767f2025d570800000000000000
+      internalID: 8490728060699946716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_172
+      rect:
+        serializedVersion: 2
+        x: 1877
+        y: 149
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4d781eb4c601170800000000000000
+      internalID: 8147130799075349748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_173
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 149
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53832a113b131e480800000000000000
+      internalID: -8871755145778415563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_174
+      rect:
+        serializedVersion: 2
+        x: 1947
+        y: 149
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520b596c31b3187f0800000000000000
+      internalID: -612143118223560667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_175
+      rect:
+        serializedVersion: 2
+        x: 1983
+        y: 149
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258c2e51677a0a3e0800000000000000
+      internalID: -2044450105211041710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_176
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 101
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf73cd8169590dd0800000000000000
+      internalID: -2519384241011982407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_177
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 101
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea6073a5cc0ba2d0800000000000000
+      internalID: -3266503061737018645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_178
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 101
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f25a63c845df590800000000000000
+      internalID: -7638856431761543300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_179
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 101
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93519869aa6d221f0800000000000000
+      internalID: -1071057733202406087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_180
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 101
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac675b762aa172be0800000000000000
+      internalID: -1502202665877801270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_181
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 101
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa58daedab9d6fa0800000000000000
+      internalID: -5805813173339006299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_182
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 103
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e380a7114cde7af00800000000000000
+      internalID: 1128131658042181694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowForest_SkyDetails_183
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 103
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b36f00b66a57d870800000000000000
+      internalID: 8707527801631105971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SnowForest_SkyDetails_0: 454753983865971570
+      SnowForest_SkyDetails_1: 3809782631657651274
+      SnowForest_SkyDetails_10: 7410098642287081849
+      SnowForest_SkyDetails_100: 105448892093970965
+      SnowForest_SkyDetails_101: -4149500745725909236
+      SnowForest_SkyDetails_102: 2498742071885774693
+      SnowForest_SkyDetails_103: 8917616226825108421
+      SnowForest_SkyDetails_104: -4837087063206879102
+      SnowForest_SkyDetails_105: 7381190711502772996
+      SnowForest_SkyDetails_106: -8813449481492580560
+      SnowForest_SkyDetails_107: -3978925266206839836
+      SnowForest_SkyDetails_108: -460095961824690149
+      SnowForest_SkyDetails_109: 7322563177224990004
+      SnowForest_SkyDetails_11: 8628401435806883432
+      SnowForest_SkyDetails_110: 3250266106107494822
+      SnowForest_SkyDetails_111: -5190923548664974764
+      SnowForest_SkyDetails_112: -5018439513988103591
+      SnowForest_SkyDetails_113: -732597939774863739
+      SnowForest_SkyDetails_114: -4987893889120443460
+      SnowForest_SkyDetails_115: 2081118580717278423
+      SnowForest_SkyDetails_116: 931603847225010445
+      SnowForest_SkyDetails_117: 2740216805905922162
+      SnowForest_SkyDetails_118: -565965257033673178
+      SnowForest_SkyDetails_119: 7794355513804258611
+      SnowForest_SkyDetails_12: -338733417152473916
+      SnowForest_SkyDetails_120: 6877762234639425123
+      SnowForest_SkyDetails_121: 4236416042288724290
+      SnowForest_SkyDetails_122: -3228047943919301017
+      SnowForest_SkyDetails_123: 1315126124079566525
+      SnowForest_SkyDetails_124: 5905962371990202601
+      SnowForest_SkyDetails_125: 3056418739365896034
+      SnowForest_SkyDetails_126: 4002409782866034919
+      SnowForest_SkyDetails_127: 1354844481159361140
+      SnowForest_SkyDetails_128: -6058214920670448961
+      SnowForest_SkyDetails_129: 7288075967266870221
+      SnowForest_SkyDetails_13: 6400454689756205490
+      SnowForest_SkyDetails_130: 8464207035143588012
+      SnowForest_SkyDetails_131: -3041247477676952329
+      SnowForest_SkyDetails_132: 2679299036704823338
+      SnowForest_SkyDetails_133: -8652439933540335661
+      SnowForest_SkyDetails_134: -3841482690422682609
+      SnowForest_SkyDetails_135: 3920328100583547491
+      SnowForest_SkyDetails_136: 6893098719954812787
+      SnowForest_SkyDetails_137: -1245495236197130681
+      SnowForest_SkyDetails_138: 2952760525024524799
+      SnowForest_SkyDetails_139: 8206357674194926155
+      SnowForest_SkyDetails_14: -3237602546015451183
+      SnowForest_SkyDetails_140: -6410967132225360566
+      SnowForest_SkyDetails_141: 627233331141477855
+      SnowForest_SkyDetails_142: -4821638932219317955
+      SnowForest_SkyDetails_143: -7059404789054843498
+      SnowForest_SkyDetails_144: -4577672819053937327
+      SnowForest_SkyDetails_145: -675066004638349480
+      SnowForest_SkyDetails_146: 6976060559603527628
+      SnowForest_SkyDetails_147: 7152044550633773695
+      SnowForest_SkyDetails_148: 4321346556178125751
+      SnowForest_SkyDetails_149: -747245819364093292
+      SnowForest_SkyDetails_15: 4202579803303202289
+      SnowForest_SkyDetails_150: 3074225340559041416
+      SnowForest_SkyDetails_151: 3683537345043794330
+      SnowForest_SkyDetails_152: -8025562395997525657
+      SnowForest_SkyDetails_153: 5976269493135456764
+      SnowForest_SkyDetails_154: -7502680373969511751
+      SnowForest_SkyDetails_155: -7192642149719787300
+      SnowForest_SkyDetails_156: -6339863233964391177
+      SnowForest_SkyDetails_157: 604285746221502968
+      SnowForest_SkyDetails_158: 5361658449461247319
+      SnowForest_SkyDetails_159: -825683878673553896
+      SnowForest_SkyDetails_16: -2680733876458768601
+      SnowForest_SkyDetails_160: -3758707370955440096
+      SnowForest_SkyDetails_161: 188281415621565432
+      SnowForest_SkyDetails_162: -130495914090859610
+      SnowForest_SkyDetails_163: -664673360645022671
+      SnowForest_SkyDetails_164: -7536693933861342454
+      SnowForest_SkyDetails_165: -6366222705941355457
+      SnowForest_SkyDetails_166: -5289524012091526328
+      SnowForest_SkyDetails_167: 7520785656437198381
+      SnowForest_SkyDetails_168: 7233458371507840738
+      SnowForest_SkyDetails_169: -7912171503141798680
+      SnowForest_SkyDetails_17: -2823816755119034976
+      SnowForest_SkyDetails_170: 5673287875405361398
+      SnowForest_SkyDetails_171: 8490728060699946716
+      SnowForest_SkyDetails_172: 8147130799075349748
+      SnowForest_SkyDetails_173: -8871755145778415563
+      SnowForest_SkyDetails_174: -612143118223560667
+      SnowForest_SkyDetails_175: -2044450105211041710
+      SnowForest_SkyDetails_176: -2519384241011982407
+      SnowForest_SkyDetails_177: -3266503061737018645
+      SnowForest_SkyDetails_178: -7638856431761543300
+      SnowForest_SkyDetails_179: -1071057733202406087
+      SnowForest_SkyDetails_18: -7524110978206989807
+      SnowForest_SkyDetails_180: -1502202665877801270
+      SnowForest_SkyDetails_181: -5805813173339006299
+      SnowForest_SkyDetails_182: 1128131658042181694
+      SnowForest_SkyDetails_183: 8707527801631105971
+      SnowForest_SkyDetails_19: -7586862125081711351
+      SnowForest_SkyDetails_2: 1800637501011517645
+      SnowForest_SkyDetails_20: 5936504505806792790
+      SnowForest_SkyDetails_21: -1510843689463309039
+      SnowForest_SkyDetails_22: 6771136199637615000
+      SnowForest_SkyDetails_23: 1150397206261450404
+      SnowForest_SkyDetails_24: -3842583891856473014
+      SnowForest_SkyDetails_25: -7848560815817123609
+      SnowForest_SkyDetails_26: 2610928494361388132
+      SnowForest_SkyDetails_27: -97070006046057248
+      SnowForest_SkyDetails_28: -344110950585780813
+      SnowForest_SkyDetails_29: -2589027564442787880
+      SnowForest_SkyDetails_3: 6951725764264723355
+      SnowForest_SkyDetails_30: -7141239980406497615
+      SnowForest_SkyDetails_31: -7231109039506411521
+      SnowForest_SkyDetails_32: 4073452882663884010
+      SnowForest_SkyDetails_33: -1683711362571664757
+      SnowForest_SkyDetails_34: 1422759413250368669
+      SnowForest_SkyDetails_35: -4592394713508604317
+      SnowForest_SkyDetails_36: -7829270918775169689
+      SnowForest_SkyDetails_37: 4455021004570591489
+      SnowForest_SkyDetails_38: -8766458016100464267
+      SnowForest_SkyDetails_39: -1195934763499440989
+      SnowForest_SkyDetails_4: -2442703007726420814
+      SnowForest_SkyDetails_40: 7140602742623516607
+      SnowForest_SkyDetails_41: 6231147654573418425
+      SnowForest_SkyDetails_42: 5900055554509072984
+      SnowForest_SkyDetails_43: 2087981800841816665
+      SnowForest_SkyDetails_44: 2527560324762707379
+      SnowForest_SkyDetails_45: -1102515621152021131
+      SnowForest_SkyDetails_46: 4537914386351859090
+      SnowForest_SkyDetails_47: -6287096295070976539
+      SnowForest_SkyDetails_48: 6005769276714958995
+      SnowForest_SkyDetails_49: -8101290535241387528
+      SnowForest_SkyDetails_5: -5922057379672287958
+      SnowForest_SkyDetails_50: -719662924762527106
+      SnowForest_SkyDetails_51: 587858017436142428
+      SnowForest_SkyDetails_52: -6208245896253561114
+      SnowForest_SkyDetails_53: 3173975174555165471
+      SnowForest_SkyDetails_54: -6036422378073120547
+      SnowForest_SkyDetails_55: 5989273588341189598
+      SnowForest_SkyDetails_56: 2028351562520294834
+      SnowForest_SkyDetails_57: 3343123431857404701
+      SnowForest_SkyDetails_58: -2738952319898965896
+      SnowForest_SkyDetails_59: -5483217160744277261
+      SnowForest_SkyDetails_6: -3239440248531324582
+      SnowForest_SkyDetails_60: 8609556137812383533
+      SnowForest_SkyDetails_61: -7571724430067309764
+      SnowForest_SkyDetails_62: -794173454664819893
+      SnowForest_SkyDetails_63: -1466950326288646637
+      SnowForest_SkyDetails_64: -1098266710692949182
+      SnowForest_SkyDetails_65: -9200085310360627667
+      SnowForest_SkyDetails_66: -9047422068088875351
+      SnowForest_SkyDetails_67: -1287560615280860054
+      SnowForest_SkyDetails_68: -1073619935260736211
+      SnowForest_SkyDetails_69: -178351547763438150
+      SnowForest_SkyDetails_7: -1319370107135922430
+      SnowForest_SkyDetails_70: -4572761669795321966
+      SnowForest_SkyDetails_71: -7211126927847989067
+      SnowForest_SkyDetails_72: 1748630811804658341
+      SnowForest_SkyDetails_73: -2607795157761090608
+      SnowForest_SkyDetails_74: 8266114964663056947
+      SnowForest_SkyDetails_75: 5295371817927144880
+      SnowForest_SkyDetails_76: 6666678651866324685
+      SnowForest_SkyDetails_77: 8952780677665616618
+      SnowForest_SkyDetails_78: 5543570317910888552
+      SnowForest_SkyDetails_79: -3538275022190277422
+      SnowForest_SkyDetails_8: -5131742975601452440
+      SnowForest_SkyDetails_80: -356381193420933786
+      SnowForest_SkyDetails_81: 1330410031930257114
+      SnowForest_SkyDetails_82: 329814085843368974
+      SnowForest_SkyDetails_83: -8263088747845601304
+      SnowForest_SkyDetails_84: 3802717845131130245
+      SnowForest_SkyDetails_85: 5908878396688509204
+      SnowForest_SkyDetails_86: 2947447698942055443
+      SnowForest_SkyDetails_87: -8441070073134647281
+      SnowForest_SkyDetails_88: -1031862246852997566
+      SnowForest_SkyDetails_89: 2401476185708520068
+      SnowForest_SkyDetails_9: -7785637361521526201
+      SnowForest_SkyDetails_90: 2161418745260132614
+      SnowForest_SkyDetails_91: 9027876006376758863
+      SnowForest_SkyDetails_92: 5085441608888298836
+      SnowForest_SkyDetails_93: -6123096625635138024
+      SnowForest_SkyDetails_94: 623283795065935214
+      SnowForest_SkyDetails_95: -435516198288112422
+      SnowForest_SkyDetails_96: 6759301731981131966
+      SnowForest_SkyDetails_97: -4054799828481658651
+      SnowForest_SkyDetails_98: 1014176255478843194
+      SnowForest_SkyDetails_99: -4207679136242439392
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

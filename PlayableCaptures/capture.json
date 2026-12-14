@@ -1,7 +1,7 @@
 {
-  "time": "2026-11-25T11:19:39",
-  "scene": "Assets/Scenes/BuddyPlayersScene.unity",
-  "play_mode": false,
+  "time": "2026-12-14T15:48:12",
+  "scene": "Assets/Scenes/SantaScene.unity",
+  "play_mode": true,
   "files": ["portrait.png", "landscape.png", "tall.png"],
   "layout": "layout.txt",
   "error": null

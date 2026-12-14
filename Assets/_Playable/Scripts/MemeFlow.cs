@@ -49,6 +49,14 @@ public class MemeFlow : MonoBehaviour
     public Sprite[] chestSprites;         // icon ao giap
     public string[] stageTitles;          // Mod, Monster, Weapon, Armor, Chest (rong = chu mac dinh)
     public int winWeaponIdx = -1;         // >=0: chi vu khi nay thang (bo qua bang khac che)
+    public int[] winWeapons;              // Santa: danh sach vu khi thang (uu tien hon winWeaponIdx)
+    public int fixedHeroIdx = -1;         // >=0: nhan vat dung san, bo buoc chon mod (bat dau tu chon quai)
+    public int sleighWeaponIndex = -1;    // Santa: xe tuan loc bay ngang troi tha bom qua
+    public SpriteRenderer sleigh;         // xe tuan loc (tao san trong scene)
+    public Sprite[] sleighFrames;         // 2 khung chan tuan loc
+    public SpriteRenderer[] giftBombs;    // bom qua roi tu xe (tao san, moi phat 1 qua)
+    public Transform sleighHover;         // cho xe dung cho tren troi sau khi chon
+    public float sleighSpeed = 9f;
     public int rocketWeaponIndex = 1;     // Meme: RPG
     public int meleeWeaponIndex = 2;      // Meme: gay bong chay
     public Sprite[] projectileSprites;    // dan theo index vu khi (null = giu sprite dan cu)
@@ -73,6 +81,10 @@ public class MemeFlow : MonoBehaviour
     public SpriteRenderer rocket;         // dan RPG
     public bool rocketExplodes = true;    // PSF: dan luoi cua -> khong no
     public float rocketSpin = 0f;         // PSF: luoi cua xoay (do/giay)
+    public bool rocketDrop;               // SPS: ten lua roi tu tren troi xuong quai (nhu tha bom)
+    public float rocketDropHeight = 9f;   // do cao bat dau roi (world)
+    public float rocketDropTime = 0.45f;
+    public float rocketDropRotation = 180f; // goc z cua sprite khi roi (mui chuc xuong)
     public int flameWeaponIndex = -1;     // PSF: index sung phun lua (-1 = khong dung)
     public ParticleSystem flameFx;        // lua phun (tao san trong scene)
     public float flameTime = 0.5f;
@@ -182,6 +194,22 @@ public class MemeFlow : MonoBehaviour
         for (int i = 0; i < damageTexts.Length; i++) damageTexts[i].gameObject.SetActive(false);
         popup.SetActive(false);
         endCatcher.gameObject.SetActive(false);
+        if (sleigh != null) sleigh.gameObject.SetActive(false);
+        if (giftBombs != null) for (int i = 0; i < giftBombs.Length; i++) giftBombs[i].gameObject.SetActive(false);
+        if (fixedHeroIdx >= 0)
+        {
+            // Santa: nhan vat dung san trong map, bat dau tu chon quai
+            heroIdx = fixedHeroIdx;
+            hero = heroes[heroIdx];
+            heroStartPos = hero.root.position;
+            heroColors = new Color[hero.parts.Length];
+            for (int i = 0; i < hero.parts.Length; i++) heroColors[i] = hero.parts[i].color;
+            hero.weapon.gameObject.SetActive(false);
+            hero.helmet.gameObject.SetActive(false);
+            hero.root.gameObject.SetActive(true);
+            ShowChoices(Stage.Monster);
+            return;
+        }
         ShowChoices(Stage.Mod);
     }
 
@@ -308,6 +336,8 @@ public class MemeFlow : MonoBehaviour
         if (hero.weapon != null) hero.weapon.gameObject.SetActive(false);
         if (hero.helmet != null) hero.helmet.gameObject.SetActive(false);
         HidePoses(hero.chestPoses);
+        sleighOn = false;
+        if (sleigh != null) sleigh.gameObject.SetActive(false);
         // monster hoi day mau, roi lai o vi tri xuat phat
         MonsterView m = monsters[monsterIdx];
         m.transform.position = monsterStartPos;
@@ -417,6 +447,20 @@ public class MemeFlow : MonoBehaviour
 
     IEnumerator EquipWeapon()
     {
+        if (weaponIdx == sleighWeaponIndex && sleigh != null)
+        {
+            // Santa: xe tuan loc bay vao dung cho tren troi, tay khong cam gi
+            hero.weapon.gameObject.SetActive(false);
+            sleigh.gameObject.SetActive(true);
+            yield return StartCoroutine(SleighFly(SleighOffX(-1f), sleighHover.position.x, SleighY()));
+            sleighOn = true;
+            StartCoroutine(SleighIdle());
+            Play(equipClip);
+            yield return StartCoroutine(Squash(hero.body));
+            yield return w02;
+            ShowChoices(Stage.Armor);
+            yield break;
+        }
         // Uu tien pose da setup tay trong Editor (WeaponPose_i duoi ban tay)
         if (hero.weaponPoses != null && weaponIdx < hero.weaponPoses.Length && hero.weaponPoses[weaponIdx] != null)
         {
@@ -553,6 +597,11 @@ public class MemeFlow : MonoBehaviour
     {
         MonsterView m = monsters[monsterIdx];
         bool counterW = winWeaponIdx >= 0 ? weaponIdx == winWeaponIdx : weaponIdx == counterWeapon[monsterIdx];
+        if (winWeapons != null && winWeapons.Length > 0)
+        {
+            counterW = false;
+            for (int i = 0; i < winWeapons.Length; i++) if (winWeapons[i] == weaponIdx) counterW = true;
+        }
         bool counterA = armorIdx == counterArmor[monsterIdx];
         dmgTotal = (counterW ? counterWeaponDamage : normalWeaponDamage) + (counterA ? counterArmorBonus : normalArmorBonus);
         shotTotal = 3;
@@ -571,6 +620,13 @@ public class MemeFlow : MonoBehaviour
             yield return StartCoroutine(HeroWalkTo(meetHeroX, monsterWalkTime * 0.6f));
             while (m.IsWalking && m.Hp > 0) yield return null;
             for (int i = 0; i < 3 && m.Hp > 0; i++) yield return StartCoroutine(Swing(m));
+        }
+        else if (weaponIdx == sleighWeaponIndex && sleigh != null)
+        {
+            StartCoroutine(m.WalkTo(hero.root.position.x + monsterStopDistance, monsterWalkTime));
+            shotTotal = PerWeaponInt(weaponShots, 3);
+            yield return w03;
+            yield return StartCoroutine(SleighStrike(m));
         }
         else
         {
@@ -641,6 +697,7 @@ public class MemeFlow : MonoBehaviour
 
     IEnumerator FireRocket(MonsterView m)
     {
+        if (rocketDrop) { yield return StartCoroutine(DropRocket(m)); yield break; }
         Play(rpgClip);
         StartCoroutine(Flash());
         StartCoroutine(Recoil());
@@ -659,6 +716,138 @@ public class MemeFlow : MonoBehaviour
             yield return null;
         }
         p.gameObject.SetActive(false);
+        if (rocketExplodes)
+        {
+            Play(boomClip);
+            StartCoroutine(Explode(to));
+        }
+        Hit(m, NextShotDamage(), to, true);
+    }
+
+    // ---------------- Santa: Sleigh Strike ----------------
+    bool sleighOn;
+    int giftsFalling;
+
+    float SleighOffX(float side)
+    {
+        float halfW = cam != null ? cam.orthographicSize * cam.aspect : 6f;
+        float cx = cam != null ? cam.transform.position.x : 0f;
+        return cx + side * (halfW + sleigh.bounds.extents.x + 0.5f);
+    }
+
+    void SleighFrame(float t)
+    {
+        if (sleighFrames != null && sleighFrames.Length > 1)
+            sleigh.sprite = sleighFrames[((int)(t / 0.14f)) % sleighFrames.Length];
+    }
+
+    IEnumerator SleighFly(float fromX, float toX, float y)
+    {
+        sleigh.gameObject.SetActive(true);
+        float dur = Mathf.Abs(toX - fromX) / sleighSpeed;
+        float t = 0f;
+        Vector3 p = new Vector3(fromX, y, sleigh.transform.position.z);
+        while (t < dur)
+        {
+            t += Time.deltaTime;
+            p.x = Mathf.Lerp(fromX, toX, Mathf.Clamp01(t / dur));
+            p.y = y + Mathf.Sin(t * 6f) * 0.08f;
+            sleigh.transform.position = p;
+            SleighFrame(t);
+            yield return null;
+        }
+        p.x = toX; p.y = y;
+        sleigh.transform.position = p;
+    }
+
+    // do cao xe: khong vuot mep tren camera (man ngang thap)
+    float SleighY()
+    {
+        float y = sleighHover.position.y;
+        if (cam != null && cam.orthographic)
+        {
+            float half = sleigh.sprite != null ? sleigh.sprite.bounds.extents.y * Mathf.Abs(sleigh.transform.lossyScale.y) : 0.5f;
+            float top = cam.transform.position.y + cam.orthographicSize - half - 0.35f;
+            if (top < y) y = top;
+        }
+        return y;
+    }
+
+    // xe dung cho tren troi: nhun nhe + chan tuan loc phi
+    IEnumerator SleighIdle()
+    {
+        float t = 0f;
+        Vector3 basePos = sleigh.transform.position;
+        while (sleighOn)
+        {
+            t += Time.deltaTime;
+            basePos.y = SleighY();   // xoay man hinh -> cap nhat do cao
+            sleigh.transform.position = basePos + new Vector3(0f, Mathf.Sin(t * 3f) * 0.12f, 0f);
+            SleighFrame(t);
+            yield return null;
+        }
+    }
+
+    // bay ngang qua quai, tha shotTotal bom qua, roi bay ra khoi man hinh
+    IEnumerator SleighStrike(MonsterView m)
+    {
+        sleighOn = false;
+        yield return null;
+        Play(rpgClip);
+        float y = SleighY();
+        float x = sleigh.transform.position.x;
+        for (int i = 0; i < shotTotal; i++)
+        {
+            float dropX = m.transform.position.x - 1.2f + i * 0.9f;
+            if (dropX > x) { yield return StartCoroutine(SleighFly(x, dropX, y)); x = dropX; }
+            StartCoroutine(GiftDrop(m, giftBombs[i % giftBombs.Length], new Vector3(x, y - sleigh.bounds.extents.y * 0.5f, 0f)));
+            yield return w015;
+        }
+        StartCoroutine(SleighFly(x, SleighOffX(1f), y));
+        while (giftsFalling > 0) yield return null;
+    }
+
+    IEnumerator GiftDrop(MonsterView m, SpriteRenderer g, Vector3 from)
+    {
+        giftsFalling++;
+        g.gameObject.SetActive(true);
+        Vector3 to = TargetOf(m, new Vector3(from.x - m.transform.position.x, 0f, 0f) * 0.3f);
+        float dur = 0.4f, t = 0f;
+        while (t < dur)
+        {
+            t += Time.deltaTime;
+            float k = Mathf.Clamp01(t / dur);
+            g.transform.position = new Vector3(Mathf.Lerp(from.x, to.x, k), Mathf.Lerp(from.y, to.y, k * k), from.z);
+            g.transform.rotation = Quaternion.Euler(0f, 0f, -200f * t);
+            yield return null;
+        }
+        g.gameObject.SetActive(false);
+        Play(boomClip);
+        StartCoroutine(Explode(to));
+        Hit(m, NextShotDamage(), to, true);
+        giftsFalling--;
+    }
+
+    // SPS: ten lua roi thang tu tren troi xuong dau quai (nhanh dan), cham thi no
+    IEnumerator DropRocket(MonsterView m)
+    {
+        Play(rpgClip);
+        SpriteRenderer p = rocket;
+        Quaternion rot0 = p.transform.rotation;
+        p.transform.rotation = Quaternion.Euler(0f, 0f, rocketDropRotation);
+        Vector3 to = TargetOf(m, Vector3.zero);
+        p.gameObject.SetActive(true);
+        float t = 0f;
+        while (t < rocketDropTime)
+        {
+            t += Time.deltaTime;
+            if (m.Hp > 0) to = TargetOf(m, Vector3.zero);
+            float k = Mathf.Clamp01(t / rocketDropTime);
+            p.transform.position = to + new Vector3(0f, (1f - k * k) * rocketDropHeight, 0f);
+            yield return null;
+        }
+        p.gameObject.SetActive(false);
+        p.transform.rotation = rot0;
         if (rocketExplodes)
         {
             Play(boomClip);

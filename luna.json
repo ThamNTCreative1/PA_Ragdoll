@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "10ad67313f4034357812315f3c407484",
     "applicationID": 43487,
-    "creativeName": "C1_2611_DatDV_KSBP_V07_NgocBTU",
+    "creativeName": "C1_2612_DatDV_KSBP_V10_NgocBTU",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -129,12 +129,16 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/BuddyPlayersScene.unity"
+            "Assets/Scenes/SantaScene.unity"
         ],
         "disabledScenes": [
+            "Assets/Scenes/BuddyPlayersScene.unity",
             "Assets/Scenes/BuddyScene.unity",
+            "Assets/Scenes/CPSGScene.unity",
             "Assets/Scenes/MemeScene.unity",
-            "Assets/Scenes/PSFScene.unity"
+            "Assets/Scenes/PSFScene.unity",
+            "Assets/Scenes/SPSScene.unity",
+            "Assets/Scenes/SRPScene.unity"
         ],
         "startupScene": 0,
         "packages": {
