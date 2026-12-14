@@ -1,0 +1,88 @@
+/PlayableCaptures/
+
+# --- Unity (bổ sung) ---
+node_modules/
+dist/
+*.class
+.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Ll]una[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.log
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.dotCover
+*.ncrunch*
+.*crunch*.local.xml
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+$RECYCLE.BIN/
+Desktop.ini
+Extras/
+.vs/Rotation Game/v15/Browse.VC.db
+.vs/Rotation Game/v15/Browse.VC.opendb
+Assets/Plugins/iOS/libChartboost.a
+Assets/Editor/Vungle/VungleSDK/VungleSDK.framework/Versions/A/VungleSDK
+Assets/Editor/Vungle/VungleSDK/VungleSDK.framework/VungleSDK
+Assets/Editor/Vungle/VungleSDK/VungleSDK.framework/Versions/Current/VungleSDK
+.vs/Squishy game/v15/Browse.VC.opendb
+.vs/Squishy game/v15/Browse.VC.db
+rejected_assets/
+.idea/.idea.Siege Engineer/.idea/contentModel.xml
+.idea/.idea.Siege Engineer/.idea/workspace.xml
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/Plugins/Editor/JetBrains*
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.tmp
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+crashlytics-build.properties
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# --- NoAh / Playable Initializer (tool) ---
+.agents/
+.claude/
+.noah/
+/.noah/
+/[Ll]una[Tt]emp/
+/[Ll]una[Bb]uild*/
+/[Tt]ool[Tt]emp/
+/[Pp]layable[Cc]aptures/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
