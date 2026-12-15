@@ -601,99 +601,102 @@ Deserializers["MelonAd.ExplosiveTapPLA"] = function (request, data, root) {
   i1512.EndTime = i1513[4]
   i1512.tapsWave1 = i1513[5]
   i1512.ctaDelay = i1513[6]
-  request.r(i1513[7], i1513[8], 0, i1512, 'scaler')
-  request.r(i1513[9], i1513[10], 0, i1512, 'background')
-  request.r(i1513[11], i1513[12], 0, i1512, 'canvasRect')
-  request.r(i1513[13], i1513[14], 0, i1512, 'stage')
-  request.r(i1513[15], i1513[16], 0, i1512, 'floor')
-  request.r(i1513[17], i1513[18], 0, i1512, 'decalRoot')
-  request.r(i1513[19], i1513[20], 0, i1512, 'monsterRoot')
-  request.r(i1513[21], i1513[22], 0, i1512, 'fxRoot')
-  request.r(i1513[23], i1513[24], 0, i1512, 'safeRoot')
-  request.r(i1513[25], i1513[26], 0, i1512, 'panel')
-  var i1515 = i1513[27]
+  i1512.Mode = i1513[7]
+  i1512.hammerCaption = i1513[8]
+  i1512.hammerSkin = i1513[9]
+  request.r(i1513[10], i1513[11], 0, i1512, 'scaler')
+  request.r(i1513[12], i1513[13], 0, i1512, 'background')
+  request.r(i1513[14], i1513[15], 0, i1512, 'canvasRect')
+  request.r(i1513[16], i1513[17], 0, i1512, 'stage')
+  request.r(i1513[18], i1513[19], 0, i1512, 'floor')
+  request.r(i1513[20], i1513[21], 0, i1512, 'decalRoot')
+  request.r(i1513[22], i1513[23], 0, i1512, 'monsterRoot')
+  request.r(i1513[24], i1513[25], 0, i1512, 'fxRoot')
+  request.r(i1513[26], i1513[27], 0, i1512, 'safeRoot')
+  request.r(i1513[28], i1513[29], 0, i1512, 'panel')
+  var i1515 = i1513[30]
   var i1514 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.RectTransform')))
   for(var i = 0; i < i1515.length; i += 2) {
   request.r(i1515[i + 0], i1515[i + 1], 1, i1514, '')
   }
   i1512.slots = i1514
-  var i1517 = i1513[28]
+  var i1517 = i1513[31]
   var i1516 = new (System.Collections.Generic.List$1(Bridge.ns('MelonAd.BombModel')))
   for(var i = 0; i < i1517.length; i += 2) {
   request.r(i1517[i + 0], i1517[i + 1], 1, i1516, '')
   }
   i1512.bombModels = i1516
-  var i1519 = i1513[29]
+  var i1519 = i1513[32]
   var i1518 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.UI.Image')))
   for(var i = 0; i < i1519.length; i += 2) {
   request.r(i1519[i + 0], i1519[i + 1], 1, i1518, '')
   }
   i1512.slotIcons = i1518
-  request.r(i1513[30], i1513[31], 0, i1512, 'selectFrame')
-  request.r(i1513[32], i1513[33], 0, i1512, 'hintPill')
-  request.r(i1513[34], i1513[35], 0, i1512, 'hintLabel')
-  request.r(i1513[36], i1513[37], 0, i1512, 'hand')
-  request.r(i1513[38], i1513[39], 0, i1512, 'handImage')
-  request.r(i1513[40], i1513[41], 0, i1512, 'flash')
-  request.r(i1513[42], i1513[43], 0, i1512, 'waveText')
-  request.r(i1513[44], i1513[45], 0, i1512, 'endcard')
-  request.r(i1513[46], i1513[47], 0, i1512, 'playButton')
-  request.r(i1513[48], i1513[49], 0, i1512, 'endcardButton')
-  request.r(i1513[50], i1513[51], 0, i1512, 'bgmSource')
-  var i1521 = i1513[52]
+  request.r(i1513[33], i1513[34], 0, i1512, 'selectFrame')
+  request.r(i1513[35], i1513[36], 0, i1512, 'hintPill')
+  request.r(i1513[37], i1513[38], 0, i1512, 'hintLabel')
+  request.r(i1513[39], i1513[40], 0, i1512, 'hand')
+  request.r(i1513[41], i1513[42], 0, i1512, 'handImage')
+  request.r(i1513[43], i1513[44], 0, i1512, 'flash')
+  request.r(i1513[45], i1513[46], 0, i1512, 'waveText')
+  request.r(i1513[47], i1513[48], 0, i1512, 'endcard')
+  request.r(i1513[49], i1513[50], 0, i1512, 'playButton')
+  request.r(i1513[51], i1513[52], 0, i1512, 'endcardButton')
+  request.r(i1513[53], i1513[54], 0, i1512, 'bgmSource')
+  var i1521 = i1513[55]
   var i1520 = new (System.Collections.Generic.List$1(Bridge.ns('MelonAd.ExplosiveTapPLA+RigPart')))
   for(var i = 0; i < i1521.length; i += 1) {
     i1520.add(request.d('MelonAd.ExplosiveTapPLA+RigPart', i1521[i + 0]));
   }
   i1512.rigParts = i1520
-  var i1523 = i1513[53]
+  var i1523 = i1513[56]
   var i1522 = new (System.Collections.Generic.List$1(Bridge.ns('MelonAd.ExplosiveTapPLA+RigSkin')))
   for(var i = 0; i < i1523.length; i += 1) {
     i1522.add(request.d('MelonAd.ExplosiveTapPLA+RigSkin', i1523[i + 0]));
   }
   i1512.rigSkins = i1522
-  var i1525 = i1513[54]
+  var i1525 = i1513[57]
   var i1524 = new (System.Collections.Generic.List$1(Bridge.ns('System.Int32')))
   for(var i = 0; i < i1525.length; i += 1) {
     i1524.add(i1525[i + 0]);
   }
   i1512.waveSkins = i1524
-  i1512.monstersPerWave = i1513[55]
-  var i1527 = i1513[56]
+  i1512.monstersPerWave = i1513[58]
+  var i1527 = i1513[59]
   var i1526 = new (System.Collections.Generic.List$1(Bridge.ns('System.Single')))
   for(var i = 0; i < i1527.length; i += 1) {
     i1526.add(i1527[i + 0]);
   }
   i1512.laneX = i1526
-  var i1529 = i1513[57]
+  var i1529 = i1513[60]
   var i1528 = new (System.Collections.Generic.List$1(Bridge.ns('System.Single')))
   for(var i = 0; i < i1529.length; i += 1) {
     i1528.add(i1529[i + 0]);
   }
   i1512.laneXLandscape = i1528
-  i1512.heightPortrait = i1513[58]
-  i1512.heightLandscape = i1513[59]
-  i1512.idleWobble = i1513[60]
-  request.r(i1513[61], i1513[62], 0, i1512, 'circle')
-  request.r(i1513[63], i1513[64], 0, i1512, 'square')
-  var i1531 = i1513[65]
+  i1512.heightPortrait = i1513[61]
+  i1512.heightLandscape = i1513[62]
+  i1512.idleWobble = i1513[63]
+  request.r(i1513[64], i1513[65], 0, i1512, 'circle')
+  request.r(i1513[66], i1513[67], 0, i1512, 'square')
+  var i1531 = i1513[68]
   var i1530 = new (System.Collections.Generic.List$1(Bridge.ns('UnityEngine.AudioSource')))
   for(var i = 0; i < i1531.length; i += 2) {
   request.r(i1531[i + 0], i1531[i + 1], 1, i1530, '')
   }
   i1512.sfxSources = i1530
-  request.r(i1513[66], i1513[67], 0, i1512, 'selectSfx')
-  request.r(i1513[68], i1513[69], 0, i1512, 'clickSfx')
-  request.r(i1513[70], i1513[71], 0, i1512, 'boomSfx')
-  request.r(i1513[72], i1513[73], 0, i1512, 'hurtSfx')
-  i1512.bgmVolume = i1513[74]
-  i1512.sfxVolume = i1513[75]
-  i1512.hintDelay = i1513[76]
-  i1512.idleRepeat = i1513[77]
-  i1512.handStepTime = i1513[78]
-  i1512.gravity = i1513[79]
-  i1512.selectFrameOutset = i1513[80]
-  i1512.nameHeight = i1513[81]
+  request.r(i1513[69], i1513[70], 0, i1512, 'selectSfx')
+  request.r(i1513[71], i1513[72], 0, i1512, 'clickSfx')
+  request.r(i1513[73], i1513[74], 0, i1512, 'boomSfx')
+  request.r(i1513[75], i1513[76], 0, i1512, 'hurtSfx')
+  i1512.bgmVolume = i1513[77]
+  i1512.sfxVolume = i1513[78]
+  i1512.hintDelay = i1513[79]
+  i1512.idleRepeat = i1513[80]
+  i1512.handStepTime = i1513[81]
+  i1512.gravity = i1513[82]
+  i1512.selectFrameOutset = i1513[83]
+  i1512.nameHeight = i1513[84]
   return i1512
 }
 
@@ -1858,13 +1861,13 @@ Deserializers.productName = "SRP_V05";
 
 Deserializers.lunaInitializationTime = "10/12/2026 09:00:17";
 
-Deserializers.lunaDaysRunning = "59.0";
+Deserializers.lunaDaysRunning = "62.8";
 
 Deserializers.lunaVersion = "7.2.0";
 
 Deserializers.lunaSHA = "ea08d29afe2968efcb8d91d5624f033c6485cc68";
 
-Deserializers.creativeName = "C1_2612_HuyNQ_OBP_V18_ThuLH";
+Deserializers.creativeName = "C1_2612_HuyNQ_OBP_V21_ThuLH";
 
 Deserializers.lunaAppID = "43685";
 
@@ -1890,7 +1893,7 @@ Deserializers.isRuntimeAnalysisEnabledForCode = "False";
 
 Deserializers.runtimeAnalysisExcludedClassesCount = "1684";
 
-Deserializers.runtimeAnalysisExcludedMethodsCount = "3741";
+Deserializers.runtimeAnalysisExcludedMethodsCount = "3736";
 
 Deserializers.runtimeAnalysisExcludedModules = "physics3d, particle-system, reflection, mecanim-wasm";
 
@@ -1912,7 +1915,7 @@ Deserializers.graphicsConstraint = 24;
 
 Deserializers.linearColorSpace = false;
 
-Deserializers.buildID = "c9d3d0a5-77b7-4961-a2f4-e7c748b6b422";
+Deserializers.buildID = "5685acbd-1d6f-44bb-8ad1-6daa2708c893";
 
 Deserializers.runtimeInitializeOnLoadInfos = [[["UnityEngine","U2D","Animation","GpuDeformationSystem","CreateFallbackBuffer"],["UnityEngine","Experimental","Rendering","ScriptableRuntimeReflectionSystemSettings","ScriptingDirtyReflectionSystemInstance"]],[["Unity","VisualScripting","RuntimeVSUsageUtility","RuntimeInitializeOnLoadBeforeSceneLoad"],["UnityEngine","InputSystem","InputSystem","RunInitialUpdate"],["UnityEngine","AI","NavMesh","ClearPreUpdateListeners"]],[["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"],["$BurstDirectCallInitializer","Initialize"]],[],[["UnityEngine","InputSystem","Plugins","InputForUI","InputSystemProvider","Bootstrap"],["UnityEngine","InputSystem","UI","InputSystemUIInputModule","ResetDefaultActions"],["UnityEngine","InputSystem","InputSystem","RunInitializeInPlayer"]]];
 

@@ -22,6 +22,11 @@ namespace MelonAd
         [LunaPlaygroundField("Taps to clear wave 1", 3, "Explosive Tap")] public int tapsWave1 = 3;
         [LunaPlaygroundField("CTA delay after wave 2 tap (s)", 4, "Explosive Tap")] public float ctaDelay = 1.1f;
 
+        [Tooltip("0 = Explosive Tap (bomb inventory, 2 waves). 1 = Hammer (one guy + hammer, any tap opens the store).")]
+        [LunaPlaygroundField("Mode (0 = Explosive Tap, 1 = Hammer)", 0, "Mode")] [Range(0, 1)] public int Mode = 0;
+        [LunaPlaygroundField("Hammer: caption", 1, "Mode")] public string hammerCaption = "USE THE HAMMER\nTO TAKE HIM DOWN";
+        [LunaPlaygroundField("Hammer: character (0 = Melon, 1 = Pumpkin)", 2, "Mode")] [Range(0, 1)] public int hammerSkin = 0;
+
         [Header("Refs")]
         public CanvasScaler scaler;
         public RawImage background;
@@ -89,7 +94,7 @@ namespace MelonAd
         public float selectFrameOutset = 8f;
         public float nameHeight = 40f;
 
-        enum Phase { Wave1, Transition, Wave2, FinalBlast, Done }
+        enum Phase { Wave1, Transition, Wave2, FinalBlast, Hammer, Done }
 
         public const int GLegL = 0, GBody = 1, GLegR = 2, GArmR = 3, GArmL = 4, GHead = 5, GroupCount = 6;
 
@@ -156,12 +161,8 @@ namespace MelonAd
 
         void Awake()
         {
-            for (int i = 0; i < slots.Count; i++)
-            {
-                int k = i;
-                Button b = slots[i].GetComponent<Button>();
-                if (b != null) b.onClick.AddListener(() => OnSlot(k));
-            }
+            // slot buttons are NOT wired to OnSlot: the bomb gameplay is not playable, every tap opens the store
+            // through a full-screen invisible button (BuildTapCatcher), same path as CtaOverlay / the endcard.
             if (selectFrame != null) selectFrame.gameObject.SetActive(false);
             if (hand != null) hand.gameObject.SetActive(false);
             if (waveText != null) waveText.gameObject.SetActive(false);
@@ -181,6 +182,12 @@ namespace MelonAd
                 if (bgmSource.clip != null) bgmSource.Play();
             }
             ApplyLayout(true);
+            BuildTapCatcher();
+            if (Mode == 1)
+            {
+                StartHammerMode();
+                return; // no end timer: the scene waits for a tap, every tap opens the store
+            }
             SpawnWave(0, false);
             handRoutine = StartCoroutine(HandTutorial());
             if (EndTime > 0f) StartCoroutine(EndTimer());
@@ -195,13 +202,17 @@ namespace MelonAd
         void Update()
         {
             if (new Vector2(Screen.width, Screen.height) != lastScreen) ApplyLayout(false);
-            if (phase == Phase.Done) return;
-
             if (Input.GetMouseButtonDown(0))
             {
                 lastTouchTime = Time.time;
                 HideHand();
             }
+            if (Mode == 1)
+            {
+                UpdateHammerMode();
+                return;
+            }
+            if (phase == Phase.Done) return;
 
             float dt = Mathf.Min(Time.deltaTime, 0.05f);
             UpdateMonsters(dt);
@@ -231,6 +242,45 @@ namespace MelonAd
         }
 
         // ---------------------------------------------------------------- input
+
+        /// <summary>
+        /// Invisible full-screen button on top of everything (both modes). The store is opened from a UI click
+        /// (pointer up), like CtaOverlay. Calling it from Input.GetMouseButtonDown did not redirect in the Luna build (mode 0).
+        /// </summary>
+        void BuildTapCatcher()
+        {
+            if (canvasRect == null) return;
+            var go = new GameObject("TapToStore", typeof(RectTransform), typeof(Image), typeof(Button));
+            go.layer = 5;
+            RectTransform r = (RectTransform)go.transform;
+            r.SetParent(canvasRect, false);
+            r.anchorMin = Vector2.zero;
+            r.anchorMax = Vector2.one;
+            r.offsetMin = r.offsetMax = Vector2.zero;
+            r.SetAsLastSibling();
+            Image img = go.GetComponent<Image>();
+            img.color = new Color(0f, 0f, 0f, 0f);
+            img.raycastTarget = true;
+            Button b = go.GetComponent<Button>();
+            b.transition = Selectable.Transition.None;
+            b.navigation = new Navigation { mode = Navigation.Mode.None };
+            b.onClick.AddListener(TapToStore);
+        }
+
+        /// <summary>Every tap opens the store; the first one also ends the playable (GameEnded is only sent once).</summary>
+        void TapToStore()
+        {
+            lastTouchTime = Time.time;
+            HideHand();
+            if (!tappedToStore)
+            {
+                tappedToStore = true;
+                LunaBridge.GameEnded();
+            }
+            LunaBridge.InstallFullGame();
+        }
+
+        bool tappedToStore;
 
         void OnSlot(int index)
         {
@@ -861,7 +911,7 @@ namespace MelonAd
         {
             lastScreen = new Vector2(Screen.width, Screen.height);
             bool land = Screen.width > Screen.height;
-            if (!force && land == landscape) { FitBackground(); ApplySafeArea(); return; }
+            if (!force && land == landscape) { FitBackground(); ApplySafeArea(); if (Mode == 1) LayoutHammerMode(); return; }
             landscape = land;
 
             if (scaler != null)
@@ -903,6 +953,7 @@ namespace MelonAd
             ApplySafeArea();
             FitBackground();
             foreach (Monster m in monsters) if (!m.dying) PlaceMonster(m);
+            if (Mode == 1) LayoutHammerMode();
         }
 
         void ApplySafeArea()
@@ -952,6 +1003,240 @@ namespace MelonAd
                 float w = screenAspect / texAspect;
                 background.uvRect = new Rect((1f - w) * 0.5f, 0f, w, 1f);
             }
+        }
+
+        // ---------------------------------------------------------------- hammer mode (Mode = 1)
+
+        static readonly Color HatColor = new Color32(242, 140, 24, 255);
+        static readonly Color HatShade = new Color32(196, 96, 10, 255);
+        static readonly Color HatBand = new Color32(120, 58, 8, 255);
+
+        RectTransform hammerRoot;
+        TMP_Text captionText;
+        Monster hammerTarget;
+
+        /// <summary>
+        /// Static scene: one ragdoll with a hard hat on the right, a hammer floating on the left, caption on the floor,
+        /// the hand tapping on the ragdoll. Any tap anywhere opens the store.
+        /// </summary>
+        void StartHammerMode()
+        {
+            phase = Phase.Hammer;
+            if (panel != null) panel.gameObject.SetActive(false);
+            if (hintPill != null) hintPill.gameObject.SetActive(false);
+
+            int skin = Mathf.Clamp(hammerSkin, 0, Mathf.Max(0, rigSkins.Count - 1));
+            hammerTarget = CreateMonster(skin);
+            hammerTarget.slotX = 0;
+            monsters.Add(hammerTarget);
+            Image head = HeadImage(hammerTarget);
+            if (head != null) AddHardHat(head.rectTransform);
+
+            hammerRoot = BuildHammer(stage != null ? stage : canvasRect);
+            captionText = BuildCaption();
+            LayoutHammerMode();
+
+            if (hand != null) hand.localScale = Vector3.one; // shown by the drag tutorial (UpdateHammerMode)
+        }
+
+        const float DragCycle = 2.6f;
+        float dragStart;
+        bool dragShowing;
+
+        void UpdateHammerMode()
+        {
+            float dt = Mathf.Min(Time.deltaTime, 0.05f);
+            UpdateMonsters(dt);
+            if (hammerRoot == null) return;
+
+            // drag tutorial while idle; a tap stops it, it comes back after idleRepeat seconds without touch
+            bool idle = hand != null && hammerTarget != null && Time.time - lastTouchTime >= idleRepeat;
+            if (!idle)
+            {
+                if (dragShowing) { dragShowing = false; HideHand(); }
+                FloatHammer();
+                return;
+            }
+            if (!dragShowing)
+            {
+                dragShowing = true;
+                dragStart = Time.time;
+                hand.gameObject.SetActive(true);
+                hand.SetAsLastSibling();
+            }
+            DragTutorial(Mathf.Repeat(Time.time - dragStart, DragCycle));
+        }
+
+        void FloatHammer()
+        {
+            float t = Time.time;
+            hammerRoot.localRotation = Quaternion.Euler(0f, 0f, 4f + Mathf.Sin(t * 1.6f) * 2.5f);
+            hammerRoot.anchoredPosition = HammerPos() + new Vector2(0f, Mathf.Sin(t * 2f) * 8f);
+        }
+
+        /// <summary>
+        /// One loop of the hand dragging the hammer to the guy:
+        /// hand appears on the grip -> press -> drags the hammer up next to him (head up) -> smashes down on his head
+        /// -> release, hand fades, hammer flies back to its spot.
+        /// </summary>
+        void DragTutorial(float t)
+        {
+            Vector2 home = HammerPos();
+            Vector2 target = hammerTarget.root.anchoredPosition + new Vector2(-hammerTarget.size * 0.3f, hammerTarget.size * 0.82f);
+            const float rotHome = 4f, rotRaised = -80f, rotSmash = -170f;
+
+            Vector2 pos = home;
+            float rot = rotHome, handA = 1f, press = 0f;
+            if (t < 0.25f)                       // fade in on the grip
+            {
+                handA = t / 0.25f;
+            }
+            else if (t < 0.4f)                   // press
+            {
+                press = (t - 0.25f) / 0.15f;
+            }
+            else if (t < 1.3f)                   // drag to the guy, raising the hammer
+            {
+                press = 1f;
+                float k = Mathf.SmoothStep(0f, 1f, (t - 0.4f) / 0.9f);
+                pos = Vector2.Lerp(home, target, k);
+                rot = Mathf.Lerp(rotHome, rotRaised, k);
+            }
+            else if (t < 1.5f)                   // smash
+            {
+                press = 1f;
+                float k = (t - 1.3f) / 0.2f;
+                pos = target;
+                rot = Mathf.Lerp(rotRaised, rotSmash, k * k);
+            }
+            else if (t < 1.8f)                   // hold on the hit, release
+            {
+                pos = target;
+                rot = rotSmash;
+                press = 1f - Mathf.Clamp01((t - 1.65f) / 0.15f);
+            }
+            else if (t < 2.1f)                   // hand fades out
+            {
+                pos = target;
+                rot = rotSmash;
+                handA = 1f - (t - 1.8f) / 0.3f;
+            }
+            else                                 // hammer flies back home, hand hidden
+            {
+                float k = Mathf.SmoothStep(0f, 1f, (t - 2.1f) / 0.4f);
+                pos = Vector2.Lerp(target, home, k);
+                rot = Mathf.Lerp(rotSmash, rotHome, k);
+                handA = 0f;
+            }
+
+            hammerRoot.anchoredPosition = pos;
+            hammerRoot.localRotation = Quaternion.Euler(0f, 0f, rot);
+            if (t >= 1.5f && t < 1.5f + Time.deltaTime * 1.5f) hammerTarget.idlePhase += 2f; // little knock on hit
+
+            // fingertip on the handle end (the hammer rect pivot is its center, handle points to +x)
+            hand.position = hammerRoot.TransformPoint(new Vector3(hammerRoot.rect.width * 0.4f, 0f, 0f));
+            SetHandAlpha(Mathf.Clamp01(handA));
+            SetHandScale(Mathf.Lerp(1f, 0.85f, press));
+        }
+
+        void LayoutHammerMode()
+        {
+            if (hammerTarget != null)
+            {
+                PlaceMonster(hammerTarget);
+                Vector2 c = CanvasSize();
+                hammerTarget.root.anchoredPosition = new Vector2((landscape ? 0.68f : 0.78f) * c.x, FloorTop());
+            }
+            if (hammerRoot != null)
+            {
+                float s = landscape ? 0.8f : 1f;
+                hammerRoot.localScale = new Vector3(s, s, 1f);
+                hammerRoot.anchoredPosition = HammerPos();
+            }
+            if (captionText != null)
+            {
+                RectTransform r = captionText.rectTransform;
+                r.anchorMin = r.anchorMax = new Vector2(0.5f, 0f);
+                r.pivot = new Vector2(0.5f, 0.5f);
+                r.anchoredPosition = new Vector2(0f, FloorTop() * 0.5f);
+                r.sizeDelta = new Vector2(CanvasSize().x - 80f, FloorTop() * 0.9f);
+            }
+        }
+
+        Vector2 HammerPos()
+        {
+            Vector2 c = CanvasSize();
+            return new Vector2((landscape ? 0.3f : 0.2f) * c.x, landscape ? c.y * 0.52f : c.y * 0.53f);
+        }
+
+        Image HeadImage(Monster m)
+        {
+            for (int i = 0; i < m.parts.Count; i++)
+                if (m.parts[i].group == GHead) return m.partImgs[i];
+            return null;
+        }
+
+        /// <summary>Orange construction hard hat, made of plain rects so it scales with the head.</summary>
+        static void AddHardHat(RectTransform head)
+        {
+            UIRect("HatDome", head, new Vector2(0.02f, 0.62f), new Vector2(0.98f, 1.2f), HatColor);
+            UIRect("HatTop", head, new Vector2(0.16f, 1.2f), new Vector2(0.84f, 1.32f), HatColor);
+            UIRect("HatRidge", head, new Vector2(0.42f, 0.7f), new Vector2(0.58f, 1.32f), HatShade);
+            UIRect("HatBand", head, new Vector2(0.02f, 0.62f), new Vector2(0.98f, 0.7f), HatBand);
+            UIRect("HatBrim", head, new Vector2(-0.18f, 0.54f), new Vector2(1.18f, 0.64f), HatShade);
+        }
+
+        static Image UIRect(string name, RectTransform parent, Vector2 min, Vector2 max, Color color)
+        {
+            var go = new GameObject(name, typeof(RectTransform), typeof(Image));
+            go.layer = 5;
+            RectTransform r = (RectTransform)go.transform;
+            r.SetParent(parent, false);
+            r.anchorMin = min;
+            r.anchorMax = max;
+            r.offsetMin = r.offsetMax = Vector2.zero;
+            Image img = go.GetComponent<Image>();
+            img.color = color;
+            img.raycastTarget = false;
+            return img;
+        }
+
+        /// <summary>Sledgehammer: dark steel head on the left, thin black handle to the right. Pivot = center.</summary>
+        static RectTransform BuildHammer(RectTransform parent)
+        {
+            var go = new GameObject("Hammer", typeof(RectTransform));
+            go.layer = 5;
+            RectTransform root = (RectTransform)go.transform;
+            root.SetParent(parent, false);
+            root.anchorMin = root.anchorMax = Vector2.zero;
+            root.pivot = new Vector2(0.5f, 0.5f);
+            root.sizeDelta = new Vector2(300f, 84f);
+
+            // handle
+            UIRect("Handle", root, new Vector2(0.14f, 0.44f), new Vector2(1f, 0.56f), new Color32(20, 20, 24, 255));
+            UIRect("Grip", root, new Vector2(0.86f, 0.42f), new Vector2(1f, 0.58f), new Color32(45, 45, 52, 255));
+            // head
+            UIRect("Head", root, new Vector2(0f, 0.12f), new Vector2(0.2f, 0.88f), new Color32(52, 54, 60, 255));
+            UIRect("HeadLight", root, new Vector2(0.02f, 0.66f), new Vector2(0.18f, 0.84f), new Color32(92, 96, 106, 255));
+            UIRect("HeadFace", root, new Vector2(0f, 0.12f), new Vector2(0.04f, 0.88f), new Color32(34, 35, 40, 255));
+            return root;
+        }
+
+        TMP_Text BuildCaption()
+        {
+            TMP_Text source = waveText != null ? waveText : hintLabel;
+            if (source == null) return null;
+            GameObject go = Instantiate(source.gameObject, canvasRect != null ? (Transform)canvasRect : source.transform.parent, false);
+            go.name = "HammerCaption";
+            go.SetActive(true);
+            TMP_Text t = go.GetComponent<TMP_Text>();
+            t.text = string.IsNullOrEmpty(hammerCaption) ? "" : hammerCaption.Replace("\\n", "\n");
+            t.color = Color.white;
+            t.alpha = 1f;
+            t.fontSize = landscape ? 64f : 78f;
+            t.alignment = TextAlignmentOptions.Center;
+            t.rectTransform.localScale = Vector3.one;
+            return t;
         }
 
         // ---------------------------------------------------------------- end

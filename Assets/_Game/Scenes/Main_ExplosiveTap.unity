@@ -471,7 +471,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4290556074
   m_fontColor: {r: 0.6666667, g: 0.6901961, b: 0.7372549, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -484,7 +484,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -607,7 +607,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4290556074
   m_fontColor: {r: 0.6666667, g: 0.6901961, b: 0.7372549, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -620,7 +620,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1478,7 +1478,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4290556074
   m_fontColor: {r: 0.6666667, g: 0.6901961, b: 0.7372549, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1491,7 +1491,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1847,7 +1847,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4290556074
   m_fontColor: {r: 0.6666667, g: 0.6901961, b: 0.7372549, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -1860,7 +1860,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -3044,6 +3044,11 @@ MonoBehaviour:
   EndTime: 40
   tapsWave1: 3
   ctaDelay: 1.1
+  Mode: 0
+  hammerCaption: 'USE THE HAMMER
+
+    TO TAKE HIM DOWN'
+  hammerSkin: 0
   scaler: {fileID: 1586028281}
   background: {fileID: 1697407415}
   canvasRect: {fileID: 1586028280}
@@ -3126,14 +3131,14 @@ MonoBehaviour:
     group: 1
     sprite: {fileID: 21300000, guid: 833e215b74c244ca950c5a27681c3c23, type: 3}
     pos: {x: 0, y: 3.69}
-    size: {x: 0.8, y: 1.0}
+    size: {x: 0.8, y: 1}
     flip: 0
     order: 6
   - skin: 0
     group: 5
     sprite: {fileID: 21300000, guid: 9c82c464aa8f4cb2b9776929bc56ca20, type: 3}
     pos: {x: 0, y: 4.67}
-    size: {x: 1.0, y: 1.0}
+    size: {x: 1, y: 1}
     flip: 0
     order: 12
   - skin: 0
@@ -3203,14 +3208,14 @@ MonoBehaviour:
     group: 1
     sprite: {fileID: 21300000, guid: 90619fddcac4425eba5049fca7ac07b1, type: 3}
     pos: {x: 0, y: 3.69}
-    size: {x: 0.8, y: 1.0}
+    size: {x: 0.8, y: 1}
     flip: 0
     order: 6
   - skin: 1
     group: 5
     sprite: {fileID: 21300000, guid: a40a54cf2e584a27b639cb30a64d6ca7, type: 3}
     pos: {x: 0, y: 4.67}
-    size: {x: 1.0, y: 1.0}
+    size: {x: 1, y: 1}
     flip: 0
     order: 12
   - skin: 1
@@ -3767,7 +3772,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4290556074
   m_fontColor: {r: 0.6666667, g: 0.6901961, b: 0.7372549, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -3780,7 +3785,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4116,7 +4121,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -4591,7 +4596,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
-  m_AdditionalShaderChannelsFlag: 0
+  m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
@@ -4738,7 +4743,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4290556074
   m_fontColor: {r: 0.6666667, g: 0.6901961, b: 0.7372549, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -4751,7 +4756,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -5096,7 +5101,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4294110956
   m_fontColor: {r: 0.9254902, g: 0.93333334, b: 0.9490196, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -5109,7 +5114,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2

@@ -2,7 +2,7 @@
     "version": "7.2.0",
     "projectId": "83336d6262c2dbe44ad1c159a3170903",
     "applicationID": 43685,
-    "creativeName": "C1_2612_HuyNQ_OBP_V18_ThuLH",
+    "creativeName": "C1_2612_HuyNQ_OBP_V21_ThuLH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -16737,7 +16737,7 @@
                     },
                     {
                         "name": "TransformPoint$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformPoint",
@@ -18447,7 +18447,7 @@
                     },
                     {
                         "name": "mode#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "selectOnUp#get",
@@ -18483,7 +18483,7 @@
                     },
                     {
                         "name": "equalsT",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -29207,7 +29207,7 @@
                     },
                     {
                         "name": "Resize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Resize$1",
@@ -29409,7 +29409,7 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -29429,7 +29429,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -30631,6 +30631,58 @@
                     },
                     {
                         "name": "PlaySfx",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddHardHat",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UIRect",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildHammer",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartHammerMode",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateHammerMode",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LayoutHammerMode",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HammerPos",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HeadImage",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildCaption",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BuildTapCatcher",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TapToStore",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FloatHammer",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DragTutorial",
                         "excluded": false
                     }
                 ]
