@@ -1,0 +1,146 @@
+# layout (portrait 1080x1920) — x,y = top-left corner in % of screen, w,h in %; origin top-left
+# path | kind | x% y% w% h% | sorting | extra
+World/Characters/Ragdoll_3/Pelvis/ShoulderB/Char_Green_1 | SpriteRenderer | 80 63 3 4 | Default/60 | sprite=Char_Green_1
+Characters/Ragdoll_0/Pelvis/ShoulderF/ElbowF/Char_Red_2 | SpriteRenderer | 19 66 3 3 | Default/10 | sprite=Char_Red_2
+World/Characters/Ragdoll_0/Pelvis/ShoulderB/Char_Red_1 | SpriteRenderer | 19 63 3 4 | Default/0 | sprite=Char_Red_1
+World/Ground | SpriteRenderer | -483 77 1067 12 | Default/0 | sprite=Ground
+Ragdoll_3/Pelvis/HipF/KneeF/AnkleF/Char_Green_9 | SpriteRenderer | 80 76 4 1 | Default/69 | sprite=Char_Green_9
+World/Characters/Ragdoll_1/Pelvis/HipF/Char_Green_6 | SpriteRenderer | 34 69 3 4 | Default/29 | sprite=Char_Green_6
+Characters/Ragdoll_2/Pelvis/ShoulderB/ElbowB/Char_Green_2 | SpriteRenderer | 48 66 3 3 | Default/40 | sprite=Char_Green_2
+World/Characters/Ragdoll_1/Pelvis/ShoulderB/Char_Green_1 | SpriteRenderer | 34 63 3 4 | Default/20 | sprite=Char_Green_1
+World/Characters/Ragdoll_2/Pelvis/Char_Green_3 | SpriteRenderer | 47 62 5 3 | Default/45 | sprite=Char_Green_3
+World/Characters/Ragdoll_2/Pelvis/Char_Green_5 | SpriteRenderer | 46 65 6 4 | Default/44 | sprite=Char_Green_5
+Ragdoll_1/Pelvis/HipB/KneeB/AnkleB/Char_Green_9 | SpriteRenderer | 34 76 4 1 | Default/21 | sprite=Char_Green_9
+Characters/Ragdoll_2/Pelvis/HipB/KneeB/Char_Green_8 | SpriteRenderer | 48 73 3 3 | Default/41 | sprite=Char_Green_8
+Characters/Ragdoll_1/Pelvis/HipF/KneeF/Char_Green_8 | SpriteRenderer | 34 73 3 3 | Default/29 | sprite=Char_Green_8
+Ragdoll_2/Pelvis/ShoulderB/ElbowB/WristB/Char_Green_4 | SpriteRenderer | 48 69 3 2 | Default/40 | sprite=Char_Green_4
+World/Characters/Ragdoll_0/Pelvis/Char_Red_7 | SpriteRenderer | 17 68 6 2 | Default/3 | sprite=Char_Red_7
+Ragdoll_0/Pelvis/ShoulderB/ElbowB/WristB/Char_Red_4 | SpriteRenderer | 19 69 3 2 | Default/0 | sprite=Char_Red_4
+World/Characters/Ragdoll_2/Pelvis/HipB/Char_Green_6 | SpriteRenderer | 48 69 3 4 | Default/41 | sprite=Char_Green_6
+Characters/Ragdoll_3/Pelvis/ShoulderF/ElbowF/Char_Green_2 | SpriteRenderer | 80 66 3 3 | Default/70 | sprite=Char_Green_2
+World/Characters/Ragdoll_2/Pelvis/Char_Green_7 | SpriteRenderer | 46 68 6 2 | Default/43 | sprite=Char_Green_7
+Characters/Ragdoll_2/Pelvis/HipF/KneeF/Char_Green_8 | SpriteRenderer | 48 73 3 3 | Default/49 | sprite=Char_Green_8
+World/Characters/Ragdoll_1/Pelvis/Char_Green_7 | SpriteRenderer | 32 68 6 2 | Default/23 | sprite=Char_Green_7
+World/Characters/Ragdoll_3/Pelvis/Char_Green_5 | SpriteRenderer | 78 65 6 4 | Default/64 | sprite=Char_Green_5
+World/Characters/Ragdoll_3/Pelvis/HipF/Char_Green_6 | SpriteRenderer | 80 69 3 4 | Default/69 | sprite=Char_Green_6
+World/Characters/Ragdoll_3/Pelvis/ShoulderF/Char_Green_1 | SpriteRenderer | 80 63 3 4 | Default/70 | sprite=Char_Green_1
+Ragdoll_3/Pelvis/ShoulderF/ElbowF/WristF/Char_Green_4 | SpriteRenderer | 80 69 3 2 | Default/70 | sprite=Char_Green_4
+Characters/Ragdoll_3/Pelvis/HipB/KneeB/Char_Green_8 | SpriteRenderer | 80 73 3 3 | Default/61 | sprite=Char_Green_8
+Ragdoll_0/Pelvis/ShoulderF/ElbowF/WristF/Char_Red_4 | SpriteRenderer | 19 69 3 2 | Default/10 | sprite=Char_Red_4
+Ragdoll_0/Pelvis/HipB/KneeB/AnkleB/Char_Red_9 | SpriteRenderer | 18 76 4 1 | Default/1 | sprite=Char_Red_9
+Ragdoll_1/Pelvis/ShoulderB/ElbowB/WristB/Char_Green_4 | SpriteRenderer | 34 69 3 2 | Default/20 | sprite=Char_Green_4
+Ragdoll_1/Pelvis/HipF/KneeF/AnkleF/Char_Green_9 | SpriteRenderer | 34 76 4 1 | Default/29 | sprite=Char_Green_9
+Ragdoll_2/Pelvis/HipB/KneeB/AnkleB/Char_Green_9 | SpriteRenderer | 48 76 4 1 | Default/41 | sprite=Char_Green_9
+World/Characters/Ragdoll_1/Pelvis/Char_Green_3 | SpriteRenderer | 33 62 5 3 | Default/25 | sprite=Char_Green_3
+World/Characters/Ragdoll_2/Pelvis/ShoulderB/Char_Green_1 | SpriteRenderer | 48 63 3 4 | Default/40 | sprite=Char_Green_1
+World/Characters/Ragdoll_2/Pelvis/HipF/Char_Green_6 | SpriteRenderer | 48 69 3 4 | Default/49 | sprite=Char_Green_6
+World/Characters/Ragdoll_0/Pelvis/Neck/Char_Red_0 | SpriteRenderer | 12 54 15 8 | Default/7 | sprite=Char_Red_0
+World/Characters/Ragdoll_3/Pelvis/Neck/Char_Green_0 | SpriteRenderer | 75 53 12 9 | Default/67 | sprite=Char_Green_0
+Characters/Ragdoll_1/Pelvis/ShoulderF/ElbowF/Char_Green_2 | SpriteRenderer | 34 66 3 3 | Default/30 | sprite=Char_Green_2
+Characters/Ragdoll_1/Pelvis/ShoulderB/ElbowB/Char_Green_2 | SpriteRenderer | 34 66 3 3 | Default/20 | sprite=Char_Green_2
+Ragdoll_3/Pelvis/HipB/KneeB/AnkleB/Char_Green_9 | SpriteRenderer | 80 76 4 1 | Default/61 | sprite=Char_Green_9
+Ragdoll_3/Pelvis/ShoulderB/ElbowB/WristB/Char_Green_4 | SpriteRenderer | 80 69 3 2 | Default/60 | sprite=Char_Green_4
+Ragdoll_2/Pelvis/HipF/KneeF/AnkleF/Char_Green_9 | SpriteRenderer | 48 76 4 1 | Default/49 | sprite=Char_Green_9
+World/Characters/Ragdoll_0/Pelvis/Char_Red_3 | SpriteRenderer | 17 62 5 3 | Default/5 | sprite=Char_Red_3
+World/Characters/Ragdoll_1/Pelvis/HipB/Char_Green_6 | SpriteRenderer | 34 69 3 4 | Default/21 | sprite=Char_Green_6
+World/Characters/Ragdoll_3/Pelvis/HipB/Char_Green_6 | SpriteRenderer | 80 69 3 4 | Default/61 | sprite=Char_Green_6
+Characters/Ragdoll_0/Pelvis/ShoulderB/ElbowB/Char_Red_2 | SpriteRenderer | 19 66 3 3 | Default/0 | sprite=Char_Red_2
+Characters/Ragdoll_2/Pelvis/ShoulderF/ElbowF/Char_Green_2 | SpriteRenderer | 48 66 3 3 | Default/50 | sprite=Char_Green_2
+World/Characters/Ragdoll_3/Pelvis/Char_Green_3 | SpriteRenderer | 78 62 5 3 | Default/65 | sprite=Char_Green_3
+World/Characters/Ragdoll_1/Pelvis/ShoulderF/Char_Green_1 | SpriteRenderer | 34 63 3 4 | Default/30 | sprite=Char_Green_1
+World/Characters/Ragdoll_0/Pelvis/ShoulderF/Char_Red_1 | SpriteRenderer | 19 63 3 4 | Default/10 | sprite=Char_Red_1
+Ragdoll_2/Pelvis/ShoulderF/ElbowF/WristF/Char_Green_4 | SpriteRenderer | 48 69 3 2 | Default/50 | sprite=Char_Green_4
+Characters/Ragdoll_0/Pelvis/HipB/KneeB/Char_Red_8 | SpriteRenderer | 19 73 3 3 | Default/1 | sprite=Char_Red_8
+Ragdoll_1/Pelvis/ShoulderF/ElbowF/WristF/Char_Green_4 | SpriteRenderer | 34 69 3 2 | Default/30 | sprite=Char_Green_4
+World/Characters/Ragdoll_1/Pelvis/Neck/Char_Green_0 | SpriteRenderer | 30 53 12 9 | Default/27 | sprite=Char_Green_0
+Characters/Ragdoll_1/Pelvis/HipB/KneeB/Char_Green_8 | SpriteRenderer | 34 73 3 3 | Default/21 | sprite=Char_Green_8
+World/Characters/Ragdoll_2/Pelvis/ShoulderF/Char_Green_1 | SpriteRenderer | 48 63 3 4 | Default/50 | sprite=Char_Green_1
+World/Characters/Ragdoll_3/Pelvis/Char_Green_7 | SpriteRenderer | 78 68 6 2 | Default/63 | sprite=Char_Green_7
+Characters/Ragdoll_3/Pelvis/HipF/KneeF/Char_Green_8 | SpriteRenderer | 80 73 3 3 | Default/69 | sprite=Char_Green_8
+World/DirtFill | SpriteRenderer | -483 88 1067 150 | Default/-1 | sprite=Pixel_0 color=#291716FF
+World/Characters/Ragdoll_0/Pelvis/HipB/Char_Red_6 | SpriteRenderer | 19 69 3 4 | Default/1 | sprite=Char_Red_6
+Ragdoll_0/Pelvis/HipF/KneeF/AnkleF/Char_Red_9 | SpriteRenderer | 18 76 4 1 | Default/9 | sprite=Char_Red_9
+Characters/Ragdoll_0/Pelvis/HipF/KneeF/Char_Red_8 | SpriteRenderer | 19 73 3 3 | Default/9 | sprite=Char_Red_8
+World/Characters/Ragdoll_0/Pelvis/HipF/Char_Red_6 | SpriteRenderer | 19 69 3 4 | Default/9 | sprite=Char_Red_6
+Characters/Ragdoll_3/Pelvis/ShoulderB/ElbowB/Char_Green_2 | SpriteRenderer | 80 66 3 3 | Default/60 | sprite=Char_Green_2
+World/Characters/Ragdoll_0/Pelvis/Char_Red_5 | SpriteRenderer | 17 65 6 4 | Default/4 | sprite=Char_Red_5
+World/Characters/Ragdoll_1/Pelvis/Char_Green_5 | SpriteRenderer | 32 65 6 4 | Default/24 | sprite=Char_Green_5
+World/Characters/Ragdoll_2/Pelvis/Neck/Char_Green_0 | SpriteRenderer | 44 53 12 9 | Default/47 | sprite=Char_Green_0
+Canvas/CoinBar/Border | UI | 57 6 18 3 | canvas 30000 | Image
+Canvas/Tab_Sword | UI | 23 5 10 6 | canvas 30000 | Image
+Canvas/Btn_Back/Fill | UI | 35 6 8 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_0/Border | UI | 3 13 10 6 | canvas 30000 | Image
+Canvas/Btn_Refresh/Border | UI | 28 93 10 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_0/Icon | UI | 4 14 7 4 | canvas 30000 | Image sprite=Clothes_1
+Canvas/ItemPanel/Item_0/Fill | UI | 3 13 9 5 | canvas 30000 | Image
+Canvas/Tab_Shirt/Border | UI | 13 6 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_3/Fill | UI | 3 20 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_0 | UI | 2 13 11 6 | canvas 30000 | Image
+Canvas/Tab_Shirt/Fill | UI | 13 6 8 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_3/Border | UI | 3 20 10 6 | canvas 30000 | Image
+Canvas/Btn_Gift/TimerText | UI | 10 94 16 5 | canvas 30000 | Text text="00:32"
+Canvas/Tab_Person/Fill | UI | 2 6 8 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_1/Icon | UI | 17 14 7 4 | canvas 30000 | Image sprite=Clothes_0
+Canvas/Tab_Shirt | UI | 12 5 10 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_4/Border | UI | 16 20 10 6 | canvas 30000 | Image
+Canvas/Btn_Pause/Bar2 | UI | 83 7 2 3 | canvas 30000 | Image
+Canvas/ItemPanel/Item_4/Fill | UI | 16 20 9 5 | canvas 30000 | Image
+Canvas/Tab_Shirt/Icon | UI | 14 6 6 4 | canvas 30000 | Image sprite=Icon_TShirt
+Canvas/Btn_Back | UI | 34 5 10 6 | canvas 30000 | Image
+Canvas/Tab_Person/Border | UI | 2 6 9 5 | canvas 30000 | Image
+Canvas/CoinBar | UI | 57 5 19 3 | canvas 30000 | Image
+Canvas/Tab_Sword/Icon | UI | 25 6 6 4 | canvas 30000 | Image sprite=Icon_Sword
+Canvas/ItemPanel/Item_5 | UI | 28 20 11 6 | canvas 30000 | Image
+Canvas/Btn_Refresh | UI | 27 93 11 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_6 | UI | 2 27 11 6 | canvas 30000 | Image
+Canvas/CoinBar/Value | UI | 58 5 12 3 | canvas 30000 | Text text="0"
+Canvas/Btn_Music/Icon | UI | 90 6 7 4 | canvas 30000 | Image sprite=Icon_Music
+Canvas/Btn_Music | UI | 88 5 11 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_5/Fill | UI | 29 20 9 5 | canvas 30000 | Image
+Canvas/Tab_Sword/Fill | UI | 24 6 8 5 | canvas 30000 | Image
+Canvas/Btn_Back/Border | UI | 35 6 9 5 | canvas 30000 | Image
+Canvas/Btn_Timer/Border | UI | 88 93 10 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_6/Border | UI | 3 27 10 6 | canvas 30000 | Image
+Canvas/CoinBar/Coin | UI | 70 6 4 2 | canvas 30000 | Image sprite=Coin_Gold
+Canvas/Btn_Refresh/Icon | UI | 29 94 7 4 | canvas 30000 | Image sprite=Icon_Refresh
+Canvas/Btn_Timer/Fill | UI | 89 94 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_7/Border | UI | 3 34 10 6 | canvas 30000 | Image
+Canvas/Tab_Person | UI | 1 5 10 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_1/Fill | UI | 16 13 9 5 | canvas 30000 | Image
+Canvas/Btn_Gift/Fill | UI | 2 94 24 5 | canvas 30000 | Image
+Canvas/Btn_Pause/Fill | UI | 78 6 9 5 | canvas 30000 | Image
+Canvas/Btn_Refresh/Fill | UI | 28 94 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_5/Icon | UI | 30 21 7 4 | canvas 30000 | Image sprite=Clothes_10
+Canvas/Btn_Gift/Icon | UI | 3 94 7 4 | canvas 30000 | Image sprite=Icon_Gift
+Canvas/ItemPanel/Item_2/Fill | UI | 29 13 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_4 | UI | 15 20 11 6 | canvas 30000 | Image
+Canvas/Btn_Pause/Bar1 | UI | 80 7 2 3 | canvas 30000 | Image
+Canvas/ItemPanel/Item_4/Icon | UI | 17 21 7 4 | canvas 30000 | Image sprite=Clothes_9
+Canvas/ItemPanel/Item_3/Icon | UI | 4 21 7 4 | canvas 30000 | Image sprite=Clothes_8
+Canvas/ItemPanel/Item_3 | UI | 2 20 11 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_7/Fill | UI | 3 34 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_1/Border | UI | 16 13 10 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_2/Border | UI | 29 13 10 6 | canvas 30000 | Image
+Canvas/ItemPanel | UI | 0 12 42 29 | canvas 30000 | Image
+Canvas/Btn_Timer/Icon | UI | 90 94 7 4 | canvas 30000 | Image sprite=Icon_Timer
+Canvas/Hand | UI | -36 31 16 9 | canvas 30000 | Image sprite=Hand OFFSCREEN
+Canvas/ItemPanel/Item_7 | UI | 2 34 11 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_2 | UI | 28 13 11 6 | canvas 30000 | Image
+Canvas/CoinBar/Fill | UI | 58 6 17 2 | canvas 30000 | Image
+Canvas/Btn_Gift/Border | UI | 1 93 25 6 | canvas 30000 | Image
+Canvas/Btn_Timer | UI | 88 93 11 6 | canvas 30000 | Image
+Canvas/Btn_Music/Border | UI | 89 6 10 5 | canvas 30000 | Image
+Canvas/Tab_Sword/Border | UI | 24 6 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_2/Icon | UI | 30 14 7 4 | canvas 30000 | Image sprite=Clothes_2
+Canvas/Btn_Music/Fill | UI | 89 6 9 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_7/Icon | UI | 4 35 7 4 | canvas 30000 | Image sprite=Clothes_11
+Canvas/Btn_Back/Icon | UI | 36 6 6 3 | canvas 30000 | Image sprite=Icon_ArrowUp
+Canvas/ItemPanel/Item_5/Border | UI | 29 20 10 6 | canvas 30000 | Image
+Canvas/Btn_Pause | UI | 77 5 11 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_1 | UI | 15 13 11 6 | canvas 30000 | Image
+Canvas/CTA_FullScreen | UI | 0 0 100 100 | canvas 30000 | Image
+Canvas/Tab_Person/Icon | UI | 3 6 6 4 | canvas 30000 | Image sprite=Icon_PersonAdd
+Canvas/Btn_Gift | UI | 1 93 26 6 | canvas 30000 | Image
+Canvas/ItemPanel/Item_6/Fill | UI | 3 27 9 5 | canvas 30000 | Image
+Canvas/Btn_Pause/Border | UI | 77 6 10 5 | canvas 30000 | Image
+Canvas/ItemPanel/Item_6/Icon | UI | 4 28 7 4 | canvas 30000 | Image sprite=Clothes_3
