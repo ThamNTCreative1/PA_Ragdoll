@@ -1,8 +1,8 @@
 {
     "version": "7.2.0",
     "projectId": "10ad67313f4034357812315f3c407484",
-    "applicationID": 42741,
-    "creativeName": "C1_2612_DatDV_CPSG_V05_NgocBTU",
+    "applicationID": 43647,
+    "creativeName": "C1_2612_DatDV_PSF_V09_YenTTH",
     "pgServer": "EU",
     "window": {
         "‐⁘": true
@@ -129,10 +129,11 @@
             ]
         },
         "scenes": [
-            "Assets/Scenes/SampleScene_CPSG.unity"
+            "Assets/Scenes/PSF_V09.unity"
         ],
         "disabledScenes": [
             "Assets/Scenes/SampleScene.unity",
+            "Assets/Scenes/SampleScene_CPSG.unity",
             "Assets/Scenes/SampleScene_Sprunki.unity"
         ],
         "startupScene": 0,

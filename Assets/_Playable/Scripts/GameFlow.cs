@@ -21,6 +21,18 @@ public class GameFlow : MonoBehaviour
     public bool ctaFight2 = true;    // bấm FIGHT lần 2 -> end game + store (tắt = đánh trận 2 rồi mới end)
     [LunaPlaygroundField("CTA Choose Weapon", 5)]
     public bool ctaWeapon = false;   // chọn vũ khí (lượt 1 hoặc 2) -> mở store
+    [LunaPlaygroundField("Winner Side (0 Random, 1 Human, 2 Monster)", 6)]
+    public int winnerSide = 0;
+    [LunaPlaygroundField("Background Index", 7)]
+    public int bgIndex = 0;          // chọn trong bgOptions (builder gán)
+    public Sprite[] bgOptions;
+    public string hostileWinText = "SCP WIN!";
+    public string humanWinText = "HUMANS WIN!";
+    public AudioClip morphClip;        // nổ + quái gầm, phát khi quái hiện hình
+    public AudioClip morphChargeClip;  // kim chạm + xì khói + tia điện, phát khi bắt đầu biến hình
+    public float morphTime = 1.2f;     // thời gian hoạt cảnh biến hình (giây), 0 = đổi ngay
+    public Sprite fxRing, fxGlow, fxDot;
+    public AudioClip[] powerClips;     // tiếng chiêu, thứ tự theo PowerFx.Sfx*
 
     [Header("Config")]
     public int maxSpawn = 3;
@@ -29,6 +41,15 @@ public class GameFlow : MonoBehaviour
     public int hintWeapon = 2;
     public int hintNeutral = 1; // ô cột phải của panel trái -> mũi tên không che ô khác
     int hintDir;
+    // Các bước tutorial; hintDone[bước] = true khi người chơi đã làm bước đó -> không hiện mũi tên lại.
+    const int HintHostileBtn = 1, HintZoneH = 2, HintNeutralBtn = 3, HintZoneN = 4, HintWeaponBtn = 5, HintUnit = 6, HintFight = 7;
+    readonly bool[] hintDone = new bool[8];
+    // Ô mũi tên đang chỉ (lượt 2 đổi sang ô khác lượt 1) + ô người chơi đã chọn ở lượt 1.
+    int hintN = -1, hintW = -1;
+    int pickedN1 = -1, pickedW1 = -1;
+    // Lượt 2: trang bị vũ khí xong -> chờ chút cho thấy hiệu ứng rồi hiện end card (không đánh trận 2).
+    public float round2EndDelay = 1.2f;
+    float endDelayT = -1f;
 
     [Header("Data")]
     public UnitDef topDef;
@@ -86,6 +107,31 @@ public class GameFlow : MonoBehaviour
     [HideInInspector] public bool battle;
     bool barrelExploded;
     float fxT = 9f;
+    MorphFx morphFx;
+    PowerFx power;
+
+    public List<Unit> Units { get { return all; } }
+
+    // null nếu scene không có sprite hiệu ứng (các biến thể cũ) -> quái đánh thường như trước.
+    public PowerFx Power
+    {
+        get
+        {
+            if (power == null && fxRing != null && fxGlow != null && fxDot != null)
+            {
+                if (morphFx == null) morphFx = new MorphFx(fxRing, fxGlow, fxDot, neutralUnits.Length);
+                power = new PowerFx(this, morphFx, fxDot);
+            }
+            return power;
+        }
+    }
+
+    public void PlayPower(int i)
+    {
+        if (powerClips != null && i < powerClips.Length) PlaySfxGated(powerClips[i]);
+    }
+    Color fxCol1 = new Color(1f, 0.45f, 0.1f);
+    Color fxCol2 = new Color(1f, 0.95f, 0.5f);
     float playTime;
     bool zoneHostileDone;
     bool zoneNeutralDone;
@@ -117,6 +163,11 @@ public class GameFlow : MonoBehaviour
         if (resultText != null) resultText.gameObject.SetActive(false);
         resultWait = new WaitForSeconds(1.8f);
         weaponGroup = weaponPanel.GetComponent<CanvasGroup>();
+        if (bgOptions != null && bgIndex >= 0 && bgIndex < bgOptions.Length && bgOptions[bgIndex] != null)
+        {
+            SpriteRenderer bsr = bg.GetComponent<SpriteRenderer>();
+            if (bsr != null) bsr.sprite = bgOptions[bgIndex];
+        }
         if (bgm != null && bgmClip != null)
         {
             bgm.clip = bgmClip;
@@ -165,6 +216,8 @@ public class GameFlow : MonoBehaviour
         if (fxInner != null) fxInner.enabled = false;
         resultText.gameObject.SetActive(false);
         endCard.SetActive(false);
+        hintN = hintNeutral;
+        hintW = hintWeapon;
         RefreshSelection();
         Layout();
     }
@@ -185,6 +238,11 @@ public class GameFlow : MonoBehaviour
         {
             Debug.Log("[Flow] Time End " + autoStoreTime + "s -> EndGame");
             EndGame();
+        }
+        if (endDelayT > 0f && !ended)
+        {
+            endDelayT -= Time.deltaTime;
+            if (endDelayT <= 0f) EndGame();
         }
         HandleInput();
         if (battle && !ended) TickBattle();
@@ -207,7 +265,7 @@ public class GameFlow : MonoBehaviour
             LunaBridge.InstallFullGame();
             return;
         }
-        if (battle || resolving) return;
+        if (battle || resolving || endDelayT > 0f) return;
         if (PointerOverUI()) return;
 
         Vector3 w = cam.ScreenToWorldPoint(Input.mousePosition);
@@ -217,9 +275,22 @@ public class GameFlow : MonoBehaviour
             Unit u = NeutralAt(w);
             if (u != null)
             {
-                u.GiveWeapon(weapons[weaponIdx], true);
-                PlaySfx(pickWeaponClip);
-                PlaySfx(dropClip);
+                hintDone[HintUnit] = true;
+                WeaponDef wd = weapons[weaponIdx];
+                if (wd.morphSprite != null)
+                {
+                    if (u.morphed) return;
+                    StartMorph(u, wd);
+                }
+                else
+                {
+                    if (u.morphed) return; // đã thành quái thì đánh tay không
+                    u.GiveWeapon(wd, true);
+                    PlaySfx(pickWeaponClip);
+                    PlaySfx(dropClip);
+                }
+                // Lượt 2: chọn nhân vật -> chọn vũ khí -> end card.
+                if (phase == 2) endDelayT = round2EndDelay > 0f ? round2EndDelay : 0.01f;
             }
             return;
         }
@@ -236,6 +307,44 @@ public class GameFlow : MonoBehaviour
         // Bắt đầu đánh chỉ bằng nút FIGHT (tap màn hình không còn bắt đầu trận).
     }
 
+    void StartMorph(Unit u, WeaponDef wd)
+    {
+        if (morphTime <= 0f || fxRing == null || fxGlow == null || fxDot == null)
+        {
+            u.Morph(wd);
+            Puff(u.transform.position + new Vector3(0f, wd.morphHeight * 0.5f, 0f), wd.morphColor);
+            PlaySfx(morphClip != null ? morphClip : pickWeaponClip);
+            return;
+        }
+        if (morphFx == null) morphFx = new MorphFx(fxRing, fxGlow, fxDot, neutralUnits.Length);
+        u.BeginMorph(wd, morphTime);
+        morphFx.Begin(u, wd.morphColor);
+        PlaySfx(morphChargeClip != null ? morphChargeClip : pickWeaponClip);
+    }
+
+    // Unit gọi khi hết hoạt cảnh và đã đổi thành quái.
+    public void OnMorphDone(Unit u, WeaponDef wd)
+    {
+        morphFx.Burst(u, wd.morphColor);
+        PlaySfx(morphClip);
+    }
+
+    bool AnyMorphing()
+    {
+        for (int i = 0; i < neutralUnits.Length; i++)
+            if (neutralUnits[i].alive && neutralUnits[i].Morphing) return true;
+        return false;
+    }
+
+    void LateUpdate()
+    {
+        if (morphFx == null) return;
+        if (power != null) power.Tick(Time.deltaTime);
+        morphFx.Tick(Time.deltaTime, cam);
+        shakeT = Mathf.Max(shakeT, morphFx.ShakeRequest);
+        morphFx.ShakeRequest = 0f;
+    }
+
     void OnFightButton()
     {
         if (!started)
@@ -249,6 +358,7 @@ public class GameFlow : MonoBehaviour
             return;
         }
         if (battle || resolving || !ReadyToFight()) return;
+        hintDone[HintFight] = true;
         PlaySfx(clickClip);
         if (phase == 1 && ctaFight1) LunaBridge.InstallFullGame();
         StartFight();
@@ -273,6 +383,8 @@ public class GameFlow : MonoBehaviour
         }
         selSide = side;
         selUnit = i;
+        hintDone[side == 1 ? HintHostileBtn : HintNeutralBtn] = true;
+        if (side == 2 && phase == 1) pickedN1 = i;
         weaponIdx = -1; // chế độ spawn và chế độ trang bị loại trừ nhau
         PlaySfx(clickClip);
         RefreshSelection();
@@ -297,7 +409,7 @@ public class GameFlow : MonoBehaviour
         for (int i = 0; i < neutralUnits.Length; i++)
         {
             Unit u = neutralUnits[i];
-            if (u.alive && (!armedOnly || u.weaponDef != null)) c++;
+            if (u.alive && (!armedOnly || u.weaponDef != null || u.morphed)) c++;
         }
         return c;
     }
@@ -340,6 +452,8 @@ public class GameFlow : MonoBehaviour
         // Chọn vũ khí -> chờ tap vào người để trang bị (TOP giữ SMG, SCP tay không).
         weaponIdx = i;
         selUnit = -1;
+        hintDone[HintWeaponBtn] = true;
+        if (phase == 1) pickedW1 = i;
         PlaySfx(clickClip);
         RefreshSelection();
         if (ctaWeapon) LunaBridge.InstallFullGame();
@@ -354,6 +468,7 @@ public class GameFlow : MonoBehaviour
         {
             if (pool[i].gameObject.activeSelf) continue;
             pool[i].Setup(defs[selUnit], hostile ? 1 : 0, new Vector3(x, groundY, 0f));
+            hintDone[hostile ? HintZoneH : HintZoneN] = true;
             if (hostile)
             {
                 spawnedH++;
@@ -372,6 +487,7 @@ public class GameFlow : MonoBehaviour
     bool ReadyToFight()
     {
         if (phase == 1 && spawnedH == 0) return false;
+        if (AnyMorphing()) return false; // chờ biến hình xong mới cho đánh
         return spawnedN > 0 && CountNeutral(true) > 0;
     }
 
@@ -388,7 +504,7 @@ public class GameFlow : MonoBehaviour
         battleT = 0f;
         PlaySfx(fightClip);
         // Kết quả ngẫu nhiên: tung đồng xu chọn phe được buff, cân theo số lượng mỗi bên.
-        bool favorHumans = Random.value < 0.5f;
+        bool favorHumans = winnerSide == 1 ? true : winnerSide == 2 ? false : Random.value < 0.5f;
         float ratio = (float)CountAlive(1) / Mathf.Max(1f, (float)CountAlive(0));
         for (int i = 0; i < all.Count; i++)
         {
@@ -424,8 +540,9 @@ public class GameFlow : MonoBehaviour
     {
         battle = false;
         resolving = true;
+        if (power != null) power.Clear();
         bool scpWin = b > 0 && (a == 0 || HpFrac(1) >= HpFrac(0));
-        resultText.text = scpWin ? "SCP WIN!" : "HUMANS WIN!";
+        resultText.text = scpWin ? hostileWinText : humanWinText;
         resultText.gameObject.SetActive(true);
         PlaySfx(winClip);
         if (phase == 1 && ctaEnd1) LunaBridge.InstallFullGame();
@@ -448,6 +565,11 @@ public class GameFlow : MonoBehaviour
         barrelExploded = false;
         if (barrel != null) barrel.enabled = true;
         phase = 2;
+        // Lượt 2: hướng dẫn lại từ đầu, chỉ vào nhân vật + vũ khí KHÁC lượt 1.
+        for (int i = 0; i < hintDone.Length; i++) hintDone[i] = false;
+        // Panel người 2 cột: đi xuống ô cùng cột (step 2) để mũi tên không đè ô bên cạnh.
+        hintN = OtherIndex(hintN, pickedN1, neutralButtons.Length, 2);
+        hintW = OtherIndex(hintW, pickedW1, weaponButtons.Length, 1);
         selSide = 0;
         selUnit = -1;
         spawnedN = 0;
@@ -456,12 +578,31 @@ public class GameFlow : MonoBehaviour
         RefreshSelection();
     }
 
+    // Ô kế tiếp (vòng tròn) khác cả ô đã chỉ lẫn ô người chơi đã chọn ở lượt 1.
+    int OtherIndex(int hinted, int picked, int count, int step)
+    {
+        if (count <= 1) return hinted;
+        // Ưu tiên ô cùng cột phía dưới (hinted + step, + 2*step...).
+        for (int i = hinted + step; i < count; i += step)
+            if (i != picked) return i;
+        for (int i = hinted - step; i >= 0; i -= step)
+            if (i != picked) return i;
+        for (int k = 1; k <= count; k++)
+        {
+            int i = (hinted + k) % count;
+            if (i != hinted && i != picked) return i;
+        }
+        return hinted;
+    }
+
     // Thùng đỏ nổ: gây sát thương + hất văng mọi nhân vật trong bán kính (trừ TOP trên bục).
     void ExplodeBarrel()
     {
         barrelExploded = true;
         Vector3 c = barrel.bounds.center;
         barrel.enabled = false;
+        fxCol1 = new Color(1f, 0.45f, 0.1f);
+        fxCol2 = new Color(1f, 0.95f, 0.5f);
         fxOuter.transform.position = c;
         fxInner.transform.position = c;
         fxT = 0f;
@@ -480,6 +621,17 @@ public class GameFlow : MonoBehaviour
         }
     }
 
+    // Khói biến hình: dùng lại 2 vòng tròn của vụ nổ, đổi màu theo serum (không gây sát thương).
+    void Puff(Vector3 p, Color c)
+    {
+        if (fxOuter == null || fxInner == null) return;
+        fxCol1 = c;
+        fxCol2 = Color.Lerp(c, Color.white, 0.6f);
+        fxOuter.transform.position = p;
+        fxInner.transform.position = p;
+        fxT = 0f;
+    }
+
     void UpdateFx()
     {
         float dt = Time.deltaTime;
@@ -491,8 +643,8 @@ public class GameFlow : MonoBehaviour
             float s2 = 0.3f + k * 3f;
             fxOuter.transform.localScale = new Vector3(s1, s1, 1f);
             fxInner.transform.localScale = new Vector3(s2, s2, 1f);
-            fxOuter.color = new Color(1f, 0.45f, 0.1f, 1f - k);
-            fxInner.color = new Color(1f, 0.95f, 0.5f, 1f - k * k);
+            fxOuter.color = new Color(fxCol1.r, fxCol1.g, fxCol1.b, 1f - k);
+            fxInner.color = new Color(fxCol2.r, fxCol2.g, fxCol2.b, 1f - k * k);
             bool on = fxT < 0.45f;
             fxOuter.enabled = on;
             fxInner.enabled = on;
@@ -593,8 +745,8 @@ public class GameFlow : MonoBehaviour
 
     void UpdateHint()
     {
-        bool idle = !battle && !resolving && !ended;
-        bool showFight = idle && ReadyToFight();
+        bool idle = !battle && !resolving && !ended && endDelayT <= 0f;
+        bool showFight = idle && phase == 1 && ReadyToFight(); // lượt 2 không có nút FIGHT
         if (tapToFight.activeSelf != showFight) tapToFight.SetActive(showFight);
         if (showFight)
         {
@@ -616,33 +768,38 @@ public class GameFlow : MonoBehaviour
         bool show = idle;
         Vector2 screen = Vector2.zero;
         bool uiTarget = false;
+        int step = 0;
         if (show)
         {
             if (phase == 1 && spawnedH == 0)
             {
-                if (selSide == 1 && selUnit >= 0) screen = ZoneScreen(zoneH);
-                else { screen = UIEdge(hostileButtons[0].transform); uiTarget = true; }
+                if (selSide == 1 && selUnit >= 0) { step = HintZoneH; screen = ZoneScreen(zoneH); }
+                else { step = HintHostileBtn; screen = UIEdge(hostileButtons[0].transform); uiTarget = true; }
             }
             else if (spawnedN == 0)
             {
-                if (selSide == 2 && selUnit >= 0) screen = ZoneScreen(zoneN);
-                else { screen = UIEdge(neutralButtons[hintNeutral].transform); uiTarget = true; }
+                if (selSide == 2 && selUnit >= 0) { step = HintZoneN; screen = ZoneScreen(zoneN); }
+                else { step = HintNeutralBtn; screen = UIEdge(neutralButtons[hintN].transform); uiTarget = true; }
             }
             else if (FirstUnarmed() != null)
             {
                 // Chưa chọn vũ khí -> chỉ ô vũ khí; đã chọn -> chỉ vào người chưa có vũ khí.
-                if (weaponIdx < 0) { screen = UIEdge(weaponButtons[hintWeapon].transform); uiTarget = true; }
+                if (weaponIdx < 0) { step = HintWeaponBtn; screen = UIEdge(weaponButtons[hintW].transform); uiTarget = true; }
                 else
                 {
+                    step = HintUnit;
                     Unit u = FirstUnarmed();
                     screen = cam.WorldToScreenPoint(u.transform.position + new Vector3(0f, u.Height + 0.4f, 0f));
                 }
             }
             else
             {
+                step = HintFight;
                 screen = UIEdge(tapToFight.transform);
                 uiTarget = true;
             }
+            // Bước nào người chơi đã làm xong 1 lần thì không chỉ lại nữa (kể cả lượt 2).
+            if (hintDone[step] || (phase == 2 && step == HintFight)) show = false;
         }
         if (hand.gameObject.activeSelf != show) hand.gameObject.SetActive(show);
         if (show)

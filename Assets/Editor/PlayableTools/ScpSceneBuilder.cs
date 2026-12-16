@@ -44,6 +44,17 @@ public static class ScpSceneBuilder
         try { BuildScene(); } finally { cpsg = false; }
     }
 
+    // Biến thể PSF_V09 (BattleSerum): 6 người, 6 quái, ống tiêm biến hình. Art cắt bằng PsfArtCutter.
+    static bool psf;
+    const string PsfScene = "Assets/Scenes/PSF_V09.unity";
+
+    [MenuItem("Tools/Playable/Build SCP Scene (PSF_V09)")]
+    public static void BuildPsf()
+    {
+        psf = true;
+        try { BuildScene(); } finally { psf = false; }
+    }
+
     static void BuildScene()
     {
         white = MakeSprite("white", 8, 0, 8f);
@@ -52,7 +63,7 @@ public static class ScpSceneBuilder
         zone = MakeSprite("zone", 64, 2, 40f);
         font = AssetDatabase.LoadAssetAtPath<Font>(Root + "Fonts/FredokaOne-Regular.ttf");
 
-        string scenePath = cpsg ? CpsgScene : sprunki ? SprunkiScene : MainScene;
+        string scenePath = psf ? PsfScene : cpsg ? CpsgScene : sprunki ? SprunkiScene : MainScene;
         var scene = File.Exists(scenePath)
             ? EditorSceneManager.OpenScene(scenePath)
             : EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
@@ -96,7 +107,15 @@ public static class ScpSceneBuilder
         // Data
         flow.topDef = N("Players", "head_240", "torso_240", "arm_player", "right_leg_player", "left_leg_player", null, "head_240");
         flow.topDef.hp = 220f;
-        flow.neutralDefs = cpsg ? new UnitDef[]
+        flow.neutralDefs = psf ? new UnitDef[]
+        {
+            N("PSF/CaroMask", "head", "body", "arm", "leg near", null, null, "icon"),
+            N("PSF/VikingSkull", "head", "body", "arm", "leg near", null, null, "icon"),
+            N("PSF/GreenHat", "head", "body", "arm", "leg near", null, null, "icon"),
+            N("PSF/PurpleGirl", "head", "body", "arm", "leg near", null, null, "icon"),
+            N("PSF/AlienGreen", "head", "body", "arm", "leg near", null, null, "icon"),
+            N("PSF/PinkBat", "head", "body", "arm", "leg near", null, null, "icon"),
+        } : cpsg ? new UnitDef[]
         {
             N("CPSG/Smiley", "head", "body", "arm", "leg near", null, null, "head"),
             N("CPSG/Ginger", "head", "body", "arm", "leg near", null, null, "head"),
@@ -116,7 +135,11 @@ public static class ScpSceneBuilder
             N("BananaCat", null, "body head", "arm", "leg near", "leg far", null, "body head"),
             N("Doge", "head", "body", "arm", "leg near", "leg far", "chef hat", "head"),
         };
-        flow.hostileDefs = new UnitDef[]
+        flow.hostileDefs = psf ? new UnitDef[]
+        {
+            H("PSF/Arachno"), H("PSF/Noctis"), HIcon(H("PSF/Ember"), null),
+            HIcon(H("PSF/DeerZombie"), "PSF/DeerZombie"), HIcon(H("PSF/FrogZombie"), "PSF/FrogZombie"), HMutant()
+        } : new UnitDef[]
         {
             H("SCP-096"), H("SCP-049"), H("Siren head"), H("Smiler"), H("Skin stealer"), H("Slender man")
         };
@@ -132,6 +155,31 @@ public static class ScpSceneBuilder
             W("RPG", "RPG", true, 45f, 1.4f, 7f, 1.5f, 0f, 0.05f, new Color(1f, 0.5f, 0.1f), 0.25f, false, rocket),
         };
         flow.topWeapon = W("SMG", "Submachine_Gun", true, 7f, 0.12f, 20f, 1.1f, 0f, 0.08f, new Color(1f, 0.9f, 0.3f), 0.09f, false, ak);
+        if (psf)
+        {
+            // Ống tiêm theo thứ tự Đỏ, Tím, Xanh lá, Vàng -> Hollow, Hundred-Hand, Hollow Crawler, Gold Hundred-Hand.
+            flow.weapons = new WeaponDef[]
+            {
+                Serum("Red", "Hollow", 30f, 0.7f, 3.4f, 2.2f, new Color(1f, 0.25f, 0.25f)),
+                Serum("Purple", "HundredHand", 22f, 0.45f, 3.0f, 2.2f, new Color(0.7f, 0.35f, 1f)),
+                Serum("Green", "HollowCrawler", 26f, 0.6f, 2.1f, 2.4f, new Color(0.35f, 1f, 0.35f)),
+                Serum("Yellow", "GoldHundredHand", 40f, 0.8f, 3.2f, 2.8f, new Color(1f, 0.85f, 0.2f)),
+                PsfGun(W("Crossbow", "PSF/Crossbow", true, 20f, 0.8f, 7f, 1.1f, 0f, 0.3f, new Color(0.6f, 0.4f, 0.2f), 0.08f, false, arrow), "Crossbow"),
+                PsfGun(W("Machine Gun", "PSF/MachineGun", true, 9f, 0.15f, 7f, 1.3f, 0f, 0.3f, new Color(1f, 0.85f, 0.2f), 0.09f, false, ak), "MachineGun"),
+            };
+            flow.topDef = flow.neutralDefs[3]; // cô gái tóc tím đứng sẵn trên bục
+            flow.topWeapon = PsfGun(W("Machine Gun", "PSF/MachineGun", true, 7f, 0.12f, 20f, 1.3f, 0f, 0.3f, new Color(1f, 0.9f, 0.3f), 0.09f, false, ak), "MachineGun");
+            flow.hostileWinText = "MONSTERS WIN!";
+            flow.humanWinText = "HUMANS WIN!";
+            flow.morphClip = A("SerumMorph.wav");
+            flow.morphChargeClip = A("SerumCharge.wav");
+            flow.fxRing = MakeSprite("fx_ring", 128, 4, 128f);
+            flow.fxGlow = MakeSprite("fx_glow", 64, 5, 64f);
+            flow.fxDot = white;
+            flow.powerClips = new AudioClip[] { A("Power_Grab.wav"), A("Power_Tear.wav"), A("Power_Zap.wav"), A("Power_Bite.wav"), A("Power_Burn.wav") };
+            ApplyPsfPrefabs(flow);
+            flow.bgOptions = new Sprite[] { S("BG/Backrooms.png") };
+        }
 
         // Bục cho TOP + đạo cụ (theo ảnh ref)
         float gY = flow.groundY;
@@ -175,6 +223,29 @@ public static class ScpSceneBuilder
             var b = sr.gameObject.AddComponent<Bullet>();
             b.sr = sr;
             flow.bullets[i] = b;
+        }
+
+        if (psf)
+        {
+            // Tuyết rơi + sấm nháy nhẹ (pool tạo sẵn)
+            var wx = new GameObject("WeatherFx").AddComponent<WeatherFx>();
+            wx.cam = cam;
+            Sprite dot = MakeSprite("circle", 64, 3, 64f);
+            wx.flakes = new SpriteRenderer[40];
+            for (int i = 0; i < 40; i++)
+            {
+                var f = NewSR("Snow", wx.transform, dot, 970);
+                float s = Random.Range(0.06f, 0.14f);
+                f.transform.localScale = new Vector3(s, s, 1f);
+                f.color = new Color(1f, 1f, 1f, Random.Range(0.55f, 0.95f));
+                wx.flakes[i] = f;
+            }
+            wx.flash = NewSR("LightningFlash", wx.transform, white, 975);
+            wx.flash.color = new Color(0.85f, 0.9f, 1f, 0f);
+            wx.thunder = wx.gameObject.AddComponent<AudioSource>();
+            wx.thunder.playOnAwake = false;
+            wx.thunder.volume = 0.35f;
+            wx.thunder.clip = A("ExplosionGrenade.wav");
         }
 
         // UI
@@ -267,7 +338,8 @@ public static class ScpSceneBuilder
         d.hp = 180f;
         d.speed = 2.6f;
         string pn = folder == "Players" ? "Player_" + head.Replace("head_", "")
-            : folder.StartsWith("CPSG/") ? "CPSG/Human_" + folder.Substring(5) : "Human_" + folder;
+            : folder.StartsWith("CPSG/") ? "CPSG/Human_" + folder.Substring(5)
+            : folder.StartsWith("PSF/") ? "PSF/Human_" + folder.Substring(4) : "Human_" + folder;
         d.name = pn;
         d.pose = BakePose(EnsurePrefab(pn, d));
         d.template = null; // runtime chỉ dùng pose; không kéo prefab vào build Luna
@@ -288,9 +360,194 @@ public static class ScpSceneBuilder
         d.height = 3.3f;
         d.hp = 650f;
         d.speed = 3f;
-        d.pose = BakePose(EnsurePrefab("SCP_" + folder.Replace(" ", ""), d));
+        string pn = folder.StartsWith("PSF/") ? "PSF/SCP_" + folder.Substring(4) : "SCP_" + folder.Replace(" ", "");
+        d.pose = BakePose(EnsurePrefab(pn, d));
         d.template = null;
         return d;
+    }
+
+    // Twin Volt: rig từng mảnh như các quái khác (prefab dựng bằng PsfRigImporter); ảnh full chỉ còn làm icon.
+    static UnitDef HMutant()
+    {
+        var d = new UnitDef();
+        d.name = "PSF/Mutant";
+        d.icon = S("Hostile/PSF/Mutant/full.png");
+        d.height = 3.6f;
+        d.hp = 800f;
+        d.speed = 3f;
+        return d;
+    }
+
+    static AttackStyle PsfStyle(string n)
+    {
+        switch (n)
+        {
+            case "Arachno": return AttackStyle.Web;
+            case "Noctis": return AttackStyle.Screech;
+            case "Ember": return AttackStyle.Ignite;
+            case "DeerZombie": case "FrogZombie": return AttackStyle.Zombie;
+            case "Mutant": return AttackStyle.Bolt;
+            case "Hollow": return AttackStyle.Claw;
+            case "HundredHand": return AttackStyle.Grab;
+            case "HollowCrawler": return AttackStyle.Lunge;
+            case "GoldHundredHand": return AttackStyle.GrabGold;
+            default: return AttackStyle.None;
+        }
+    }
+
+    static Color PsfStyleColor(string n)
+    {
+        switch (n)
+        {
+            case "Arachno": return new Color(1f, 0.42f, 0.42f);
+            case "Noctis": return new Color(0.79f, 0.61f, 1f);
+            case "Ember": return new Color(1f, 0.63f, 0.25f);
+            case "Mutant": return new Color(0.23f, 0.91f, 1f);
+            case "GoldHundredHand": return new Color(1f, 0.81f, 0.23f);
+            default: return new Color(0.55f, 1f, 0.18f);
+        }
+    }
+
+    // Nướng lại dáng + kiểu đánh từ prefab PSF vào GameFlow (dùng khi build scene và khi chỉnh tay prefab).
+    static void ApplyPsfPrefabs(GameFlow flow)
+    {
+        for (int i = 0; i < flow.neutralDefs.Length; i++) BakePsf(flow.neutralDefs[i], flow.neutralDefs[i].name);
+        for (int i = 0; i < flow.hostileDefs.Length; i++)
+        {
+            var d = flow.hostileDefs[i];
+            if (d.name == "Mutant") d.name = "PSF/Mutant";
+            string n = d.name.Substring(4);
+            d.full = null;
+            d.fullPose = null;
+            BakePsf(d, "PSF/SCP_" + n);
+            d.style = PsfStyle(n);
+            d.styleColor = PsfStyleColor(n);
+        }
+        string[] morphs = { "Hollow", "HundredHand", "HollowCrawler", "GoldHundredHand" };
+        for (int i = 0; i < morphs.Length; i++)
+        {
+            var w = flow.weapons[i];
+            w.morphRig = BakePose(AssetDatabase.LoadAssetAtPath<GameObject>(PrefabDir + "PSF/Morph_" + morphs[i] + ".prefab").GetComponent<Unit>());
+            w.morphSprite = w.morphRig.body.sprite;
+            w.morphHeight = w.morphRig.hpRoot.pos.y - 0.3f;
+            w.morphStyle = PsfStyle(morphs[i]);
+            w.morphStyleColor = PsfStyleColor(morphs[i]);
+        }
+        flow.topDef = flow.neutralDefs[3];
+    }
+
+    static void BakePsf(UnitDef d, string prefab)
+    {
+        d.pose = BakePose(AssetDatabase.LoadAssetAtPath<GameObject>(PrefabDir + prefab + ".prefab").GetComponent<Unit>());
+        d.height = d.pose.hpRoot.pos.y - 0.3f;
+        // Trỏ vào đúng sprite của prefab để build không kéo theo art cũ.
+        d.head = d.pose.head.sprite;
+        d.body = d.pose.body.sprite;
+        d.arm = d.pose.armFront.sprite;
+        d.legNear = d.pose.legNear.sprite;
+        d.legFar = d.pose.legFar.sprite;
+    }
+
+    [MenuItem("Tools/Playable/PSF: cập nhật dáng từ prefab vào scene")]
+    public static void RebakePsfScene()
+    {
+        var flow = Object.FindObjectOfType<GameFlow>();
+        if (flow == null || flow.gameObject.scene.path != PsfScene) { Debug.LogError("Mở scene " + PsfScene + " trước."); return; }
+        Undo.RecordObject(flow, "Rebake PSF");
+        ApplyPsfPrefabs(flow);
+        EditorUtility.SetDirty(flow);
+        EditorSceneManager.MarkSceneDirty(flow.gameObject.scene);
+        EditorSceneManager.SaveScene(flow.gameObject.scene);
+    }
+
+    // Quái nguyên khối (PSF): 1 sprite full, không rig.
+    static UnitDef HFull(string folder, float h, float hp)
+    {
+        var d = new UnitDef();
+        d.name = folder;
+        d.full = S("Hostile/PSF/" + folder + "/full.png");
+        d.icon = d.full;
+        d.height = h;
+        d.fullPose = BakeFull(EnsureFullPrefab("PSF/SCP_" + folder, d.full, h), out d.fullHpY);
+        d.hp = hp;
+        d.speed = 3f;
+        return d;
+    }
+
+    // Prefab nguyên khối (quái full / dạng biến hình): Root (gốc = chân, mặt hướng +x) > "Sprite" + "HP" (đỉnh thanh máu).
+    // Có rồi thì GIỮ NGUYÊN (bản chỉnh tay); chỉ "Rebuild Character Prefabs" mới ghi đè.
+    static GameObject EnsureFullPrefab(string name, Sprite s, float h)
+    {
+        string path = PrefabDir + name + ".prefab";
+        var existing = AssetDatabase.LoadAssetAtPath<GameObject>(path);
+        if (existing != null && !overwritePrefabs) return existing;
+        Directory.CreateDirectory(Path.GetDirectoryName(path));
+        var root = new GameObject(Path.GetFileName(name));
+        var sr = NewSR("Sprite", root.transform, s, 5);
+        Bounds b = s.bounds;
+        float k = h / b.size.y;
+        sr.transform.localScale = new Vector3(k, k, 1f);
+        sr.transform.localPosition = new Vector3(-b.center.x * k, -b.min.y * k, 0f);
+        var hp = Child("HP", root.transform);
+        hp.localPosition = new Vector3(0f, h + 0.3f, 0f);
+        var bar = NewSR("BarGuide", hp, white, 990);
+        bar.color = new Color(0.3f, 1f, 0.35f);
+        bar.transform.localScale = new Vector3(0.9f, 0.13f, 1f);
+        var saved = PrefabUtility.SaveAsPrefabAsset(root, path);
+        Object.DestroyImmediate(root);
+        return saved;
+    }
+
+    static PartPose BakeFull(GameObject prefab, out float hpY)
+    {
+        Transform sp = prefab.transform.Find("Sprite");
+        Transform hp = prefab.transform.Find("HP");
+        hpY = hp != null ? hp.localPosition.y : 3f;
+        if (sp == null) return null;
+        var p = BakeSR(sp.GetComponent<SpriteRenderer>());
+        return p;
+    }
+
+    static UnitDef HIcon(UnitDef d, string folder)
+    {
+        if (folder != null) d.icon = S("Hostile/" + folder + "/icon.png");
+        return d;
+    }
+
+    static WeaponDef Serum(string color, string morph, float dmg, float cd, float h, float hpMul, Color c)
+    {
+        var w = new WeaponDef();
+        w.name = color + " Serum";
+        w.sprite = S("Weapons/PSF/Syringe_" + color + ".png");
+        w.icon = S("Weapons/PSF/Syringe_" + color + "_icon.png");
+        w.ranged = false;
+        w.damage = dmg;
+        w.cooldown = cd;
+        w.range = 1.4f;
+        w.length = 0.8f;
+        w.isNew = true;
+        // Dạng biến hình ghép từng mảnh như nhân vật thường; prefab PSF/Morph_<tên> để chỉnh tay.
+        string f = "PSF/Morph/" + morph + "/";
+        var md = new UnitDef();
+        md.head = S(f + "head.png");
+        md.body = S(f + "body.png");
+        md.arm = S(f + "arm.png");
+        md.legNear = S(f + "leg near.png");
+        md.legFar = S(f + "leg far.png");
+        md.height = h;
+        w.morphSprite = md.body; // != null = đánh dấu ống tiêm biến hình
+        w.morphHeight = h;
+        w.morphRig = BakePose(EnsurePrefab("PSF/Morph_" + morph, md));
+        w.morphPose = null;
+        w.morphHp = hpMul;
+        w.morphColor = c;
+        return w;
+    }
+
+    static WeaponDef PsfGun(WeaponDef w, string file)
+    {
+        w.icon = S("Weapons/PSF/" + file + "_icon.png");
+        return w;
     }
 
     // Prefab nhân vật: tạo lần đầu bằng AutoLayout; đã có thì GIỮ NGUYÊN (bản chỉnh tay).
@@ -565,7 +822,7 @@ public static class ScpSceneBuilder
         sels = new GameObject[ws.Length];
         for (int i = 0; i < ws.Length; i++)
         {
-            btns[i] = Cell(panel.transform, new Vector2(12f + i * (CellSize + CellGap), -12f), ws[i].sprite, out sels[i]);
+            btns[i] = Cell(panel.transform, new Vector2(12f + i * (CellSize + CellGap), -12f), ws[i].icon != null ? ws[i].icon : ws[i].sprite, out sels[i]);
             if (ws[i].isNew)
             {
                 var tag = Img("New", btns[i].transform, box, new Color(0.9f, 0.15f, 0.15f), new Vector2(0f, 1f), new Vector2(-6f, 8f), new Vector2(56f, 28f));
@@ -578,7 +835,7 @@ public static class ScpSceneBuilder
         return panel.rectTransform;
     }
 
-    // mode 0 = solid, 1 = rounded filled, 2 = rounded outline
+    // mode 0 = solid, 1 = rounded filled, 2 = rounded outline, 3 = circle, 4 = ring, 5 = soft glow
     static Sprite MakeSprite(string name, int size, int mode, float ppu)
     {
         string path = Root + "Art/UI/" + name + ".png";
@@ -595,6 +852,14 @@ public static class ScpSceneBuilder
                     float cx = x + 0.5f - size * 0.5f;
                     float cy = y + 0.5f - size * 0.5f;
                     a = Mathf.Clamp01(size * 0.5f - Mathf.Sqrt(cx * cx + cy * cy));
+                }
+                else if (mode == 4 || mode == 5)
+                {
+                    float gx = (x + 0.5f) / size * 2f - 1f;
+                    float gy = (y + 0.5f) / size * 2f - 1f;
+                    float gd = Mathf.Sqrt(gx * gx + gy * gy);
+                    if (mode == 4) a = Mathf.Clamp01(1f - Mathf.Abs(gd - 0.88f) / 0.1f);
+                    else { a = Mathf.Clamp01(1f - gd); a = a * a * (3f - 2f * a); }
                 }
                 else if (mode != 0)
                 {
@@ -622,7 +887,7 @@ public static class ScpSceneBuilder
         ti.spritePixelsToUnits = ppu;
         ti.mipmapEnabled = false;
         ti.alphaIsTransparency = true;
-        float b = mode == 0 || mode == 3 ? 0f : r + 2f;
+        float b = mode == 0 || mode >= 3 ? 0f : r + 2f;
         ti.spriteBorder = new Vector4(b, b, b, b);
         var st = new TextureImporterSettings();
         ti.ReadTextureSettings(st);

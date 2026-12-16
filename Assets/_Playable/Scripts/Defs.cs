@@ -13,9 +13,14 @@ public class UnitDef
     public Sprite arm;
     public Sprite legNear;
     public Sprite legFar;
+    public Sprite full;     // != null: quái nguyên khối (1 sprite), bỏ qua rig từng mảnh
+    public PartPose fullPose; // dáng nướng từ prefab nguyên khối (null = tự canh theo height)
+    public float fullHpY;
     public float height = 2.4f;
     public float hp = 180f;
     public float speed = 2.4f;
+    public AttackStyle style;                 // kiểu đánh khi không cầm vũ khí
+    public Color styleColor = Color.white;
 }
 
 [System.Serializable]
@@ -59,4 +64,14 @@ public class WeaponDef
     public float bulletSize = 0.12f;
     public bool isNew;
     public AudioClip sfx;
+    public Sprite icon;          // ảnh ô chọn (null = dùng sprite)
+    public Sprite morphSprite;   // != null: ống tiêm - thả vào người -> biến hình thành quái này, đánh tay không
+    public float morphHeight = 3.2f;
+    public UnitPose morphRig;    // dáng rig từng mảnh (đầu/thân/tay/chân) nướng từ prefab Morph_*; valid -> dùng thay morphSprite
+    public PartPose morphPose;   // dáng nướng từ prefab biến hình (null = tự canh theo morphHeight)
+    public float morphHpY;
+    public float morphHp = 2f;   // nhân máu tối đa khi biến hình
+    public Color morphColor = Color.white;
+    public AttackStyle morphStyle;            // kiểu đánh sau khi biến hình
+    public Color morphStyleColor = Color.white;
 }
