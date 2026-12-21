@@ -1,0 +1,2444 @@
+fileFormatVersion: 2
+guid: a761c33a57f0d9106cd1977fa44c48b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 548526282744119790
+    second: Normal1Head
+  - first:
+      213: 1022090704488239189
+    second: Normal1Body
+  - first:
+      213: 479383372857726495
+    second: Normal1LeftArm
+  - first:
+      213: 680254253965101440
+    second: Normal1RightArm
+  - first:
+      213: 211522471755382265
+    second: Normal1SantaRightarm
+  - first:
+      213: 1120478454499727913
+    second: Normal1SantaLeftarm
+  - first:
+      213: 883111781582671136
+    second: Normal1SantaRightleg
+  - first:
+      213: 615467958879820652
+    second: Normal1SantaLeftleg
+  - first:
+      213: 172407765043997488
+    second: Normal1ElfRightarm
+  - first:
+      213: 444575838744586170
+    second: Normal1ElfLeftarm
+  - first:
+      213: 1067334267307410459
+    second: Normal1ElfRightleg
+  - first:
+      213: 3684366070382804
+    second: Normal1ElfLeftleg
+  - first:
+      213: 218330210623429452
+    second: Normal2Head
+  - first:
+      213: 460772637740420179
+    second: Normal2Body
+  - first:
+      213: 30288261623092082
+    second: Normal2LeftArm
+  - first:
+      213: 609492705337575174
+    second: Normal2RightArm
+  - first:
+      213: 125562432399033974
+    second: Normal2SantaRightarm
+  - first:
+      213: 266045754068054457
+    second: Normal2SantaLeftarm
+  - first:
+      213: 988620616931686771
+    second: Normal2SantaRightleg
+  - first:
+      213: 59014796677109316
+    second: Normal2SantaLeftleg
+  - first:
+      213: 700286022575460129
+    second: Normal2ElfRightarm
+  - first:
+      213: 870741425945749011
+    second: Normal2ElfLeftarm
+  - first:
+      213: 299417979852711913
+    second: Normal2ElfRightleg
+  - first:
+      213: 908869486575593953
+    second: Normal2ElfLeftleg
+  - first:
+      213: 344712656137194554
+    second: Normal3Head
+  - first:
+      213: 543041390121921784
+    second: Normal3Body
+  - first:
+      213: 116533359702979700
+    second: Normal3LeftArm
+  - first:
+      213: 497617274199660015
+    second: Normal3RightArm
+  - first:
+      213: 558890236593854470
+    second: Normal3SantaRightarm
+  - first:
+      213: 968530872977123610
+    second: Normal3SantaLeftarm
+  - first:
+      213: 998893664770650087
+    second: Normal3SantaRightleg
+  - first:
+      213: 945941213117462138
+    second: Normal3SantaLeftleg
+  - first:
+      213: 559702517381930992
+    second: Normal3ElfRightarm
+  - first:
+      213: 807405138003386981
+    second: Normal3ElfLeftarm
+  - first:
+      213: 493280988229710780
+    second: Normal3ElfRightleg
+  - first:
+      213: 805919585794732582
+    second: Normal3ElfLeftleg
+  - first:
+      213: 747896294067525313
+    second: Normal4Head
+  - first:
+      213: 1031445879800902421
+    second: Normal4Body
+  - first:
+      213: 354765318641562146
+    second: Normal4LeftArm
+  - first:
+      213: 981339571420457235
+    second: Normal4RightArm
+  - first:
+      213: 179992096840483919
+    second: Normal4SantaRightarm
+  - first:
+      213: 490999013336833145
+    second: Normal4SantaLeftarm
+  - first:
+      213: 844777329840118205
+    second: Normal4SantaRightleg
+  - first:
+      213: 843887754937653624
+    second: Normal4SantaLeftleg
+  - first:
+      213: 643007578317297493
+    second: Normal4ElfRightarm
+  - first:
+      213: 856880675638790588
+    second: Normal4ElfLeftarm
+  - first:
+      213: 406498289924443434
+    second: Normal4ElfRightleg
+  - first:
+      213: 783526557448667519
+    second: Normal4ElfLeftleg
+  - first:
+      213: 639102624159089126
+    second: Normal5Head
+  - first:
+      213: 224359518888317471
+    second: Normal5Body
+  - first:
+      213: 433086449113719669
+    second: Normal5LeftArm
+  - first:
+      213: 1028787057353451271
+    second: Normal5RightArm
+  - first:
+      213: 347535691874427267
+    second: Normal5SantaRightarm
+  - first:
+      213: 406163391993206106
+    second: Normal5SantaLeftarm
+  - first:
+      213: 696700606964750873
+    second: Normal5SantaRightleg
+  - first:
+      213: 950754231999178442
+    second: Normal5SantaLeftleg
+  - first:
+      213: 1119290905595879462
+    second: Normal5ElfRightarm
+  - first:
+      213: 945700301194951863
+    second: Normal5ElfLeftarm
+  - first:
+      213: 134101232570070632
+    second: Normal5ElfRightleg
+  - first:
+      213: 544575001366696686
+    second: Normal5ElfLeftleg
+  - first:
+      213: 33481016267450308
+    second: Normal6Head
+  - first:
+      213: 894886082840825721
+    second: Normal6Body
+  - first:
+      213: 470299381307368071
+    second: Normal6LeftArm
+  - first:
+      213: 677342562711184713
+    second: Normal6RightArm
+  - first:
+      213: 346309199978988195
+    second: Normal6SantaRightarm
+  - first:
+      213: 623370526691734836
+    second: Normal6SantaLeftarm
+  - first:
+      213: 758426855896126702
+    second: Normal6SantaRightleg
+  - first:
+      213: 823750341089528532
+    second: Normal6SantaLeftleg
+  - first:
+      213: 119814419132280634
+    second: Normal6ElfRightarm
+  - first:
+      213: 263327648984491106
+    second: Normal6ElfLeftarm
+  - first:
+      213: 329795702123879350
+    second: Normal6ElfRightleg
+  - first:
+      213: 218432644598002763
+    second: Normal6ElfLeftleg
+  - first:
+      213: 658306877384570830
+    second: Normal7Head
+  - first:
+      213: 187707724088933032
+    second: Normal7Body
+  - first:
+      213: 468642114810524556
+    second: Normal7LeftArm
+  - first:
+      213: 1058926670132263529
+    second: Normal7RightArm
+  - first:
+      213: 655380826994188387
+    second: Normal7SantaRightarm
+  - first:
+      213: 387074871497140055
+    second: Normal7SantaLeftarm
+  - first:
+      213: 545327704291974891
+    second: Normal7SantaRightleg
+  - first:
+      213: 129860804694347523
+    second: Normal7SantaLeftleg
+  - first:
+      213: 1149372025258039706
+    second: Normal7ElfRightarm
+  - first:
+      213: 1056747822611482836
+    second: Normal7ElfLeftarm
+  - first:
+      213: 188772811356620029
+    second: Normal7ElfRightleg
+  - first:
+      213: 584523870898493498
+    second: Normal7ElfLeftleg
+  - first:
+      213: 565722083459407139
+    second: Normal8Head
+  - first:
+      213: 659743157124717043
+    second: Normal8Body
+  - first:
+      213: 322614325855390741
+    second: Normal8LeftArm
+  - first:
+      213: 557827059198571513
+    second: Normal8RightArm
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Normal1Head
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 960
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3887528b7ee862180d62d4783b278d05
+      internalID: 548526282744119790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1Body
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 958
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60216e975d06851b479091b5b9a4165a
+      internalID: 1022090704488239189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1LeftArm
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00aee60bcdb2bb52cf72fbbfd6e8869
+      internalID: 479383372857726495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1RightArm
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dacd6c857dd530f6eb7957a71ad68de
+      internalID: 680254253965101440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fb8710b667e3f276e481ea6ceff3b0
+      internalID: 211522471755382265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6847edc69e0155173ba0911c6b5bb8c4
+      internalID: 1120478454499727913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ed75265cb78cc12ca4b156717c26fa
+      internalID: 883111781582671136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dae73e9a23457fa279e2c92858224ac
+      internalID: 615467958879820652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1509a8f8909865355fd828c84561d221
+      internalID: 172407765043997488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c49ef5aed7e1874316f374dbc24165
+      internalID: 444575838744586170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e22274b1b4078672c64fcb1120e2ac
+      internalID: 1067334267307410459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal1ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38c41ddaed58eb626b48ce62ae1df16
+      internalID: 3684366070382804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2Head
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 962
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446cd4537b328852936b270039f440ae
+      internalID: 218330210623429452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2Body
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 958
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec7ddc4b6a437860b3ef1a07f0bf761
+      internalID: 460772637740420179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2LeftArm
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0c644aab701b24064c19f8c0948aa4
+      internalID: 30288261623092082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2RightArm
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b0413dc72cf3b92fafe04dc3f22d8
+      internalID: 609492705337575174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6ce9f18ce1e3c9f3c7f157ba343554
+      internalID: 125562432399033974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ea5353847de9b79e70ccd3f3d75fb
+      internalID: 266045754068054457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d47e2630a71cf1a9985da40025f935
+      internalID: 988620616931686771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b940bbb18df13e8122f86a4a87dbb7f2
+      internalID: 59014796677109316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 958
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21aba907dec40b36b22b128a0867f6fd
+      internalID: 700286022575460129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8177d2ea5cbaf23f589a4a0b3d5386
+      internalID: 870741425945749011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a605ff70b253cb6ef69e39295c9e5b3f
+      internalID: 299417979852711913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal2ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6517b7585e904706c4b7ceaf247a0d48
+      internalID: 908869486575593953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3Head
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 898
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081a433f221bf33d5c89cf1efd2aa830
+      internalID: 344712656137194554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3Body
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 892
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b655c5aad162833f2a464137be9f2c29
+      internalID: 543041390121921784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3LeftArm
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ceea4d0057bc4b91fe3c09c057de24
+      internalID: 116533359702979700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3RightArm
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07110edc197d64ddb2a8bcb5afb45b00
+      internalID: 497617274199660015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942c84d220c4f7bac4c8b9c14b5251b4
+      internalID: 558890236593854470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2e82a9afdc562674c282d1bbb8de1f
+      internalID: 968530872977123610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61804658e2cf43c5f4d2bd9ddd83596
+      internalID: 998893664770650087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c2503ed3401bc95f848267c1d7e2d8
+      internalID: 945941213117462138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b11905e3c2514133718306983737a8
+      internalID: 559702517381930992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af340f92de90a2376acd102c9c022843
+      internalID: 807405138003386981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675f8e0d03b33aef00570c3e3683abfe
+      internalID: 493280988229710780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal3ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426fff65942285da15db8e7b4a625b94
+      internalID: 805919585794732582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4Head
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 890
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8cb57299d547124b304e5de40e7d57
+      internalID: 747896294067525313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4Body
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 892
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee4e2e0da2af1e78633d88b5f2a797d
+      internalID: 1031445879800902421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4LeftArm
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a88e80b7ef78565f07bbe1d9940c44
+      internalID: 354765318641562146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4RightArm
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f0b10ed8942e9f521b9262fba93ee0
+      internalID: 981339571420457235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dd917da2c1cafcc85df97c034d5dec
+      internalID: 179992096840483919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 892
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946f11c185822a8d9b0d842313c115fe
+      internalID: 490999013336833145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324c4e7c2bc1341b4df55a22e7a31a66
+      internalID: 844777329840118205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055d12d8195f946cd53a23c963738df1
+      internalID: 843887754937653624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9feae291b519f0bb313ec3c61f1119
+      internalID: 643007578317297493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75702dfd10086a1c8b703deceeb2f96c
+      internalID: 856880675638790588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d566bd861bbe2261d2cff3305182e3b
+      internalID: 406498289924443434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal4ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8257d2f145bdafda8520f4589401d20
+      internalID: 783526557448667519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5Head
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 834
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d998b407d6ff2b359811595a436a3d
+      internalID: 639102624159089126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5Body
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 824
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e2dbe17bac6eae566f28471b904096
+      internalID: 224359518888317471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5LeftArm
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9402e75636d93734418e81003f36f42
+      internalID: 433086449113719669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5RightArm
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98eb97c416801340788d9905a4a5ebcd
+      internalID: 1028787057353451271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8504fae5466eba5d2f5fd521da3e016
+      internalID: 347535691874427267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793714c18c84990f533b31dd5505b571
+      internalID: 406163391993206106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e654eb4828aa238a36aedaa12ce53a3
+      internalID: 696700606964750873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bff11eef3f93d68b857c3b37da6db6
+      internalID: 950754231999178442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5ecf4870ba3111718213a094f1118f
+      internalID: 1119290905595879462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416035c07d7fcfefde3c0731744acb6f
+      internalID: 945700301194951863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605548280960f8c0ddbd46d6b7747e8
+      internalID: 134101232570070632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal5ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f7821b2dbe75395942aa88584a9663
+      internalID: 544575001366696686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6Head
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 826
+        width: 56
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a191e449ce91855906fca2c49b2b99
+      internalID: 33481016267450308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6Body
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 824
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcf5f171ec89abd6b4351f405ff7aab
+      internalID: 894886082840825721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6LeftArm
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90adaaa5b68ea85eae0fe9377ddc74aa
+      internalID: 470299381307368071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6RightArm
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 824
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd007dac76f21716332ce598ca7edc01
+      internalID: 677342562711184713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f5b0f797042a1fe460d5671761cc8a
+      internalID: 346309199978988195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01f6cf65ffce1b9a1387a7db090acbd
+      internalID: 623370526691734836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd2db2f7b8710923878a65f1bb4d554
+      internalID: 758426855896126702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6a8347dc7fb9e88ba4793f1a26a0fb
+      internalID: 823750341089528532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062840ab6374569c23b197167c80af89
+      internalID: 119814419132280634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e828270494a258e9fec2d15215fb8f6
+      internalID: 263327648984491106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e399a75102b9e8060bf083d7f29b2cd2
+      internalID: 329795702123879350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal6ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec602532c0ddc03969d6495d81340dce
+      internalID: 218432644598002763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7Head
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 746
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90d1add90e4c1cbc05498be7430d0dd
+      internalID: 658306877384570830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7Body
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 758
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e770c19101d92b3034c3b364e570e079
+      internalID: 187707724088933032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7LeftArm
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4fbecce75ab4d9e6c522121fa82e2fe
+      internalID: 468642114810524556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7RightArm
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d49cb70e6d797f937aa8fb630ed48e6
+      internalID: 1058926670132263529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7SantaRightarm
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43023f8288504e7e1ac844b14715ed79
+      internalID: 655380826994188387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7SantaLeftarm
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90a6074e74e2e525ac4c7517ada7c5b
+      internalID: 387074871497140055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7SantaRightleg
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4441bd6167bdf1d255029b7fdad906a8
+      internalID: 545327704291974891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7SantaLeftleg
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df598df4822909f0cc64e900eff5249
+      internalID: 129860804694347523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7ElfRightarm
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507f6ca2c6617a9adfe524939a2e7742
+      internalID: 1149372025258039706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7ElfLeftarm
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf9130fc1395774109a18c24e673c4a
+      internalID: 1056747822611482836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7ElfRightleg
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a34b6aa80b83f18964f27e3a13cb5d
+      internalID: 188772811356620029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal7ElfLeftleg
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 758
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081ca33602bfda73076906845e0326ea
+      internalID: 584523870898493498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal8Head
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 762
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6342e2c3e490503765c2b6f167e9e02
+      internalID: 565722083459407139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal8Body
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 758
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dbccd4f462a677934cd68e4bef682a
+      internalID: 659743157124717043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal8LeftArm
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 680
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10441b1077f96f2c1f71612024e13253
+      internalID: 322614325855390741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Normal8RightArm
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 680
+        width: 16
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ca11389faef631fea19bd22858e885
+      internalID: 557827059198571513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97ce47a94189f469696435041788d1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Normal1Head: 548526282744119790
+      Normal1Body: 1022090704488239189
+      Normal1LeftArm: 479383372857726495
+      Normal1RightArm: 680254253965101440
+      Normal1SantaRightarm: 211522471755382265
+      Normal1SantaLeftarm: 1120478454499727913
+      Normal1SantaRightleg: 883111781582671136
+      Normal1SantaLeftleg: 615467958879820652
+      Normal1ElfRightarm: 172407765043997488
+      Normal1ElfLeftarm: 444575838744586170
+      Normal1ElfRightleg: 1067334267307410459
+      Normal1ElfLeftleg: 3684366070382804
+      Normal2Head: 218330210623429452
+      Normal2Body: 460772637740420179
+      Normal2LeftArm: 30288261623092082
+      Normal2RightArm: 609492705337575174
+      Normal2SantaRightarm: 125562432399033974
+      Normal2SantaLeftarm: 266045754068054457
+      Normal2SantaRightleg: 988620616931686771
+      Normal2SantaLeftleg: 59014796677109316
+      Normal2ElfRightarm: 700286022575460129
+      Normal2ElfLeftarm: 870741425945749011
+      Normal2ElfRightleg: 299417979852711913
+      Normal2ElfLeftleg: 908869486575593953
+      Normal3Head: 344712656137194554
+      Normal3Body: 543041390121921784
+      Normal3LeftArm: 116533359702979700
+      Normal3RightArm: 497617274199660015
+      Normal3SantaRightarm: 558890236593854470
+      Normal3SantaLeftarm: 968530872977123610
+      Normal3SantaRightleg: 998893664770650087
+      Normal3SantaLeftleg: 945941213117462138
+      Normal3ElfRightarm: 559702517381930992
+      Normal3ElfLeftarm: 807405138003386981
+      Normal3ElfRightleg: 493280988229710780
+      Normal3ElfLeftleg: 805919585794732582
+      Normal4Head: 747896294067525313
+      Normal4Body: 1031445879800902421
+      Normal4LeftArm: 354765318641562146
+      Normal4RightArm: 981339571420457235
+      Normal4SantaRightarm: 179992096840483919
+      Normal4SantaLeftarm: 490999013336833145
+      Normal4SantaRightleg: 844777329840118205
+      Normal4SantaLeftleg: 843887754937653624
+      Normal4ElfRightarm: 643007578317297493
+      Normal4ElfLeftarm: 856880675638790588
+      Normal4ElfRightleg: 406498289924443434
+      Normal4ElfLeftleg: 783526557448667519
+      Normal5Head: 639102624159089126
+      Normal5Body: 224359518888317471
+      Normal5LeftArm: 433086449113719669
+      Normal5RightArm: 1028787057353451271
+      Normal5SantaRightarm: 347535691874427267
+      Normal5SantaLeftarm: 406163391993206106
+      Normal5SantaRightleg: 696700606964750873
+      Normal5SantaLeftleg: 950754231999178442
+      Normal5ElfRightarm: 1119290905595879462
+      Normal5ElfLeftarm: 945700301194951863
+      Normal5ElfRightleg: 134101232570070632
+      Normal5ElfLeftleg: 544575001366696686
+      Normal6Head: 33481016267450308
+      Normal6Body: 894886082840825721
+      Normal6LeftArm: 470299381307368071
+      Normal6RightArm: 677342562711184713
+      Normal6SantaRightarm: 346309199978988195
+      Normal6SantaLeftarm: 623370526691734836
+      Normal6SantaRightleg: 758426855896126702
+      Normal6SantaLeftleg: 823750341089528532
+      Normal6ElfRightarm: 119814419132280634
+      Normal6ElfLeftarm: 263327648984491106
+      Normal6ElfRightleg: 329795702123879350
+      Normal6ElfLeftleg: 218432644598002763
+      Normal7Head: 658306877384570830
+      Normal7Body: 187707724088933032
+      Normal7LeftArm: 468642114810524556
+      Normal7RightArm: 1058926670132263529
+      Normal7SantaRightarm: 655380826994188387
+      Normal7SantaLeftarm: 387074871497140055
+      Normal7SantaRightleg: 545327704291974891
+      Normal7SantaLeftleg: 129860804694347523
+      Normal7ElfRightarm: 1149372025258039706
+      Normal7ElfLeftarm: 1056747822611482836
+      Normal7ElfRightleg: 188772811356620029
+      Normal7ElfLeftleg: 584523870898493498
+      Normal8Head: 565722083459407139
+      Normal8Body: 659743157124717043
+      Normal8LeftArm: 322614325855390741
+      Normal8RightArm: 557827059198571513
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
