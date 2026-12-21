@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: e8be2c16d128447c86b2974ec6b711b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 19161144880342130
+    second: Body_185
+  - first:
+      213: 359777555441722375
+    second: Body_45
+  - first:
+      213: 914107420915328053
+    second: Body_46
+  - first:
+      213: 993989193648329828
+    second: Body_47
+  - first:
+      213: 961566212457677893
+    second: Body_48
+  - first:
+      213: 608361968106177717
+    second: Body_Z45
+  - first:
+      213: 53721500385510442
+    second: Body_Z46
+  - first:
+      213: 908752091866047653
+    second: Body_Z47
+  - first:
+      213: 11791330706162912
+    second: Body_Z48
+  - first:
+      213: 271220576848295145
+    second: Head_185
+  - first:
+      213: 1139193856277140580
+    second: Head_45
+  - first:
+      213: 125771513073595577
+    second: Head_46
+  - first:
+      213: 380640111380370447
+    second: Head_47
+  - first:
+      213: 372341543691838711
+    second: Head_48
+  - first:
+      213: 628951216015586382
+    second: Head_Z45
+  - first:
+      213: 106159183110902901
+    second: Head_Z46
+  - first:
+      213: 160364628077597863
+    second: Head_Z47
+  - first:
+      213: 481955239415632950
+    second: Head_Z48
+  - first:
+      213: 751300965534573578
+    second: LeftHand_185
+  - first:
+      213: 430838844385371204
+    second: LeftHand_45
+  - first:
+      213: 519750651701945583
+    second: LeftHand_46
+  - first:
+      213: 548341439050589234
+    second: LeftHand_47
+  - first:
+      213: 708413677289280649
+    second: LeftHand_48
+  - first:
+      213: 278073252787176692
+    second: LeftHand_Z45
+  - first:
+      213: 537598235014132907
+    second: LeftHand_Z46
+  - first:
+      213: 474872617757918456
+    second: LeftHand_Z47
+  - first:
+      213: 69206631899866128
+    second: LeftHand_Z48
+  - first:
+      213: 67291285009355850
+    second: RightHand_185
+  - first:
+      213: 766431537244341457
+    second: RightHand_45
+  - first:
+      213: 864159034778186998
+    second: RightHand_46
+  - first:
+      213: 415469754651727068
+    second: RightHand_47
+  - first:
+      213: 85921207313949770
+    second: RightHand_48
+  - first:
+      213: 1112639220907148323
+    second: RightHand_Z45
+  - first:
+      213: 608521159947584591
+    second: RightHand_Z46
+  - first:
+      213: 384437318047962167
+    second: RightHand_Z47
+  - first:
+      213: 959404239572526200
+    second: RightHand_Z48
+  - first:
+      213: 881993260875293724
+    second: LeftLeg_185
+  - first:
+      213: 968286034415338625
+    second: LeftLeg_45
+  - first:
+      213: 783734429100274885
+    second: LeftLeg_46
+  - first:
+      213: 492229913914217720
+    second: LeftLeg_47
+  - first:
+      213: 537943600524301340
+    second: LeftLeg_48
+  - first:
+      213: 1032327048871523531
+    second: LeftLeg_Z45
+  - first:
+      213: 374656331993613365
+    second: LeftLeg_Z46
+  - first:
+      213: 46623775783019590
+    second: LeftLeg_Z47
+  - first:
+      213: 1139921745179759678
+    second: LeftLeg_Z48
+  - first:
+      213: 817176208272450702
+    second: RightLeg_185
+  - first:
+      213: 834824668675818731
+    second: RightLeg_45
+  - first:
+      213: 438923863648822344
+    second: RightLeg_46
+  - first:
+      213: 692729695147607114
+    second: RightLeg_47
+  - first:
+      213: 1009569196722009278
+    second: RightLeg_48
+  - first:
+      213: 493212692836590694
+    second: RightLeg_Z45
+  - first:
+      213: 478547197072991249
+    second: RightLeg_Z46
+  - first:
+      213: 185689932046816343
+    second: RightLeg_Z47
+  - first:
+      213: 934723342327698459
+    second: RightLeg_Z48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Body_185
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 864
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04412f5b2152472183a7cf36a6fbab13
+      internalID: 19161144880342130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_45
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 864
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe2fc7ce43240719554b33a66880dd7
+      internalID: 359777555441722375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_46
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 864
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf8fdb2e34e4357959845118958ae06
+      internalID: 914107420915328053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_47
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 864
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb5be7bdfc5464bb50a5da07776b334
+      internalID: 993989193648329828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 702
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d582b60298ec445d8801215d7a485d6b
+      internalID: 961566212457677893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_Z45
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 702
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87155fc9bd384b5b8176acf39a83669b
+      internalID: 608361968106177717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_Z46
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 702
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bedb6b8347842a4a519cebedf3bc2cc
+      internalID: 53721500385510442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_Z47
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 702
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c89367891a4a59ba8310cf49cac7a0
+      internalID: 908752091866047653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Body_Z48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 540
+        width: 206
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029e4271e2b84e0cb0c8a660b5d08633
+      internalID: 11791330706162912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_185
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c391ad7ad1b4e94913d108fad6a3608
+      internalID: 271220576848295145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_45
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf3ac6cdb4d464ca61b2d93ec77c4de
+      internalID: 1139193856277140580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_46
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bed486579d74b9b832df7606bf8ce16
+      internalID: 125771513073595577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_47
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5484e2a2217940f886681fae40db9b7b
+      internalID: 380640111380370447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_48
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ad2a946df64f75b1d797ebed3f8e5e
+      internalID: 372341543691838711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_Z45
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba7bcc73a8b44e59b156325780feaab
+      internalID: 628951216015586382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_Z46
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 586
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1792736eef894750be90341c41667be9
+      internalID: 106159183110902901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_Z47
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 424
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239bac7931a54a72959d248accefbf35
+      internalID: 160364628077597863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Head_Z48
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 424
+        width: 106
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b03fbc9b01d4368ac0ba902a5d72d8d
+      internalID: 481955239415632950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_185
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d283f6218a40a389897beab052b4fe
+      internalID: 751300965534573578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_45
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faa5a57307a44469ae1ddd1bfe69a63
+      internalID: 430838844385371204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_46
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7368676c678e4efc83e6ea66a7d149d5
+      internalID: 519750651701945583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_47
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c19a2323ca432b8d178906c6f02be0
+      internalID: 548341439050589234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_48
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4ca7c74db1489ca12455bef886e0d8
+      internalID: 708413677289280649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_Z45
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbea266deac4f408ccbe3d8c00a041e
+      internalID: 278073252787176692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_Z46
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775eebf15e4f4ab99b7fd9cea3abf462
+      internalID: 537598235014132907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_Z47
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69716213f0544f87aec33d75f8c9d760
+      internalID: 474872617757918456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftHand_Z48
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 466
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5df10a67e24104a669fe9a5e4ea19f
+      internalID: 69206631899866128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_185
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef11113376544a798728c4d99b90441
+      internalID: 67291285009355850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_45
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2e96c221b04d16a4521d4277cc954f
+      internalID: 766431537244341457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_46
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe1c104965f4f6dbf36f00ae4fe0c6a
+      internalID: 864159034778186998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_47
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c40b8a64ef54dcbbb62ebaf2561b833
+      internalID: 415469754651727068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_48
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13140e2009ee44aa90d53c6d3322d4a4
+      internalID: 85921207313949770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_Z45
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70e379f55684238a38dcf4f04ddef52
+      internalID: 1112639220907148323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_Z46
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871e6c558fc044ffbdce172c69f3994a
+      internalID: 608521159947584591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_Z47
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555cbb434a714371a908d79e8fc98286
+      internalID: 384437318047962167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightHand_Z48
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 466
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d507d129fb96478a91b1f928033e7a22
+      internalID: 959404239572526200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_185
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 470
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d7832a0c2a41c29f776e5d9f332f83
+      internalID: 881993260875293724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_45
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 470
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d700b04a24c44816b83b2d95ea2f3996
+      internalID: 968286034415338625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_46
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 470
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0624f94c3f4c588c986d58edc6af01
+      internalID: 783734429100274885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_47
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 470
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4c07faead94f8c890cec0122e69b2f
+      internalID: 492229913914217720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 354
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77728dac272141c0ad6f8aa945180fa3
+      internalID: 537943600524301340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_Z45
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 354
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e538ffb4003b4cb993645ac4b2101c2f
+      internalID: 1032327048871523531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_Z46
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 354
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5330bf2ed54843539c9a57dfe0b1d534
+      internalID: 374656331993613365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_Z47
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 354
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a5a413b9a26446982ef4af9586b8625
+      internalID: 46623775783019590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LeftLeg_Z48
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 354
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1d0c9a52ed43ee93efdd237272d5a4
+      internalID: 1139921745179759678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_185
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57316e8cfae48e094cc6b51758458f4
+      internalID: 817176208272450702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_45
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95e49cf227c4eba93de35978d821cae
+      internalID: 834824668675818731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_46
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6175eedb03ae448681822e6c5ecff5b8
+      internalID: 438923863648822344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_47
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d11fccca3444a4b0a342216dd70e11
+      internalID: 692729695147607114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_48
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02b5d5e2cab4be3bc21fe8dc3f24497
+      internalID: 1009569196722009278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_Z45
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d83e54bb3d2466e87ddc9d5aa455c36
+      internalID: 493212692836590694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_Z46
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a42423e9cb64119977bd4fc27827510
+      internalID: 478547197072991249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_Z47
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293b402660454578b01c6ff521f8f722
+      internalID: 185689932046816343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RightLeg_Z48
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 354
+        width: 26
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8cded6eb5541b6ad07f97497af38c6
+      internalID: 934723342327698459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5fa6d3447dbc21848aea9463214c1b5c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Body_185: 19161144880342130
+      Body_45: 359777555441722375
+      Body_46: 914107420915328053
+      Body_47: 993989193648329828
+      Body_48: 961566212457677893
+      Body_Z45: 608361968106177717
+      Body_Z46: 53721500385510442
+      Body_Z47: 908752091866047653
+      Body_Z48: 11791330706162912
+      Head_185: 271220576848295145
+      Head_45: 1139193856277140580
+      Head_46: 125771513073595577
+      Head_47: 380640111380370447
+      Head_48: 372341543691838711
+      Head_Z45: 628951216015586382
+      Head_Z46: 106159183110902901
+      Head_Z47: 160364628077597863
+      Head_Z48: 481955239415632950
+      LeftHand_185: 751300965534573578
+      LeftHand_45: 430838844385371204
+      LeftHand_46: 519750651701945583
+      LeftHand_47: 548341439050589234
+      LeftHand_48: 708413677289280649
+      LeftHand_Z45: 278073252787176692
+      LeftHand_Z46: 537598235014132907
+      LeftHand_Z47: 474872617757918456
+      LeftHand_Z48: 69206631899866128
+      RightHand_185: 67291285009355850
+      RightHand_45: 766431537244341457
+      RightHand_46: 864159034778186998
+      RightHand_47: 415469754651727068
+      RightHand_48: 85921207313949770
+      RightHand_Z45: 1112639220907148323
+      RightHand_Z46: 608521159947584591
+      RightHand_Z47: 384437318047962167
+      RightHand_Z48: 959404239572526200
+      LeftLeg_185: 881993260875293724
+      LeftLeg_45: 968286034415338625
+      LeftLeg_46: 783734429100274885
+      LeftLeg_47: 492229913914217720
+      LeftLeg_48: 537943600524301340
+      LeftLeg_Z45: 1032327048871523531
+      LeftLeg_Z46: 374656331993613365
+      LeftLeg_Z47: 46623775783019590
+      LeftLeg_Z48: 1139921745179759678
+      RightLeg_185: 817176208272450702
+      RightLeg_45: 834824668675818731
+      RightLeg_46: 438923863648822344
+      RightLeg_47: 692729695147607114
+      RightLeg_48: 1009569196722009278
+      RightLeg_Z45: 493212692836590694
+      RightLeg_Z46: 478547197072991249
+      RightLeg_Z47: 185689932046816343
+      RightLeg_Z48: 934723342327698459
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
