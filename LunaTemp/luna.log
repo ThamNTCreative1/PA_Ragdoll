@@ -1,0 +1,386 @@
+Authorized using stored user info.
+stderr: 'rm' is not recognized as an internal or external command,
+operable program or batch file.
+
+Exporting assets from Unity.........
+
+[ Stage1 ] Assets exported from Unity and staged for further processing
+Using F:/UnityProjects/SPS_V13/Assets/TextMesh Pro/Fonts/LiberationSans.ttf file to generate an atlas for LiberationSans[925420] font
+  Using alphabet  ┬º1234567890-=qwertyuiop[]asdfghjkl;'\`zxcvbnm,./┬▒!@#$%^&*()_+QWERTYUIOP{}ASDFGHJKL:"|~ZXCVBNM<>?
+Using F:/UnityProjects/SPS_V13/Assets/01 RESOURCES/SPS/Teletactile.ttf file to generate an atlas for Teletactile[41874] font
+  Using alphabet  ┬º1234567890-=qwertyuiop[]asdfghjkl;'\`zxcvbnm,./┬▒!@#$%^&*()_+QWERTYUIOP{}ASDFGHJKL:"|~ZXCVBNM<>?
+Combined 97 glyphs into bitmap texture at F:/UnityProjects/SPS_V13/LunaTemp/stage1/tmp/fonts/Teletactile-41874/output_0.png (18kb)
+Combined 97 glyphs into bitmap texture at F:/UnityProjects/SPS_V13/LunaTemp/stage1/tmp/fonts/LiberationSans-925420/output_0.png (56kb)
+Found custom rules for sound Assets/01 RESOURCES/SPS/bgm.mp3
+  {"channels":1,"startTime":"00:00.000","endTime":"00:32.088","lengthInSeconds":32.0880012512207,"bitrate":32,"script":"","ext":"","name":"Assets/01 RESOURCES/SPS/bgm.mp3","isOverride":true}
+Found custom rules for sound Assets/01 RESOURCES/SPS/smert_2.mp3
+  {"channels":1,"startTime":"00:00.000","endTime":"00:00.000","lengthInSeconds":0,"bitrate":128,"script":"","ext":"","name":"Assets/01 RESOURCES/SPS/smert_2.mp3","isOverride":true}
+Found custom rules for sound Assets/01 RESOURCES/SPS/MelonSFX/Acid_Burn.mp3
+  {"channels":1,"startTime":"00:00.000","endTime":"00:01.500","lengthInSeconds":1.5,"bitrate":128,"script":"","ext":"","name":"Assets/01 RESOURCES/SPS/MelonSFX/Acid_Burn.mp3","isOverride":true}
+Found custom rules for texture Assets/01 RESOURCES/SPS/Teletactile SDF.asset
+  {"maxWidth":2048,"maxHeight":2048,"format":"webp","compression":"none","quality":100,"script":"","ext":"","name":"Assets/01 RESOURCES/SPS/Teletactile SDF.asset","isOverride":true}
+Found custom rules for texture Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+  {"maxWidth":2048,"maxHeight":2048,"format":"webp","compression":"none","quality":100,"script":"","ext":"","name":"Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset","isOverride":true}
+Found custom rules for texture Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  {"maxWidth":2048,"maxHeight":2048,"format":"webp","compression":"none","quality":100,"script":"","ext":"","name":"Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset","isOverride":true}
+Resources:
+{}
+[ Stage2 ] Assets postprocessed and bundled successfully
+Authorized using stored user info.
+MSBuild version 18.8.2+ce25c0108 for .NET Framework
+
+Build started 12/23/2026 1:46:42 PM.
+
+
+
+Project "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" on node 1 (Rebuild target(s)).
+CoreClean:
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.pdb".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\DOTween.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\TextMeshPro.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UI.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UniversalRenderPipeline.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.xml".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\JetBrains.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.AssemblyReference.cache".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.CoreCompileInputs.cache".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.dll".
+
+  Deleting file "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.pdb".
+
+GenerateTargetFrameworkMonikerAttribute:
+Skipping target "GenerateTargetFrameworkMonikerAttribute" because all output files are up-to-date with respect to the input files.
+
+CoreCompile:
+  Setting DOTNET_TieredCompilation to '0'
+
+  C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\Roslyn\csc.exe /noconfig /nowarn:CS0626,1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:UNITY_LUNA;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_6000;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_6000_0;UNITY_6000_0_78 /highentropyva+ /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ide.rider\3.0.0\JetBrains.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll /debug+ /debug:full /optimize- /out:obj\Debug\UnityScriptsCompiler.dll /subsystemversion:6.00 /target:library /warnaserror- /utf8output /langversion:8 "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelHitVfx.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelSwipe.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs" Properties/AssemblyInfo.cs Sources/OtherDummyScript.cs "obj\Debug\.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+
+  Compilation request Scripts, PathToTool=C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\Roslyn\csc.exe
+
+  CommandLine = ' /noconfig'
+  BuildResponseFile = '/nowarn:CS0626,1701,1702 /fullpaths /nostdlib+ /errorreport:prompt /warn:4 /define:UNITY_LUNA;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_6000;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_2022_1_OR_NEWER;UNITY_2022_2_OR_NEWER;UNITY_2022_3_OR_NEWER;UNITY_2023_1_OR_NEWER;UNITY_2023_2_OR_NEWER;UNITY_2023_3_OR_NEWER;UNITY_6000_0_OR_NEWER;UNITY_6000_0;UNITY_6000_0_78 /highentropyva+ /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ide.rider\3.0.0\JetBrains.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll /reference:F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll /debug+ /debug:full /optimize- /out:obj\Debug\UnityScriptsCompiler.dll /subsystemversion:6.00 /target:library /warnaserror- /utf8output /langversion:8 "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelHitVfx.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelSwipe.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs" "F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs" Properties/AssemblyInfo.cs Sources/OtherDummyScript.cs "obj\Debug\.NETFramework,Version=v4.7.AssemblyAttributes.cs"'
+
+  Attempt to open named pipe 'JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc'
+
+  Attempt to connect named pipe 'JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc'
+
+  Named pipe 'JaSzLJ79ohNwuN4YExVd335aZo5AVCxG2mZ7CTAeWIc' connected
+
+  Begin writing request for Scripts
+
+  End writing request for Scripts
+  Begin reading response for Scripts
+
+  End reading response for Scripts
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(5,42): warning CS0649: Field 'GameController.hero' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(17,45): warning CS0649: Field 'DuelFighter.joints' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(17,44): warning CS0649: Field 'GameController.hand' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(39,44): warning CS0649: Field 'LunaController.installSign' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(35,52): warning CS0649: Field 'LunaController.appNameLabel' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(9,46): warning CS0649: Field 'DuelFighter.afterimages' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(34,42): warning CS0649: Field 'LunaController.musicSource' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(38,41): warning CS0649: Field 'GameController.hitVfx' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(10,42): warning CS0649: Field 'DuelPools.sound' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(9,52): warning CS0649: Field 'DuelPools.lavaDepth' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(32,76): warning CS0649: Field 'LunaController.valleyBackdrop' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(12,48): warning CS0649: Field 'DuelPools.bodyBreak' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(34,40): warning CS0649: Field 'GameController.liquids' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(6,50): warning CS0649: Field 'DuelPools.lava' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(35,41): warning CS0649: Field 'GameController.pitCollisions' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(42,39): warning CS0649: Field 'LunaController.ctaButtons' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(14,43): warning CS0649: Field 'GameController.moveLabels' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(6,44): warning CS0649: Field 'DuelPools.acid' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(6,44): warning CS0649: Field 'GameController.rivals' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(8,46): warning CS0649: Field 'DuelFighter.artwork' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(25,41): warning CS0649: Field 'GameController.shade' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(8,38): warning CS0649: Field 'DuelPools.acidTiles' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(36,39): warning CS0649: Field 'LunaController.appIcon' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(33,39): warning CS0649: Field 'LunaController.panorama' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(31,39): warning CS0649: Field 'LunaController.background' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(11,46): warning CS0649: Field 'DuelPools.burn' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(21,40): warning CS0649: Field 'GameController.dodge' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(33,41): warning CS0649: Field 'GameController.pits' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(13,43): warning CS0649: Field 'GameController.roundLabels' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(70,41): warning CS0649: Field 'DuelPools.chunks' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(22,45): warning CS0649: Field 'GameController.luna' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,49): warning CS0649: Field 'GameController.heavyHit' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelHitVfx.cs(8,41): warning CS0649: Field 'DuelHitVfx.fragments' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(19,42): warning CS0649: Field 'GameController.deathSfx' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(15,41): warning CS0649: Field 'GameController.cleared' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(37,46): warning CS0649: Field 'GameController.sparks' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(27,46): warning CS0649: Field 'GameController.trailSegments' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(6,44): warning CS0649: Field 'LayoutController.canvasRect' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(36,44): warning CS0649: Field 'GameController.floor' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(16,41): warning CS0649: Field 'GameController.knockedDown' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(9,39): warning CS0649: Field 'LayoutController.background' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(15,36): warning CS0649: Field 'DuelFighter.facing' is never assigned to, and will always have its default value 0 [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,59): warning CS0649: Field 'GameController.hurt' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(26,44): warning CS0649: Field 'GameController.trail' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(8,60): warning CS0649: Field 'DuelPools.spray' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompil
+er\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(7,51): warning CS0649: Field 'DuelPools.lavaFrames' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(12,44): warning CS0649: Field 'GameController.skins' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(7,44): warning CS0649: Field 'LayoutController.content' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(9,41): warning CS0649: Field 'DuelPools.acidDepth' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(7,44): warning CS0649: Field 'DuelFighter.parts' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(32,41): warning CS0649: Field 'GameController.platform' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(8,49): warning CS0649: Field 'DuelPools.lavaTiles' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,40): warning CS0649: Field 'GameController.handHit' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(24,44): warning CS0649: Field 'GameController.world' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(12,40): warning CS0649: Field 'DuelPools.splash' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(18,42): warning CS0649: Field 'GameController.impact' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(37,41): warning CS0649: Field 'LunaController.endCard' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(11,40): warning CS0649: Field 'DuelPools.fizz' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(7,39): warning CS0649: Field 'DuelPools.acidFrames' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(8,44): warning CS0649: Field 'LayoutController.arena' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelSwipe.cs(6,45): warning CS0649: Field 'DuelSwipe.game' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelHitVfx.cs(7,46): warning CS0649: Field 'DuelHitVfx.drops' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(18,46): warning CS0649: Field 'DuelFighter.shapes' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+  CompilerServer: server - server processed compilation - Scripts
+
+_CopyFilesMarkedCopyLocal:
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ide.rider\3.0.0\JetBrains.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\JetBrains.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\DOTween.1.2.705\lib\net40\DOTween.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\DOTween.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.dll".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Vendor\UnityEngine.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.ui\1.2.1\UnityEngine.UI.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UI.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.textmeshpro\3.0.6\TextMeshPro.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\TextMeshPro.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\com.unity.urp\7.6\UnityEngine.UniversalRenderPipeline.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityEngine.UniversalRenderPipeline.dll".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Core.17.9.42-luna\lib\net40\Bridge.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Html5.17.9.0\lib\net40\Bridge.Html5.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.Html5.xml".
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.WebGL.1.22.0\lib\net40\Bridge.WebGL.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Bridge.WebGL.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Bridge.Newtonsoft.Json.1.16.0\lib\net40\Newtonsoft.Json.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Newtonsoft.Json.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.Core.1.6.6733\lib\net40\Retyped.Core.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.Core.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.dom.2.8.6733\lib\net40\Retyped.dom.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.dom.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.es5.2.8.6733\lib\net40\Retyped.es5.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.es5.xml".
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\packages\Retyped.scripthost.2.8.6733\lib\net40\Retyped.scripthost.xml" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\Retyped.scripthost.xml".
+
+  Creating "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date" because "AlwaysCreate" was specified.
+
+  Touching "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\Scripts.csproj.Up2Date".
+
+CopyFilesToOutputDirectory:
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.dll" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll".
+
+  Scripts -> F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.dll
+
+  Copying file from "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\obj\Debug\UnityScriptsCompiler.pdb" to "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\bin\Debug\UnityScriptsCompiler.pdb".
+
+BridgeNetCompilerTask:
+  Bridge started
+
+      To enable detailed logging, configure "logging" in bridge.json.
+
+      https://github.com/bridgedotnet/Bridge/wiki/global-configuration#logging
+
+  Bridge done
+
+Done Building Project "F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" (Rebuild target(s)).
+
+
+Build succeeded.
+
+
+"F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj" (Rebuild target) (1) ->
+(CoreCompile target) -> 
+
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(5,42): warning CS0649: Field 'GameController.hero' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(17,45): warning CS0649: Field 'DuelFighter.joints' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(17,44): warning CS0649: Field 'GameController.hand' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(39,44): warning CS0649: Field 'LunaController.installSign' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(35,52): warning CS0649: Field 'LunaController.appNameLabel' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(9,46): warning CS0649: Field 'DuelFighter.afterimages' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(34,42): warning CS0649: Field 'LunaController.musicSource' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(38,41): warning CS0649: Field 'GameController.hitVfx' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(10,42): warning CS0649: Field 'DuelPools.sound' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(9,52): warning CS0649: Field 'DuelPools.lavaDepth' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(32,76): warning CS0649: Field 'LunaController.valleyBackdrop' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(12,48): warning CS0649: Field 'DuelPools.bodyBreak' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(34,40): warning CS0649: Field 'GameController.liquids' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(6,50): warning CS0649: Field 'DuelPools.lava' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(35,41): warning CS0649: Field 'GameController.pitCollisions' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(42,39): warning CS0649: Field 'LunaController.ctaButtons' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(14,43): warning CS0649: Field 'GameController.moveLabels' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(6,44): warning CS0649: Field 'DuelPools.acid' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(6,44): warning CS0649: Field 'GameController.rivals' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(8,46): warning CS0649: Field 'DuelFighter.artwork' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(25,41): warning CS0649: Field 'GameController.shade' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(8,38): warning CS0649: Field 'DuelPools.acidTiles' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(36,39): warning CS0649: Field 'LunaController.appIcon' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(33,39): warning CS0649: Field 'LunaController.panorama' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(31,39): warning CS0649: Field 'LunaController.background' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(11,46): warning CS0649: Field 'DuelPools.burn' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(21,40): warning CS0649: Field 'GameController.dodge' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(33,41): warning CS0649: Field 'GameController.pits' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(13,43): warning CS0649: Field 'GameController.roundLabels' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(70,41): warning CS0649: Field 'DuelPools.chunks' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(22,45): warning CS0649: Field 'GameController.luna' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,49): warning CS0649: Field 'GameController.heavyHit' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelHitVfx.cs(8,41): warning CS0649: Field 'DuelHitVfx.fragments' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(19,42): warning CS0649: Field 'GameController.deathSfx' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(15,41): warning CS0649: Field 'GameController.cleared' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(37,46): warning CS0649: Field 'GameController.sparks' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(27,46): warning CS0649: Field 'GameController.trailSegments' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(6,44): warning CS0649: Field 'LayoutController.canvasRect' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(36,44): warning CS0649: Field 'GameController.floor' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(16,41): warning CS0649: Field 'GameController.knockedDown' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(9,39): warning CS0649: Field 'LayoutController.background' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(15,36): warning CS0649: Field 'DuelFighter.facing' is never assigned to, and will always have its default value 0 [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,59): warning CS0649: Field 'GameController.hurt' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(26,44): warning CS0649: Field 'GameController.trail' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(8,60): warning CS0649: Field 'DuelPools.spray' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(7,51): warning CS0649: Field 'DuelPools.lavaFrames' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(12,44): warning CS0649: Field 'GameController.skins' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(7,44): warning CS0649: Field 'LayoutController.content' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(9,41): warning CS0649: Field 'DuelPools.acidDepth' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(7,44): warning CS0649: Field 'DuelFighter.parts' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(32,41): warning CS0649: Field 'GameController.platform' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(8,49): warning CS0649: Field 'DuelPools.lavaTiles' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(20,40): warning CS0649: Field 'GameController.handHit' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(24,44): warning CS0649: Field 'GameController.world' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(12,40): warning CS0649: Field 'DuelPools.splash' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\GameController.cs(18,42): warning CS0649: Field 'GameController.impact' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LunaController.cs(37,41): warning CS0649: Field 'LunaController.endCard' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(11,40): warning CS0649: Field 'DuelPools.fizz' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelPools.cs(7,39): warning CS0649: Field 'DuelPools.acidFrames' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\LayoutController.cs(8,44): warning CS0649: Field 'LayoutController.arena' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelSwipe.cs(6,45): warning CS0649: Field 'DuelSwipe.game' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelHitVfx.cs(7,46): warning CS0649: Field 'DuelHitVfx.drops' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+  F:\UnityProjects\SPS_V13\LunaTemp\stage3\processed-scripts\Assets\00 SCRIPTS\DuelFighter.cs(18,46): warning CS0649: Field 'DuelFighter.shapes' is never assigned to, and will always have its default value null [F:\LunaPlayworks\7.2.0\pipeline\templates\LunaCompiler\Scripts\Scripts.csproj]
+
+    63 Warning(s)
+    0 Error(s)
+
+
+Time Elapsed 00:00:08.87
+
+Source code compiled successfully!
+∩╗┐
+[ error ] $∩╗┐
+Diagnostics gathered successfully
+[ Stage3 ] Code compiled and bundled successfully.
+[ Stage4 ] Target platform: playground
+[ Stage4 ] Package bundled successfully
+navigateto:https://assets-lunalabs-io.s3-accelerate.amazonaws.com/uploads%2Fdirect%2F91e0ab62245d316dacf3af7d93f7a74c%2F_build.zip
+[ Stage4 ] Package uploaded successfully

@@ -1,0 +1,25 @@
+{
+  "ignores": [],
+  "groups": [
+    [
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/DuelFighter.cs",
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/DuelHitVfx.cs",
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/DuelPools.cs",
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/GameController.cs",
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/DuelSwipe.cs",
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LunaController.cs"
+    ],
+    [
+      "F:/UnityProjects/SPS_V13/LunaTemp/stage3/processed-scripts/Assets/00 SCRIPTS/LayoutController.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Properties/AssemblyInfo.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/Sources/OtherDummyScript.cs"
+    ],
+    [
+      "F:/LunaPlayworks/7.2.0/pipeline/templates/LunaCompiler/Scripts/obj/Debug/.NETFramework,Version=v4.7.AssemblyAttributes.cs"
+    ]
+  ]
+}
