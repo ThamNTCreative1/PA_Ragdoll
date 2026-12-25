@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed6e866949f543f42b9c56b6ba139dd2, type: 3}
+  m_Name: SO_Tutorial_MonsterSpawn
+  m_EditorClassIdentifier: 
+  tutorialId: MonsterSpawn
+  savePolicy: 0
+  panelPrefab: {fileID: 4475036561663816709, guid: 7af8f1130fafa7e4ea2019b21820b972, type: 3}
+  canvasSortingOrder: 100
+  shouldBlockInput: 1
+  blockerColor: {r: 0, g: 0, b: 0, a: 0}
+  holeCircleSprite: {fileID: 21300000, guid: 4c988dd9cb894944294b368be96696e4, type: 3}
+  dimColor: {r: 0, g: 0, b: 0, a: 0.8}
+  steps:
+  - instructionText: "TO SPAWN A MONSTER
+
+OPEN THE MONSTER MENU"
+    handGesture: 0
+    handDragOffset: {x: 0, y: 0}
+    holePadding: {x: 10, y: 10}
+    holeWorldSize: {x: 0, y: 0}
+    worldPoint: {x: 0, y: 0}
+    shouldDimBackground: 1
+    isHoleCircular: 0
+    analyticsId: step_open_the_monster_menu
+  - instructionText: CHOOSE VERITY FROM THE MENU.
+    handGesture: 0
+    handDragOffset: {x: 0, y: 0}
+    holePadding: {x: 15, y: 15}
+    holeWorldSize: {x: 0, y: 0}
+    worldPoint: {x: 0, y: 0}
+    shouldDimBackground: 1
+    isHoleCircular: 0
+    analyticsId: step_choose_verity
+  - instructionText: THEN TAP THE SCENE WHERE YOU WANT TO PUT IT.
+    handGesture: 0
+    handDragOffset: {x: 0, y: 0}
+    holePadding: {x: 0, y: 0}
+    holeWorldSize: {x: 2, y: 2}
+    worldPoint: {x: 0, y: 0}
+    shouldDimBackground: 1
+    isHoleCircular: 1
+    analyticsId: step_spawn_verity
+  - instructionText: TO MOVE A MONSTER, HOLD IT AND DRAG IT TO WHERE YOU WANT IT TO GO.
+    handGesture: 1
+    handDragOffset: {x: -240, y: 0}
+    holePadding: {x: 0, y: 0}
+    holeWorldSize: {x: 1.6, y: 2.4}
+    worldPoint: {x: 0, y: 0}
+    shouldDimBackground: 0
+    isHoleCircular: 0
+    analyticsId: step_drag_verity
