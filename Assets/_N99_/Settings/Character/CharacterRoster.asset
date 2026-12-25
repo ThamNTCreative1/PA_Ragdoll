@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62ccc09ef198c80408040edb64f846d1, type: 3}
+  m_Name: CharacterRoster
+  m_EditorClassIdentifier: 
+  Entries:
+  - VariantId: 1
+    HumanPrefab: {fileID: 6061234017700867801, guid: de735cdbcf5ed0a49b76f2e141d9ed4f, type: 3}
+    ZombiePrefab: {fileID: 2275172075880751458, guid: 8b3bd99e3e8d83a4fab9715fa3a0882b, type: 3}
+  - VariantId: 2
+    HumanPrefab: {fileID: 6061234017700867801, guid: 834314f8125a72f4aa3438f28c3a5e60, type: 3}
+    ZombiePrefab: {fileID: 2275172075880751458, guid: 80933a73db2442f4d9f3ba2a79a9beb7, type: 3}
+  - VariantId: 3
+    HumanPrefab: {fileID: 6061234017700867801, guid: 00606e1386684a3408eb9afc50655493, type: 3}
+    ZombiePrefab: {fileID: 2275172075880751458, guid: d0289d5dbb0ad9046b83e01c300a79ad, type: 3}
+  - VariantId: 8
+    HumanPrefab: {fileID: 6061234017700867801, guid: a4d252953aea18541b4300447aad288c, type: 3}
+    ZombiePrefab: {fileID: 2275172075880751458, guid: fc16b64b04a84ca42b35c6b0f87e727e, type: 3}
+  - VariantId: 11
+    HumanPrefab: {fileID: 6064418273723312779, guid: a144bb38c68be1542852037ebd3a3f33, type: 3}
+    ZombiePrefab: {fileID: 6184155531443835011, guid: 70dcb9e152b976b4f987c16b90344786, type: 3}
+  - VariantId: 12
+    HumanPrefab: {fileID: 6064418273723312779, guid: 90abdbb9596d13a4b9f422f5c4cb8e0c, type: 3}
+    ZombiePrefab: {fileID: 6184155531443835011, guid: b750572e34016fa4898c16247248a7d8, type: 3}
+  - VariantId: 13
+    HumanPrefab: {fileID: 6064418273723312779, guid: 55017a968df28c545813a928fb89f3aa, type: 3}
+    ZombiePrefab: {fileID: 6184155531443835011, guid: 1600ff5594fc9744c946f5679668bf76, type: 3}
+  - VariantId: 14
+    HumanPrefab: {fileID: 6064418273723312779, guid: f675bbf06301efc4e8969690a48f46bd, type: 3}
+    ZombiePrefab: {fileID: 6184155531443835011, guid: 51cf6cd9876790c4fa112c5fafe96716, type: 3}
