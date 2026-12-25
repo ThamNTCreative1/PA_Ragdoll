@@ -426,23 +426,27 @@ namespace MelonAd.EditorTools
             btnImg.sprite = btnSp;
             btnImg.type = Image.Type.Sliced;
             btnImg.pixelsPerUnitMultiplier = 0.15f;
-            btnImg.raycastTarget = false;
+            var button = btn.gameObject.AddComponent<Button>();
+            button.targetGraphic = btnImg;
+            button.navigation = new Navigation { mode = Navigation.Mode.None };
+            var colors = button.colors;
+            colors.pressedColor = new Color(0.8f, 0.8f, 0.8f, 1f);
+            button.colors = colors;
             btn.anchorMin = btn.anchorMax = new Vector2(0.5f, 0.24f);
-            btn.sizeDelta = new Vector2(880f, 160f);
-            TMP_Text label = NewText("Label", btn, font, "Tap anywhere to install", 44, Color.white, TextAlignmentOptions.Center);
+            btn.sizeDelta = new Vector2(560f, 160f);
+            TMP_Text label = NewText("Label", btn, font, "PLAY", 80, Color.white, TextAlignmentOptions.Center);
             Stretch(label.rectTransform, new Vector2(0f, 14f), new Vector2(0f, 0f));
             label.fontSharedMaterial = outlineGreen;
-            label.raycastTarget = false;
 
             RectTransform tapArea = NewUI("EndcardTapButton", root);
             Stretch(tapArea);
             var surface = tapArea.gameObject.AddComponent<Image>();
             surface.color = Color.clear;
-            var button = tapArea.gameObject.AddComponent<Button>();
-            button.targetGraphic = surface;
-            button.navigation = new Navigation { mode = Navigation.Mode.None };
-            button.transition = Selectable.Transition.None;
-            ctrl.endcardTapButton = button;
+            var tapButton = tapArea.gameObject.AddComponent<Button>();
+            tapButton.targetGraphic = surface;
+            tapButton.navigation = new Navigation { mode = Navigation.Mode.None };
+            tapButton.transition = Selectable.Transition.None;
+            ctrl.endcardTapButton = tapButton;
 
             root.SetAsLastSibling();
             root.gameObject.SetActive(false);

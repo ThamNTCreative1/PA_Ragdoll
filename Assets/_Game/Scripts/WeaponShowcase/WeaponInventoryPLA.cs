@@ -299,6 +299,7 @@ namespace MelonAd
 
             if (endcardShown)
             {
+                if (endcardGroup != null) endcardGroup.alpha = Mathf.Clamp01((Time.time - endcardShownAt) / 0.25f);
                 if (endcardButton != null)
                 {
                     float q = 1f + 0.06f * Mathf.Sin(Time.time * 6f);
@@ -616,6 +617,7 @@ namespace MelonAd
         }
 
         bool endcardShown;
+        float endcardShownAt;
 
         void OnStart()
         {
@@ -632,7 +634,8 @@ namespace MelonAd
             endcardTapButton.interactable = false;
             endcard.SetAsLastSibling();
             LayoutEndcard();
-            if (endcardGroup != null) endcardGroup.alpha = 1f;
+            endcardShownAt = Time.time;
+            if (endcardGroup != null) endcardGroup.alpha = 0f;
             endcard.gameObject.SetActive(true);
             LunaBridge.GameEnded();
         }
@@ -661,8 +664,8 @@ namespace MelonAd
                     SetRect(endcardTitle.rectTransform, new Vector2(0.1f, 0.3f), new Vector2(0.9f, 0.42f), Vector2.zero, Vector2.zero);
                     endcardTitle.fontSize = 70;
                 }
-                Place(endcardButton, new Vector2(0.5f, 0.17f), new Vector2(800f, 140f));
-                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 40;
+                Place(endcardButton, new Vector2(0.5f, 0.17f), new Vector2(420f, 140f));
+                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 70;
             }
             else
             {
@@ -672,8 +675,8 @@ namespace MelonAd
                     SetRect(endcardTitle.rectTransform, new Vector2(0.06f, 0.4f), new Vector2(0.94f, 0.5f), Vector2.zero, Vector2.zero);
                     endcardTitle.fontSize = 76;
                 }
-                Place(endcardButton, new Vector2(0.5f, 0.24f), new Vector2(880f, 160f));
-                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 44;
+                Place(endcardButton, new Vector2(0.5f, 0.24f), new Vector2(560f, 160f));
+                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 80;
             }
         }
 
