@@ -373,7 +373,7 @@ namespace MelonAd.EditorTools
             Debug.Log("[WeaponInventoryBuilder] Built " + ScenePath);
         }
 
-        /// <summary>Adds the endcard to the scene that is open now (no full rebuild): logo, game name, green PLAY.</summary>
+        /// <summary>Adds the endcard to the scene that is open now (no full rebuild).</summary>
         [MenuItem("Game/Weapon Inventory/Add Endcard To Open Scene")]
         public static void AddEndcardToOpenScene()
         {
@@ -396,8 +396,7 @@ namespace MelonAd.EditorTools
             Debug.Log("[WeaponInventoryBuilder] Endcard added to " + ctrl.gameObject.scene.path);
         }
 
-        /// <summary>Endcard: full-screen dark backdrop, logo, game name, green PLAY (same style as START). Hidden at
-        /// start; WeaponInventoryPLA shows it when START is pressed, PLAY ends the game and opens the store.</summary>
+        /// <summary>The endcard is shown by START or timeout. Only a new tap opens the store.</summary>
         static void BuildEndcard(Transform canvas, WeaponInventoryPLA ctrl, TMP_FontAsset font, Material outlineDark,
             Material outlineGreen, Sprite btnSp)
         {
@@ -427,17 +426,23 @@ namespace MelonAd.EditorTools
             btnImg.sprite = btnSp;
             btnImg.type = Image.Type.Sliced;
             btnImg.pixelsPerUnitMultiplier = 0.15f;
-            var button = btn.gameObject.AddComponent<Button>();
-            button.targetGraphic = btnImg;
-            button.navigation = new Navigation { mode = Navigation.Mode.None };
-            var colors = button.colors;
-            colors.pressedColor = new Color(0.8f, 0.8f, 0.8f, 1f);
-            button.colors = colors;
+            btnImg.raycastTarget = false;
             btn.anchorMin = btn.anchorMax = new Vector2(0.5f, 0.24f);
-            btn.sizeDelta = new Vector2(560f, 160f);
-            TMP_Text label = NewText("Label", btn, font, "PLAY", 80, Color.white, TextAlignmentOptions.Center);
+            btn.sizeDelta = new Vector2(880f, 160f);
+            TMP_Text label = NewText("Label", btn, font, "Tap anywhere to install", 44, Color.white, TextAlignmentOptions.Center);
             Stretch(label.rectTransform, new Vector2(0f, 14f), new Vector2(0f, 0f));
             label.fontSharedMaterial = outlineGreen;
+            label.raycastTarget = false;
+
+            RectTransform tapArea = NewUI("EndcardTapButton", root);
+            Stretch(tapArea);
+            var surface = tapArea.gameObject.AddComponent<Image>();
+            surface.color = Color.clear;
+            var button = tapArea.gameObject.AddComponent<Button>();
+            button.targetGraphic = surface;
+            button.navigation = new Navigation { mode = Navigation.Mode.None };
+            button.transition = Selectable.Transition.None;
+            ctrl.endcardTapButton = button;
 
             root.SetAsLastSibling();
             root.gameObject.SetActive(false);

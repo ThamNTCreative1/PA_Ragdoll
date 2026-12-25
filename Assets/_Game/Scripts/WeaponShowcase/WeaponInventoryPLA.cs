@@ -18,7 +18,7 @@ namespace MelonAd
     {
         [LunaPlaygroundAsset("Background", 0, "Weapon Inventory")] public Texture2D BGTexture;
         [LunaPlaygroundAsset("BGM", 1, "Weapon Inventory")] public AudioClip BGM;
-        [Tooltip("Seconds from game start until the store opens automatically. 0 = off.")]
+        [Tooltip("Seconds from game start until the endcard is shown. 0 = off.")]
         [LunaPlaygroundField("End Time (s, 0 = off)", 2, "Weapon Inventory")] public float EndTime = 30f;
 
         [Header("Refs")]
@@ -65,13 +65,14 @@ namespace MelonAd
         public TMP_Text startLabel;
         public AudioSource bgmSource;
 
-        [Header("Endcard (shown by START: logo + game name + green PLAY -> end game + store)")]
+        [Header("Endcard (shown by START or the timer)")]
         public RectTransform endcard;
         public RectTransform endcardLogo;
         public TMP_Text endcardTitle;
         public RectTransform endcardButton;
         public TMP_Text endcardButtonLabel;
         public CanvasGroup endcardGroup;
+        public Button endcardTapButton;
 
         [Header("Safe area (notch / home bar), canvas units")]
         [Tooltip("Parent of InventoryPanel + CtaArea. Created at runtime if empty.")]
@@ -131,11 +132,7 @@ namespace MelonAd
                 Button b = startButton.GetComponent<Button>();
                 if (b != null) b.onClick.AddListener(OnStart);
             }
-            if (endcardButton != null)
-            {
-                Button eb = endcardButton.GetComponent<Button>();
-                if (eb != null) eb.onClick.AddListener(OnEndcardPlay);
-            }
+            if (endcardTapButton != null) endcardTapButton.onClick.AddListener(OnEndcardPlay);
             if (endcard != null) endcard.gameObject.SetActive(false);
             foreach (RectTransform r in slots) BindSlot(r);
             for (int i = 0; i < labItems.Count; i++)
@@ -265,15 +262,10 @@ namespace MelonAd
             if (EndTime > 0f) StartCoroutine(EndTimer());
         }
 
-        /// <summary>Silent countdown (no UI): when it runs out the game ends and the endcard shows; the store
-        /// only opens when the player taps PLAY on the endcard. Without an endcard it falls back to the store.</summary>
         IEnumerator EndTimer()
         {
             yield return new WaitForSeconds(EndTime);
-            if (endcardShown) yield break;
-            SendGameEnded();
-            if (endcard != null) ShowEndcard();
-            else LunaBridge.InstallFullGame();
+            ShowEndcard();
         }
 
         void Update()
@@ -307,7 +299,6 @@ namespace MelonAd
 
             if (endcardShown)
             {
-                if (endcardGroup != null) endcardGroup.alpha = Mathf.Clamp01((Time.time - endcardShownAt) / 0.25f);
                 if (endcardButton != null)
                 {
                     float q = 1f + 0.06f * Mathf.Sin(Time.time * 6f);
@@ -318,6 +309,10 @@ namespace MelonAd
 
         void LateUpdate()
         {
+            // Let the EventSystem finish the last gameplay gesture before accepting a new click.
+            if (endcardShown && !endcardTapButton.interactable && Input.touchCount == 0 && !Input.GetMouseButton(0))
+                endcardTapButton.interactable = true;
+
             // safety net: the grid follows the viewport size once the canvas settled (CanvasScaler runs in Update)
             if (viewport != null && viewport.rect.size != lastViewport) LayoutGrid();
         }
@@ -621,53 +616,39 @@ namespace MelonAd
         }
 
         bool endcardShown;
-        float endcardShownAt;
 
-        /// <summary>START: shows the endcard (logo + game name + green PLAY). Without an endcard in the scene it
-        /// falls back to the old behaviour (end game + store at once).</summary>
         void OnStart()
         {
             PlaySfx(clickSfx, 1f);
-            if (endcard == null)
-            {
-                OnEndcardPlay();
-                return;
-            }
             ShowEndcard();
         }
 
-        /// <summary>Shows the endcard (fade in). Used by START and by the end timer.</summary>
         void ShowEndcard()
         {
-            if (endcardShown) return;
+            if (endcardShown || endcard == null || endcardTapButton == null) return;
             endcardShown = true;
-            endcardShownAt = Time.time;
+            StopAllCoroutines();
             if (hand != null) hand.gameObject.SetActive(false);
-            hintAborted = true;
+            endcardTapButton.interactable = false;
             endcard.SetAsLastSibling();
-            endcard.gameObject.SetActive(true);
-            if (endcardGroup != null) endcardGroup.alpha = 0f;
             LayoutEndcard();
-        }
-
-        /// <summary>Endcard PLAY: the game ends, then the store opens.</summary>
-        void OnEndcardPlay()
-        {
-            if (endcardShown) PlaySfx(clickSfx, 1f);
-            SendGameEnded();
-            LunaBridge.InstallFullGame();
-        }
-
-        bool gameEndedSent;
-
-        void SendGameEnded()
-        {
-            if (gameEndedSent) return;
-            gameEndedSent = true;
+            if (endcardGroup != null) endcardGroup.alpha = 1f;
+            endcard.gameObject.SetActive(true);
             LunaBridge.GameEnded();
         }
 
-        /// <summary>Logo on top, game name under it, PLAY at the bottom; sizes per orientation.</summary>
+        void OnEndcardPlay()
+        {
+            if (!endcardShown || !endcardTapButton.interactable) return;
+            PlaySfx(clickSfx, 1f);
+            LunaBridge.InstallFullGame();
+        }
+
+        void OnDestroy()
+        {
+            if (endcardTapButton != null) endcardTapButton.onClick.RemoveListener(OnEndcardPlay);
+        }
+
         void LayoutEndcard()
         {
             if (endcard == null) return;
@@ -680,8 +661,8 @@ namespace MelonAd
                     SetRect(endcardTitle.rectTransform, new Vector2(0.1f, 0.3f), new Vector2(0.9f, 0.42f), Vector2.zero, Vector2.zero);
                     endcardTitle.fontSize = 70;
                 }
-                Place(endcardButton, new Vector2(0.5f, 0.17f), new Vector2(420f, 140f));
-                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 70;
+                Place(endcardButton, new Vector2(0.5f, 0.17f), new Vector2(800f, 140f));
+                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 40;
             }
             else
             {
@@ -691,8 +672,8 @@ namespace MelonAd
                     SetRect(endcardTitle.rectTransform, new Vector2(0.06f, 0.4f), new Vector2(0.94f, 0.5f), Vector2.zero, Vector2.zero);
                     endcardTitle.fontSize = 76;
                 }
-                Place(endcardButton, new Vector2(0.5f, 0.24f), new Vector2(560f, 160f));
-                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 80;
+                Place(endcardButton, new Vector2(0.5f, 0.24f), new Vector2(880f, 160f));
+                if (endcardButtonLabel != null) endcardButtonLabel.fontSize = 44;
             }
         }
 

@@ -14778,7 +14778,7 @@
                     },
                     {
                         "name": "UnsafeRemoveListener",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetPersistentEventCount",
@@ -22336,7 +22336,7 @@
                     },
                     {
                         "name": "RemoveListener",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27812,11 +27812,11 @@
                     },
                     {
                         "name": "ShowEndcard",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
-                        "name": "SendGameEnded",
-                        "excluded": true
+                        "name": "OnDestroy",
+                        "excluded": false
                     }
                 ]
             },
